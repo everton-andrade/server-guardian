@@ -22,7 +22,7 @@ def render(document, output):
         for r in document["rules"]
     )
     (root / "result.html").write_text(
-        '<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Guardian — USG</title><style>body{font:16px/1.6 system-ui;margin:30px}td,th{padding:8px;border-bottom:1px solid #ccc}</style><h1>Resultado importado USG</h1><p>Escopo: '
+        '<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Guardian — XCCDF</title><style>body{font:16px/1.6 system-ui;margin:30px}td,th{padding:8px;border-bottom:1px solid #ccc}</style><h1>Resultado XCCDF importado</h1><p>Escopo: '
         + html.escape(document["scope"])
         + "</p><p>Não é certificação nem qualificação automática. Exceções não transformam falhas em aprovação. Nenhuma nota CIS foi calculada.</p><table><tr><th>Regra</th><th>Resultado original</th></tr>"
         + rows

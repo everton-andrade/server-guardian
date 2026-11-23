@@ -16,6 +16,8 @@ Para testar cada controle a partir de uma VM nova, consulte a [qualificação in
 
 API de referência sem cadastro: [instalação, contratos e testes de aplicação](lab/reference_api/README.md). Inclui PostgreSQL, pagamentos simulados e relatórios HTML/JSON.
 
+Avaliação real do controller Ubuntu com OpenSCAP: [resultados e pendências](docs/RESULTADOS-OPENSCAP.md), [escopo dos blocos experimentais](docs/OPENSCAP-LAB.md).
+
 ## Laboratório Vagrant v0.3
 
 Para instalar o controle de hardlinks no Debian ou Ubuntu Server, consulte [Instalação, execução e rollback](hardening/INSTALAR.md).

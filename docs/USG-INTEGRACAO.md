@@ -1,6 +1,6 @@
 # USG: preparação e importação offline
 
-Este bloco não executa auditoria nem corrige o SO. Não instala pacotes, não vincula assinatura e não invoca sudo, usg audit ou usg fix. A origem importada não é autenticada pelo importador: hashes detectam alterações locais, não comprovam autoria Canonical. O benchmark real e um XML real ainda são requisitos para qualificar a integração.
+Este bloco não executa auditoria nem corrige o SO. Não instala pacotes, não vincula assinatura e não invoca sudo, usg audit ou usg fix. A origem importada não é autenticada pelo importador: hashes detectam alterações locais, não comprovam autoria Canonical. A qualificação Canonical continua pendente. Um XML real de OpenSCAP comunitário foi importado separadamente; veja RESULTADOS-OPENSCAP.md.
 
 ## Fluxo curto
 
@@ -20,7 +20,7 @@ python3 guardian-usg.py --state ./estado-privado estado
 python3 guardian-usg.py --state ./estado-privado relatorio ./novo-relatorio
 ```
 
-O parser aceita UTF8 e XCCDF1.1/1.2 com um TestResult, inclusive dentro de um contêiner XML, até8MiB. DTD/entidades, formatos desconhecidos e regras duplicadas são recusados. Não há fallback para inferir aprovação por HTML. HTML/JSON preservam todos os resultados, incluindo não verificado e erro; não existe nota CIS inventada. Perfis/versões/alvos diferentes bloqueiam comparação direta.
+O parser aceita UTF8 e XCCDF1.1/1.2 com um TestResult, inclusive dentro de um contêiner XML, até 32 MiB. DTD/entidades, formatos desconhecidos e regras duplicadas são recusados. Não há fallback para inferir aprovação por HTML. HTML/JSON preservam todos os resultados, incluindo não verificado e erro; não existe nota CIS inventada. Perfis/versões/alvos diferentes bloqueiam comparação direta.
 
 O SQLite mantém XML original e documento por conteúdo. A seleção ativa é transacional. recuperar-selecao exige o ID ativo esperado e volta à seleção anterior sem apagar os relatórios. Isso NÃO reverte configurações do Ubuntu, bancos da aplicação, pacotes ou serviços. Persistência após reboot e recuperação da seleção são ensaios distintos do rollback de hardening.
 
@@ -36,8 +36,10 @@ Os contratos de correção exigem pré-condição, backup de metadados, sintaxe,
 
 A suíte padrão pytest e o GitHub Actions existente descobrem tests/test_usg_integration.py. Cobrem entradas inválidas, XSS no relatório, persistência de dados, corrupção, seleção antiga, conflito e plano alterado. Os testes não chamam USG nem usam credenciais. O laboratório de aceitação usa overlay da VM86 desligada, preservando a imagem-base e verificando hash antes/depois; nunca ligar original e derivada juntas com identidades clonadas.
 
-Critérios seguintes: validar XML real, identidade/versão do perfil e tailoring; só então integrar auditoria autorizada via executor restrito. Correções continuam bloqueadas até ensaios reais de boot, recuperação e compatibilidade da aplicação. Level1 é referência de planejamento, não perfil real já confirmado nesta instalação.
+Critérios seguintes: validar XML real, identidade/versão do perfil e tailoring; só então integrar auditoria autorizada via executor restrito. Correções continuam bloqueadas até ensaios reais de boot, recuperação e compatibilidade da aplicação. O perfil comunitário Level1 foi avaliado no clone isolado; isso não qualifica perfis ou execução Canonical USG.
 
 Fontes oficiais: https://documentation.ubuntu.com/security/compliance/usg/cis-audit/ e https://documentation.ubuntu.com/security/compliance/usg/cis-customize/ . Contratos detalhados em BLOCO-USG-PREPARACAO.md.
 
 Aceitação reproduzível: `python3 lab/usg_offline_acceptance.py --manifest /caminho/lab.json --vm NOME --output /caminho/novo-ensaio`. A VM-base deve estar parada, o manifesto deve conter QEMU/firmware/SSH confiável e disco qcow2. A cópia conserva identidades do laboratório: nunca executá-la em paralelo à original nem tratá-la como novo servidor de cliente. A cópia fica retida no diretório privado do ensaio até descarte explícito.
+
+O limite passou a 32 MiB porque a primeira avaliação real OpenSCAP gerou XML de 8,4 MiB, acima do limite inicial de 8 MiB. O formato XCCDF é compartilhado; importar esse arquivo não o transforma em execução USG. Para essa fonte, registrar usg_version=not_used e conservar metadados OpenSCAP/ComplianceAsCode separados.

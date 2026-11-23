@@ -8,7 +8,7 @@ NAMESPACES = {
     "http://checklists.nist.gov/xccdf/1.2",
     "http://checklists.nist.gov/xccdf/1.1",
 }
-LIMIT = 8 * 1024 * 1024
+LIMIT = 32 * 1024 * 1024
 
 
 def parse(raw, provenance):
