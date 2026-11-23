@@ -179,3 +179,5 @@ Fluxo operacional integrado: [instalação, aprovação e recuperação](hardeni
 Testes com saída compacta e seleção conservadora: [experimento e comandos](intelligence/TESTES-COMPACTOS.md).
 
 Instalação versionada e recuperação de atualização: [guia](hardening/ATUALIZAR.md).
+
+Preparação/importação USG sem alterar o SO: `python3 guardian-usg.py preparar`. Consulte [limites e fluxo offline](docs/USG-INTEGRACAO.md).
