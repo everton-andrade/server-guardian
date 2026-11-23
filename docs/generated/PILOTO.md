@@ -229,7 +229,7 @@ Contrato atual:
 | tools/fleet_service.py | 8c35945d036254dbdcf217441e30fa613ce7cb2fe78d5179fff467cebfdb4218 |
 | lab/reference_api/acceptance.py | 3e3ec59c4341e0b873b6fc2b0325b4b695a8f40502ad736c3894a5cff1485879 |
 | tests/test_application_probe.py | 871698116a8ab0e06047567fae882d12032b4bee053d7dbe9806ab207a516a1a |
-| lab/reference_api/tests/test_api.py | e0c35fac6605ed4ca6d04f11af5c3761485ca0d19faf8d800b665b2e8333013e |
+| lab/reference_api/tests/test_api.py | 146014b140edb5485d83105d4f9ddc6a4403005b8d82d4da48d41ef1471acb71 |
 | lab/api_vm_acceptance.py | 46ac5367048bb419e03974e051c24ec7943b4b76fb613c5bd676eedf2b9245f7 |
 | lab/reference_api/README.md | a14cd8aef38dbe0b75d35e14645952348fc48e59f8be8bfc8ed749745e6ae401 |
 | lab/RESULTADOS-API.md | 0fdd411657b077adae8c08714986bd9ce299e8a4dc6ca6ab10898113b6f45c2c |

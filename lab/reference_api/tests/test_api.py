@@ -271,6 +271,26 @@ def test_authentication_and_validation(system):
     )
 
 
+@pytest.mark.parametrize("name", ["bad\x00name", "bad\ud800name", "bad\udfffname"])
+def test_unstorable_name_is_validation_error_without_writing(system, name):
+    client, credentials, database = system
+    with database.transaction() as conn:
+        before = conn.execute("SELECT count(*) AS n FROM customers").fetchone()["n"]
+    response = client.post(
+        "/v1/customers",
+        content=json.dumps({"name": name}).encode("ascii"),
+        headers={
+            "Content-Type": "application/json",
+            "Authorization": "Bearer " + credentials["alpha"]["token"],
+            "Idempotency-Key": str(uuid4()),
+        },
+    )
+    assert response.status_code == 422
+    assert all("input" not in error for error in response.json()["detail"])
+    with database.transaction() as conn:
+        assert conn.execute("SELECT count(*) AS n FROM customers").fetchone()["n"] == before
+
+
 def test_webhook_signature_replay_and_amount(system):
     item = order(system)
     payment = pay(system, item, "pending").json()

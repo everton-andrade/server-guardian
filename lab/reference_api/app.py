@@ -9,6 +9,8 @@ from uuid import UUID
 import psycopg
 from fastapi import Depends, FastAPI, Header, HTTPException, Request
 from fastapi.responses import JSONResponse
+from fastapi.exceptions import RequestValidationError
+from fastapi.encoders import jsonable_encoder
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 from pydantic import ValidationError
 from starlette.concurrency import run_in_threadpool
@@ -25,6 +27,12 @@ from .models import (
     OrderOut,
     PaymentOut,
     RefundOut,
+    ErrorResponse,
+)
+
+KEY_HEADER = Header(
+    alias="Idempotency-Key",
+    json_schema_extra={"minLength": 1, "maxLength": 100, "pattern": r"^[\x20-\x7e]+$"},
 )
 from .service import Service, identifier
 
@@ -41,9 +49,35 @@ def create_app(database=None, provider_url=None, webhook_secret=None):
         title="Server Guardian — API de referência (simulação)",
         version="1.0.0",
         description="Dados artificiais. Nenhuma operação financeira real. Contrato /v1.",
+        responses={
+            code: {"model": ErrorResponse, "description": description}
+            for code, description in {
+                400: "Malformed body or invalid idempotency key",
+                401: "Missing, invalid or expired authentication",
+                404: "Resource not found in the authenticated tenant",
+                409: "Idempotency or business-state conflict",
+                413: "Webhook body exceeds the allowed size",
+                422: "Request validation or domain validation failed",
+                503: "Database or provider temporarily unavailable",
+            }.items()
+        },
     )
     service = Service(database, provider_url)
     bearer = HTTPBearer(auto_error=False)
+
+    @app.middleware("http")
+    async def response_security_headers(request, call_next):
+        response = await call_next(request)
+        response.headers["X-Content-Type-Options"] = "nosniff"
+        if response.headers.get("content-type", "").startswith("application/json"):
+            response.headers["Cache-Control"] = "no-store"
+        return response
+
+    @app.exception_handler(RequestValidationError)
+    async def validation_error(request, exc):
+        # Invalid Unicode and submitted secrets must not be echoed by the encoder.
+        errors = [{k: v for k, v in e.items() if k != "input"} for e in exc.errors()]
+        return JSONResponse(status_code=422, content={"detail": jsonable_encoder(errors)})
 
     @app.exception_handler(psycopg.Error)
     async def database_error(request, exc):
@@ -85,7 +119,7 @@ def create_app(database=None, provider_url=None, webhook_secret=None):
     def customer(
         data: Customer,
         tenant_id: UUID = Depends(tenant),
-        key: str = Header(alias="Idempotency-Key"),
+        key: str = KEY_HEADER,
     ):
         return service.mutate(
             tenant_id,
@@ -99,7 +133,7 @@ def create_app(database=None, provider_url=None, webhook_secret=None):
     def product(
         data: Product,
         tenant_id: UUID = Depends(tenant),
-        key: str = Header(alias="Idempotency-Key"),
+        key: str = KEY_HEADER,
     ):
         return service.mutate(
             tenant_id,
@@ -113,7 +147,7 @@ def create_app(database=None, provider_url=None, webhook_secret=None):
     def order(
         data: Order,
         tenant_id: UUID = Depends(tenant),
-        key: str = Header(alias="Idempotency-Key"),
+        key: str = KEY_HEADER,
     ):
         payload = data.model_dump()
         identifier(data.customer_id)
@@ -133,7 +167,7 @@ def create_app(database=None, provider_url=None, webhook_secret=None):
         order_id: UUID,
         data: Payment,
         tenant_id: UUID = Depends(tenant),
-        key: str = Header(alias="Idempotency-Key"),
+        key: str = KEY_HEADER,
     ):
         payload = data.model_dump()
         return service.mutate(
@@ -150,7 +184,7 @@ def create_app(database=None, provider_url=None, webhook_secret=None):
     def refund(
         payment_id: UUID,
         tenant_id: UUID = Depends(tenant),
-        key: str = Header(alias="Idempotency-Key"),
+        key: str = KEY_HEADER,
     ):
         return service.mutate(
             tenant_id,

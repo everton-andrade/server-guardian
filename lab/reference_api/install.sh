@@ -1,6 +1,7 @@
 #!/bin/bash
 # Installs only the synthetic application, never a Guardian hardening policy.
 set -euo pipefail
+umask 022
 [[ ${1:-} == --lab && $EUID == 0 ]] || { echo 'Use: sudo bash lab/reference_api/install.sh --lab'; exit 2; }
 source /etc/os-release
 case "$ID:$VERSION_ID" in ubuntu:22.04|ubuntu:24.04|debian:13) ;; *) echo 'Unsupported OS'; exit 2;; esac
@@ -33,6 +34,9 @@ if [[ ! -f "$release/.ready" ]]; then
     "$release/venv/bin/pip" install --disable-pip-version-check -r "$release/requirements.lock"
     touch "$release/.ready"
 fi
+# Release code is public; credentials stay in explicitly private directories.
+# Also repair a partial installation created under a restrictive caller umask.
+chmod -R go+rX "$release/venv"
 ln -sfn "$release" /opt/server-guardian-reference/current.next
 mv -Tf /opt/server-guardian-reference/current.next /opt/server-guardian-reference/current
 if [[ ! -e /etc/sg-reference/environment ]]; then
