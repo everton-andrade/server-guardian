@@ -1,0 +1,10 @@
+{
+  "schema_version": "sg01.security.v1",
+  "source": "simulated",
+  "hardening_index": {"status": "reported", "value": 61},
+  "findings": [
+    {"control_id": "DEMO-001", "severity": "high", "status": "resolved", "summary": "Illustrative SSH risk"},
+    {"control_id": "DEMO-002", "severity": "medium", "status": "inconclusive", "summary": "Illustrative ambiguous control"},
+    {"control_id": "DEMO-003", "severity": "low", "status": "open", "summary": "Illustrative regression"}
+  ]
+}

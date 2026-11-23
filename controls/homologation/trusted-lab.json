@@ -1,0 +1,24 @@
+{
+  "controller": {
+    "id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+    "public_key": "5Iyb2jA494ggojOiolTipTgrLLwhXUIkzydquT524zc=",
+    "role": "controller"
+  },
+  "brokers": {
+    "ubuntu": {
+      "public_key": "Jow8arWSua+XgnoCBCJ/A94aOKYHIHL3G3jU+rpti3w=",
+      "schema": "sg00.p2-receipt-public.v1",
+      "server_id": "a6e9ef6a-2459-42f4-96cc-c9fefbf2b928"
+    },
+    "noble": {
+      "public_key": "f+aRW1rOxDLlgdz+nw3qTS1cF4J52bh6pMM5ciEpPWY=",
+      "schema": "sg00.p2-receipt-public.v1",
+      "server_id": "b2876de5-7fa4-4388-868e-27a4e1415488"
+    },
+    "debian": {
+      "public_key": "ui8rkkap8TdNhF2f0oCa/n3ELahqSWx7kWlDmbUN5Qc=",
+      "schema": "sg00.p2-receipt-public.v1",
+      "server_id": "14ffe5e6-6fb3-476f-95d9-a33aec403d20"
+    }
+  }
+}

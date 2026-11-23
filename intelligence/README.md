@@ -1,0 +1,9 @@
+# Piloto de manutenção com contexto selecionado
+
+A interface humana está em docs/generated/PILOTO.md, gerada pelo próprio programa. O catálogo pilot.json localiza contratos, arquivos, testes e relações de contexto; não modifica a execução do Guardian nem transforma o código em representação obscura.
+
+A primeira validação passou na regressão de 1.405 testes, com dois conjuntos não executados conforme os ambientes anteriores. Nove testes novos verificam seleção de contexto, propagação de impacto, caminhos, documentação atualizada e explicações conservadoras diante de dados incompletos ou inconsistentes. Evidências reais da rodada reference-api-efdf4d0c-30bb-4d17-abea-f5cdc135616b foram usadas para conferir a explicação de recuperação da piloto, pares na fila e relatório HTTP/SQL aprovado. Isso é leitura dos resultados existentes; o explicador não autentica recibos e não constitui nova homologação em VM.
+
+A medição fornecida é de bytes UTF-8, não de tokens. O contexto compacto é um índice com contratos e referências: não substitui o conteúdo de implementação. O modo --source carrega arquivos selecionados. A comparação com todo o Python rastreado é uma referência de tamanho, não um experimento de produtividade. Para comprovar economia real, executar tarefas equivalentes com modelo, tokenizer e condições fixadas e medir tokens totais, correções e sucesso dos testes.
+
+Para manter o piloto: atualizar vínculos do catálogo quando responsabilidades mudarem, revisar o contrato, executar os testes indicados, gerar docs e passar docs --check no CI. Hashes detectam mudanças nos arquivos referenciados; não descobrem automaticamente dependências novas ou indiretas. Arquivos sem mapeamento são explicitamente classificados como unmapped. A expansão para outros módulos depende de curadoria e validação.

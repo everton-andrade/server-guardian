@@ -1,0 +1,12 @@
+{
+  "schema_version": "0.1",
+  "collected_at": "2026-11-17T09:00:00+00:00",
+  "supported_target": true,
+  "observations": {
+    "distribution": {"value": "ubuntu", "status": "collected", "source": "/etc/os-release", "collector": "operating_system", "collected_at": "2026-11-17T09:00:00+00:00", "error": null},
+    "version": {"value": "22.04", "status": "collected", "source": "/etc/os-release", "collector": "operating_system", "collected_at": "2026-11-17T09:00:00+00:00", "error": null},
+    "codename": {"value": "jammy", "status": "collected", "source": "/etc/os-release", "collector": "operating_system", "collected_at": "2026-11-17T09:00:00+00:00", "error": null},
+    "kernel": {"value": "5.15.0-demo", "status": "collected", "source": "platform", "collector": "kernel", "collected_at": "2026-11-17T09:00:00+00:00", "error": null},
+    "architecture": {"value": "x86_64", "status": "collected", "source": "platform", "collector": "architecture", "collected_at": "2026-11-17T09:00:00+00:00", "error": null}
+  }
+}

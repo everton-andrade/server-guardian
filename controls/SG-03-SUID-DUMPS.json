@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "control_id": "SG-03-SUID-DUMPS",
+  "module_id": "03",
+  "description": "Restringir dumps de processos privilegiados",
+  "resource": "sysctl.fs.suid_dumpable",
+  "privilege": "root_broker",
+  "risk": "medium",
+  "reversible": true,
+  "requires_backup": true,
+  "supported_distributions": [
+    "ubuntu",
+    "debian"
+  ],
+  "version": "1.1.0",
+  "family": "sysctl",
+  "parameter": "fs.suid_dumpable",
+  "desired": 0,
+  "scope": "persistent",
+  "editions": [
+    "free",
+    "paid"
+  ],
+  "conditions": [
+    "integer_parameter"
+  ],
+  "supported_versions": {
+    "ubuntu": [
+      "22.04",
+      "24.04"
+    ],
+    "debian": [
+      "13"
+    ]
+  },
+  "rationale": "Evita geração de core dumps por executáveis setuid ou setgid após mudança de credenciais. Pode limitar investigação de falhas e pipelines de coleta de dumps; revisar essas dependências com o operador. Configuração persistente de sysctl, com backup e recuperação; serviços, rede e DNSSEC não são reconfigurados."
+}

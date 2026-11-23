@@ -1,0 +1,2 @@
+hardening_index=66
+2026-11-19 11:32:09 Result: sysctl key fs.protected_hardlinks contains equal expected and current value (1)
