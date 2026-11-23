@@ -1,0 +1,8 @@
+{
+  "schema_version": "sg01-display-1",
+  "source_module": "SG00",
+  "execution_id": "demo-001",
+  "signature_status": "PASS",
+  "authorization_status": "NOT_TESTED",
+  "rollback_status": "NOT_TESTED"
+}

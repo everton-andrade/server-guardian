@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "invariants": ["Autorização Ed25519, identidade, replay e assinaturas continuam no núcleo existente.", "Nunca remover backup, rollback ou verificações para economizar contexto.", "Testes unitários não equivalem a homologação em VM.", "Consultar os arquivos relevantes antes de editar; o catálogo é um índice, não uma especificação completa."],
+  "components": {
+    "SG-03-KPTR": {
+      "contract": "controls/SG-03-KPTR.json",
+      "purpose": "Restringir exposição de endereços do kernel com recuperação persistente.",
+      "sources": ["tools/persistent_sysctl.py", "tools/sysctl_engine.py", "tools/control_broker.py", "tools/control_plans.py"],
+      "tests": ["tests/test_persistent_sysctl.py", "lab/persistence_acceptance.py", "lab/api_vm_acceptance.py"],
+      "guides": ["hardening/PERSISTENCIA.md", "controls/CONTRIBUTING.md"],
+      "depends_on": ["api-check"],
+      "validation": "Aplicação e recuperação exigem recibos existentes e verificação após reboot; impacto em aplicações exige verificações próprias."
+    },
+    "api-check": {
+      "contract": "lab/reference_api/report.schema.json",
+      "purpose": "Conferir conteúdo JSON da aplicação e registrar aceitação HTTP/SQL.",
+      "sources": ["tools/application_probe.py", "tools/fleet_service.py", "lab/reference_api/acceptance.py"],
+      "tests": ["tests/test_application_probe.py", "lab/reference_api/tests/test_api.py", "lab/api_vm_acceptance.py"],
+      "guides": ["lab/reference_api/README.md", "lab/RESULTADOS-API.md"],
+      "depends_on": [],
+      "validation": "HTTP 200 isolado não prova integridade. Relatórios de aplicação não substituem recibos assinados do broker."
+    }
+  }
+}

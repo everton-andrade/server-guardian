@@ -1,0 +1,4 @@
+[tool.mypy]
+python_version = "3.10"
+strict = true
+files = ["provisioning/config_edit.py", "tests/test_config_edit.py"]

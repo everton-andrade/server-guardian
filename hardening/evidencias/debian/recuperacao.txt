@@ -1,0 +1,3 @@
+Server Guardian: Authorization replay
+Server Guardian: No transaction on this boot
+PASS debian

@@ -1,0 +1,9 @@
+{
+  "schema_version": "sg01.history.v1",
+  "source": "simulated",
+  "operations": [
+    {"operation_id": "DEMO-RUN-001", "module": "SG02", "state": "completed", "progress": 100, "timestamp": "2026-11-17T09:00:00Z", "description": "Illustrative inventory collection"},
+    {"operation_id": "DEMO-RUN-002", "module": "SG07", "state": "running", "progress": 40, "timestamp": "2026-11-17T09:05:00Z", "description": "Illustrative baseline scan"},
+    {"operation_id": "DEMO-RUN-003", "module": "SG03", "state": "inconclusive", "progress": null, "timestamp": "2026-11-17T09:10:00Z", "description": "Illustrative control status"}
+  ]
+}

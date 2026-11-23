@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "control_id": "SG-03-DMESG",
+  "module_id": "03",
+  "description": "Restringir acesso ao log do kernel",
+  "resource": "sysctl.kernel.dmesg_restrict",
+  "privilege": "root_broker",
+  "risk": "low",
+  "reversible": true,
+  "requires_backup": true,
+  "supported_distributions": [
+    "ubuntu",
+    "debian"
+  ],
+  "version": "1.1.0",
+  "family": "sysctl",
+  "parameter": "kernel.dmesg_restrict",
+  "desired": 1,
+  "scope": "persistent",
+  "editions": [
+    "free",
+    "paid"
+  ],
+  "conditions": [
+    "integer_parameter"
+  ],
+  "supported_versions": {
+    "ubuntu": [
+      "22.04",
+      "24.04"
+    ],
+    "debian": [
+      "13"
+    ]
+  },
+  "rationale": "Limita leitura do log do kernel por usuários sem privilégios. Configuração persistente de sysctl, com backup e verificação após reinicialização."
+}

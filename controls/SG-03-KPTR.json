@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "control_id": "SG-03-KPTR",
+  "module_id": "03",
+  "description": "Restringir exposição de endereços do kernel",
+  "resource": "sysctl.kernel.kptr_restrict",
+  "privilege": "root_broker",
+  "risk": "medium",
+  "reversible": true,
+  "requires_backup": true,
+  "supported_distributions": [
+    "ubuntu",
+    "debian"
+  ],
+  "version": "1.1.0",
+  "family": "sysctl",
+  "parameter": "kernel.kptr_restrict",
+  "desired": 2,
+  "scope": "persistent",
+  "editions": [
+    "free",
+    "paid"
+  ],
+  "conditions": [
+    "integer_parameter"
+  ],
+  "supported_versions": {
+    "ubuntu": [
+      "22.04",
+      "24.04"
+    ],
+    "debian": [
+      "13"
+    ]
+  },
+  "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Configuração persistente, com backup e recuperação pelo journal; a restauração após outro boot exige nova reinicialização e conferência."
+}

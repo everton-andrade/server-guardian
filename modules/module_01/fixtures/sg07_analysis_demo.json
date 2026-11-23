@@ -1,0 +1,11 @@
+{
+  "archive_integrity": "PASS",
+  "issues": [],
+  "observations": {
+    "hardening_index": 62,
+    "lynis_version": "3.1.2",
+    "suggestions": 2,
+    "warnings": 0,
+    "test_result_limitation": "Execution is not proof of PASS or FAIL"
+  }
+}

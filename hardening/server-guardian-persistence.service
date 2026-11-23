@@ -1,0 +1,19 @@
+# Managed by Server Guardian
+[Unit]
+Description=Apply approved Server Guardian persistent sysctl policies
+After=systemd-sysctl.service apport.service
+ConditionPathExists=/var/lib/server-guardian-hardlinks/p2-policy.json
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/opt/server-guardian-hardlinks/sg-controls boot
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectKernelTunables=no
+ReadWritePaths=/var/lib/server-guardian-hardlinks /proc/sys
+
+[Install]
+WantedBy=multi-user.target
