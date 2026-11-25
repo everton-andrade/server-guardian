@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "control_id": "SG-03-FIFOS",
+  "module_id": "03",
+  "description": "Restringir abertura insegura de FIFOs em diretórios compartilhados",
+  "resource": "sysctl.fs.protected_fifos",
+  "privilege": "root_broker",
+  "risk": "medium",
+  "reversible": true,
+  "requires_backup": true,
+  "supported_distributions": [
+    "ubuntu",
+    "debian",
+    "rocky"
+  ],
+  "version": "1.2.0",
+  "family": "sysctl",
+  "parameter": "fs.protected_fifos",
+  "desired": 2,
+  "scope": "persistent",
+  "editions": [
+    "free",
+    "paid"
+  ],
+  "conditions": [
+    "integer_parameter"
+  ],
+  "supported_versions": {
+    "ubuntu": [
+      "22.04",
+      "24.04"
+    ],
+    "debian": [
+      "13"
+    ],
+    "rocky": [
+      "10.3"
+    ]
+  },
+  "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usuário em diretórios sticky graváveis pelo grupo ou por todos. Pode afetar aplicações que compartilham FIFOs nesses diretórios; revisar IPC antes da aprovação. Configuração persistente de sysctl, com backup e recuperação; serviços e rede não são reconfigurados."
+}

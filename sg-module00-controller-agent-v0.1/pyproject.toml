@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "server-guardian-module00-lab"
+version = "0.1.0"
+description = "Read-only authenticated Controller-Agent lab proof of concept"
+requires-python = ">=3.10"
+dependencies = ["cryptography>=38,<47", "pydantic>=2.8,<3"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[tool.setuptools.packages.find]
+include = ["sg00*", "server_guardian_core*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[project.scripts]
+sg-audit-agent = "sg00.agent:main"

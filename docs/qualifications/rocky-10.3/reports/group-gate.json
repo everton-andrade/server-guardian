@@ -1,0 +1,58 @@
+[
+  {
+    "value": 1,
+    "healthy": true
+  },
+  {
+    "value": 1,
+    "healthy": true
+  },
+  {
+    "value": 1,
+    "healthy": true
+  },
+  {
+    "value": 2,
+    "healthy": false
+  },
+  {
+    "value": 1,
+    "healthy": true
+  },
+  {
+    "value": 1,
+    "healthy": true
+  },
+  {
+    "value": 1,
+    "healthy": true
+  },
+  {
+    "value": 1,
+    "healthy": true
+  },
+  {
+    "value": 2,
+    "healthy": true
+  },
+  {
+    "value": 2,
+    "healthy": true
+  },
+  {
+    "value": 2,
+    "healthy": true
+  },
+  {
+    "value": 2,
+    "healthy": true
+  },
+  {
+    "value": 2,
+    "healthy": true
+  },
+  {
+    "value": 2,
+    "healthy": true
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "schema_version": "sg01.dashboard.v1",
+  "source": "simulated",
+  "server": {
+    "hostname": "demo-ubuntu-node",
+    "distribution": "Ubuntu Server 22.04",
+    "kernel": "5.15.0-demo",
+    "architecture": "x86_64"
+  },
+  "status": "unknown",
+  "hardening_index": null,
+  "risks": {"critical": 0, "high": 0, "medium": 0, "low": 0},
+  "license": {"status": "unknown"}
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": "sg01-verification-display-1",
+  "module": "SG00",
+  "execution_id": "demo-001",
+  "verifier": "synthetic-fixture",
+  "verdict": "INCONCLUSIVE",
+  "checks": {
+    "signature": "NOT_TESTED",
+    "authorization": "NOT_TESTED",
+    "execution": "NOT_TESTED",
+    "rollback": "NOT_TESTED"
+  }
+}

@@ -1,0 +1,609 @@
+{
+  "id": "50bcf3ba-6e1d-4f7a-b324-91b0d89bdaf6",
+  "group_id": "fb7ff4bf-06d1-501a-8eab-c7b0f28b85d2",
+  "plan": {
+    "schema": "sg.control-plan.v1",
+    "id": "50bcf3ba-6e1d-4f7a-b324-91b0d89bdaf6",
+    "group_id": "fb7ff4bf-06d1-501a-8eab-c7b0f28b85d2",
+    "group": "combined-SG-03-SUID-DUMPS",
+    "created_at": "2026-11-25T16:23:06.096270Z",
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-SUID-DUMPS",
+      "description": "Restringir dumps de processos privilegiados",
+      "desired": 0,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.suid_dumpable",
+      "privilege": "root_broker",
+      "rationale": "Evita gera\u00e7\u00e3o de core dumps por execut\u00e1veis setuid ou setgid ap\u00f3s mudan\u00e7a de credenciais. Pode limitar investiga\u00e7\u00e3o de falhas e pipelines de coleta de dumps; revisar essas depend\u00eancias com o operador. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os, rede e DNSSEC n\u00e3o s\u00e3o reconfigurados.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.suid_dumpable",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "configuration_hash": "ccb11ac5cb80ef7eaaddf5021cfb83b62462ac2e86d803ecc058c0991ef2bd97",
+    "approved_checks_hash": "5448e0506cba415c7a759d349c4f4e654eac069e004e0a096f9b90ebf62cc6ff",
+    "registry_hash": "4a5b29a19ce18d17412d5a6bfe13a6dd764e3de491d97dad5575a251d6d76614",
+    "pilot": "rocky-a",
+    "targets": [
+      {
+        "name": "rocky-a",
+        "transaction_id": "9c8bb6e8-c0e0-4e61-9702-9a5f74b11720",
+        "broker_id": "e3794452-28b7-4cc6-982e-c7d8b397a4a2",
+        "initial": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "status",
+            "parameter": "SG-03-SUID-DUMPS@1.2.0:48859b9f2f13f97a3f0599407259e985a763c7c63d65fa1b6368c785293bc62c:0000000000000000000000000000000000000000000000000000000000000000:any",
+            "request_id": "8d5332f5-738a-4400-b58e-998d7c88123d",
+            "execution_id": "9c8bb6e8-c0e0-4e61-9702-9a5f74b11720",
+            "controller_id": "e3973ae9-5a9a-41cd-bd86-74d248713ad7",
+            "server_id": "e3794452-28b7-4cc6-982e-c7d8b397a4a2",
+            "nonce": "68b9798446ababcb4b4dbd09047ea50f95e32739727c79fe",
+            "issued_at": "2026-11-25T16:23:04.001432Z",
+            "expires_at": "2026-11-25T16:24:34.001432Z",
+            "signature": "j7NremR6qwH2URvKNNIYwAk3P7CgxK55GiqVa6HG6aFyakGsofu/knrl2bp26D/4oUklkg2KOUpIdMPwfwbiBg=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-SUID-DUMPS",
+            "description": "Restringir dumps de processos privilegiados",
+            "desired": 0,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "fs.suid_dumpable",
+            "privilege": "root_broker",
+            "rationale": "Evita gera\u00e7\u00e3o de core dumps por execut\u00e1veis setuid ou setgid ap\u00f3s mudan\u00e7a de credenciais. Pode limitar investiga\u00e7\u00e3o de falhas e pipelines de coleta de dumps; revisar essas depend\u00eancias com o operador. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os, rede e DNSSEC n\u00e3o s\u00e3o reconfigurados.",
+            "requires_backup": true,
+            "resource": "sysctl.fs.suid_dumpable",
+            "reversible": true,
+            "risk": "medium",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 2,
+            "value_after": 2,
+            "backup": null,
+            "phase": "unknown",
+            "boot_id": "11270102-54a1-49b6-adfb-078bac6839f5",
+            "transaction_boot": null,
+            "persistence": {
+              "owner_id": null,
+              "owner_boot": null,
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-SUID-DUMPS.conf",
+              "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "file_matches": false,
+              "original_sha256": null,
+              "installed_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": false,
+              "configuration_restored": false,
+              "reboot_required": false,
+              "conflicts": [
+                {
+                  "file": "/usr/lib/sysctl.d/50-coredump.conf",
+                  "line": 37,
+                  "value": "2",
+                  "blocking": false
+                }
+              ]
+            },
+            "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+            "platform": {
+              "ID": "rocky",
+              "VERSION_ID": "10.3",
+              "PRETTY_NAME": "Rocky Linux 10.3 (Red Quartz)"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "PoI1t+stmhOOoIMyf2EE0OZl1sIqbq3/4ZHvbVxej74Y3SEPm64ExzNSL5FTQZ07MyloeZ7TWyTOKozsRUm4AA=="
+        },
+        "edition": "free",
+        "decision": "apply"
+      }
+    ],
+    "plan_hash": "0c5aff50967e5fe4d51257bdc9f33d5d4eef51cc0369954abdf269882119908a"
+  },
+  "status": "restored",
+  "actor": "operator-cli",
+  "time": "2026-11-25T16:23:06.108384Z",
+  "steps": [
+    {
+      "target": "rocky-a",
+      "status": "restored",
+      "detail": {
+        "before": [
+          {
+            "name": "API rocky-a",
+            "passed": true
+          },
+          {
+            "name": "Agent autenticado",
+            "passed": true,
+            "signed_response": {
+              "signature": "vwCPXGUubhZH3pDMNc69yeC7UZIh4P3RPUpORte8uA2GOwdI5Xhoqdvw2kA7HBBneZc1bkEhydr66LxHDPfFDQ==",
+              "protocol_version": "1.0",
+              "response_id": "2a2d6f0f-f364-4de0-bb1f-e2396d28bd4b",
+              "request_id": "a60d7272-896b-4855-a8b1-17e4900d7cc9",
+              "server_id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+              "agent_version": "0.1.0",
+              "started_at": "2026-11-25T16:23:08.524708Z",
+              "completed_at": "2026-11-25T16:23:08.548828Z",
+              "status": "success",
+              "result": {
+                "evidence_manifest": {
+                  "created_at": "2026-11-25T16:23:08.531580Z",
+                  "inventory_sha256": "7f60fe169e22ead56a36fd2f196227332fbe9a9cd7fcc08bb7b19ca573d41e85",
+                  "previous_hash": "d2a020aec0966ba47f51ef85cd1f027e9d58827db16a4634dbdc6918c664b8f5",
+                  "request_id": "a60d7272-896b-4855-a8b1-17e4900d7cc9",
+                  "schema_version": 1,
+                  "sequence": 20,
+                  "server_id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+                  "signature": "1bnBUmOiA+GbZ2vWfZliqBLfQqis21uXtnjrxufWrW7o6CSik6KGr9iOLKPI83hX0kUl4OPRWmgmCre56RMfCw=="
+                },
+                "inventory": {
+                  "architecture": "x86_64",
+                  "codename": "unknown",
+                  "distribution": "rocky",
+                  "hostname": "sg-rocky-a",
+                  "kernel": "6.12.0-264.16.1.el10_3.x86_64",
+                  "version": "10.3"
+                }
+              },
+              "evidence_manifest_hash": "5e0f94ce503f86fa640cecc308df6cead9bfecfbef76261e77225dd90d5cff19",
+              "error": null
+            },
+            "agent_public": {
+              "id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+              "public_key": "+GWo0V0idyvm+9ib0XnJIMfPOHgNVrIJMRwd9uPoq0U=",
+              "role": "agent"
+            }
+          }
+        ],
+        "preflight": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "status",
+            "parameter": "SG-03-SUID-DUMPS@1.2.0:48859b9f2f13f97a3f0599407259e985a763c7c63d65fa1b6368c785293bc62c:0c5aff50967e5fe4d51257bdc9f33d5d4eef51cc0369954abdf269882119908a:2",
+            "request_id": "01dd3824-6421-4b21-a79b-9f9ef677c8f1",
+            "execution_id": "9c8bb6e8-c0e0-4e61-9702-9a5f74b11720",
+            "controller_id": "e3973ae9-5a9a-41cd-bd86-74d248713ad7",
+            "server_id": "e3794452-28b7-4cc6-982e-c7d8b397a4a2",
+            "nonce": "080610f75b2d9343e8342e1a9950664bddcb8e35ff5a62c7",
+            "issued_at": "2026-11-25T16:23:09.550093Z",
+            "expires_at": "2026-11-25T16:24:39.550093Z",
+            "signature": "BZh0SR/KIXKQv9obBhIomZq2AffmYVS6L3I78qMOzNkelB9luFuuAKtayKyi/ChF8omiZ+VdRwNNbRP1/r0mBg=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-SUID-DUMPS",
+            "description": "Restringir dumps de processos privilegiados",
+            "desired": 0,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "fs.suid_dumpable",
+            "privilege": "root_broker",
+            "rationale": "Evita gera\u00e7\u00e3o de core dumps por execut\u00e1veis setuid ou setgid ap\u00f3s mudan\u00e7a de credenciais. Pode limitar investiga\u00e7\u00e3o de falhas e pipelines de coleta de dumps; revisar essas depend\u00eancias com o operador. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os, rede e DNSSEC n\u00e3o s\u00e3o reconfigurados.",
+            "requires_backup": true,
+            "resource": "sysctl.fs.suid_dumpable",
+            "reversible": true,
+            "risk": "medium",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 2,
+            "value_after": 2,
+            "backup": null,
+            "phase": "unknown",
+            "boot_id": "11270102-54a1-49b6-adfb-078bac6839f5",
+            "transaction_boot": null,
+            "persistence": {
+              "owner_id": null,
+              "owner_boot": null,
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-SUID-DUMPS.conf",
+              "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "file_matches": false,
+              "original_sha256": null,
+              "installed_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": false,
+              "configuration_restored": false,
+              "reboot_required": false,
+              "conflicts": [
+                {
+                  "file": "/usr/lib/sysctl.d/50-coredump.conf",
+                  "line": 37,
+                  "value": "2",
+                  "blocking": false
+                }
+              ]
+            },
+            "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+            "platform": {
+              "ID": "rocky",
+              "VERSION_ID": "10.3",
+              "PRETTY_NAME": "Rocky Linux 10.3 (Red Quartz)"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "DCpdA74KMp/QEKV8NgVQicPo02tISHg2ndaN9gtUo2xgJfMEcLVWWHcN4l3EOb/h/Bv1N1F7WiAajml3Gf5uAw=="
+        },
+        "receipt": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "apply",
+            "parameter": "SG-03-SUID-DUMPS@1.2.0:48859b9f2f13f97a3f0599407259e985a763c7c63d65fa1b6368c785293bc62c:0c5aff50967e5fe4d51257bdc9f33d5d4eef51cc0369954abdf269882119908a:2",
+            "request_id": "61c12f6c-d9b4-4e98-b941-33de633f9510",
+            "execution_id": "9c8bb6e8-c0e0-4e61-9702-9a5f74b11720",
+            "controller_id": "e3973ae9-5a9a-41cd-bd86-74d248713ad7",
+            "server_id": "e3794452-28b7-4cc6-982e-c7d8b397a4a2",
+            "nonce": "0583203f61f64d0b6a0646793efc2f2c1c691f880c8f35c5",
+            "issued_at": "2026-11-25T16:23:11.655879Z",
+            "expires_at": "2026-11-25T16:24:41.655879Z",
+            "signature": "5TE1VfUvEDHe0WC+gSHNZEQl7KQaSEyqWgZUUbR7NAd/4nmqKxCVyep8OgODkZq2Dj9xQoFyl8Q0IuJ9F11QAA=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-SUID-DUMPS",
+            "description": "Restringir dumps de processos privilegiados",
+            "desired": 0,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "fs.suid_dumpable",
+            "privilege": "root_broker",
+            "rationale": "Evita gera\u00e7\u00e3o de core dumps por execut\u00e1veis setuid ou setgid ap\u00f3s mudan\u00e7a de credenciais. Pode limitar investiga\u00e7\u00e3o de falhas e pipelines de coleta de dumps; revisar essas depend\u00eancias com o operador. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os, rede e DNSSEC n\u00e3o s\u00e3o reconfigurados.",
+            "requires_backup": true,
+            "resource": "sysctl.fs.suid_dumpable",
+            "reversible": true,
+            "risk": "medium",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 2,
+            "value_after": 0,
+            "backup": 2,
+            "phase": "applied",
+            "boot_id": "11270102-54a1-49b6-adfb-078bac6839f5",
+            "transaction_boot": "11270102-54a1-49b6-adfb-078bac6839f5",
+            "persistence": {
+              "owner_id": "9c8bb6e8-c0e0-4e61-9702-9a5f74b11720",
+              "owner_boot": "11270102-54a1-49b6-adfb-078bac6839f5",
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-SUID-DUMPS.conf",
+              "current_file_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8",
+              "file_matches": true,
+              "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "installed_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": false,
+              "configuration_restored": false,
+              "reboot_required": false,
+              "conflicts": [
+                {
+                  "file": "/usr/lib/sysctl.d/50-coredump.conf",
+                  "line": 37,
+                  "value": "2",
+                  "blocking": false
+                }
+              ]
+            },
+            "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+            "platform": {
+              "ID": "rocky",
+              "VERSION_ID": "10.3",
+              "PRETTY_NAME": "Rocky Linux 10.3 (Red Quartz)"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "nrdUdFMxPuRmwicFfCJpBlMGEne3qkIdJpCcnjn6jWBPEW2FefbYsmt3oPenJDbQA89JXGJyJXiG6gX1tLn4AA=="
+        },
+        "after": [
+          {
+            "name": "API rocky-a",
+            "passed": true
+          },
+          {
+            "name": "Agent autenticado",
+            "passed": true,
+            "signed_response": {
+              "signature": "BQhiNnh1BDiOHU0mtXeV7fF0qYtQCa5cCgRvVcJeH1OFw1ybntZHPUZkSyfyQLFLhG1x9mVgRO7boPGS4f7QCw==",
+              "protocol_version": "1.0",
+              "response_id": "12f079a8-0f2b-49b0-a6df-367a8471c9bd",
+              "request_id": "8ff3a5d3-0ea5-4758-be28-e3871bee1a32",
+              "server_id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+              "agent_version": "0.1.0",
+              "started_at": "2026-11-25T16:23:16.111706Z",
+              "completed_at": "2026-11-25T16:23:16.129531Z",
+              "status": "success",
+              "result": {
+                "evidence_manifest": {
+                  "created_at": "2026-11-25T16:23:16.118481Z",
+                  "inventory_sha256": "7f60fe169e22ead56a36fd2f196227332fbe9a9cd7fcc08bb7b19ca573d41e85",
+                  "previous_hash": "5e0f94ce503f86fa640cecc308df6cead9bfecfbef76261e77225dd90d5cff19",
+                  "request_id": "8ff3a5d3-0ea5-4758-be28-e3871bee1a32",
+                  "schema_version": 1,
+                  "sequence": 21,
+                  "server_id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+                  "signature": "Q/9W7gqbW18T6o1/sBEXpFJxGmYpwIOQCHr5BuBypm25ZudNppcJce8ppf+uTqxm9xQNnNhs9EGkoPptPYmCBA=="
+                },
+                "inventory": {
+                  "architecture": "x86_64",
+                  "codename": "unknown",
+                  "distribution": "rocky",
+                  "hostname": "sg-rocky-a",
+                  "kernel": "6.12.0-264.16.1.el10_3.x86_64",
+                  "version": "10.3"
+                }
+              },
+              "evidence_manifest_hash": "7b9c2194f0f1036a4a30a0f2d97949b650ac898ca68f4072a5c89e72ae710c5f",
+              "error": null
+            },
+            "agent_public": {
+              "id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+              "public_key": "+GWo0V0idyvm+9ib0XnJIMfPOHgNVrIJMRwd9uPoq0U=",
+              "role": "agent"
+            }
+          }
+        ],
+        "reconciliation": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "status",
+            "parameter": "SG-03-SUID-DUMPS@1.2.0:48859b9f2f13f97a3f0599407259e985a763c7c63d65fa1b6368c785293bc62c:0c5aff50967e5fe4d51257bdc9f33d5d4eef51cc0369954abdf269882119908a:2",
+            "request_id": "7805fdee-5770-4ca3-807a-74e360984cb2",
+            "execution_id": "9c8bb6e8-c0e0-4e61-9702-9a5f74b11720",
+            "controller_id": "e3973ae9-5a9a-41cd-bd86-74d248713ad7",
+            "server_id": "e3794452-28b7-4cc6-982e-c7d8b397a4a2",
+            "nonce": "f44958beb7d1e3c2805391516699b3d37ca574d6d1a8a6d8",
+            "issued_at": "2026-11-25T16:28:26.428426Z",
+            "expires_at": "2026-11-25T16:29:56.428426Z",
+            "signature": "2HqvqEqlOm87Uj1t24O6CUiKkAv9DGdkY3q+GEVbGezg6HomDf29ZuaBTr0Cwz7MfFA5I47Qg3qEkOt3dOaYBg=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-SUID-DUMPS",
+            "description": "Restringir dumps de processos privilegiados",
+            "desired": 0,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "fs.suid_dumpable",
+            "privilege": "root_broker",
+            "rationale": "Evita gera\u00e7\u00e3o de core dumps por execut\u00e1veis setuid ou setgid ap\u00f3s mudan\u00e7a de credenciais. Pode limitar investiga\u00e7\u00e3o de falhas e pipelines de coleta de dumps; revisar essas depend\u00eancias com o operador. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os, rede e DNSSEC n\u00e3o s\u00e3o reconfigurados.",
+            "requires_backup": true,
+            "resource": "sysctl.fs.suid_dumpable",
+            "reversible": true,
+            "risk": "medium",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 2,
+            "value_after": 2,
+            "backup": 2,
+            "phase": "restored",
+            "boot_id": "aa36f321-15de-41c4-b285-8945505b6a02",
+            "transaction_boot": "11270102-54a1-49b6-adfb-078bac6839f5",
+            "persistence": {
+              "owner_id": "9c8bb6e8-c0e0-4e61-9702-9a5f74b11720",
+              "owner_boot": "11270102-54a1-49b6-adfb-078bac6839f5",
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-SUID-DUMPS.conf",
+              "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "file_matches": false,
+              "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "installed_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": true,
+              "configuration_restored": true,
+              "reboot_required": false,
+              "conflicts": [
+                {
+                  "file": "/usr/lib/sysctl.d/50-coredump.conf",
+                  "line": 37,
+                  "value": "2",
+                  "blocking": false
+                }
+              ]
+            },
+            "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+            "platform": {
+              "ID": "rocky",
+              "VERSION_ID": "10.3",
+              "PRETTY_NAME": "Rocky Linux 10.3 (Red Quartz)"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "m9xJq+7nvqgFOVnqHzaEcIpbpdp17Vs4hDGIiSCsmoZr9KyIjMGsnsJdbdZEqhvIbgFbRGfgoy6i1EI4CJZuBQ=="
+        },
+        "after_reboot": [
+          {
+            "name": "API rocky-a",
+            "passed": true
+          },
+          {
+            "name": "Agent autenticado",
+            "passed": true,
+            "signed_response": {
+              "signature": "xofDtBofRF+EzxsQATAIk0HKLc2OetnOPY+tiRKyIOJas6gvtpAQ1c4N+u8uj90Td4uCK7Rblfkwv8IXSMwsCw==",
+              "protocol_version": "1.0",
+              "response_id": "763957e6-5478-4095-bfd6-e35e90d8d29a",
+              "request_id": "8d2e2516-27c0-43b5-9882-a18e52d341f8",
+              "server_id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+              "agent_version": "0.1.0",
+              "started_at": "2026-11-25T16:26:01.650652Z",
+              "completed_at": "2026-11-25T16:26:01.674883Z",
+              "status": "success",
+              "result": {
+                "evidence_manifest": {
+                  "created_at": "2026-11-25T16:26:01.658260Z",
+                  "inventory_sha256": "7f60fe169e22ead56a36fd2f196227332fbe9a9cd7fcc08bb7b19ca573d41e85",
+                  "previous_hash": "36f5f3370f8e24b242eb48ce565c3c9718b78c6b091bad8442da9222771c1f82",
+                  "request_id": "8d2e2516-27c0-43b5-9882-a18e52d341f8",
+                  "schema_version": 1,
+                  "sequence": 28,
+                  "server_id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+                  "signature": "AIruyWFJjYgoA9NFKjwuL+BJsclukiqeBL7qleXIuXxfdV2C4bUZAbAnOpID1aAhLC3ELzwXB+mvOmvB2ycsAQ=="
+                },
+                "inventory": {
+                  "architecture": "x86_64",
+                  "codename": "unknown",
+                  "distribution": "rocky",
+                  "hostname": "sg-rocky-a",
+                  "kernel": "6.12.0-264.16.1.el10_3.x86_64",
+                  "version": "10.3"
+                }
+              },
+              "evidence_manifest_hash": "4407a0a28fb37fa2b095427e45bf7151fb345c26b2c0be568381dc51ccc625d2",
+              "error": null
+            },
+            "agent_public": {
+              "id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+              "public_key": "+GWo0V0idyvm+9ib0XnJIMfPOHgNVrIJMRwd9uPoq0U=",
+              "role": "agent"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

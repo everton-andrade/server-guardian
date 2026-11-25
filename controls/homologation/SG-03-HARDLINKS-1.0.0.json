@@ -1,0 +1,653 @@
+{
+  "schema": "sg.control-homologation.v1",
+  "control_id": "SG-03-HARDLINKS",
+  "version": "1.0.0",
+  "control_sha256": "457e5dbf67bc4d89f24ac515bd197f425cd09d303d2ee08953406b8b7ad571f8",
+  "controller_public": {
+    "id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+    "public_key": "5Iyb2jA494ggojOiolTipTgrLLwhXUIkzydquT524zc=",
+    "role": "controller"
+  },
+  "machines": [
+    {
+      "name": "ubuntu",
+      "platform": {
+        "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+        "VERSION_ID": "22.04",
+        "VERSION_CODENAME": "jammy",
+        "ID": "ubuntu"
+      },
+      "applied": {
+        "schema": "sg.controls.receipt.v1",
+        "request": {
+          "schema": 1,
+          "purpose": "sg.controls.runtime.v1",
+          "operation": "apply",
+          "parameter": "SG-03-HARDLINKS@1.0.0:457e5dbf67bc4d89f24ac515bd197f425cd09d303d2ee08953406b8b7ad571f8:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:0",
+          "request_id": "f2faa83c-cfc9-45dc-8d53-676c15a63f54",
+          "execution_id": "a5f896aa-bee9-4515-851f-e48eaedb5f84",
+          "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+          "server_id": "a6e9ef6a-2459-42f4-96cc-c9fefbf2b928",
+          "nonce": "00422e7438e67ded556098b5a1c500e5be2dbaeb0d564d4a",
+          "issued_at": "2026-11-19T21:55:34.994023Z",
+          "expires_at": "2026-11-19T21:57:04.994023Z",
+          "signature": "KhnnCw+4eBIkaYGHm5w6czYXMGsxtkrsOE5FdHDlc2lHoYj8IP+iazlKTENLahLBtumap5p3T4MMiwFFqP9tAQ=="
+        },
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-HARDLINKS",
+          "description": "Restringir criação de hardlinks",
+          "desired": 1,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "fs.protected_hardlinks",
+          "privilege": "root_broker",
+          "rationale": "Restringe links para arquivos de outros usuários.",
+          "requires_backup": true,
+          "resource": "sysctl.fs.protected_hardlinks",
+          "reversible": true,
+          "risk": "low",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "result": {
+          "value_before": 0,
+          "value_after": 1,
+          "backup": 0,
+          "phase": "applied",
+          "boot_id": "bc7b8466-398b-465b-be58-66067a8ed66c",
+          "transaction_boot": "bc7b8466-398b-465b-be58-66067a8ed66c",
+          "platform": {
+            "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+            "VERSION_ID": "22.04",
+            "VERSION_CODENAME": "jammy",
+            "ID": "ubuntu"
+          },
+          "applicable": true,
+          "local_recoveries": []
+        },
+        "signature": "liOKu8lQEh4lCn/DL01xkbJ9pwq8i+fDZiuDEcGGQyMFiweGRQ7lWwCOuH5sMg1A+j11Gd/WA3PeBxXG3wOBCA=="
+      },
+      "local_recovery": {
+        "schema": "sg.controls.local-recovery.v1",
+        "server_id": "a6e9ef6a-2459-42f4-96cc-c9fefbf2b928",
+        "transaction_id": "a5f896aa-bee9-4515-851f-e48eaedb5f84",
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-HARDLINKS",
+          "description": "Restringir criação de hardlinks",
+          "desired": 1,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "fs.protected_hardlinks",
+          "privilege": "root_broker",
+          "rationale": "Restringe links para arquivos de outros usuários.",
+          "requires_backup": true,
+          "resource": "sysctl.fs.protected_hardlinks",
+          "reversible": true,
+          "risk": "low",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "binding": "SG-03-HARDLINKS@1.0.0:457e5dbf67bc4d89f24ac515bd197f425cd09d303d2ee08953406b8b7ad571f8:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:0",
+        "actor_uid": 0,
+        "sudo_uid": "1000",
+        "legacy": false,
+        "time": "2026-11-19T21:55:44.180652+00:00",
+        "result": {
+          "value_before": 1,
+          "value_after": 0,
+          "backup": 0,
+          "phase": "restored",
+          "boot_id": "bc7b8466-398b-465b-be58-66067a8ed66c",
+          "transaction_boot": "bc7b8466-398b-465b-be58-66067a8ed66c"
+        },
+        "signature": "gCXnQE55WrdMrgYPoMNyZEl+mHZ2JA8k+zAZHgtDFxdwe8UHS8Vis+tqehc1sVY95Z+Q5n891D7VgRsHwYscCg=="
+      },
+      "pin": {
+        "public_key": "Jow8arWSua+XgnoCBCJ/A94aOKYHIHL3G3jU+rpti3w=",
+        "schema": "sg00.p2-receipt-public.v1",
+        "server_id": "a6e9ef6a-2459-42f4-96cc-c9fefbf2b928"
+      },
+      "repeated": {
+        "schema": "sg.controls.receipt.v1",
+        "request": {
+          "schema": 1,
+          "purpose": "sg.controls.runtime.v1",
+          "operation": "apply",
+          "parameter": "SG-03-HARDLINKS@1.0.0:457e5dbf67bc4d89f24ac515bd197f425cd09d303d2ee08953406b8b7ad571f8:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:0",
+          "request_id": "3417d910-3c1f-440a-b0e6-ac95ba792c76",
+          "execution_id": "a5f896aa-bee9-4515-851f-e48eaedb5f84",
+          "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+          "server_id": "a6e9ef6a-2459-42f4-96cc-c9fefbf2b928",
+          "nonce": "0c37ddbb1e44216665cb6e7c58f243035f4212767bd30494",
+          "issued_at": "2026-11-19T21:55:36.995121Z",
+          "expires_at": "2026-11-19T21:57:06.995121Z",
+          "signature": "Qb9R4OleLKzyC9hc3QJkY5qJwcMkht95JQedkd0x0l58BbxQIoIlSzXYFKVbFfagETJXZcU4P+IJ/QcBDg0aDw=="
+        },
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-HARDLINKS",
+          "description": "Restringir criação de hardlinks",
+          "desired": 1,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "fs.protected_hardlinks",
+          "privilege": "root_broker",
+          "rationale": "Restringe links para arquivos de outros usuários.",
+          "requires_backup": true,
+          "resource": "sysctl.fs.protected_hardlinks",
+          "reversible": true,
+          "risk": "low",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "result": {
+          "value_before": 1,
+          "value_after": 1,
+          "backup": 0,
+          "phase": "applied",
+          "boot_id": "bc7b8466-398b-465b-be58-66067a8ed66c",
+          "transaction_boot": "bc7b8466-398b-465b-be58-66067a8ed66c",
+          "platform": {
+            "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+            "VERSION_ID": "22.04",
+            "VERSION_CODENAME": "jammy",
+            "ID": "ubuntu"
+          },
+          "applicable": true,
+          "local_recoveries": []
+        },
+        "signature": "F8jNgx0nqkdecjmwVelft+2bCuSodHXp3k+pBzbSbZalp9O81SIEO0D4O3j6enxyVrIMEHQSPqpjR/3/RWL8DA=="
+      }
+    },
+    {
+      "name": "noble",
+      "platform": {
+        "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+        "VERSION_ID": "24.04",
+        "VERSION_CODENAME": "noble",
+        "ID": "ubuntu"
+      },
+      "applied": {
+        "schema": "sg.controls.receipt.v1",
+        "request": {
+          "schema": 1,
+          "purpose": "sg.controls.runtime.v1",
+          "operation": "apply",
+          "parameter": "SG-03-HARDLINKS@1.0.0:457e5dbf67bc4d89f24ac515bd197f425cd09d303d2ee08953406b8b7ad571f8:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:0",
+          "request_id": "67d90e91-c5fd-4502-96e5-c75b971afd41",
+          "execution_id": "e3779cdc-9fdf-48f8-a7bf-365e2754db16",
+          "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+          "server_id": "b2876de5-7fa4-4388-868e-27a4e1415488",
+          "nonce": "45525f01082493da78449e3f8b2da3a64082545baf3eb76d",
+          "issued_at": "2026-11-19T21:56:15.593293Z",
+          "expires_at": "2026-11-19T21:57:45.593293Z",
+          "signature": "qOyhuLySk2lhpGWDfJ8CwPR7u3T6vqe/KXZuhrv0NLeFhq7CyuZaxRqfqw6fgH82mC7b7NJcCBZiRNonMJEiAg=="
+        },
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-HARDLINKS",
+          "description": "Restringir criação de hardlinks",
+          "desired": 1,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "fs.protected_hardlinks",
+          "privilege": "root_broker",
+          "rationale": "Restringe links para arquivos de outros usuários.",
+          "requires_backup": true,
+          "resource": "sysctl.fs.protected_hardlinks",
+          "reversible": true,
+          "risk": "low",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "result": {
+          "value_before": 0,
+          "value_after": 1,
+          "backup": 0,
+          "phase": "applied",
+          "boot_id": "bc1beb1a-817f-429a-a276-86a70042c10c",
+          "transaction_boot": "bc1beb1a-817f-429a-a276-86a70042c10c",
+          "platform": {
+            "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+            "VERSION_ID": "24.04",
+            "VERSION_CODENAME": "noble",
+            "ID": "ubuntu"
+          },
+          "applicable": true,
+          "local_recoveries": []
+        },
+        "signature": "O9qdlJFDnDR+8dIuS3g/gkfgU9Q4NkefRw2KSuFuZK5JMPKz6dI1c2XyomTX2aszm8MRJd53p3EF02Lc8BU7Cw=="
+      },
+      "local_recovery": {
+        "schema": "sg.controls.local-recovery.v1",
+        "server_id": "b2876de5-7fa4-4388-868e-27a4e1415488",
+        "transaction_id": "e3779cdc-9fdf-48f8-a7bf-365e2754db16",
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-HARDLINKS",
+          "description": "Restringir criação de hardlinks",
+          "desired": 1,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "fs.protected_hardlinks",
+          "privilege": "root_broker",
+          "rationale": "Restringe links para arquivos de outros usuários.",
+          "requires_backup": true,
+          "resource": "sysctl.fs.protected_hardlinks",
+          "reversible": true,
+          "risk": "low",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "binding": "SG-03-HARDLINKS@1.0.0:457e5dbf67bc4d89f24ac515bd197f425cd09d303d2ee08953406b8b7ad571f8:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:0",
+        "actor_uid": 0,
+        "sudo_uid": "1000",
+        "legacy": false,
+        "time": "2026-11-19T21:56:27.986815+00:00",
+        "result": {
+          "value_before": 1,
+          "value_after": 0,
+          "backup": 0,
+          "phase": "restored",
+          "boot_id": "bc1beb1a-817f-429a-a276-86a70042c10c",
+          "transaction_boot": "bc1beb1a-817f-429a-a276-86a70042c10c"
+        },
+        "signature": "E9xGF5hra7mnqWbE5ztHKvCEzPV4EijgQod9gud4xb9iVgtN8KbnF+BulGpujEXRaqhytoMQ8FoT/GFmHFZ4Cw=="
+      },
+      "pin": {
+        "public_key": "f+aRW1rOxDLlgdz+nw3qTS1cF4J52bh6pMM5ciEpPWY=",
+        "schema": "sg00.p2-receipt-public.v1",
+        "server_id": "b2876de5-7fa4-4388-868e-27a4e1415488"
+      },
+      "repeated": {
+        "schema": "sg.controls.receipt.v1",
+        "request": {
+          "schema": 1,
+          "purpose": "sg.controls.runtime.v1",
+          "operation": "apply",
+          "parameter": "SG-03-HARDLINKS@1.0.0:457e5dbf67bc4d89f24ac515bd197f425cd09d303d2ee08953406b8b7ad571f8:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:0",
+          "request_id": "fca0b31f-d30c-41fa-8d5c-214b6dfa7e92",
+          "execution_id": "e3779cdc-9fdf-48f8-a7bf-365e2754db16",
+          "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+          "server_id": "b2876de5-7fa4-4388-868e-27a4e1415488",
+          "nonce": "4f3877ce3696045726ed87215845ade881b8504f18fb460e",
+          "issued_at": "2026-11-19T21:56:17.817235Z",
+          "expires_at": "2026-11-19T21:57:47.817235Z",
+          "signature": "y7WexE0DBmiAEMut5nMok2Li0kEg+7E5KXtmmiTlySn29a4Hcr89iJ5wZJ35/8Kneduz2gowjSoGj8bkV07UBg=="
+        },
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-HARDLINKS",
+          "description": "Restringir criação de hardlinks",
+          "desired": 1,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "fs.protected_hardlinks",
+          "privilege": "root_broker",
+          "rationale": "Restringe links para arquivos de outros usuários.",
+          "requires_backup": true,
+          "resource": "sysctl.fs.protected_hardlinks",
+          "reversible": true,
+          "risk": "low",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "result": {
+          "value_before": 1,
+          "value_after": 1,
+          "backup": 0,
+          "phase": "applied",
+          "boot_id": "bc1beb1a-817f-429a-a276-86a70042c10c",
+          "transaction_boot": "bc1beb1a-817f-429a-a276-86a70042c10c",
+          "platform": {
+            "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+            "VERSION_ID": "24.04",
+            "VERSION_CODENAME": "noble",
+            "ID": "ubuntu"
+          },
+          "applicable": true,
+          "local_recoveries": []
+        },
+        "signature": "LSaBReOTIC3xP4leiy9nOd95+YQOnl+YDctvKz/zl2ywVI9XQ2czcq0bwRHm+KBRtrgenFqU2C5zmwhTnmFxBw=="
+      }
+    },
+    {
+      "name": "debian",
+      "platform": {
+        "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+        "VERSION_ID": "13",
+        "VERSION_CODENAME": "trixie",
+        "ID": "debian"
+      },
+      "applied": {
+        "schema": "sg.controls.receipt.v1",
+        "request": {
+          "schema": 1,
+          "purpose": "sg.controls.runtime.v1",
+          "operation": "apply",
+          "parameter": "SG-03-HARDLINKS@1.0.0:457e5dbf67bc4d89f24ac515bd197f425cd09d303d2ee08953406b8b7ad571f8:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:0",
+          "request_id": "e0525a75-428a-4577-823c-72f3157c1a33",
+          "execution_id": "8e8b0b96-91fb-4441-aa64-63e6dd81a0da",
+          "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+          "server_id": "14ffe5e6-6fb3-476f-95d9-a33aec403d20",
+          "nonce": "22401b62e6a1496d00309acc10c05c404f66262a846097da",
+          "issued_at": "2026-11-19T21:56:50.006256Z",
+          "expires_at": "2026-11-19T21:58:20.006256Z",
+          "signature": "7a46jNjz0mgdcYEVxk5c2/5Xf4TxxF/Gqv2ycB9ge3e9E+13TBJMWnVi2KMyZCiog4U9SL7CeNawRQwwNL6sCg=="
+        },
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-HARDLINKS",
+          "description": "Restringir criação de hardlinks",
+          "desired": 1,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "fs.protected_hardlinks",
+          "privilege": "root_broker",
+          "rationale": "Restringe links para arquivos de outros usuários.",
+          "requires_backup": true,
+          "resource": "sysctl.fs.protected_hardlinks",
+          "reversible": true,
+          "risk": "low",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "result": {
+          "value_before": 0,
+          "value_after": 1,
+          "backup": 0,
+          "phase": "applied",
+          "boot_id": "2a468c47-21e0-415b-a05c-08d9b2bea304",
+          "transaction_boot": "2a468c47-21e0-415b-a05c-08d9b2bea304",
+          "platform": {
+            "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+            "VERSION_ID": "13",
+            "VERSION_CODENAME": "trixie",
+            "ID": "debian"
+          },
+          "applicable": true,
+          "local_recoveries": []
+        },
+        "signature": "G3mJj30G79wUH3wKbXtsq5QLnj3iw5nfcObm0nOUk7gOAVX+ANdh0brqO5ZdOpCxqIE4FJ+7M6OplAIJVYPLCw=="
+      },
+      "local_recovery": {
+        "schema": "sg.controls.local-recovery.v1",
+        "server_id": "14ffe5e6-6fb3-476f-95d9-a33aec403d20",
+        "transaction_id": "8e8b0b96-91fb-4441-aa64-63e6dd81a0da",
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-HARDLINKS",
+          "description": "Restringir criação de hardlinks",
+          "desired": 1,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "fs.protected_hardlinks",
+          "privilege": "root_broker",
+          "rationale": "Restringe links para arquivos de outros usuários.",
+          "requires_backup": true,
+          "resource": "sysctl.fs.protected_hardlinks",
+          "reversible": true,
+          "risk": "low",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "binding": "SG-03-HARDLINKS@1.0.0:457e5dbf67bc4d89f24ac515bd197f425cd09d303d2ee08953406b8b7ad571f8:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:0",
+        "actor_uid": 0,
+        "sudo_uid": "1000",
+        "legacy": false,
+        "time": "2026-11-19T21:56:58.467900+00:00",
+        "result": {
+          "value_before": 1,
+          "value_after": 0,
+          "backup": 0,
+          "phase": "restored",
+          "boot_id": "2a468c47-21e0-415b-a05c-08d9b2bea304",
+          "transaction_boot": "2a468c47-21e0-415b-a05c-08d9b2bea304"
+        },
+        "signature": "0uLKq4UdTLmugrS6Kwa55ikEF6EyHiGUiXqgXAzEV1rxB6CPugz2QLWRHrExRBNQlkmc0EaSFeReTg5xnmC+AQ=="
+      },
+      "pin": {
+        "public_key": "ui8rkkap8TdNhF2f0oCa/n3ELahqSWx7kWlDmbUN5Qc=",
+        "schema": "sg00.p2-receipt-public.v1",
+        "server_id": "14ffe5e6-6fb3-476f-95d9-a33aec403d20"
+      },
+      "repeated": {
+        "schema": "sg.controls.receipt.v1",
+        "request": {
+          "schema": 1,
+          "purpose": "sg.controls.runtime.v1",
+          "operation": "apply",
+          "parameter": "SG-03-HARDLINKS@1.0.0:457e5dbf67bc4d89f24ac515bd197f425cd09d303d2ee08953406b8b7ad571f8:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:0",
+          "request_id": "840ceb82-b43b-49fe-afb4-03d96c0d4ab4",
+          "execution_id": "8e8b0b96-91fb-4441-aa64-63e6dd81a0da",
+          "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+          "server_id": "14ffe5e6-6fb3-476f-95d9-a33aec403d20",
+          "nonce": "2c955fa3b429e7a72764249457218e92fcf4af32e514af5c",
+          "issued_at": "2026-11-19T21:56:51.436621Z",
+          "expires_at": "2026-11-19T21:58:21.436621Z",
+          "signature": "hLy+PPtd2xdXutrq98h52zsOtas2MBtk43vTFTd1eLLllb3Gl6rgxHmgtVqb+oFRLT27KjvAofzWjEAaLyIsBQ=="
+        },
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-HARDLINKS",
+          "description": "Restringir criação de hardlinks",
+          "desired": 1,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "fs.protected_hardlinks",
+          "privilege": "root_broker",
+          "rationale": "Restringe links para arquivos de outros usuários.",
+          "requires_backup": true,
+          "resource": "sysctl.fs.protected_hardlinks",
+          "reversible": true,
+          "risk": "low",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "result": {
+          "value_before": 1,
+          "value_after": 1,
+          "backup": 0,
+          "phase": "applied",
+          "boot_id": "2a468c47-21e0-415b-a05c-08d9b2bea304",
+          "transaction_boot": "2a468c47-21e0-415b-a05c-08d9b2bea304",
+          "platform": {
+            "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+            "VERSION_ID": "13",
+            "VERSION_CODENAME": "trixie",
+            "ID": "debian"
+          },
+          "applicable": true,
+          "local_recoveries": []
+        },
+        "signature": "R1opmtCP/bEP7t5EDAsJS49aKUAy+BhPFhd1fK3yHil0n4BPQbWgvaIaj07JdGDtgk7w6zIobDCvgAxjdQ0lAQ=="
+      }
+    }
+  ],
+  "limitations": [
+    "Validação em imagens de laboratório x86_64 e escopo de runtime",
+    "Verificações de aplicações específicas do cliente exigem seus próprios cenários"
+  ]
+}

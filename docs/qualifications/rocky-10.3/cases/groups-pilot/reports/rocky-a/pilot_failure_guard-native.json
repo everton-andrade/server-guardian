@@ -1,0 +1,6 @@
+{
+  "stage": "pilot_failure_guard",
+  "selinux": "Enforcing",
+  "crypto_policy": "DEFAULT",
+  "boot_id": "6ae1ad3e-ecea-479b-aeb4-3fbe8458c120"
+}

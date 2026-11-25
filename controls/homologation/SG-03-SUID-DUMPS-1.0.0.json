@@ -1,0 +1,652 @@
+{
+  "schema": "sg.control-homologation.v1",
+  "control_id": "SG-03-SUID-DUMPS",
+  "version": "1.0.0",
+  "control_sha256": "fcd5ba60ebb319d0fd5a79d5cf666dfc46850f9c63058f482cb8a8c2a90a9a91",
+  "controller_public": {
+    "id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+    "public_key": "5Iyb2jA494ggojOiolTipTgrLLwhXUIkzydquT524zc=",
+    "role": "controller"
+  },
+  "machines": [
+    {
+      "name": "ubuntu",
+      "platform": {
+        "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+        "VERSION_ID": "22.04",
+        "VERSION_CODENAME": "jammy",
+        "ID": "ubuntu"
+      },
+      "applied": {
+        "schema": "sg.controls.receipt.v1",
+        "request": {
+          "schema": 1,
+          "purpose": "sg.controls.runtime.v1",
+          "operation": "apply",
+          "parameter": "SG-03-SUID-DUMPS@1.0.0:fcd5ba60ebb319d0fd5a79d5cf666dfc46850f9c63058f482cb8a8c2a90a9a91:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:1",
+          "request_id": "107a9af3-9881-4a39-b0a9-a83c3fa48002",
+          "execution_id": "dc67efe7-838d-4b4e-9a72-6f7843901f4c",
+          "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+          "server_id": "a6e9ef6a-2459-42f4-96cc-c9fefbf2b928",
+          "nonce": "a2a938d9ea42efa6aff9cbf11bace1fff2b127d7fbc95004",
+          "issued_at": "2026-11-19T23:34:35.551968Z",
+          "expires_at": "2026-11-19T23:36:05.551968Z",
+          "signature": "mhSuySrdaugqcbpB1ijE/OtaVYSTpD1uotBG5k4LyOY2VDbVmwoOAlt4O5113kB10+cxqb+yDWr+8iOtkl4CCQ=="
+        },
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-SUID-DUMPS",
+          "description": "Restringir dumps de processos privilegiados",
+          "desired": 0,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "fs.suid_dumpable",
+          "privilege": "root_broker",
+          "rationale": "Evita geração de core dumps por executáveis setuid ou setgid após mudança de credenciais. Pode limitar investigação de falhas e pipelines de coleta de dumps; revisar essas dependências com o operador. Ajuste runtime reversível, sem alterar arquivos, serviços, rede ou DNSSEC.",
+          "requires_backup": true,
+          "resource": "sysctl.fs.suid_dumpable",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "result": {
+          "value_before": 1,
+          "value_after": 0,
+          "backup": 1,
+          "phase": "applied",
+          "boot_id": "31e5cfa6-6dfc-4674-86d1-b9c1938c06a5",
+          "transaction_boot": "31e5cfa6-6dfc-4674-86d1-b9c1938c06a5",
+          "platform": {
+            "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+            "VERSION_ID": "22.04",
+            "VERSION_CODENAME": "jammy",
+            "ID": "ubuntu"
+          },
+          "applicable": true,
+          "local_recoveries": []
+        },
+        "signature": "5l1L3SwTnTfyrOXLFvEO5I5RHtOZ72NCFMwne6m9tn5+buY9zbdht3JtYFYcYEA7Bug92kNwiKEdSpJry5B5Bw=="
+      },
+      "repeated": {
+        "schema": "sg.controls.receipt.v1",
+        "request": {
+          "schema": 1,
+          "purpose": "sg.controls.runtime.v1",
+          "operation": "apply",
+          "parameter": "SG-03-SUID-DUMPS@1.0.0:fcd5ba60ebb319d0fd5a79d5cf666dfc46850f9c63058f482cb8a8c2a90a9a91:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:1",
+          "request_id": "19a9fbf6-2673-4377-a0ae-148a0afcdd40",
+          "execution_id": "dc67efe7-838d-4b4e-9a72-6f7843901f4c",
+          "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+          "server_id": "a6e9ef6a-2459-42f4-96cc-c9fefbf2b928",
+          "nonce": "02ec5776fb7a8e67ff889bd0ec605a8802b453fd288c62e4",
+          "issued_at": "2026-11-19T23:34:37.304964Z",
+          "expires_at": "2026-11-19T23:36:07.304964Z",
+          "signature": "qvdYX/jVaKLfBIbi9WCdKqV7OuGKNV94eI0GodyIrgOV30xxLQSEhSJHZoMFHLglaz0h6mxTKS1t8Gqe7THIDQ=="
+        },
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-SUID-DUMPS",
+          "description": "Restringir dumps de processos privilegiados",
+          "desired": 0,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "fs.suid_dumpable",
+          "privilege": "root_broker",
+          "rationale": "Evita geração de core dumps por executáveis setuid ou setgid após mudança de credenciais. Pode limitar investigação de falhas e pipelines de coleta de dumps; revisar essas dependências com o operador. Ajuste runtime reversível, sem alterar arquivos, serviços, rede ou DNSSEC.",
+          "requires_backup": true,
+          "resource": "sysctl.fs.suid_dumpable",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "result": {
+          "value_before": 0,
+          "value_after": 0,
+          "backup": 1,
+          "phase": "applied",
+          "boot_id": "31e5cfa6-6dfc-4674-86d1-b9c1938c06a5",
+          "transaction_boot": "31e5cfa6-6dfc-4674-86d1-b9c1938c06a5",
+          "platform": {
+            "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+            "VERSION_ID": "22.04",
+            "VERSION_CODENAME": "jammy",
+            "ID": "ubuntu"
+          },
+          "applicable": true,
+          "local_recoveries": []
+        },
+        "signature": "q9vw+9JMDAtDuMkemPJGGYyClTFZgUGEZI2vJ8r/DoMj/fl/aOIeBdQ3X66G0Rbf5rX0ZuspSF5V+booH9maBA=="
+      },
+      "local_recovery": {
+        "schema": "sg.controls.local-recovery.v1",
+        "server_id": "a6e9ef6a-2459-42f4-96cc-c9fefbf2b928",
+        "transaction_id": "dc67efe7-838d-4b4e-9a72-6f7843901f4c",
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-SUID-DUMPS",
+          "description": "Restringir dumps de processos privilegiados",
+          "desired": 0,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "fs.suid_dumpable",
+          "privilege": "root_broker",
+          "rationale": "Evita geração de core dumps por executáveis setuid ou setgid após mudança de credenciais. Pode limitar investigação de falhas e pipelines de coleta de dumps; revisar essas dependências com o operador. Ajuste runtime reversível, sem alterar arquivos, serviços, rede ou DNSSEC.",
+          "requires_backup": true,
+          "resource": "sysctl.fs.suid_dumpable",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "parameter": "fs.suid_dumpable",
+        "binding": "SG-03-SUID-DUMPS@1.0.0:fcd5ba60ebb319d0fd5a79d5cf666dfc46850f9c63058f482cb8a8c2a90a9a91:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:1",
+        "actor_uid": 0,
+        "sudo_uid": "1000",
+        "legacy": false,
+        "time": "2026-11-19T23:34:44.823175+00:00",
+        "result": {
+          "value_before": 0,
+          "value_after": 1,
+          "backup": 1,
+          "phase": "restored",
+          "boot_id": "31e5cfa6-6dfc-4674-86d1-b9c1938c06a5",
+          "transaction_boot": "31e5cfa6-6dfc-4674-86d1-b9c1938c06a5"
+        },
+        "signature": "6OJ21z7ZNgrNQBofKfFryH1DBFwrvaieqt3xB7IwdtwHAiY4ZYV27a2KggpSsogNuL5xAc8VyOkPqfMCNg8DDA=="
+      },
+      "pin": {
+        "public_key": "Jow8arWSua+XgnoCBCJ/A94aOKYHIHL3G3jU+rpti3w=",
+        "schema": "sg00.p2-receipt-public.v1",
+        "server_id": "a6e9ef6a-2459-42f4-96cc-c9fefbf2b928"
+      }
+    },
+    {
+      "name": "noble",
+      "platform": {
+        "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+        "VERSION_ID": "24.04",
+        "VERSION_CODENAME": "noble",
+        "ID": "ubuntu"
+      },
+      "applied": {
+        "schema": "sg.controls.receipt.v1",
+        "request": {
+          "schema": 1,
+          "purpose": "sg.controls.runtime.v1",
+          "operation": "apply",
+          "parameter": "SG-03-SUID-DUMPS@1.0.0:fcd5ba60ebb319d0fd5a79d5cf666dfc46850f9c63058f482cb8a8c2a90a9a91:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:1",
+          "request_id": "59d2145e-3591-4aa2-86ee-3539c8b52e4d",
+          "execution_id": "8d295c95-eb2d-49b5-9826-403576a2883e",
+          "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+          "server_id": "b2876de5-7fa4-4388-868e-27a4e1415488",
+          "nonce": "c007b3054076c32afc8898ec23a80c12363bd645520eb3a5",
+          "issued_at": "2026-11-19T23:35:28.872956Z",
+          "expires_at": "2026-11-19T23:36:58.872956Z",
+          "signature": "HNmqHeOCDMYsZizveu5j/fYKlgWnQuOgYokwAZN6EHcEiLsab9fChkYfz6N6wactheWwy6u9JFVEFmbZb49oDQ=="
+        },
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-SUID-DUMPS",
+          "description": "Restringir dumps de processos privilegiados",
+          "desired": 0,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "fs.suid_dumpable",
+          "privilege": "root_broker",
+          "rationale": "Evita geração de core dumps por executáveis setuid ou setgid após mudança de credenciais. Pode limitar investigação de falhas e pipelines de coleta de dumps; revisar essas dependências com o operador. Ajuste runtime reversível, sem alterar arquivos, serviços, rede ou DNSSEC.",
+          "requires_backup": true,
+          "resource": "sysctl.fs.suid_dumpable",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "result": {
+          "value_before": 1,
+          "value_after": 0,
+          "backup": 1,
+          "phase": "applied",
+          "boot_id": "72039c34-edae-4c0b-b662-3d4a271d2c24",
+          "transaction_boot": "72039c34-edae-4c0b-b662-3d4a271d2c24",
+          "platform": {
+            "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+            "VERSION_ID": "24.04",
+            "VERSION_CODENAME": "noble",
+            "ID": "ubuntu"
+          },
+          "applicable": true,
+          "local_recoveries": []
+        },
+        "signature": "2wAZTj6StWF0BfF9Q4XX7LONK8PTCMVHLrfMSVGPP12J5cztpSwPqChCrgIvptgO8Kkmpbv4n9MmPC5sE/FrCg=="
+      },
+      "repeated": {
+        "schema": "sg.controls.receipt.v1",
+        "request": {
+          "schema": 1,
+          "purpose": "sg.controls.runtime.v1",
+          "operation": "apply",
+          "parameter": "SG-03-SUID-DUMPS@1.0.0:fcd5ba60ebb319d0fd5a79d5cf666dfc46850f9c63058f482cb8a8c2a90a9a91:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:1",
+          "request_id": "25e737e0-e2b5-43ef-bbd9-93d78c0787f3",
+          "execution_id": "8d295c95-eb2d-49b5-9826-403576a2883e",
+          "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+          "server_id": "b2876de5-7fa4-4388-868e-27a4e1415488",
+          "nonce": "9b819442f7de085b18d45fceabb922d93731680dcb9a5219",
+          "issued_at": "2026-11-19T23:35:31.183698Z",
+          "expires_at": "2026-11-19T23:37:01.183698Z",
+          "signature": "lhO0EjXpEw5BolRRMhPpcTMOCd49U3L5818ElSjcjjUmOmMqm2Of78+trHiGe30CHtOCS/oJxvG7VKILRSshDQ=="
+        },
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-SUID-DUMPS",
+          "description": "Restringir dumps de processos privilegiados",
+          "desired": 0,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "fs.suid_dumpable",
+          "privilege": "root_broker",
+          "rationale": "Evita geração de core dumps por executáveis setuid ou setgid após mudança de credenciais. Pode limitar investigação de falhas e pipelines de coleta de dumps; revisar essas dependências com o operador. Ajuste runtime reversível, sem alterar arquivos, serviços, rede ou DNSSEC.",
+          "requires_backup": true,
+          "resource": "sysctl.fs.suid_dumpable",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "result": {
+          "value_before": 0,
+          "value_after": 0,
+          "backup": 1,
+          "phase": "applied",
+          "boot_id": "72039c34-edae-4c0b-b662-3d4a271d2c24",
+          "transaction_boot": "72039c34-edae-4c0b-b662-3d4a271d2c24",
+          "platform": {
+            "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+            "VERSION_ID": "24.04",
+            "VERSION_CODENAME": "noble",
+            "ID": "ubuntu"
+          },
+          "applicable": true,
+          "local_recoveries": []
+        },
+        "signature": "JQ7KWDIAwD2GHfM/jqelf0fy2r03wUSU9GW3WaRXWwxuLdy0z5Kst4SiZfG+pw4i62L8zqaRFcwZUujaLbIKDw=="
+      },
+      "local_recovery": {
+        "schema": "sg.controls.local-recovery.v1",
+        "server_id": "b2876de5-7fa4-4388-868e-27a4e1415488",
+        "transaction_id": "8d295c95-eb2d-49b5-9826-403576a2883e",
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-SUID-DUMPS",
+          "description": "Restringir dumps de processos privilegiados",
+          "desired": 0,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "fs.suid_dumpable",
+          "privilege": "root_broker",
+          "rationale": "Evita geração de core dumps por executáveis setuid ou setgid após mudança de credenciais. Pode limitar investigação de falhas e pipelines de coleta de dumps; revisar essas dependências com o operador. Ajuste runtime reversível, sem alterar arquivos, serviços, rede ou DNSSEC.",
+          "requires_backup": true,
+          "resource": "sysctl.fs.suid_dumpable",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "parameter": "fs.suid_dumpable",
+        "binding": "SG-03-SUID-DUMPS@1.0.0:fcd5ba60ebb319d0fd5a79d5cf666dfc46850f9c63058f482cb8a8c2a90a9a91:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:1",
+        "actor_uid": 0,
+        "sudo_uid": "1000",
+        "legacy": false,
+        "time": "2026-11-19T23:35:41.764667+00:00",
+        "result": {
+          "value_before": 0,
+          "value_after": 1,
+          "backup": 1,
+          "phase": "restored",
+          "boot_id": "72039c34-edae-4c0b-b662-3d4a271d2c24",
+          "transaction_boot": "72039c34-edae-4c0b-b662-3d4a271d2c24"
+        },
+        "signature": "tYC/CulkLad/wjI6XeLQxnH28aVGqRh3Rrql9119hUlwzLrCSLTfvwK/CUa71MN5JeUEVRBQV1NBrLTWhwtmBg=="
+      },
+      "pin": {
+        "public_key": "f+aRW1rOxDLlgdz+nw3qTS1cF4J52bh6pMM5ciEpPWY=",
+        "schema": "sg00.p2-receipt-public.v1",
+        "server_id": "b2876de5-7fa4-4388-868e-27a4e1415488"
+      }
+    },
+    {
+      "name": "debian",
+      "platform": {
+        "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+        "VERSION_ID": "13",
+        "VERSION_CODENAME": "trixie",
+        "ID": "debian"
+      },
+      "applied": {
+        "schema": "sg.controls.receipt.v1",
+        "request": {
+          "schema": 1,
+          "purpose": "sg.controls.runtime.v1",
+          "operation": "apply",
+          "parameter": "SG-03-SUID-DUMPS@1.0.0:fcd5ba60ebb319d0fd5a79d5cf666dfc46850f9c63058f482cb8a8c2a90a9a91:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:1",
+          "request_id": "d9dbb17a-fa48-4ede-a4e6-96d2a0f3c16b",
+          "execution_id": "a728c489-4629-4c8c-bc8f-90bb1996ed25",
+          "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+          "server_id": "14ffe5e6-6fb3-476f-95d9-a33aec403d20",
+          "nonce": "96a50f908f7449f1be5101e34b768c3b152e8923856bea1f",
+          "issued_at": "2026-11-19T23:36:32.074963Z",
+          "expires_at": "2026-11-19T23:38:02.074963Z",
+          "signature": "dgFDOmsA1NeeIZCyOOVB3n5JqzDunVVyA2Z4at9mStS/31IMSS2meKRnA7Kzw5mWSmdieP3WN0BjLqmSZdWjCQ=="
+        },
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-SUID-DUMPS",
+          "description": "Restringir dumps de processos privilegiados",
+          "desired": 0,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "fs.suid_dumpable",
+          "privilege": "root_broker",
+          "rationale": "Evita geração de core dumps por executáveis setuid ou setgid após mudança de credenciais. Pode limitar investigação de falhas e pipelines de coleta de dumps; revisar essas dependências com o operador. Ajuste runtime reversível, sem alterar arquivos, serviços, rede ou DNSSEC.",
+          "requires_backup": true,
+          "resource": "sysctl.fs.suid_dumpable",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "result": {
+          "value_before": 1,
+          "value_after": 0,
+          "backup": 1,
+          "phase": "applied",
+          "boot_id": "f8615ea9-4497-42d7-8fe2-75a7d601de8d",
+          "transaction_boot": "f8615ea9-4497-42d7-8fe2-75a7d601de8d",
+          "platform": {
+            "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+            "VERSION_ID": "13",
+            "VERSION_CODENAME": "trixie",
+            "ID": "debian"
+          },
+          "applicable": true,
+          "local_recoveries": []
+        },
+        "signature": "RAqVmtZzKEXhwrEIZUIkULQ2bTkmhbIDsLohyUkqxpF44a7AEWWPAPOtQ385rt2IpDRxlGvZAYH9RjTZrNGFBQ=="
+      },
+      "repeated": {
+        "schema": "sg.controls.receipt.v1",
+        "request": {
+          "schema": 1,
+          "purpose": "sg.controls.runtime.v1",
+          "operation": "apply",
+          "parameter": "SG-03-SUID-DUMPS@1.0.0:fcd5ba60ebb319d0fd5a79d5cf666dfc46850f9c63058f482cb8a8c2a90a9a91:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:1",
+          "request_id": "16afa799-efb1-4a01-9094-835f17374322",
+          "execution_id": "a728c489-4629-4c8c-bc8f-90bb1996ed25",
+          "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+          "server_id": "14ffe5e6-6fb3-476f-95d9-a33aec403d20",
+          "nonce": "a2879c5c664f5ca3625e19dd8feb659def5effe7211ce8ad",
+          "issued_at": "2026-11-19T23:36:33.508711Z",
+          "expires_at": "2026-11-19T23:38:03.508711Z",
+          "signature": "O8Zre2sXLjhIZhvAtiscBU8PtRTLzkG9Tf6Kvp5B5+ikcDwO+bg2KMYsVaPXa5wEwRAt1wva90SHb/uDZAf8Bg=="
+        },
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-SUID-DUMPS",
+          "description": "Restringir dumps de processos privilegiados",
+          "desired": 0,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "fs.suid_dumpable",
+          "privilege": "root_broker",
+          "rationale": "Evita geração de core dumps por executáveis setuid ou setgid após mudança de credenciais. Pode limitar investigação de falhas e pipelines de coleta de dumps; revisar essas dependências com o operador. Ajuste runtime reversível, sem alterar arquivos, serviços, rede ou DNSSEC.",
+          "requires_backup": true,
+          "resource": "sysctl.fs.suid_dumpable",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "result": {
+          "value_before": 0,
+          "value_after": 0,
+          "backup": 1,
+          "phase": "applied",
+          "boot_id": "f8615ea9-4497-42d7-8fe2-75a7d601de8d",
+          "transaction_boot": "f8615ea9-4497-42d7-8fe2-75a7d601de8d",
+          "platform": {
+            "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+            "VERSION_ID": "13",
+            "VERSION_CODENAME": "trixie",
+            "ID": "debian"
+          },
+          "applicable": true,
+          "local_recoveries": []
+        },
+        "signature": "XjCR34kgd32wWt6ykUXU0ecjmuNitbSlW3pscbAzOVsj1qhVHlCFCuA+i0tKGHPgHKgdRacURqasGRakt/DpDA=="
+      },
+      "local_recovery": {
+        "schema": "sg.controls.local-recovery.v1",
+        "server_id": "14ffe5e6-6fb3-476f-95d9-a33aec403d20",
+        "transaction_id": "a728c489-4629-4c8c-bc8f-90bb1996ed25",
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-SUID-DUMPS",
+          "description": "Restringir dumps de processos privilegiados",
+          "desired": 0,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "fs.suid_dumpable",
+          "privilege": "root_broker",
+          "rationale": "Evita geração de core dumps por executáveis setuid ou setgid após mudança de credenciais. Pode limitar investigação de falhas e pipelines de coleta de dumps; revisar essas dependências com o operador. Ajuste runtime reversível, sem alterar arquivos, serviços, rede ou DNSSEC.",
+          "requires_backup": true,
+          "resource": "sysctl.fs.suid_dumpable",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "parameter": "fs.suid_dumpable",
+        "binding": "SG-03-SUID-DUMPS@1.0.0:fcd5ba60ebb319d0fd5a79d5cf666dfc46850f9c63058f482cb8a8c2a90a9a91:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:1",
+        "actor_uid": 0,
+        "sudo_uid": "1000",
+        "legacy": false,
+        "time": "2026-11-19T23:36:40.287103+00:00",
+        "result": {
+          "value_before": 0,
+          "value_after": 1,
+          "backup": 1,
+          "phase": "restored",
+          "boot_id": "f8615ea9-4497-42d7-8fe2-75a7d601de8d",
+          "transaction_boot": "f8615ea9-4497-42d7-8fe2-75a7d601de8d"
+        },
+        "signature": "ATGkWywaAxfDEiNQuDfL4fx3vNIdHQYbPdt3Rv1anFJ/iTXt/9QlnatcSC39btQPQRJRKwMRxewjQMaZ4JU5DA=="
+      },
+      "pin": {
+        "public_key": "ui8rkkap8TdNhF2f0oCa/n3ELahqSWx7kWlDmbUN5Qc=",
+        "schema": "sg00.p2-receipt-public.v1",
+        "server_id": "14ffe5e6-6fb3-476f-95d9-a33aec403d20"
+      }
+    }
+  ]
+}

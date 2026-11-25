@@ -1,0 +1,581 @@
+{
+  "id": "dc0c1377-f31f-4f94-8451-3bf067efd54c",
+  "group_id": "bdb6bfea-2284-562e-95b7-c2da40df24ff",
+  "plan": {
+    "schema": "sg.control-plan.v1",
+    "id": "dc0c1377-f31f-4f94-8451-3bf067efd54c",
+    "group_id": "bdb6bfea-2284-562e-95b7-c2da40df24ff",
+    "group": "combined-SG-03-HARDLINKS",
+    "created_at": "2026-11-25T16:22:27.417744Z",
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-HARDLINKS",
+      "description": "Restringir cria\u00e7\u00e3o de hardlinks",
+      "desired": 1,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.protected_hardlinks",
+      "privilege": "root_broker",
+      "rationale": "Restringe links para arquivos de outros usu\u00e1rios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.protected_hardlinks",
+      "reversible": true,
+      "risk": "low",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "configuration_hash": "38551835c516a33bf785731f792beac6bc8982132c6331d15187bd10f00f8472",
+    "approved_checks_hash": "5448e0506cba415c7a759d349c4f4e654eac069e004e0a096f9b90ebf62cc6ff",
+    "registry_hash": "4a5b29a19ce18d17412d5a6bfe13a6dd764e3de491d97dad5575a251d6d76614",
+    "pilot": "rocky-a",
+    "targets": [
+      {
+        "name": "rocky-a",
+        "transaction_id": "ba4172fd-6a92-49ad-b804-4a6edb3b3db0",
+        "broker_id": "e3794452-28b7-4cc6-982e-c7d8b397a4a2",
+        "initial": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "status",
+            "parameter": "SG-03-HARDLINKS@1.2.0:223e5c3fe074a38db87dd5276cfd952b9868369168a0a1f246d39abec4d7e1a4:0000000000000000000000000000000000000000000000000000000000000000:any",
+            "request_id": "a95dfe00-c5a8-44d9-84a9-24d139bdf3bf",
+            "execution_id": "ba4172fd-6a92-49ad-b804-4a6edb3b3db0",
+            "controller_id": "e3973ae9-5a9a-41cd-bd86-74d248713ad7",
+            "server_id": "e3794452-28b7-4cc6-982e-c7d8b397a4a2",
+            "nonce": "d8bfff1c25c61ed97b84493f1c5dcc5e33a159c914c0ce05",
+            "issued_at": "2026-11-25T16:22:25.399601Z",
+            "expires_at": "2026-11-25T16:23:55.399601Z",
+            "signature": "PInicP2tUoCBnsfDLKqBQK1xcenr/grRjVAsgkbmernWmGBdwI9qsmBnwOXMPspdR6NLqqQ9Se0FEAH8OR4rCA=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-HARDLINKS",
+            "description": "Restringir cria\u00e7\u00e3o de hardlinks",
+            "desired": 1,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "fs.protected_hardlinks",
+            "privilege": "root_broker",
+            "rationale": "Restringe links para arquivos de outros usu\u00e1rios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+            "requires_backup": true,
+            "resource": "sysctl.fs.protected_hardlinks",
+            "reversible": true,
+            "risk": "low",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 1,
+            "value_after": 1,
+            "backup": null,
+            "phase": "unknown",
+            "boot_id": "11270102-54a1-49b6-adfb-078bac6839f5",
+            "transaction_boot": null,
+            "persistence": {
+              "owner_id": null,
+              "owner_boot": null,
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-HARDLINKS.conf",
+              "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "file_matches": false,
+              "original_sha256": null,
+              "installed_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": false,
+              "configuration_restored": false,
+              "reboot_required": false,
+              "conflicts": []
+            },
+            "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+            "platform": {
+              "ID": "rocky",
+              "VERSION_ID": "10.3",
+              "PRETTY_NAME": "Rocky Linux 10.3 (Red Quartz)"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "TgZjqAoF+6Zu6YOLrtY25dEWqo/eFvEssqryzYDus2wrXAm1Cslr8Cj6pasTj5lIoUnAQjkVpHCoCxhcfQrFBw=="
+        },
+        "edition": "free",
+        "decision": "apply"
+      }
+    ],
+    "plan_hash": "58289ea9e2c11fb823fa2facea0665d91c7c11b99dd20e7d405e540b97e9d42d"
+  },
+  "status": "restored",
+  "actor": "operator-cli",
+  "time": "2026-11-25T16:22:27.428638Z",
+  "steps": [
+    {
+      "target": "rocky-a",
+      "status": "restored",
+      "detail": {
+        "before": [
+          {
+            "name": "API rocky-a",
+            "passed": true
+          },
+          {
+            "name": "Agent autenticado",
+            "passed": true,
+            "signed_response": {
+              "signature": "G+z69/pmBK/fo1XqgynhZ54OwjkXGoik6r87qhLHmQ5lORj7l7RJQueBtdyLnnT0syiC3HnUGGtvvFssqncgBQ==",
+              "protocol_version": "1.0",
+              "response_id": "4ac5a17e-89a7-4775-89ba-4557dbbb8228",
+              "request_id": "2bf15332-dbd0-44b6-abc4-3517e00c1916",
+              "server_id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+              "agent_version": "0.1.0",
+              "started_at": "2026-11-25T16:22:29.810391Z",
+              "completed_at": "2026-11-25T16:22:29.829475Z",
+              "status": "success",
+              "result": {
+                "evidence_manifest": {
+                  "created_at": "2026-11-25T16:22:29.817172Z",
+                  "inventory_sha256": "7f60fe169e22ead56a36fd2f196227332fbe9a9cd7fcc08bb7b19ca573d41e85",
+                  "previous_hash": "84f40a3dec8fc8ca6d88f73a5ffc30f865a56c9c11704d6f25319339740f9657",
+                  "request_id": "2bf15332-dbd0-44b6-abc4-3517e00c1916",
+                  "schema_version": 1,
+                  "sequence": 12,
+                  "server_id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+                  "signature": "14iR1Sm8nO4DjdRwuFIA91jhDfNxEcpKATCMLcWxxaa+Hc57F9mvDW6jLxjLoAsXlKB2DjaZdeQ9YrWUdjRmAg=="
+                },
+                "inventory": {
+                  "architecture": "x86_64",
+                  "codename": "unknown",
+                  "distribution": "rocky",
+                  "hostname": "sg-rocky-a",
+                  "kernel": "6.12.0-264.16.1.el10_3.x86_64",
+                  "version": "10.3"
+                }
+              },
+              "evidence_manifest_hash": "3091da4ed4659c4f9fd6335a463718de31d7f5ac7c21977294e36ae3371c2320",
+              "error": null
+            },
+            "agent_public": {
+              "id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+              "public_key": "+GWo0V0idyvm+9ib0XnJIMfPOHgNVrIJMRwd9uPoq0U=",
+              "role": "agent"
+            }
+          }
+        ],
+        "preflight": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "status",
+            "parameter": "SG-03-HARDLINKS@1.2.0:223e5c3fe074a38db87dd5276cfd952b9868369168a0a1f246d39abec4d7e1a4:58289ea9e2c11fb823fa2facea0665d91c7c11b99dd20e7d405e540b97e9d42d:1",
+            "request_id": "52a9a0f7-892c-468d-a895-a4d1a2eb7f38",
+            "execution_id": "ba4172fd-6a92-49ad-b804-4a6edb3b3db0",
+            "controller_id": "e3973ae9-5a9a-41cd-bd86-74d248713ad7",
+            "server_id": "e3794452-28b7-4cc6-982e-c7d8b397a4a2",
+            "nonce": "53e3d82a99755cc923cdcbce1214ff9a8e182145eb76028f",
+            "issued_at": "2026-11-25T16:22:30.776414Z",
+            "expires_at": "2026-11-25T16:24:00.776414Z",
+            "signature": "HRTZ8rpmm+S8AaOgPI9dMhwVJY6aDCGrXKpsp0CyJS+wBMDPFdmIBogp1Ztu38bGD6SQnxlH64hALr4Baq8uDg=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-HARDLINKS",
+            "description": "Restringir cria\u00e7\u00e3o de hardlinks",
+            "desired": 1,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "fs.protected_hardlinks",
+            "privilege": "root_broker",
+            "rationale": "Restringe links para arquivos de outros usu\u00e1rios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+            "requires_backup": true,
+            "resource": "sysctl.fs.protected_hardlinks",
+            "reversible": true,
+            "risk": "low",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 1,
+            "value_after": 1,
+            "backup": null,
+            "phase": "unknown",
+            "boot_id": "11270102-54a1-49b6-adfb-078bac6839f5",
+            "transaction_boot": null,
+            "persistence": {
+              "owner_id": null,
+              "owner_boot": null,
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-HARDLINKS.conf",
+              "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "file_matches": false,
+              "original_sha256": null,
+              "installed_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": false,
+              "configuration_restored": false,
+              "reboot_required": false,
+              "conflicts": []
+            },
+            "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+            "platform": {
+              "ID": "rocky",
+              "VERSION_ID": "10.3",
+              "PRETTY_NAME": "Rocky Linux 10.3 (Red Quartz)"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "t/LFFNqYg/325Z9N+Pn2utsC6nzpoYIancPKa7lT5PhexLjPXXG8uVsFPvzHOCssrysnLN8SSptMZKFIKJzeCQ=="
+        },
+        "receipt": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "apply",
+            "parameter": "SG-03-HARDLINKS@1.2.0:223e5c3fe074a38db87dd5276cfd952b9868369168a0a1f246d39abec4d7e1a4:58289ea9e2c11fb823fa2facea0665d91c7c11b99dd20e7d405e540b97e9d42d:1",
+            "request_id": "85ba1106-e270-460b-a1f7-681733d101e7",
+            "execution_id": "ba4172fd-6a92-49ad-b804-4a6edb3b3db0",
+            "controller_id": "e3973ae9-5a9a-41cd-bd86-74d248713ad7",
+            "server_id": "e3794452-28b7-4cc6-982e-c7d8b397a4a2",
+            "nonce": "969311c0506d83a252fb566296ef7433cbd9f1fdb2946df1",
+            "issued_at": "2026-11-25T16:22:32.698673Z",
+            "expires_at": "2026-11-25T16:24:02.698673Z",
+            "signature": "5zERTNKAtTk4+S2ywEXVcRfGoQvSgtULKD3IlM8Sip/MJPlSic0xYpgqHeiasfONBJ/aNi54xU54bOolZF/FCQ=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-HARDLINKS",
+            "description": "Restringir cria\u00e7\u00e3o de hardlinks",
+            "desired": 1,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "fs.protected_hardlinks",
+            "privilege": "root_broker",
+            "rationale": "Restringe links para arquivos de outros usu\u00e1rios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+            "requires_backup": true,
+            "resource": "sysctl.fs.protected_hardlinks",
+            "reversible": true,
+            "risk": "low",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 1,
+            "value_after": 1,
+            "backup": 1,
+            "phase": "applied",
+            "boot_id": "11270102-54a1-49b6-adfb-078bac6839f5",
+            "transaction_boot": "11270102-54a1-49b6-adfb-078bac6839f5",
+            "persistence": {
+              "owner_id": "ba4172fd-6a92-49ad-b804-4a6edb3b3db0",
+              "owner_boot": "11270102-54a1-49b6-adfb-078bac6839f5",
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-HARDLINKS.conf",
+              "current_file_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22",
+              "file_matches": true,
+              "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "installed_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": false,
+              "configuration_restored": false,
+              "reboot_required": false,
+              "conflicts": []
+            },
+            "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+            "platform": {
+              "ID": "rocky",
+              "VERSION_ID": "10.3",
+              "PRETTY_NAME": "Rocky Linux 10.3 (Red Quartz)"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "pHNopuh0JphlL49Grjn+0lpLQX0EjkvaB/JeexXAxW3UKOLt5bio8P/DuXlYZo2cBDw9TyVkjz8RLow3dRgvCQ=="
+        },
+        "after": [
+          {
+            "name": "API rocky-a",
+            "passed": true
+          },
+          {
+            "name": "Agent autenticado",
+            "passed": true,
+            "signed_response": {
+              "signature": "5zrLr4IV/grv2rfXt4v+wuMz4cHAwjKyt6ISx8ZCyD/Sc56ldYT0QYBGASQuvAeqLJQhxq27D1m8yNum3sYFAQ==",
+              "protocol_version": "1.0",
+              "response_id": "6695f360-add8-4540-a4d0-f2f4364e9cf1",
+              "request_id": "47079760-b1ba-407e-a2de-2c87eb44e641",
+              "server_id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+              "agent_version": "0.1.0",
+              "started_at": "2026-11-25T16:22:37.063879Z",
+              "completed_at": "2026-11-25T16:22:37.087550Z",
+              "status": "success",
+              "result": {
+                "evidence_manifest": {
+                  "created_at": "2026-11-25T16:22:37.076037Z",
+                  "inventory_sha256": "7f60fe169e22ead56a36fd2f196227332fbe9a9cd7fcc08bb7b19ca573d41e85",
+                  "previous_hash": "3091da4ed4659c4f9fd6335a463718de31d7f5ac7c21977294e36ae3371c2320",
+                  "request_id": "47079760-b1ba-407e-a2de-2c87eb44e641",
+                  "schema_version": 1,
+                  "sequence": 13,
+                  "server_id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+                  "signature": "4vhhr+V9g5FrLiwLGkCJb84UWXduFFt82D/oi4BImtqkkBqwXknWL85GeLkTjXrGSDIeFcuFJJ6wKp6ZdIDOCA=="
+                },
+                "inventory": {
+                  "architecture": "x86_64",
+                  "codename": "unknown",
+                  "distribution": "rocky",
+                  "hostname": "sg-rocky-a",
+                  "kernel": "6.12.0-264.16.1.el10_3.x86_64",
+                  "version": "10.3"
+                }
+              },
+              "evidence_manifest_hash": "be3db77ed8c665e314fc54e659004cc3d32d85e5f216510b53af540c7a391fe4",
+              "error": null
+            },
+            "agent_public": {
+              "id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+              "public_key": "+GWo0V0idyvm+9ib0XnJIMfPOHgNVrIJMRwd9uPoq0U=",
+              "role": "agent"
+            }
+          }
+        ],
+        "reconciliation": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "status",
+            "parameter": "SG-03-HARDLINKS@1.2.0:223e5c3fe074a38db87dd5276cfd952b9868369168a0a1f246d39abec4d7e1a4:58289ea9e2c11fb823fa2facea0665d91c7c11b99dd20e7d405e540b97e9d42d:1",
+            "request_id": "d1b9f2a1-47f3-4839-9858-9c1cb79f4740",
+            "execution_id": "ba4172fd-6a92-49ad-b804-4a6edb3b3db0",
+            "controller_id": "e3973ae9-5a9a-41cd-bd86-74d248713ad7",
+            "server_id": "e3794452-28b7-4cc6-982e-c7d8b397a4a2",
+            "nonce": "c735ae523393c62b0586766ea5d9f80a94124f59101a3651",
+            "issued_at": "2026-11-25T16:28:22.100238Z",
+            "expires_at": "2026-11-25T16:29:52.100238Z",
+            "signature": "VaR/RK/T/YYPNYgcQzdp5MfUWHiGjatZ+0e0qbYL86TwtO8jfQmCQm/qqJefPZ67HJXgqwuC7OAYUJETlikCCg=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-HARDLINKS",
+            "description": "Restringir cria\u00e7\u00e3o de hardlinks",
+            "desired": 1,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "fs.protected_hardlinks",
+            "privilege": "root_broker",
+            "rationale": "Restringe links para arquivos de outros usu\u00e1rios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+            "requires_backup": true,
+            "resource": "sysctl.fs.protected_hardlinks",
+            "reversible": true,
+            "risk": "low",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 1,
+            "value_after": 1,
+            "backup": 1,
+            "phase": "restored",
+            "boot_id": "aa36f321-15de-41c4-b285-8945505b6a02",
+            "transaction_boot": "11270102-54a1-49b6-adfb-078bac6839f5",
+            "persistence": {
+              "owner_id": "ba4172fd-6a92-49ad-b804-4a6edb3b3db0",
+              "owner_boot": "11270102-54a1-49b6-adfb-078bac6839f5",
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-HARDLINKS.conf",
+              "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "file_matches": false,
+              "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "installed_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": true,
+              "configuration_restored": true,
+              "reboot_required": false,
+              "conflicts": []
+            },
+            "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+            "platform": {
+              "ID": "rocky",
+              "VERSION_ID": "10.3",
+              "PRETTY_NAME": "Rocky Linux 10.3 (Red Quartz)"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "Ixsds6Zn4XRkkkd0oiQHDzVtKcTqV1WaJq62Rz8FSGIfb8GFT65V4zLvCVxzP6xDYpklPm88OpDfyIG4IYrfCQ=="
+        },
+        "after_reboot": [
+          {
+            "name": "API rocky-a",
+            "passed": true
+          },
+          {
+            "name": "Agent autenticado",
+            "passed": true,
+            "signed_response": {
+              "signature": "mtuo7Js0i9lBnucENsrUbxHJETTQJjEeh+EUQnE4KGqzqw3WCOVqnK9Se17Wg1zA+gJ7RwKZxehgmTvmwP/hAg==",
+              "protocol_version": "1.0",
+              "response_id": "0c8276ad-771f-4389-947b-13e61aa4c8ef",
+              "request_id": "117d92d5-36a6-46f9-9d50-779663ec612e",
+              "server_id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+              "agent_version": "0.1.0",
+              "started_at": "2026-11-25T16:25:51.760292Z",
+              "completed_at": "2026-11-25T16:25:51.779417Z",
+              "status": "success",
+              "result": {
+                "evidence_manifest": {
+                  "created_at": "2026-11-25T16:25:51.766684Z",
+                  "inventory_sha256": "7f60fe169e22ead56a36fd2f196227332fbe9a9cd7fcc08bb7b19ca573d41e85",
+                  "previous_hash": "f1592a3eaa0a8ab25f357d7849eaf7be40292e3ea366e454a293c94897d55285",
+                  "request_id": "117d92d5-36a6-46f9-9d50-779663ec612e",
+                  "schema_version": 1,
+                  "sequence": 26,
+                  "server_id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+                  "signature": "RTtePgbLEKGvUeUKqYSTvdp7e8364cVmCCzuaEHqnJqoXY0MtXu35iVujIoqFDBMYeLogSqvdrnz8ds0eELQBA=="
+                },
+                "inventory": {
+                  "architecture": "x86_64",
+                  "codename": "unknown",
+                  "distribution": "rocky",
+                  "hostname": "sg-rocky-a",
+                  "kernel": "6.12.0-264.16.1.el10_3.x86_64",
+                  "version": "10.3"
+                }
+              },
+              "evidence_manifest_hash": "0e6844567b8bbf985c466347ec902608b8db62d0d7a46b8272b09689ac3e2d46",
+              "error": null
+            },
+            "agent_public": {
+              "id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+              "public_key": "+GWo0V0idyvm+9ib0XnJIMfPOHgNVrIJMRwd9uPoq0U=",
+              "role": "agent"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

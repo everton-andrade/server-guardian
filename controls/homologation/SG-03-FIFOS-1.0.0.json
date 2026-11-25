@@ -1,0 +1,652 @@
+{
+  "schema": "sg.control-homologation.v1",
+  "control_id": "SG-03-FIFOS",
+  "version": "1.0.0",
+  "control_sha256": "edd0c29557f0f97abd28eafde6ecc2cd99d123f94af4ec0730f63e35463591a7",
+  "controller_public": {
+    "id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+    "public_key": "5Iyb2jA494ggojOiolTipTgrLLwhXUIkzydquT524zc=",
+    "role": "controller"
+  },
+  "machines": [
+    {
+      "name": "ubuntu",
+      "platform": {
+        "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+        "VERSION_ID": "22.04",
+        "VERSION_CODENAME": "jammy",
+        "ID": "ubuntu"
+      },
+      "applied": {
+        "schema": "sg.controls.receipt.v1",
+        "request": {
+          "schema": 1,
+          "purpose": "sg.controls.runtime.v1",
+          "operation": "apply",
+          "parameter": "SG-03-FIFOS@1.0.0:edd0c29557f0f97abd28eafde6ecc2cd99d123f94af4ec0730f63e35463591a7:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:0",
+          "request_id": "75f08713-2305-4dc5-b4d9-0bf2c0a6cc08",
+          "execution_id": "efe774f7-8ac6-4104-af3d-08a0c09b3d0a",
+          "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+          "server_id": "a6e9ef6a-2459-42f4-96cc-c9fefbf2b928",
+          "nonce": "b717bdf95e29accc1f328acfa24965360bcd6d2aba6e5fa6",
+          "issued_at": "2026-11-19T23:35:09.398920Z",
+          "expires_at": "2026-11-19T23:36:39.398920Z",
+          "signature": "rDl9GFJ0eU16QXsPjytVjH8LIvVqr89K0McPx1COftmo8KJ8EzbOOtW9ZqQ4z3khspEGvysahXj60+R06+5IAA=="
+        },
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-FIFOS",
+          "description": "Restringir abertura insegura de FIFOs em diretórios compartilhados",
+          "desired": 2,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "fs.protected_fifos",
+          "privilege": "root_broker",
+          "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usuário em diretórios sticky graváveis pelo grupo ou por todos. Pode afetar aplicações que compartilham FIFOs nesses diretórios; revisar IPC antes da aprovação. Ajuste runtime reversível, sem alterar serviços ou rede.",
+          "requires_backup": true,
+          "resource": "sysctl.fs.protected_fifos",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "result": {
+          "value_before": 0,
+          "value_after": 2,
+          "backup": 0,
+          "phase": "applied",
+          "boot_id": "31e5cfa6-6dfc-4674-86d1-b9c1938c06a5",
+          "transaction_boot": "31e5cfa6-6dfc-4674-86d1-b9c1938c06a5",
+          "platform": {
+            "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+            "VERSION_ID": "22.04",
+            "VERSION_CODENAME": "jammy",
+            "ID": "ubuntu"
+          },
+          "applicable": true,
+          "local_recoveries": []
+        },
+        "signature": "m4FH/qFjoCPI6zCXEYQqC3AkfsSYLqFHkc4FKsFzbm4AYpmvVF8mrGbybTDRRbglW8ZssZgJCNZwit3W6ZhfAw=="
+      },
+      "repeated": {
+        "schema": "sg.controls.receipt.v1",
+        "request": {
+          "schema": 1,
+          "purpose": "sg.controls.runtime.v1",
+          "operation": "apply",
+          "parameter": "SG-03-FIFOS@1.0.0:edd0c29557f0f97abd28eafde6ecc2cd99d123f94af4ec0730f63e35463591a7:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:0",
+          "request_id": "ac603eed-4316-4c6e-b345-459bc0607707",
+          "execution_id": "efe774f7-8ac6-4104-af3d-08a0c09b3d0a",
+          "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+          "server_id": "a6e9ef6a-2459-42f4-96cc-c9fefbf2b928",
+          "nonce": "15d8a3386cc80f8a171b0a1efb9a60260b5b60f4ad587c0f",
+          "issued_at": "2026-11-19T23:35:11.281799Z",
+          "expires_at": "2026-11-19T23:36:41.281799Z",
+          "signature": "EgOn2raoSB15SysnPEay4Igi1FNN0Tu1EwFTfLIKGeic7+3OIuAooz7eWRlcKs2lSI6F48u0/YZxrlhzOpMDCQ=="
+        },
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-FIFOS",
+          "description": "Restringir abertura insegura de FIFOs em diretórios compartilhados",
+          "desired": 2,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "fs.protected_fifos",
+          "privilege": "root_broker",
+          "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usuário em diretórios sticky graváveis pelo grupo ou por todos. Pode afetar aplicações que compartilham FIFOs nesses diretórios; revisar IPC antes da aprovação. Ajuste runtime reversível, sem alterar serviços ou rede.",
+          "requires_backup": true,
+          "resource": "sysctl.fs.protected_fifos",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "result": {
+          "value_before": 2,
+          "value_after": 2,
+          "backup": 0,
+          "phase": "applied",
+          "boot_id": "31e5cfa6-6dfc-4674-86d1-b9c1938c06a5",
+          "transaction_boot": "31e5cfa6-6dfc-4674-86d1-b9c1938c06a5",
+          "platform": {
+            "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+            "VERSION_ID": "22.04",
+            "VERSION_CODENAME": "jammy",
+            "ID": "ubuntu"
+          },
+          "applicable": true,
+          "local_recoveries": []
+        },
+        "signature": "rngGefHxZ8yvsaVIKe4nQOcZA+HRwPDora+KipuWZMbzX/bkz66CXBwLlkxmIYoVgtnIyZDyU8wxz21kbq/FAg=="
+      },
+      "local_recovery": {
+        "schema": "sg.controls.local-recovery.v1",
+        "server_id": "a6e9ef6a-2459-42f4-96cc-c9fefbf2b928",
+        "transaction_id": "efe774f7-8ac6-4104-af3d-08a0c09b3d0a",
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-FIFOS",
+          "description": "Restringir abertura insegura de FIFOs em diretórios compartilhados",
+          "desired": 2,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "fs.protected_fifos",
+          "privilege": "root_broker",
+          "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usuário em diretórios sticky graváveis pelo grupo ou por todos. Pode afetar aplicações que compartilham FIFOs nesses diretórios; revisar IPC antes da aprovação. Ajuste runtime reversível, sem alterar serviços ou rede.",
+          "requires_backup": true,
+          "resource": "sysctl.fs.protected_fifos",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "parameter": "fs.protected_fifos",
+        "binding": "SG-03-FIFOS@1.0.0:edd0c29557f0f97abd28eafde6ecc2cd99d123f94af4ec0730f63e35463591a7:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:0",
+        "actor_uid": 0,
+        "sudo_uid": "1000",
+        "legacy": false,
+        "time": "2026-11-19T23:35:18.068644+00:00",
+        "result": {
+          "value_before": 2,
+          "value_after": 0,
+          "backup": 0,
+          "phase": "restored",
+          "boot_id": "31e5cfa6-6dfc-4674-86d1-b9c1938c06a5",
+          "transaction_boot": "31e5cfa6-6dfc-4674-86d1-b9c1938c06a5"
+        },
+        "signature": "DKNe8ZC+2ONMGH2FIC0tyO/reGmtx/UMovZVRXxdPg5KF8+hQVN0cdQBQE2ZEI7dzSPs0A1pNN4U8YIxxSt6DA=="
+      },
+      "pin": {
+        "public_key": "Jow8arWSua+XgnoCBCJ/A94aOKYHIHL3G3jU+rpti3w=",
+        "schema": "sg00.p2-receipt-public.v1",
+        "server_id": "a6e9ef6a-2459-42f4-96cc-c9fefbf2b928"
+      }
+    },
+    {
+      "name": "noble",
+      "platform": {
+        "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+        "VERSION_ID": "24.04",
+        "VERSION_CODENAME": "noble",
+        "ID": "ubuntu"
+      },
+      "applied": {
+        "schema": "sg.controls.receipt.v1",
+        "request": {
+          "schema": 1,
+          "purpose": "sg.controls.runtime.v1",
+          "operation": "apply",
+          "parameter": "SG-03-FIFOS@1.0.0:edd0c29557f0f97abd28eafde6ecc2cd99d123f94af4ec0730f63e35463591a7:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:0",
+          "request_id": "48a6cf18-eb8e-4348-ae8f-0290f712d3dc",
+          "execution_id": "44a7354e-1840-4b19-a056-fac930d13eca",
+          "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+          "server_id": "b2876de5-7fa4-4388-868e-27a4e1415488",
+          "nonce": "e05f4a00e614d0f83ee216ab58b31594049aedfff0fdeb84",
+          "issued_at": "2026-11-19T23:36:11.038728Z",
+          "expires_at": "2026-11-19T23:37:41.038728Z",
+          "signature": "yCLYZQID1Uj3SffA+n/DnEVOBDG1WbJqia692TiuW1Edcjb5+O+R0IrSGKODJnmzsZZkeRFnr//Sprw9CBZqDw=="
+        },
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-FIFOS",
+          "description": "Restringir abertura insegura de FIFOs em diretórios compartilhados",
+          "desired": 2,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "fs.protected_fifos",
+          "privilege": "root_broker",
+          "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usuário em diretórios sticky graváveis pelo grupo ou por todos. Pode afetar aplicações que compartilham FIFOs nesses diretórios; revisar IPC antes da aprovação. Ajuste runtime reversível, sem alterar serviços ou rede.",
+          "requires_backup": true,
+          "resource": "sysctl.fs.protected_fifos",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "result": {
+          "value_before": 0,
+          "value_after": 2,
+          "backup": 0,
+          "phase": "applied",
+          "boot_id": "72039c34-edae-4c0b-b662-3d4a271d2c24",
+          "transaction_boot": "72039c34-edae-4c0b-b662-3d4a271d2c24",
+          "platform": {
+            "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+            "VERSION_ID": "24.04",
+            "VERSION_CODENAME": "noble",
+            "ID": "ubuntu"
+          },
+          "applicable": true,
+          "local_recoveries": []
+        },
+        "signature": "YYdTF0/x3LwDxXPej4sjvsQ6dLL9H08bWrJMTC8vmtGpe0HHUC4Y1jAwvvXpW0fE7Cm+ghHVRKXDGO8K5FHlBg=="
+      },
+      "repeated": {
+        "schema": "sg.controls.receipt.v1",
+        "request": {
+          "schema": 1,
+          "purpose": "sg.controls.runtime.v1",
+          "operation": "apply",
+          "parameter": "SG-03-FIFOS@1.0.0:edd0c29557f0f97abd28eafde6ecc2cd99d123f94af4ec0730f63e35463591a7:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:0",
+          "request_id": "5331e2d4-7d58-4d49-833d-5918861ce6f1",
+          "execution_id": "44a7354e-1840-4b19-a056-fac930d13eca",
+          "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+          "server_id": "b2876de5-7fa4-4388-868e-27a4e1415488",
+          "nonce": "3c67440fd487d5069485f5cc8043408264d3d67108452dfc",
+          "issued_at": "2026-11-19T23:36:13.351412Z",
+          "expires_at": "2026-11-19T23:37:43.351412Z",
+          "signature": "0dChRksz4BMYW1tkANQDjQaKcDKzkcYK0DOCvGH7iiB+9sEuSjFqFpjebC2QWYPQeATdQmsu2SHdn0CzyUMgDw=="
+        },
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-FIFOS",
+          "description": "Restringir abertura insegura de FIFOs em diretórios compartilhados",
+          "desired": 2,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "fs.protected_fifos",
+          "privilege": "root_broker",
+          "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usuário em diretórios sticky graváveis pelo grupo ou por todos. Pode afetar aplicações que compartilham FIFOs nesses diretórios; revisar IPC antes da aprovação. Ajuste runtime reversível, sem alterar serviços ou rede.",
+          "requires_backup": true,
+          "resource": "sysctl.fs.protected_fifos",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "result": {
+          "value_before": 2,
+          "value_after": 2,
+          "backup": 0,
+          "phase": "applied",
+          "boot_id": "72039c34-edae-4c0b-b662-3d4a271d2c24",
+          "transaction_boot": "72039c34-edae-4c0b-b662-3d4a271d2c24",
+          "platform": {
+            "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+            "VERSION_ID": "24.04",
+            "VERSION_CODENAME": "noble",
+            "ID": "ubuntu"
+          },
+          "applicable": true,
+          "local_recoveries": []
+        },
+        "signature": "pcVcVRaLqYqQUl1HGdr3cWsAdVbeOXy0HIx6Yn5WTLhwnEDM3aDWYF3mXLI1tIdNgjNZPuWXeSIURxV77yCaAg=="
+      },
+      "local_recovery": {
+        "schema": "sg.controls.local-recovery.v1",
+        "server_id": "b2876de5-7fa4-4388-868e-27a4e1415488",
+        "transaction_id": "44a7354e-1840-4b19-a056-fac930d13eca",
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-FIFOS",
+          "description": "Restringir abertura insegura de FIFOs em diretórios compartilhados",
+          "desired": 2,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "fs.protected_fifos",
+          "privilege": "root_broker",
+          "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usuário em diretórios sticky graváveis pelo grupo ou por todos. Pode afetar aplicações que compartilham FIFOs nesses diretórios; revisar IPC antes da aprovação. Ajuste runtime reversível, sem alterar serviços ou rede.",
+          "requires_backup": true,
+          "resource": "sysctl.fs.protected_fifos",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "parameter": "fs.protected_fifos",
+        "binding": "SG-03-FIFOS@1.0.0:edd0c29557f0f97abd28eafde6ecc2cd99d123f94af4ec0730f63e35463591a7:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:0",
+        "actor_uid": 0,
+        "sudo_uid": "1000",
+        "legacy": false,
+        "time": "2026-11-19T23:36:23.467245+00:00",
+        "result": {
+          "value_before": 2,
+          "value_after": 0,
+          "backup": 0,
+          "phase": "restored",
+          "boot_id": "72039c34-edae-4c0b-b662-3d4a271d2c24",
+          "transaction_boot": "72039c34-edae-4c0b-b662-3d4a271d2c24"
+        },
+        "signature": "FFdU3HCzip8/JN/N9vd8xWXK+7hmcjn0Za/3pEWwGkSfIy8ZFMti8QN5Q6bYjMtN7Q99g4bMm+5qka3xUW9tDg=="
+      },
+      "pin": {
+        "public_key": "f+aRW1rOxDLlgdz+nw3qTS1cF4J52bh6pMM5ciEpPWY=",
+        "schema": "sg00.p2-receipt-public.v1",
+        "server_id": "b2876de5-7fa4-4388-868e-27a4e1415488"
+      }
+    },
+    {
+      "name": "debian",
+      "platform": {
+        "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+        "VERSION_ID": "13",
+        "VERSION_CODENAME": "trixie",
+        "ID": "debian"
+      },
+      "applied": {
+        "schema": "sg.controls.receipt.v1",
+        "request": {
+          "schema": 1,
+          "purpose": "sg.controls.runtime.v1",
+          "operation": "apply",
+          "parameter": "SG-03-FIFOS@1.0.0:edd0c29557f0f97abd28eafde6ecc2cd99d123f94af4ec0730f63e35463591a7:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:0",
+          "request_id": "f54cf8a4-e222-4a3c-83d0-2209eee453a1",
+          "execution_id": "e6703476-9879-43c7-8051-14802b92d963",
+          "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+          "server_id": "14ffe5e6-6fb3-476f-95d9-a33aec403d20",
+          "nonce": "1f66b717fad40a1eca519c5e63445b53767c8eac5ee9730e",
+          "issued_at": "2026-11-19T23:36:59.014968Z",
+          "expires_at": "2026-11-19T23:38:29.014968Z",
+          "signature": "VAMxzpE9rIl452+AGqUtR/JGOvseAcpMOAE1aI2/L52s35RJtfFBM3mjFakLEORq/67NUhQH5aSB1F3VwiGZDQ=="
+        },
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-FIFOS",
+          "description": "Restringir abertura insegura de FIFOs em diretórios compartilhados",
+          "desired": 2,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "fs.protected_fifos",
+          "privilege": "root_broker",
+          "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usuário em diretórios sticky graváveis pelo grupo ou por todos. Pode afetar aplicações que compartilham FIFOs nesses diretórios; revisar IPC antes da aprovação. Ajuste runtime reversível, sem alterar serviços ou rede.",
+          "requires_backup": true,
+          "resource": "sysctl.fs.protected_fifos",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "result": {
+          "value_before": 0,
+          "value_after": 2,
+          "backup": 0,
+          "phase": "applied",
+          "boot_id": "f8615ea9-4497-42d7-8fe2-75a7d601de8d",
+          "transaction_boot": "f8615ea9-4497-42d7-8fe2-75a7d601de8d",
+          "platform": {
+            "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+            "VERSION_ID": "13",
+            "VERSION_CODENAME": "trixie",
+            "ID": "debian"
+          },
+          "applicable": true,
+          "local_recoveries": []
+        },
+        "signature": "sEGBdofXeNjv6TMJElRyej9RusIX8t0kruP4PAygedhnqJWNCMQMTLFTwYZ0qNGvDh+n2V237Fw/EDIfI9cjBw=="
+      },
+      "repeated": {
+        "schema": "sg.controls.receipt.v1",
+        "request": {
+          "schema": 1,
+          "purpose": "sg.controls.runtime.v1",
+          "operation": "apply",
+          "parameter": "SG-03-FIFOS@1.0.0:edd0c29557f0f97abd28eafde6ecc2cd99d123f94af4ec0730f63e35463591a7:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:0",
+          "request_id": "0bf46585-6689-43d8-a3c4-9948e889f0a6",
+          "execution_id": "e6703476-9879-43c7-8051-14802b92d963",
+          "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+          "server_id": "14ffe5e6-6fb3-476f-95d9-a33aec403d20",
+          "nonce": "e34c2edc02a110a08f97854ad123f528b53ec602d964ef78",
+          "issued_at": "2026-11-19T23:37:00.552288Z",
+          "expires_at": "2026-11-19T23:38:30.552288Z",
+          "signature": "twP4B87YS6+mPzv/SsVT2wBTRIxZ/rHJtZ4nkrvpL8/sqLRArqlAeFuSXZr9IaCKiQOkyzINy0CD8dAh/yzGDg=="
+        },
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-FIFOS",
+          "description": "Restringir abertura insegura de FIFOs em diretórios compartilhados",
+          "desired": 2,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "fs.protected_fifos",
+          "privilege": "root_broker",
+          "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usuário em diretórios sticky graváveis pelo grupo ou por todos. Pode afetar aplicações que compartilham FIFOs nesses diretórios; revisar IPC antes da aprovação. Ajuste runtime reversível, sem alterar serviços ou rede.",
+          "requires_backup": true,
+          "resource": "sysctl.fs.protected_fifos",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "result": {
+          "value_before": 2,
+          "value_after": 2,
+          "backup": 0,
+          "phase": "applied",
+          "boot_id": "f8615ea9-4497-42d7-8fe2-75a7d601de8d",
+          "transaction_boot": "f8615ea9-4497-42d7-8fe2-75a7d601de8d",
+          "platform": {
+            "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+            "VERSION_ID": "13",
+            "VERSION_CODENAME": "trixie",
+            "ID": "debian"
+          },
+          "applicable": true,
+          "local_recoveries": []
+        },
+        "signature": "T6sBCyipeVGp79T9Dt8OuVJcaerg4JrMAOKFsOSCjgcsbvzQP4n+9puJHdg7ALRyYcmAkrjJGZZp65o202lRCQ=="
+      },
+      "local_recovery": {
+        "schema": "sg.controls.local-recovery.v1",
+        "server_id": "14ffe5e6-6fb3-476f-95d9-a33aec403d20",
+        "transaction_id": "e6703476-9879-43c7-8051-14802b92d963",
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-FIFOS",
+          "description": "Restringir abertura insegura de FIFOs em diretórios compartilhados",
+          "desired": 2,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "fs.protected_fifos",
+          "privilege": "root_broker",
+          "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usuário em diretórios sticky graváveis pelo grupo ou por todos. Pode afetar aplicações que compartilham FIFOs nesses diretórios; revisar IPC antes da aprovação. Ajuste runtime reversível, sem alterar serviços ou rede.",
+          "requires_backup": true,
+          "resource": "sysctl.fs.protected_fifos",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "parameter": "fs.protected_fifos",
+        "binding": "SG-03-FIFOS@1.0.0:edd0c29557f0f97abd28eafde6ecc2cd99d123f94af4ec0730f63e35463591a7:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:0",
+        "actor_uid": 0,
+        "sudo_uid": "1000",
+        "legacy": false,
+        "time": "2026-11-19T23:37:07.560024+00:00",
+        "result": {
+          "value_before": 2,
+          "value_after": 0,
+          "backup": 0,
+          "phase": "restored",
+          "boot_id": "f8615ea9-4497-42d7-8fe2-75a7d601de8d",
+          "transaction_boot": "f8615ea9-4497-42d7-8fe2-75a7d601de8d"
+        },
+        "signature": "9wCVoSo9DFSOLwDx3lZM3+IT8r/EVz7cVpdaEHWCAdOd9dm17NjCEtTLvSaYUCauQESDmpaceJWtcNXwmjNXCg=="
+      },
+      "pin": {
+        "public_key": "ui8rkkap8TdNhF2f0oCa/n3ELahqSWx7kWlDmbUN5Qc=",
+        "schema": "sg00.p2-receipt-public.v1",
+        "server_id": "14ffe5e6-6fb3-476f-95d9-a33aec403d20"
+      }
+    }
+  ]
+}

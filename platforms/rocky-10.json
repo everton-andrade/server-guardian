@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": "rocky",
+  "target_versions": [
+    "10.3"
+  ],
+  "status": "core_qualified_in_lab",
+  "architecture": "x86_64",
+  "cpu_baseline": "x86-64-v3",
+  "python_minimum": "3.10",
+  "native_python": "3.12",
+  "package_manager": "dnf",
+  "security_requirements": {
+    "selinux": "Enforcing throughout acceptance; no global permissive mode",
+    "crypto_policy": "preserve native DEFAULT; FIPS requires separate Ed25519 compatibility review",
+    "firewall": "preserve native manager and rules"
+  },
+  "initial_scope": [
+    "Controller and Agent installer",
+    "signed audit",
+    "five existing signed sysctl controls",
+    "boot persistence and rollback"
+  ],
+  "not_enabled": [
+    "Ubuntu/Debian PAM templates",
+    "nftables lab firewall",
+    "Ubuntu USG",
+    "automatic DNS changes"
+  ],
+  "qualification": "Two disposable Rocky Linux 10.3 QEMU guests: five controls independently and combined, real boot persistence and recovery, faults, progressive groups, separate native Controller/Agent and synthetic API/PostgreSQL. Clean prepared checkpoints retain lab identities. General release still blocked pending maintained v1.2.0 full-platform homologation records; not production/CIS certification",
+  "evidence_date": "2026-11-25",
+  "lab_qualifications": {
+    "password_quality": {
+      "status": "passed_native_lab",
+      "profile": "local",
+      "production_executor": false,
+      "settings_source": "lab/rocky_password_trial.py:SETTINGS",
+      "impact": "New password creation/changes including root; existing credentials preserved",
+      "tested": "Native passwd/PAM as root and non-root on an ephemeral system account, refusal without credential mutation, adequate password acceptance, reboot, rollback across reboot, application preservation and cleanup with exact account database bytes",
+      "not_qualified": [
+        "SSSD/AD/custom profiles",
+        "interactive login/SSH authentication",
+        "faillock",
+        "password expiration",
+        "production privileged file-family integration"
+      ]
+    },
+    "controller_agent": {
+      "status": "passed_native_lab",
+      "topology": "two_distinct_qemu_guests",
+      "controller_private_key_generated_in_guest": true,
+      "controller_rotation_qualified": false,
+      "real_reboots": true,
+      "signed_privileged_operations": true,
+      "groups_and_rollback": true,
+      "application": "Synthetic FastAPI/PostgreSQL; customer applications require their own checks"
+    }
+  },
+  "qualification_report": "docs/RESULTADOS-ROCKY.md"
+}

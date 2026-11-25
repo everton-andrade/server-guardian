@@ -1,0 +1,5 @@
+{
+  "status": "activated",
+  "release": "baeff98858655bcab8c83e62b0eae651df556de19629c3d237bf5d57d04c67f6",
+  "state_restored": false
+}

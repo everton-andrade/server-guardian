@@ -1,0 +1,9 @@
+{
+  "schema_version": "sg01.lynis.presentation.v1",
+  "origin": "simulated",
+  "hardening_index": null,
+  "index_status": "unavailable",
+  "lynis_version": null,
+  "warnings": null,
+  "suggestions": null
+}
