@@ -278,7 +278,7 @@ Contrato atual:
     "Ubuntu USG",
     "automatic DNS changes"
   ],
-  "qualification": "Two disposable Rocky Linux 10.3 QEMU guests: five controls independently and combined, real boot persistence and recovery, faults, progressive groups, separate native Controller/Agent and synthetic API/PostgreSQL. Clean prepared checkpoints retain lab identities. General release still blocked pending maintained v1.2.0 full-platform homologation records; not production/CIS certification",
+  "qualification": "Two disposable Rocky Linux 10.3 QEMU guests: five controls independently and combined, real boot persistence and recovery, faults, progressive groups, separate native Controller/Agent and synthetic API/PostgreSQL. Clean prepared checkpoints retain lab identities. Catalog v1.2.0 full-platform native receipts completed on 2026-11-27; not production/CIS certification",
   "evidence_date": "2026-11-25",
   "lab_qualifications": {
     "password_quality": {
@@ -307,20 +307,21 @@ Contrato atual:
       "application": "Synthetic FastAPI/PostgreSQL; customer applications require their own checks"
     }
   },
-  "qualification_report": "docs/RESULTADOS-ROCKY.md"
+  "qualification_report": "docs/RESULTADOS-ROCKY.md",
+  "catalog_qualification_report": "docs/RESULTADOS-HOMOLOGACAO-1.2.0.md"
 }
 ```
 
 | Arquivo | SHA-256 |
 |---|---|
-| platforms/rocky-10.json | ce42d3c304a61526f3e96ee7def498563fd7492cdf3e58ff59e0367ae97a62d6 |
+| platforms/rocky-10.json | eb7ac158a8bd52871c8101a474fc2130dfdc172579a03c55fc835e7aa59c1386 |
 | lab/rocky_password_trial.py | e84ac4baf1629802b7e2b76d1a286a77cef0f814904e3db36d6d540ba55aca8b |
 | lab/rocky_password_acceptance.py | 7537a06d9bc47c4b0c4dcde43efd1952c3ebcbdfd53b7c5fbbe5a1ca5b4d9226 |
 | lab/private_journal.py | 957673b4399432af9a94d3287ea438ca8078a8c3b6ac64454ab3b744b55e9fe0 |
 | tools/sysctl_selinux.py | 6f41f1fbee0d4936de10a11142dae9689d76c91c197cfaae18c55a5b8ad9cec7 |
 | tests/test_rocky_password_trial.py | d16a8f52c135e6b5d60541022c59a7ae32101c35afc6b590de65df42190105a6 |
 | docs/ROCKY-SENHAS.md | b0af312b7e961b8f42f1328f176018f9291dc3c37fa7859e712e41f7089b1ee7 |
-| docs/ROCKY.md | c69794d1bf8a60a2da7f5f0aa11d898af00c1e78ad649872d6d29fe3975f64f4 |
+| docs/ROCKY.md | b107c54cc747cdf5825858c776db2b0f627beeca9e6cd5ad64d1368263d842d6 |
 
 ## Manutenção
 

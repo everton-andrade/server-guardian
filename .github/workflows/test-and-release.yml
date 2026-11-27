@@ -34,8 +34,10 @@ jobs:
           python guardian.py --json > "$RUNNER_TEMP/inventory-plan.json"
           bash -n hardening/install.sh
           python tools/controls_cli.py validate
+          python tools/validate_homologation.py
           python guardian-dev.py docs --check
           python -m lab.verify_rocky_qualification docs/qualifications/rocky-10.3
+          (cd docs/qualifications/catalog-1.2.0 && sha256sum --check --quiet SHA256SUMS)
           python guardian-usg.py preparar
       - name: Check contributions against the previous catalog
         env:

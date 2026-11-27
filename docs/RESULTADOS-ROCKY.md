@@ -1,5 +1,7 @@
 # Resultados Rocky Linux 10.3 — revisão de laboratório
 
+**Atualização de 27/11/2026:** a pendência dos recibos 1.2.0 foi resolvida na [homologação completa do catálogo](RESULTADOS-HOMOLOGACAO-1.2.0.md). O relato abaixo conserva o estado histórico de 25/11/2026.
+
 Rodada de 25/11/2026. Os 10 cenários nativos passaram. **A release geral continua bloqueada** pela falta de recibos da declaração 1.2.0 para todas as plataformas anunciadas. O validador de homologação foi preservado; evidências 1.1.0 não foram renomeadas nem tratadas como testes de 1.2.0. A publicação fica em uma branch de revisão, sem tag ou promoção automática para clientes.
 
 ## O que passou

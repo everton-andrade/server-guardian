@@ -27,7 +27,7 @@
     "Ubuntu USG",
     "automatic DNS changes"
   ],
-  "qualification": "Two disposable Rocky Linux 10.3 QEMU guests: five controls independently and combined, real boot persistence and recovery, faults, progressive groups, separate native Controller/Agent and synthetic API/PostgreSQL. Clean prepared checkpoints retain lab identities. General release still blocked pending maintained v1.2.0 full-platform homologation records; not production/CIS certification",
+  "qualification": "Two disposable Rocky Linux 10.3 QEMU guests: five controls independently and combined, real boot persistence and recovery, faults, progressive groups, separate native Controller/Agent and synthetic API/PostgreSQL. Clean prepared checkpoints retain lab identities. Catalog v1.2.0 full-platform native receipts completed on 2026-11-27; not production/CIS certification",
   "evidence_date": "2026-11-25",
   "lab_qualifications": {
     "password_quality": {
@@ -56,5 +56,6 @@
       "application": "Synthetic FastAPI/PostgreSQL; customer applications require their own checks"
     }
   },
-  "qualification_report": "docs/RESULTADOS-ROCKY.md"
+  "qualification_report": "docs/RESULTADOS-ROCKY.md",
+  "catalog_qualification_report": "docs/RESULTADOS-HOMOLOGACAO-1.2.0.md"
 }

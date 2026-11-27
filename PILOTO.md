@@ -33,4 +33,4 @@ Anote onde cada pessoa pediu ajuda. Priorize bloqueios que impedem a primeira au
 
 “Estou testando uma ferramenta para orientar melhorias de segurança em servidores Ubuntu. Procuro pessoas para um teste acompanhado em uma VM de laboratório. Quero observar se o painel é fácil de entender e onde você fica em dúvida. O piloto não promete proteção completa e não exige mudanças em produção. Você teria interesse em participar?”
 
-A mensagem é apenas um rascunho; o programa não envia convites. A publicação no GitHub e uma distribuição comercial continuam pendentes, conforme a decisão do responsável.
+A mensagem é apenas um rascunho; o programa não envia convites. O código e os artefatos de teste ficam no GitHub, conforme o [guia de testes](TESTAR.md). Uma distribuição comercial continua sendo uma etapa própria.

@@ -2,7 +2,7 @@
 
 Alvo: Rocky Linux **10.3 x86_64**, Python 3.12 nativo e CPU compatível com **x86-64-v3**. Rocky Linux é uma distribuição comunitária compatível com RHEL, mantida pela RESF; não é um produto da Red Hat nem uma distribuição específica para testes de invasão. Suporte ao Rocky não declara suporte a RHEL, AlmaLinux, Rocky 9 ou outras versões.
 
-A [rodada nativa](RESULTADOS-ROCKY.md) cobre cinco controles isolados e em lote, grupos, falhas, papéis separados e PAM experimental. O [guia de testes](ROCKY-TESTES.md) explica os checkpoints preparados e os limites. A release geral ainda exige recibos 1.2.0 para todas as plataformas declaradas; este resultado não remove esse bloqueio.
+A [rodada nativa](RESULTADOS-ROCKY.md) cobre cinco controles isolados e em lote, grupos, falhas, papéis separados e PAM experimental. O [guia de testes](ROCKY-TESTES.md) explica os checkpoints preparados e os limites. A [homologação de 27/11/2026](RESULTADOS-HOMOLOGACAO-1.2.0.md) acrescentou os recibos 1.2.0 das quatro plataformas e resolveu essa pendência de empacotamento.
 
 ## Instalar Controller ou Agent
 

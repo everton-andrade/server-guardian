@@ -1,0 +1,233 @@
+[
+  {
+    "signature": "DDRErX6vYST4nGzhZM68jsFSPROr+cJwRb75W7COBzitcY4yX/x/1aWjG/M1/P0R0ZnkzbYHc43psIi0nUO6CA==",
+    "protocol_version": "1.0",
+    "response_id": "d6c9bc26-3d5e-4de6-9e45-af313cb34d45",
+    "request_id": "c0f49531-adba-4aed-bfbc-6d6b6f7c6175",
+    "server_id": "853e04d2-9f99-49f6-90f0-da797dd3a34b",
+    "agent_version": "0.1.0",
+    "started_at": "2026-11-27T17:42:15.785384Z",
+    "completed_at": "2026-11-27T17:42:15.810531Z",
+    "status": "success",
+    "result": {
+      "evidence_manifest": {
+        "created_at": "2026-11-27T17:42:15.793110Z",
+        "inventory_sha256": "7f60fe169e22ead56a36fd2f196227332fbe9a9cd7fcc08bb7b19ca573d41e85",
+        "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "request_id": "c0f49531-adba-4aed-bfbc-6d6b6f7c6175",
+        "schema_version": 1,
+        "sequence": 1,
+        "server_id": "853e04d2-9f99-49f6-90f0-da797dd3a34b",
+        "signature": "cAj54HTQuKOMpQF6kzI6KSL8JJ6mbk6iGAYP9L3KYqIve/Yg4YWP6ESux/dmVkI5UB+nrScRguKJRjlMxEd5DA=="
+      },
+      "inventory": {
+        "architecture": "x86_64",
+        "codename": "unknown",
+        "distribution": "rocky",
+        "hostname": "sg-rocky-a",
+        "kernel": "6.12.0-264.16.1.el10_3.x86_64",
+        "version": "10.3"
+      }
+    },
+    "evidence_manifest_hash": "ad89d0187e9f7a9d3b74f4348453bd088e524e5ef535ccb34ba9bf1aa48f3e27",
+    "error": null
+  },
+  {
+    "signature": "2URrL4p3PjgflazDr3dIJbD33B6Tz+A99leamVKTBEyP8QZyTVQf2W0LBCvD5fAaBCX3SX9FW8tmhinXjp/2BA==",
+    "protocol_version": "1.0",
+    "response_id": "eaac0d9f-2710-42f7-b5ba-5940f399a938",
+    "request_id": "9fbbebf8-c3d1-4c61-b4d6-22d032fd8d75",
+    "server_id": "853e04d2-9f99-49f6-90f0-da797dd3a34b",
+    "agent_version": "0.1.0",
+    "started_at": "2026-11-27T17:46:59.462017Z",
+    "completed_at": "2026-11-27T17:46:59.492821Z",
+    "status": "success",
+    "result": {
+      "evidence_manifest": {
+        "created_at": "2026-11-27T17:46:59.472652Z",
+        "inventory_sha256": "7f60fe169e22ead56a36fd2f196227332fbe9a9cd7fcc08bb7b19ca573d41e85",
+        "previous_hash": "ad89d0187e9f7a9d3b74f4348453bd088e524e5ef535ccb34ba9bf1aa48f3e27",
+        "request_id": "9fbbebf8-c3d1-4c61-b4d6-22d032fd8d75",
+        "schema_version": 1,
+        "sequence": 2,
+        "server_id": "853e04d2-9f99-49f6-90f0-da797dd3a34b",
+        "signature": "2lPon3NY24R/p6BWLMGtMj8VWM0ZKvAyE/fV59pIiFWyD4/2KTCqPCr7g3XzGDPPgBtUncbj9edrD4r834LMCQ=="
+      },
+      "inventory": {
+        "architecture": "x86_64",
+        "codename": "unknown",
+        "distribution": "rocky",
+        "hostname": "sg-rocky-a",
+        "kernel": "6.12.0-264.16.1.el10_3.x86_64",
+        "version": "10.3"
+      }
+    },
+    "evidence_manifest_hash": "e9ac8f2da3570f48595c62cf6d13569212692ec013ca9ff7fd3efa4d6e31c400",
+    "error": null
+  },
+  {
+    "signature": "id9C3FFPmasfm57CGmLVjU5vtqACSqmu0nplMdGPoQJVlFRcRdzU3VBcxrWMo9+XJ5CCPmO4kjc/pKRIIc9TBQ==",
+    "protocol_version": "1.0",
+    "response_id": "da2e7e9f-bc30-4083-9369-d9384e7ac065",
+    "request_id": "cbd26e36-c933-4dc1-968f-5c963c813841",
+    "server_id": "853e04d2-9f99-49f6-90f0-da797dd3a34b",
+    "agent_version": "0.1.0",
+    "started_at": "2026-11-27T17:48:09.783828Z",
+    "completed_at": "2026-11-27T17:48:09.806798Z",
+    "status": "success",
+    "result": {
+      "evidence_manifest": {
+        "created_at": "2026-11-27T17:48:09.790911Z",
+        "inventory_sha256": "7f60fe169e22ead56a36fd2f196227332fbe9a9cd7fcc08bb7b19ca573d41e85",
+        "previous_hash": "e9ac8f2da3570f48595c62cf6d13569212692ec013ca9ff7fd3efa4d6e31c400",
+        "request_id": "cbd26e36-c933-4dc1-968f-5c963c813841",
+        "schema_version": 1,
+        "sequence": 3,
+        "server_id": "853e04d2-9f99-49f6-90f0-da797dd3a34b",
+        "signature": "AP8J5kT42lKFGVuqiPfNbFEQkC4NI/iIHjyY4dC/LXXtc85/EyJ0O9lkdPmw8vkWORG4TTvIAe1sfb71ndfDBg=="
+      },
+      "inventory": {
+        "architecture": "x86_64",
+        "codename": "unknown",
+        "distribution": "rocky",
+        "hostname": "sg-rocky-a",
+        "kernel": "6.12.0-264.16.1.el10_3.x86_64",
+        "version": "10.3"
+      }
+    },
+    "evidence_manifest_hash": "d21df2aab10812d39d229ef4e5a5778cc89059740707d08efcb2dfd6ca0ea685",
+    "error": null
+  },
+  {
+    "signature": "Wqp7NS90trEdfNiFLwwkLVQJsFNrd3/IX6MW2myM2FQqUPeJgTM2/qTcVFND5Hhlp04d6rYZh61a6Q6fr1JLAQ==",
+    "protocol_version": "1.0",
+    "response_id": "23866595-e352-45fb-a1ce-f9df4963ca42",
+    "request_id": "2d132f84-29d6-4cfd-adb6-5765431de721",
+    "server_id": "853e04d2-9f99-49f6-90f0-da797dd3a34b",
+    "agent_version": "0.1.0",
+    "started_at": "2026-11-27T17:50:09.914547Z",
+    "completed_at": "2026-11-27T17:50:09.949106Z",
+    "status": "success",
+    "result": {
+      "evidence_manifest": {
+        "created_at": "2026-11-27T17:50:09.925077Z",
+        "inventory_sha256": "7f60fe169e22ead56a36fd2f196227332fbe9a9cd7fcc08bb7b19ca573d41e85",
+        "previous_hash": "d21df2aab10812d39d229ef4e5a5778cc89059740707d08efcb2dfd6ca0ea685",
+        "request_id": "2d132f84-29d6-4cfd-adb6-5765431de721",
+        "schema_version": 1,
+        "sequence": 4,
+        "server_id": "853e04d2-9f99-49f6-90f0-da797dd3a34b",
+        "signature": "q2I3tzLzJOckUupaS3ujsmOIOxcMlFXzb04gSLT8m5DXth2sesb+SG5UlqWgfHE4PnBWka6g5qeDm/aO1WWYDg=="
+      },
+      "inventory": {
+        "architecture": "x86_64",
+        "codename": "unknown",
+        "distribution": "rocky",
+        "hostname": "sg-rocky-a",
+        "kernel": "6.12.0-264.16.1.el10_3.x86_64",
+        "version": "10.3"
+      }
+    },
+    "evidence_manifest_hash": "d062c680257744886d5719376fc5363500fdc6aea96bcd917774bbb4d3bee94a",
+    "error": null
+  },
+  {
+    "signature": "Cns4nBohc4udiVYemdy5jL0nji4BmAYhS0dNvmLtx7XPkeJd/OQ0YfJbD2HXF8c4NHUkVVOBFKOeuqNeahFFBQ==",
+    "protocol_version": "1.0",
+    "response_id": "36a9aaf9-b60f-495d-84cb-4c3917fae269",
+    "request_id": "b5d45347-ee39-4cb6-bdf9-f328e418e781",
+    "server_id": "853e04d2-9f99-49f6-90f0-da797dd3a34b",
+    "agent_version": "0.1.0",
+    "started_at": "2026-11-27T17:50:46.859872Z",
+    "completed_at": "2026-11-27T17:50:46.881740Z",
+    "status": "success",
+    "result": {
+      "evidence_manifest": {
+        "created_at": "2026-11-27T17:50:46.867196Z",
+        "inventory_sha256": "7f60fe169e22ead56a36fd2f196227332fbe9a9cd7fcc08bb7b19ca573d41e85",
+        "previous_hash": "d062c680257744886d5719376fc5363500fdc6aea96bcd917774bbb4d3bee94a",
+        "request_id": "b5d45347-ee39-4cb6-bdf9-f328e418e781",
+        "schema_version": 1,
+        "sequence": 5,
+        "server_id": "853e04d2-9f99-49f6-90f0-da797dd3a34b",
+        "signature": "GMN5RlUDEm83vW3DNxxCCS7D4iN+DKkunUFZ8pxXysERZkhij9LL+Ir/SPX1/egFiZxluxANMR3FmPq5Ch5nAg=="
+      },
+      "inventory": {
+        "architecture": "x86_64",
+        "codename": "unknown",
+        "distribution": "rocky",
+        "hostname": "sg-rocky-a",
+        "kernel": "6.12.0-264.16.1.el10_3.x86_64",
+        "version": "10.3"
+      }
+    },
+    "evidence_manifest_hash": "7be4625a24f3cb4e8418bb3132d42d0bc2a5ca1c4f65cfe5f89b149b966ccabb",
+    "error": null
+  },
+  {
+    "signature": "xqhgKXzmE90+fY7BRrSLBbIPwrZ40u+xsP6GRle5rpUnzV9mehD/gwPlPprby5S9f6WXrfRLqC4d3AQDndqWBQ==",
+    "protocol_version": "1.0",
+    "response_id": "44348504-e574-4a94-b0c9-bccbd1a20dea",
+    "request_id": "8fe4f03e-7aae-40b0-a615-3b639bed3db8",
+    "server_id": "853e04d2-9f99-49f6-90f0-da797dd3a34b",
+    "agent_version": "0.1.0",
+    "started_at": "2026-11-27T17:52:44.883579Z",
+    "completed_at": "2026-11-27T17:52:44.908033Z",
+    "status": "success",
+    "result": {
+      "evidence_manifest": {
+        "created_at": "2026-11-27T17:52:44.891842Z",
+        "inventory_sha256": "7f60fe169e22ead56a36fd2f196227332fbe9a9cd7fcc08bb7b19ca573d41e85",
+        "previous_hash": "7be4625a24f3cb4e8418bb3132d42d0bc2a5ca1c4f65cfe5f89b149b966ccabb",
+        "request_id": "8fe4f03e-7aae-40b0-a615-3b639bed3db8",
+        "schema_version": 1,
+        "sequence": 6,
+        "server_id": "853e04d2-9f99-49f6-90f0-da797dd3a34b",
+        "signature": "j/JS+vQXRjnWEIo2aXfG/M+h7zLYYnfidmBiDftsZdAtEE0gEmRR6xg4j2OnV3ekdGClHNnYPryuw+qfhl06CQ=="
+      },
+      "inventory": {
+        "architecture": "x86_64",
+        "codename": "unknown",
+        "distribution": "rocky",
+        "hostname": "sg-rocky-a",
+        "kernel": "6.12.0-264.16.1.el10_3.x86_64",
+        "version": "10.3"
+      }
+    },
+    "evidence_manifest_hash": "462483f8c835e79f6119168de998bc75261320debe93c112c8fe73a4814c400a",
+    "error": null
+  },
+  {
+    "signature": "hcjG9l3MnLvI6+thg2UVi/n1Y6fZOE4Ppu+mQxMofSpQE6aJW8UTh7QRCDzkJ6mQl75EHYZ6u5bgjx7PGd93Cg==",
+    "protocol_version": "1.0",
+    "response_id": "1fa376f6-0b43-4149-b539-bbdd3e6237c7",
+    "request_id": "82959877-38c0-44b4-a476-3c3a80eb1fad",
+    "server_id": "853e04d2-9f99-49f6-90f0-da797dd3a34b",
+    "agent_version": "0.1.0",
+    "started_at": "2026-11-27T17:55:11.976616Z",
+    "completed_at": "2026-11-27T17:55:12.006208Z",
+    "status": "success",
+    "result": {
+      "evidence_manifest": {
+        "created_at": "2026-11-27T17:55:11.986232Z",
+        "inventory_sha256": "7f60fe169e22ead56a36fd2f196227332fbe9a9cd7fcc08bb7b19ca573d41e85",
+        "previous_hash": "462483f8c835e79f6119168de998bc75261320debe93c112c8fe73a4814c400a",
+        "request_id": "82959877-38c0-44b4-a476-3c3a80eb1fad",
+        "schema_version": 1,
+        "sequence": 7,
+        "server_id": "853e04d2-9f99-49f6-90f0-da797dd3a34b",
+        "signature": "YDuTH8lgU8NtqQeu0ic1f16dw0slSU9h5CTZHTxIyWzHKggL3K7v6MqcxBLpevJ99krOqakZ70AsPaEuDgOiBQ=="
+      },
+      "inventory": {
+        "architecture": "x86_64",
+        "codename": "unknown",
+        "distribution": "rocky",
+        "hostname": "sg-rocky-a",
+        "kernel": "6.12.0-264.16.1.el10_3.x86_64",
+        "version": "10.3"
+      }
+    },
+    "evidence_manifest_hash": "a71eabe462c837ed4bc0ca1261f294d8b96b806b0852fecf650f169375a9c708",
+    "error": null
+  }
+]

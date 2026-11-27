@@ -1,8 +1,10 @@
 # Server Guardian
 
+Comece pelo [guia de testes](TESTAR.md). O catálogo 1.2.0 tem [homologação nativa nas quatro plataformas](docs/RESULTADOS-HOMOLOGACAO-1.2.0.md); a base é destinada ao piloto acompanhado.
+
 Ubuntu Server 24.04 continua como referência. Para Debian 13, comece pelo [guia de adaptação e instalação](docs/DEBIAN.md). Diagnóstico local: `python3 guardian-platform.py`.
 
-Rocky Linux 10.3 tem testes nativos dos dois papéis, cinco controles sysctl, grupos, reboot e rollback. Veja o [relatório da rodada](docs/RESULTADOS-ROCKY.md), o [guia Rocky](docs/ROCKY.md) e a [matriz reproduzível de testes](docs/ROCKY-TESTES.md). A publicação atual é para revisão: a release geral continua bloqueada pela homologação 1.2.0 completa. Senhas e outros blocos adicionais permanecem experimentais.
+Rocky Linux 10.3 tem testes nativos dos dois papéis, cinco controles sysctl, grupos, reboot e rollback. Veja o [relatório da rodada](docs/RESULTADOS-ROCKY.md), o [guia Rocky](docs/ROCKY.md) e a [matriz reproduzível de testes](docs/ROCKY-TESTES.md). A pendência de recibos 1.2.0 foi resolvida pela rodada completa de homologação do catálogo. Senhas e outros blocos adicionais permanecem experimentais.
 
 Para o teste com participantes, comece pelo [piloto assistido](PILOTO.md).
 
