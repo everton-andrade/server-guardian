@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "batch": "74dbb1d9-293d-4adc-b7cc-cef9319e937f",
+  "status": "restored",
+  "control": "SG-03-FIFOS",
+  "machines": [
+    {
+      "name": "rocky-a",
+      "status": "restored"
+    }
+  ],
+  "guidance": "Pending reboot is not completion. Reboot outside the broker, then verify. Use recover --confirm for the owned changes; keep console access.",
+  "batch_status": "restored"
+}

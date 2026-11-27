@@ -1,0 +1,6 @@
+{
+  "stage": "after_drift_dependency_and_key_loss",
+  "selinux": "Enforcing",
+  "crypto_policy": "DEFAULT",
+  "boot_id": "d378a6c4-ddb3-4314-8d29-ddd4793eca2f"
+}

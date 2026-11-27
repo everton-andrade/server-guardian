@@ -1,0 +1,875 @@
+{
+  "machine": "qual-debian",
+  "control": {
+    "conditions": [
+      "integer_parameter"
+    ],
+    "control_id": "SG-03-FIFOS",
+    "description": "Restringir abertura insegura de FIFOs em diret\u00f3rios compartilhados",
+    "desired": 2,
+    "editions": [
+      "free",
+      "paid"
+    ],
+    "family": "sysctl",
+    "module_id": "03",
+    "parameter": "fs.protected_fifos",
+    "privilege": "root_broker",
+    "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usu\u00e1rio em diret\u00f3rios sticky grav\u00e1veis pelo grupo ou por todos. Pode afetar aplica\u00e7\u00f5es que compartilham FIFOs nesses diret\u00f3rios; revisar IPC antes da aprova\u00e7\u00e3o. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os e rede n\u00e3o s\u00e3o reconfigurados.",
+    "requires_backup": true,
+    "resource": "sysctl.fs.protected_fifos",
+    "reversible": true,
+    "risk": "medium",
+    "schema_version": 1,
+    "scope": "persistent",
+    "supported_distributions": [
+      "ubuntu",
+      "debian",
+      "rocky"
+    ],
+    "supported_versions": {
+      "debian": [
+        "13"
+      ],
+      "rocky": [
+        "10.3"
+      ],
+      "ubuntu": [
+        "22.04",
+        "24.04"
+      ]
+    },
+    "version": "1.2.0"
+  },
+  "native_before_fixture": 1,
+  "fixture": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-FIFOS.conf",
+  "before": {
+    "schema": "sg.controls.receipt.v1",
+    "request": {
+      "schema": 1,
+      "purpose": "sg.controls.runtime.v1",
+      "operation": "status",
+      "parameter": "SG-03-FIFOS@1.2.0:73e42497d98ada399c24ebccff6bb6e3df02edb45911bb7743efb7b12140e716:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:any",
+      "request_id": "7cc8fbaa-3e84-4b5d-9326-b16f11e0ee3c",
+      "execution_id": "c69e5625-21d0-46f8-a814-308eefeb8a59",
+      "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+      "server_id": "de0c03de-c0a4-452d-9a9a-5d906ee5bbe3",
+      "nonce": "5adb0f2fc4af18ea1eb5f5ea3c03c3b52431ccb579369041",
+      "issued_at": "2026-11-27T17:32:20.638252Z",
+      "expires_at": "2026-11-27T17:33:50.638252Z",
+      "signature": "It5Ybdfx7GmelS7NlxIxldCh2iMsBgytCKGk7NJTr8guaVaSenj1F/1yEeILe2WdPBxxioscPpJuPKhBclj5DQ=="
+    },
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-FIFOS",
+      "description": "Restringir abertura insegura de FIFOs em diret\u00f3rios compartilhados",
+      "desired": 2,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.protected_fifos",
+      "privilege": "root_broker",
+      "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usu\u00e1rio em diret\u00f3rios sticky grav\u00e1veis pelo grupo ou por todos. Pode afetar aplica\u00e7\u00f5es que compartilham FIFOs nesses diret\u00f3rios; revisar IPC antes da aprova\u00e7\u00e3o. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os e rede n\u00e3o s\u00e3o reconfigurados.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.protected_fifos",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "result": {
+      "value_before": 1,
+      "value_after": 1,
+      "backup": null,
+      "phase": "unknown",
+      "boot_id": "3635d4ca-4149-4e76-9d16-409790013a35",
+      "transaction_boot": null,
+      "persistence": {
+        "owner_id": null,
+        "owner_boot": null,
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-FIFOS.conf",
+        "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "file_matches": false,
+        "original_sha256": null,
+        "installed_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+        "verified_after_reboot": false,
+        "restoration_verified_after_reboot": false,
+        "configuration_restored": false,
+        "reboot_required": false,
+        "conflicts": [
+          {
+            "file": "/usr/lib/sysctl.d/50-default.conf",
+            "line": 56,
+            "value": "1",
+            "blocking": false
+          },
+          {
+            "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-FIFOS.conf",
+            "line": 1,
+            "value": "1",
+            "blocking": false
+          }
+        ]
+      },
+      "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+      "platform": {
+        "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+        "VERSION_ID": "13",
+        "VERSION_CODENAME": "trixie",
+        "ID": "debian"
+      },
+      "applicable": true,
+      "boot_receipts": [],
+      "local_recoveries": []
+    },
+    "signature": "RgFupZbEcyEJxw1R+xW2zsQLx63kAhe1dlc0RlUZ4qfZa2O8ImaccnXdzQFH7l6Y7ic7vqhF35JVdwo/kvDFBQ=="
+  },
+  "applied": {
+    "schema": "sg.controls.receipt.v1",
+    "request": {
+      "schema": 1,
+      "purpose": "sg.controls.runtime.v1",
+      "operation": "apply",
+      "parameter": "SG-03-FIFOS@1.2.0:73e42497d98ada399c24ebccff6bb6e3df02edb45911bb7743efb7b12140e716:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:1",
+      "request_id": "a114769f-75b1-4a8c-b61c-a6ba3cb4416f",
+      "execution_id": "c69e5625-21d0-46f8-a814-308eefeb8a59",
+      "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+      "server_id": "de0c03de-c0a4-452d-9a9a-5d906ee5bbe3",
+      "nonce": "eb58f5b85d146d439952b07ecf2212172387b37c73a0fd9a",
+      "issued_at": "2026-11-27T17:32:22.071886Z",
+      "expires_at": "2026-11-27T17:33:52.071886Z",
+      "signature": "2g8lwn4LHBILq3mxFqfiQzUGB5hoj2QpKCJB3nISkun+bURWkNYJ5IrfNIvsRQ2HkC/ebpFJMpbp3UvPEVM0Bg=="
+    },
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-FIFOS",
+      "description": "Restringir abertura insegura de FIFOs em diret\u00f3rios compartilhados",
+      "desired": 2,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.protected_fifos",
+      "privilege": "root_broker",
+      "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usu\u00e1rio em diret\u00f3rios sticky grav\u00e1veis pelo grupo ou por todos. Pode afetar aplica\u00e7\u00f5es que compartilham FIFOs nesses diret\u00f3rios; revisar IPC antes da aprova\u00e7\u00e3o. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os e rede n\u00e3o s\u00e3o reconfigurados.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.protected_fifos",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "result": {
+      "value_before": 1,
+      "value_after": 2,
+      "backup": 1,
+      "phase": "applied",
+      "boot_id": "3635d4ca-4149-4e76-9d16-409790013a35",
+      "transaction_boot": "3635d4ca-4149-4e76-9d16-409790013a35",
+      "persistence": {
+        "owner_id": "c69e5625-21d0-46f8-a814-308eefeb8a59",
+        "owner_boot": "3635d4ca-4149-4e76-9d16-409790013a35",
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-FIFOS.conf",
+        "current_file_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+        "file_matches": true,
+        "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "installed_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+        "verified_after_reboot": false,
+        "restoration_verified_after_reboot": false,
+        "configuration_restored": false,
+        "reboot_required": false,
+        "conflicts": [
+          {
+            "file": "/usr/lib/sysctl.d/50-default.conf",
+            "line": 56,
+            "value": "1",
+            "blocking": false
+          },
+          {
+            "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-FIFOS.conf",
+            "line": 1,
+            "value": "1",
+            "blocking": false
+          }
+        ]
+      },
+      "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+      "platform": {
+        "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+        "VERSION_ID": "13",
+        "VERSION_CODENAME": "trixie",
+        "ID": "debian"
+      },
+      "applicable": true,
+      "boot_receipts": [],
+      "local_recoveries": []
+    },
+    "signature": "/Kd6OtN/2uyeaK78u05lf74jbPvHwr7lJOP/Q7jMM7eB1ikWLWlGzsUJgB13YIYq0G0WiTgiTeaquhyBtW/bAg=="
+  },
+  "repeated": {
+    "schema": "sg.controls.receipt.v1",
+    "request": {
+      "schema": 1,
+      "purpose": "sg.controls.runtime.v1",
+      "operation": "apply",
+      "parameter": "SG-03-FIFOS@1.2.0:73e42497d98ada399c24ebccff6bb6e3df02edb45911bb7743efb7b12140e716:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:1",
+      "request_id": "3b4720e6-272e-4fa9-8cdb-6d682a075ea5",
+      "execution_id": "c69e5625-21d0-46f8-a814-308eefeb8a59",
+      "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+      "server_id": "de0c03de-c0a4-452d-9a9a-5d906ee5bbe3",
+      "nonce": "790e1af40929f4d88a2182370c3b28e43d3c824438af7706",
+      "issued_at": "2026-11-27T17:32:23.431035Z",
+      "expires_at": "2026-11-27T17:33:53.431035Z",
+      "signature": "C2JYEtnOiryCPFYhRO/apY4SwYsG9nE6rdlzFaGGJWnuswWu/Z0p5hTS6QCYDRmxOE5TWTMrULRRfTbbwznQAA=="
+    },
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-FIFOS",
+      "description": "Restringir abertura insegura de FIFOs em diret\u00f3rios compartilhados",
+      "desired": 2,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.protected_fifos",
+      "privilege": "root_broker",
+      "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usu\u00e1rio em diret\u00f3rios sticky grav\u00e1veis pelo grupo ou por todos. Pode afetar aplica\u00e7\u00f5es que compartilham FIFOs nesses diret\u00f3rios; revisar IPC antes da aprova\u00e7\u00e3o. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os e rede n\u00e3o s\u00e3o reconfigurados.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.protected_fifos",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "result": {
+      "value_before": 2,
+      "value_after": 2,
+      "backup": 1,
+      "phase": "applied",
+      "boot_id": "3635d4ca-4149-4e76-9d16-409790013a35",
+      "transaction_boot": "3635d4ca-4149-4e76-9d16-409790013a35",
+      "persistence": {
+        "owner_id": "c69e5625-21d0-46f8-a814-308eefeb8a59",
+        "owner_boot": "3635d4ca-4149-4e76-9d16-409790013a35",
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-FIFOS.conf",
+        "current_file_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+        "file_matches": true,
+        "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "installed_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+        "verified_after_reboot": false,
+        "restoration_verified_after_reboot": false,
+        "configuration_restored": false,
+        "reboot_required": false,
+        "conflicts": [
+          {
+            "file": "/usr/lib/sysctl.d/50-default.conf",
+            "line": 56,
+            "value": "1",
+            "blocking": false
+          },
+          {
+            "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-FIFOS.conf",
+            "line": 1,
+            "value": "1",
+            "blocking": false
+          }
+        ]
+      },
+      "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+      "platform": {
+        "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+        "VERSION_ID": "13",
+        "VERSION_CODENAME": "trixie",
+        "ID": "debian"
+      },
+      "applicable": true,
+      "boot_receipts": [],
+      "local_recoveries": []
+    },
+    "signature": "VA8QQWRsS/DECzHJxx8caK22dFwFywoCSpIT83BGSVglp9CnpIwDsfnVBVxROQwCvVjRRog0mQ9FTr32E8ZXDA=="
+  },
+  "booted": {
+    "schema": "sg.controls.receipt.v1",
+    "request": {
+      "schema": 1,
+      "purpose": "sg.controls.runtime.v1",
+      "operation": "status",
+      "parameter": "SG-03-FIFOS@1.2.0:73e42497d98ada399c24ebccff6bb6e3df02edb45911bb7743efb7b12140e716:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:1",
+      "request_id": "69abcd58-1f8d-4ed0-b394-f81aa58cd11c",
+      "execution_id": "c69e5625-21d0-46f8-a814-308eefeb8a59",
+      "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+      "server_id": "de0c03de-c0a4-452d-9a9a-5d906ee5bbe3",
+      "nonce": "135c1f1b293b2f90605db0050a1e52aefd23320c2a6abf16",
+      "issued_at": "2026-11-27T17:34:00.945928Z",
+      "expires_at": "2026-11-27T17:35:30.945928Z",
+      "signature": "OM1mMd0MBt/GqKlAMt6tOmQx/XA5y4eO+p0TQTQaQomQM/bvKIvFaIXSthWTOJ9jRs2rKN8czOKsDPTjY736Ag=="
+    },
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-FIFOS",
+      "description": "Restringir abertura insegura de FIFOs em diret\u00f3rios compartilhados",
+      "desired": 2,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.protected_fifos",
+      "privilege": "root_broker",
+      "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usu\u00e1rio em diret\u00f3rios sticky grav\u00e1veis pelo grupo ou por todos. Pode afetar aplica\u00e7\u00f5es que compartilham FIFOs nesses diret\u00f3rios; revisar IPC antes da aprova\u00e7\u00e3o. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os e rede n\u00e3o s\u00e3o reconfigurados.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.protected_fifos",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "result": {
+      "value_before": 2,
+      "value_after": 2,
+      "backup": 1,
+      "phase": "applied",
+      "boot_id": "2ac2e454-f3e3-48ab-8c37-74cbeefc7ff4",
+      "transaction_boot": "3635d4ca-4149-4e76-9d16-409790013a35",
+      "persistence": {
+        "owner_id": "c69e5625-21d0-46f8-a814-308eefeb8a59",
+        "owner_boot": "3635d4ca-4149-4e76-9d16-409790013a35",
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-FIFOS.conf",
+        "current_file_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+        "file_matches": true,
+        "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "installed_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+        "verified_after_reboot": true,
+        "restoration_verified_after_reboot": false,
+        "configuration_restored": false,
+        "reboot_required": false,
+        "conflicts": [
+          {
+            "file": "/usr/lib/sysctl.d/50-default.conf",
+            "line": 56,
+            "value": "1",
+            "blocking": false
+          },
+          {
+            "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-FIFOS.conf",
+            "line": 1,
+            "value": "1",
+            "blocking": false
+          }
+        ]
+      },
+      "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+      "platform": {
+        "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+        "VERSION_ID": "13",
+        "VERSION_CODENAME": "trixie",
+        "ID": "debian"
+      },
+      "applicable": true,
+      "boot_receipts": [
+        {
+          "schema": "sg.controls.boot.v1",
+          "server_id": "de0c03de-c0a4-452d-9a9a-5d906ee5bbe3",
+          "transaction_id": "c69e5625-21d0-46f8-a814-308eefeb8a59",
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-FIFOS",
+            "description": "Restringir abertura insegura de FIFOs em diret\u00f3rios compartilhados",
+            "desired": 2,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "fs.protected_fifos",
+            "privilege": "root_broker",
+            "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usu\u00e1rio em diret\u00f3rios sticky grav\u00e1veis pelo grupo ou por todos. Pode afetar aplica\u00e7\u00f5es que compartilham FIFOs nesses diret\u00f3rios; revisar IPC antes da aprova\u00e7\u00e3o. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os e rede n\u00e3o s\u00e3o reconfigurados.",
+            "requires_backup": true,
+            "resource": "sysctl.fs.protected_fifos",
+            "reversible": true,
+            "risk": "medium",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "boot_id": "2ac2e454-f3e3-48ab-8c37-74cbeefc7ff4",
+          "actor_uid": 0,
+          "time": "2026-11-27T17:33:36.304059+00:00",
+          "result": {
+            "phase": "boot_applied",
+            "error": null,
+            "value_before": 2,
+            "value_after": 2,
+            "file_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724"
+          },
+          "signature": "5CcBHZhpuCHCKXTX3TKXC2/wKfRB4vd2lCyLOG6BvIRQgnAkb7zYDu7uAfwyKYdtiVVSWB/ai02di7m9ITkuAw=="
+        }
+      ],
+      "local_recoveries": []
+    },
+    "signature": "5LpuuUtaG1AvO2EZ0N3sI9L4+TUgf+xoHOMqU8IifSLCuZzxlvokG0RUDNzitFcXuIC6do8zyXbhCjbPzktTDw=="
+  },
+  "rollback": {
+    "schema": "sg.controls.receipt.v1",
+    "request": {
+      "schema": 1,
+      "purpose": "sg.controls.runtime.v1",
+      "operation": "rollback",
+      "parameter": "SG-03-FIFOS@1.2.0:73e42497d98ada399c24ebccff6bb6e3df02edb45911bb7743efb7b12140e716:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:1",
+      "request_id": "b2f40c64-1a43-43f9-a070-f70257898199",
+      "execution_id": "c69e5625-21d0-46f8-a814-308eefeb8a59",
+      "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+      "server_id": "de0c03de-c0a4-452d-9a9a-5d906ee5bbe3",
+      "nonce": "7aabbe2af4709c112de686f1ab442f8c0521b94ac641479c",
+      "issued_at": "2026-11-27T17:34:02.354003Z",
+      "expires_at": "2026-11-27T17:35:32.354003Z",
+      "signature": "sRTDyiznXV70CFzPHZd+Y6RoeF+fINK/jPdqjff4G0KWT0JI1l5IYvHdpOHp7+JEPkeatFTCAkxT57+qpP8KAA=="
+    },
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-FIFOS",
+      "description": "Restringir abertura insegura de FIFOs em diret\u00f3rios compartilhados",
+      "desired": 2,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.protected_fifos",
+      "privilege": "root_broker",
+      "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usu\u00e1rio em diret\u00f3rios sticky grav\u00e1veis pelo grupo ou por todos. Pode afetar aplica\u00e7\u00f5es que compartilham FIFOs nesses diret\u00f3rios; revisar IPC antes da aprova\u00e7\u00e3o. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os e rede n\u00e3o s\u00e3o reconfigurados.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.protected_fifos",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "result": {
+      "value_before": 2,
+      "value_after": 2,
+      "backup": 1,
+      "phase": "restoring",
+      "boot_id": "2ac2e454-f3e3-48ab-8c37-74cbeefc7ff4",
+      "transaction_boot": "3635d4ca-4149-4e76-9d16-409790013a35",
+      "persistence": {
+        "owner_id": "c69e5625-21d0-46f8-a814-308eefeb8a59",
+        "owner_boot": "3635d4ca-4149-4e76-9d16-409790013a35",
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-FIFOS.conf",
+        "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "file_matches": false,
+        "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "installed_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+        "verified_after_reboot": false,
+        "restoration_verified_after_reboot": false,
+        "configuration_restored": true,
+        "reboot_required": true,
+        "conflicts": [
+          {
+            "file": "/usr/lib/sysctl.d/50-default.conf",
+            "line": 56,
+            "value": "1",
+            "blocking": false
+          },
+          {
+            "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-FIFOS.conf",
+            "line": 1,
+            "value": "1",
+            "blocking": false
+          }
+        ]
+      },
+      "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+      "platform": {
+        "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+        "VERSION_ID": "13",
+        "VERSION_CODENAME": "trixie",
+        "ID": "debian"
+      },
+      "applicable": true,
+      "boot_receipts": [
+        {
+          "schema": "sg.controls.boot.v1",
+          "server_id": "de0c03de-c0a4-452d-9a9a-5d906ee5bbe3",
+          "transaction_id": "c69e5625-21d0-46f8-a814-308eefeb8a59",
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-FIFOS",
+            "description": "Restringir abertura insegura de FIFOs em diret\u00f3rios compartilhados",
+            "desired": 2,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "fs.protected_fifos",
+            "privilege": "root_broker",
+            "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usu\u00e1rio em diret\u00f3rios sticky grav\u00e1veis pelo grupo ou por todos. Pode afetar aplica\u00e7\u00f5es que compartilham FIFOs nesses diret\u00f3rios; revisar IPC antes da aprova\u00e7\u00e3o. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os e rede n\u00e3o s\u00e3o reconfigurados.",
+            "requires_backup": true,
+            "resource": "sysctl.fs.protected_fifos",
+            "reversible": true,
+            "risk": "medium",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "boot_id": "2ac2e454-f3e3-48ab-8c37-74cbeefc7ff4",
+          "actor_uid": 0,
+          "time": "2026-11-27T17:33:36.304059+00:00",
+          "result": {
+            "phase": "boot_applied",
+            "error": null,
+            "value_before": 2,
+            "value_after": 2,
+            "file_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724"
+          },
+          "signature": "5CcBHZhpuCHCKXTX3TKXC2/wKfRB4vd2lCyLOG6BvIRQgnAkb7zYDu7uAfwyKYdtiVVSWB/ai02di7m9ITkuAw=="
+        }
+      ],
+      "local_recoveries": []
+    },
+    "signature": "ijuMlt9IcUxkSwqvbWo8mPXgY+LRkyaukDCF0RXQJVv8S8q1DyzLDybtk2ZvXpCKT1OuoKEO1wMylXb2FIZdBQ=="
+  },
+  "restored": {
+    "schema": "sg.controls.receipt.v1",
+    "request": {
+      "schema": 1,
+      "purpose": "sg.controls.runtime.v1",
+      "operation": "status",
+      "parameter": "SG-03-FIFOS@1.2.0:73e42497d98ada399c24ebccff6bb6e3df02edb45911bb7743efb7b12140e716:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:1",
+      "request_id": "cf8ea543-5db1-4fdc-b327-e9299b17688f",
+      "execution_id": "c69e5625-21d0-46f8-a814-308eefeb8a59",
+      "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+      "server_id": "de0c03de-c0a4-452d-9a9a-5d906ee5bbe3",
+      "nonce": "e1891f6a33012cc3d5f0d7ef69237cf3c02a1c6d5f6c8539",
+      "issued_at": "2026-11-27T17:35:34.233318Z",
+      "expires_at": "2026-11-27T17:37:04.233318Z",
+      "signature": "RmdLYGQL0ONoelxvmlR03B7eprpy54EttKu+k9KOjSyVelW2HVP+HHeNSEglzJOS/LulaXb0nNtKsnvDbK0YBw=="
+    },
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-FIFOS",
+      "description": "Restringir abertura insegura de FIFOs em diret\u00f3rios compartilhados",
+      "desired": 2,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.protected_fifos",
+      "privilege": "root_broker",
+      "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usu\u00e1rio em diret\u00f3rios sticky grav\u00e1veis pelo grupo ou por todos. Pode afetar aplica\u00e7\u00f5es que compartilham FIFOs nesses diret\u00f3rios; revisar IPC antes da aprova\u00e7\u00e3o. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os e rede n\u00e3o s\u00e3o reconfigurados.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.protected_fifos",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "result": {
+      "value_before": 1,
+      "value_after": 1,
+      "backup": 1,
+      "phase": "restored",
+      "boot_id": "004dcdc5-bbea-4c44-9872-37a1d0f66080",
+      "transaction_boot": "3635d4ca-4149-4e76-9d16-409790013a35",
+      "persistence": {
+        "owner_id": "c69e5625-21d0-46f8-a814-308eefeb8a59",
+        "owner_boot": "3635d4ca-4149-4e76-9d16-409790013a35",
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-FIFOS.conf",
+        "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "file_matches": false,
+        "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "installed_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+        "verified_after_reboot": false,
+        "restoration_verified_after_reboot": true,
+        "configuration_restored": true,
+        "reboot_required": false,
+        "conflicts": [
+          {
+            "file": "/usr/lib/sysctl.d/50-default.conf",
+            "line": 56,
+            "value": "1",
+            "blocking": false
+          },
+          {
+            "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-FIFOS.conf",
+            "line": 1,
+            "value": "1",
+            "blocking": false
+          }
+        ]
+      },
+      "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+      "platform": {
+        "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+        "VERSION_ID": "13",
+        "VERSION_CODENAME": "trixie",
+        "ID": "debian"
+      },
+      "applicable": true,
+      "boot_receipts": [],
+      "local_recoveries": []
+    },
+    "signature": "VkUp9Cpkh8KAmDnBj540sNU2t5i2xU9+8H43avQARX2m/eFeGk1wUpOiOqlH0Phn8k9ygKLKEUvArwtqs3lWCw=="
+  },
+  "recovery": {
+    "schema": "sg.controls.local-recovery.v1",
+    "server_id": "de0c03de-c0a4-452d-9a9a-5d906ee5bbe3",
+    "transaction_id": "c69e5625-21d0-46f8-a814-308eefeb8a59",
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-FIFOS",
+      "description": "Restringir abertura insegura de FIFOs em diret\u00f3rios compartilhados",
+      "desired": 2,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.protected_fifos",
+      "privilege": "root_broker",
+      "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usu\u00e1rio em diret\u00f3rios sticky grav\u00e1veis pelo grupo ou por todos. Pode afetar aplica\u00e7\u00f5es que compartilham FIFOs nesses diret\u00f3rios; revisar IPC antes da aprova\u00e7\u00e3o. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os e rede n\u00e3o s\u00e3o reconfigurados.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.protected_fifos",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "parameter": "fs.protected_fifos",
+    "binding": "SG-03-FIFOS@1.2.0:73e42497d98ada399c24ebccff6bb6e3df02edb45911bb7743efb7b12140e716:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:1",
+    "actor_uid": 0,
+    "sudo_uid": "1000",
+    "legacy": false,
+    "time": "2026-11-27T17:35:36.868030+00:00",
+    "result": {
+      "value_before": 1,
+      "value_after": 1,
+      "backup": 1,
+      "phase": "restored",
+      "boot_id": "004dcdc5-bbea-4c44-9872-37a1d0f66080",
+      "transaction_boot": "3635d4ca-4149-4e76-9d16-409790013a35",
+      "persistence": {
+        "owner_id": "c69e5625-21d0-46f8-a814-308eefeb8a59",
+        "owner_boot": "3635d4ca-4149-4e76-9d16-409790013a35",
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-FIFOS.conf",
+        "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "file_matches": false,
+        "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "installed_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+        "verified_after_reboot": false,
+        "restoration_verified_after_reboot": true,
+        "configuration_restored": true,
+        "reboot_required": false,
+        "conflicts": [
+          {
+            "file": "/usr/lib/sysctl.d/50-default.conf",
+            "line": 56,
+            "value": "1",
+            "blocking": false
+          },
+          {
+            "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-FIFOS.conf",
+            "line": 1,
+            "value": "1",
+            "blocking": false
+          }
+        ]
+      }
+    },
+    "signature": "MMBlDj7zVjB1+ztfGUvsD9RSaMTDMfRG1mzTBoKm9kORujIbIxgBX8MnYvJf80p2+Ru8quE9cETkBeM7FZJ8DA=="
+  },
+  "fixture_removed": true
+}

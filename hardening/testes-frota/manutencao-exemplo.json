@@ -1,0 +1,259 @@
+{
+  "group": "laboratorio",
+  "recoveries": [],
+  "machines": [
+    {
+      "name": "ubuntu",
+      "server_id": "f486eb92-2925-4e85-8ff7-adeb77ce3fb2",
+      "history": [
+        {
+          "time": "2026-11-19T17:01:30.802734Z",
+          "status": "success",
+          "run_id": "10028932-a56b-400f-a366-085de08e962e",
+          "changes": null,
+          "coverage": {
+            "packages": "detailed",
+            "ports": "detailed",
+            "services": "detailed"
+          }
+        },
+        {
+          "time": "2026-11-19T17:01:57.506877Z",
+          "status": "success",
+          "run_id": "164a6ca3-b2be-41bb-b4ab-cd2db15d2052",
+          "changes": {
+            "ports": {
+              "added": [],
+              "removed": [
+                "udp *:52975"
+              ]
+            },
+            "services": {
+              "added": [],
+              "removed": [
+                "snapd.service"
+              ]
+            }
+          },
+          "coverage": {
+            "packages": "detailed",
+            "ports": "detailed",
+            "services": "detailed"
+          }
+        },
+        {
+          "time": "2026-11-19T17:02:02.640865Z",
+          "status": "success",
+          "run_id": "ad222c3c-b928-41ac-9fce-46adf0ec3d89",
+          "changes": {
+            "packages": {
+              "added": [
+                "sg-fleet-demo=1.0"
+              ],
+              "removed": []
+            }
+          },
+          "coverage": {
+            "packages": "detailed",
+            "ports": "detailed",
+            "services": "detailed"
+          }
+        },
+        {
+          "time": "2026-11-19T17:02:16.068174Z",
+          "status": "success",
+          "run_id": "f6744a9b-96ab-46ed-bf6a-e01e5620d54f",
+          "changes": {},
+          "coverage": {
+            "packages": "detailed",
+            "ports": "detailed",
+            "services": "detailed"
+          }
+        },
+        {
+          "time": "2026-11-19T17:02:22.543839Z",
+          "status": "success",
+          "run_id": "95560e10-d836-4019-8044-bf3cae411e69",
+          "changes": {
+            "packages": {
+              "added": [
+                "sg-fleet-demo=2.0"
+              ],
+              "removed": [
+                "sg-fleet-demo=1.0"
+              ]
+            }
+          },
+          "coverage": {
+            "packages": "detailed",
+            "ports": "detailed",
+            "services": "detailed"
+          }
+        }
+      ],
+      "status": "current",
+      "last_verified_contact": "2026-11-19T17:02:22.543839Z",
+      "last_verified_audit": "2026-11-19T17:02:22.543839Z",
+      "agent_version": "0.1.0"
+    },
+    {
+      "name": "noble",
+      "server_id": "4cf6c21c-267b-4389-ad19-29fa6ae15ac5",
+      "history": [
+        {
+          "time": "2026-11-19T17:01:28.195727Z",
+          "status": "failed",
+          "run_id": "10028932-a56b-400f-a366-085de08e962e"
+        },
+        {
+          "time": "2026-11-19T17:01:54.532110Z",
+          "status": "failed",
+          "run_id": "164a6ca3-b2be-41bb-b4ab-cd2db15d2052"
+        },
+        {
+          "time": "2026-11-19T17:02:00.570681Z",
+          "status": "failed",
+          "run_id": "ad222c3c-b928-41ac-9fce-46adf0ec3d89"
+        },
+        {
+          "time": "2026-11-19T17:02:16.812856Z",
+          "status": "success",
+          "run_id": "f6744a9b-96ab-46ed-bf6a-e01e5620d54f",
+          "changes": null,
+          "coverage": {
+            "packages": "detailed",
+            "ports": "detailed",
+            "services": "detailed"
+          }
+        },
+        {
+          "time": "2026-11-19T17:02:23.080856Z",
+          "status": "success",
+          "run_id": "95560e10-d836-4019-8044-bf3cae411e69",
+          "changes": {},
+          "coverage": {
+            "packages": "detailed",
+            "ports": "detailed",
+            "services": "detailed"
+          }
+        }
+      ],
+      "status": "current",
+      "last_verified_contact": "2026-11-19T17:02:23.080856Z",
+      "last_verified_audit": "2026-11-19T17:02:23.080856Z",
+      "agent_version": "0.1.0"
+    },
+    {
+      "name": "debian",
+      "server_id": "1d1d73d7-e635-47db-83d0-1f700d6fb04f",
+      "history": [
+        {
+          "time": "2026-11-19T17:01:28.221700Z",
+          "status": "pending_reconciliation",
+          "run_id": "10028932-a56b-400f-a366-085de08e962e"
+        },
+        {
+          "time": "2026-11-19T17:01:54.565153Z",
+          "status": "pending_reconciliation",
+          "run_id": "164a6ca3-b2be-41bb-b4ab-cd2db15d2052"
+        },
+        {
+          "time": "2026-11-19T17:02:00.607877Z",
+          "status": "pending_reconciliation",
+          "run_id": "ad222c3c-b928-41ac-9fce-46adf0ec3d89"
+        },
+        {
+          "time": "2026-11-19T17:02:16.102946Z",
+          "status": "pending_reconciliation",
+          "run_id": "f6744a9b-96ab-46ed-bf6a-e01e5620d54f"
+        },
+        {
+          "time": "2026-11-19T17:02:22.584351Z",
+          "status": "pending_reconciliation",
+          "run_id": "95560e10-d836-4019-8044-bf3cae411e69"
+        }
+      ],
+      "status": "pending",
+      "last_verified_contact": null,
+      "last_verified_audit": null,
+      "agent_version": null
+    }
+  ],
+  "rounds": [
+    {
+      "run_id": "10028932-a56b-400f-a366-085de08e962e",
+      "phase": "before",
+      "time": "2026-11-19T17:01:30.811686Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true
+        },
+        {
+          "name": "Banco de teste",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "run_id": "164a6ca3-b2be-41bb-b4ab-cd2db15d2052",
+      "phase": "before",
+      "time": "2026-11-19T17:01:57.512213Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true
+        },
+        {
+          "name": "Banco de teste",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "run_id": "ad222c3c-b928-41ac-9fce-46adf0ec3d89",
+      "phase": "after",
+      "time": "2026-11-19T17:02:02.654900Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true
+        },
+        {
+          "name": "Banco de teste",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "run_id": "f6744a9b-96ab-46ed-bf6a-e01e5620d54f",
+      "phase": "before",
+      "time": "2026-11-19T17:02:16.817744Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true
+        },
+        {
+          "name": "Banco de teste",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "run_id": "95560e10-d836-4019-8044-bf3cae411e69",
+      "phase": "after",
+      "time": "2026-11-19T17:02:23.088552Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true
+        },
+        {
+          "name": "Banco de teste",
+          "passed": true
+        }
+      ]
+    }
+  ]
+}

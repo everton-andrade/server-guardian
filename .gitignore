@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.controller-venv/
+.vagrant/
+.pytest_cache/
+.mypy_cache/
+.coverage
+dist/
+sg-module00-controller-agent-v0.1/bootstrap/
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+private.key
+p2-receipt-signing.key
+.lab/
+*.qcow2
+*.img
+*.iso
+*.pid
+# Local synthetic API secrets and test state
+.reference-api/

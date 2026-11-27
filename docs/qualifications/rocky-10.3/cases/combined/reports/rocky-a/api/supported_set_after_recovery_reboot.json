@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-25T16:28:12.927199+00:00",
+  "boot_id": "aa36f321-15de-41c4-b285-8945505b6a02",
+  "database": {
+    "version": "16.15",
+    "migrations": [
+      {
+        "name": "001_initial.sql",
+        "sha256": "73dde924be90a7da6473d8b209bb231d3d81b7a199b289cb5108c23f0ce3b0ea"
+      }
+    ],
+    "counts": {
+      "customers": 1,
+      "products": 1,
+      "orders": 21,
+      "payments": 21,
+      "refunds": 4,
+      "webhook_events": 4
+    }
+  },
+  "environment": {
+    "os": "Rocky Linux 10.3 (Red Quartz)",
+    "python": "3.12.16",
+    "contract": "v1"
+  },
+  "mode": "verify",
+  "simulation": true,
+  "status": "passed",
+  "checks": [
+    {
+      "name": "API e PostgreSQL dispon\u00edveis",
+      "status": "passed",
+      "duration_ms": 72.57
+    },
+    {
+      "name": "Dados de refer\u00eancia e idempot\u00eancia preservados",
+      "status": "passed",
+      "duration_ms": 907.95
+    },
+    {
+      "name": "Autentica\u00e7\u00e3o e isolamento entre clientes",
+      "status": "passed",
+      "duration_ms": 110.91
+    },
+    {
+      "name": "Pagamentos concorrentes e conflito de idempot\u00eancia",
+      "status": "passed",
+      "duration_ms": 1052.85
+    },
+    {
+      "name": "Recusa, indisponibilidade, timeout e nova tentativa",
+      "status": "passed",
+      "duration_ms": 2840.46
+    },
+    {
+      "name": "Webhook autenticado, entrega duplicada e estorno",
+      "status": "passed",
+      "duration_ms": 971.02
+    },
+    {
+      "name": "Constraints SQL, \u00edndices e invariantes de neg\u00f3cio",
+      "status": "passed",
+      "duration_ms": 164.84
+    }
+  ],
+  "latency_ms": {
+    "samples": 32,
+    "median": 125.95500000000001,
+    "p95": 758.29
+  },
+  "latency_scope": "Functional requests, includes expected timeout/error scenarios; not a load benchmark"
+}

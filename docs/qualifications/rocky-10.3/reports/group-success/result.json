@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "batch": "32c0be65-50ae-4d94-ba86-8cb97ac5d520",
+  "status": "restored",
+  "control": "SG-03-KPTR",
+  "machines": [
+    {
+      "name": "rocky-a",
+      "status": "restored"
+    },
+    {
+      "name": "rocky-b",
+      "status": "restored"
+    }
+  ],
+  "guidance": "Pending reboot is not completion. Reboot outside the broker, then verify. Use recover --confirm for the owned changes; keep console access.",
+  "batch_status": "restored"
+}

@@ -1,0 +1,833 @@
+{
+  "machine": "qual-noble",
+  "control": {
+    "conditions": [
+      "integer_parameter"
+    ],
+    "control_id": "SG-03-HARDLINKS",
+    "description": "Restringir cria\u00e7\u00e3o de hardlinks",
+    "desired": 1,
+    "editions": [
+      "free",
+      "paid"
+    ],
+    "family": "sysctl",
+    "module_id": "03",
+    "parameter": "fs.protected_hardlinks",
+    "privilege": "root_broker",
+    "rationale": "Restringe links para arquivos de outros usu\u00e1rios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+    "requires_backup": true,
+    "resource": "sysctl.fs.protected_hardlinks",
+    "reversible": true,
+    "risk": "low",
+    "schema_version": 1,
+    "scope": "persistent",
+    "supported_distributions": [
+      "ubuntu",
+      "debian",
+      "rocky"
+    ],
+    "supported_versions": {
+      "debian": [
+        "13"
+      ],
+      "rocky": [
+        "10.3"
+      ],
+      "ubuntu": [
+        "22.04",
+        "24.04"
+      ]
+    },
+    "version": "1.2.0"
+  },
+  "native_before_fixture": 1,
+  "fixture": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-HARDLINKS.conf",
+  "before": {
+    "schema": "sg.controls.receipt.v1",
+    "request": {
+      "schema": 1,
+      "purpose": "sg.controls.runtime.v1",
+      "operation": "status",
+      "parameter": "SG-03-HARDLINKS@1.2.0:223e5c3fe074a38db87dd5276cfd952b9868369168a0a1f246d39abec4d7e1a4:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:any",
+      "request_id": "f19dd1be-d0eb-41c1-8477-8cc225042dc9",
+      "execution_id": "47416ee2-116d-4049-b428-379ea649c464",
+      "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+      "server_id": "a25283f2-c426-4ba1-ae98-563ad508804c",
+      "nonce": "907ea8c90c2139032bb7d78bf0b517814c8a58de35f3182c",
+      "issued_at": "2026-11-27T17:02:55.979535Z",
+      "expires_at": "2026-11-27T17:04:25.979535Z",
+      "signature": "1Hlc4+6/Dhpv/cXEFrxU4RXGDBjQMJY+i+7i0VhGW/yUwYXcvHDwb7biXPwyvWlqjlccwFxdy2W4n2fZ9VoMDA=="
+    },
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-HARDLINKS",
+      "description": "Restringir cria\u00e7\u00e3o de hardlinks",
+      "desired": 1,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.protected_hardlinks",
+      "privilege": "root_broker",
+      "rationale": "Restringe links para arquivos de outros usu\u00e1rios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.protected_hardlinks",
+      "reversible": true,
+      "risk": "low",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "result": {
+      "value_before": 0,
+      "value_after": 0,
+      "backup": null,
+      "phase": "unknown",
+      "boot_id": "bb26cec2-7343-4f01-9ad1-52090b2cccda",
+      "transaction_boot": null,
+      "persistence": {
+        "owner_id": null,
+        "owner_boot": null,
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-HARDLINKS.conf",
+        "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "file_matches": false,
+        "original_sha256": null,
+        "installed_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22",
+        "verified_after_reboot": false,
+        "restoration_verified_after_reboot": false,
+        "configuration_restored": false,
+        "reboot_required": false,
+        "conflicts": [
+          {
+            "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-HARDLINKS.conf",
+            "line": 1,
+            "value": "0",
+            "blocking": false
+          }
+        ]
+      },
+      "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+      "platform": {
+        "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+        "VERSION_ID": "24.04",
+        "VERSION_CODENAME": "noble",
+        "ID": "ubuntu"
+      },
+      "applicable": true,
+      "boot_receipts": [],
+      "local_recoveries": []
+    },
+    "signature": "iBErBnC4YL+bBco47xKIWRh42bLywlqFlO2F4CE/fpOQesNbMP2HI1GWbhwKViBz+GTtyOddWs6pSrsEd/BgAw=="
+  },
+  "applied": {
+    "schema": "sg.controls.receipt.v1",
+    "request": {
+      "schema": 1,
+      "purpose": "sg.controls.runtime.v1",
+      "operation": "apply",
+      "parameter": "SG-03-HARDLINKS@1.2.0:223e5c3fe074a38db87dd5276cfd952b9868369168a0a1f246d39abec4d7e1a4:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:0",
+      "request_id": "138019b5-01eb-4a19-b0fb-200a881ff249",
+      "execution_id": "47416ee2-116d-4049-b428-379ea649c464",
+      "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+      "server_id": "a25283f2-c426-4ba1-ae98-563ad508804c",
+      "nonce": "792d536ebf86d36e68b307ce3919dd6eb1bde9abbaafadde",
+      "issued_at": "2026-11-27T17:02:58.416437Z",
+      "expires_at": "2026-11-27T17:04:28.416437Z",
+      "signature": "yx4c75FtrhDaTGgTe8b8QzjeXeI7QBIsI/mwMQYyz6LRYZNQ60lnfLV5F2k3DL9qWy78IQ4Y7ZzVnnHgLZgMCg=="
+    },
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-HARDLINKS",
+      "description": "Restringir cria\u00e7\u00e3o de hardlinks",
+      "desired": 1,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.protected_hardlinks",
+      "privilege": "root_broker",
+      "rationale": "Restringe links para arquivos de outros usu\u00e1rios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.protected_hardlinks",
+      "reversible": true,
+      "risk": "low",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "result": {
+      "value_before": 0,
+      "value_after": 1,
+      "backup": 0,
+      "phase": "applied",
+      "boot_id": "bb26cec2-7343-4f01-9ad1-52090b2cccda",
+      "transaction_boot": "bb26cec2-7343-4f01-9ad1-52090b2cccda",
+      "persistence": {
+        "owner_id": "47416ee2-116d-4049-b428-379ea649c464",
+        "owner_boot": "bb26cec2-7343-4f01-9ad1-52090b2cccda",
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-HARDLINKS.conf",
+        "current_file_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22",
+        "file_matches": true,
+        "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "installed_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22",
+        "verified_after_reboot": false,
+        "restoration_verified_after_reboot": false,
+        "configuration_restored": false,
+        "reboot_required": false,
+        "conflicts": [
+          {
+            "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-HARDLINKS.conf",
+            "line": 1,
+            "value": "0",
+            "blocking": false
+          }
+        ]
+      },
+      "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+      "platform": {
+        "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+        "VERSION_ID": "24.04",
+        "VERSION_CODENAME": "noble",
+        "ID": "ubuntu"
+      },
+      "applicable": true,
+      "boot_receipts": [],
+      "local_recoveries": []
+    },
+    "signature": "MGaE5PIWLoOk98yV0pjB4laorZNZ0oNPLQ11VSrg/ItykI9JKDD5IH1y1K2NwwzNMvs7VtZX/rX2RdJXj9DxDw=="
+  },
+  "repeated": {
+    "schema": "sg.controls.receipt.v1",
+    "request": {
+      "schema": 1,
+      "purpose": "sg.controls.runtime.v1",
+      "operation": "apply",
+      "parameter": "SG-03-HARDLINKS@1.2.0:223e5c3fe074a38db87dd5276cfd952b9868369168a0a1f246d39abec4d7e1a4:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:0",
+      "request_id": "7aa95ea7-3e05-4855-a66c-d7fe4356e8cb",
+      "execution_id": "47416ee2-116d-4049-b428-379ea649c464",
+      "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+      "server_id": "a25283f2-c426-4ba1-ae98-563ad508804c",
+      "nonce": "e54e1da12a888ec2b5d7e14295d97be676505d60f5dd85a9",
+      "issued_at": "2026-11-27T17:03:00.808001Z",
+      "expires_at": "2026-11-27T17:04:30.808001Z",
+      "signature": "Ljsd0iAAe43uIV+x74mf/2o0x7ZChuByzOVL7vQ8hKznJHcy75PqvpGGehsoBFQVfH4UYrJy33RsSn90cObcCg=="
+    },
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-HARDLINKS",
+      "description": "Restringir cria\u00e7\u00e3o de hardlinks",
+      "desired": 1,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.protected_hardlinks",
+      "privilege": "root_broker",
+      "rationale": "Restringe links para arquivos de outros usu\u00e1rios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.protected_hardlinks",
+      "reversible": true,
+      "risk": "low",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "result": {
+      "value_before": 1,
+      "value_after": 1,
+      "backup": 0,
+      "phase": "applied",
+      "boot_id": "bb26cec2-7343-4f01-9ad1-52090b2cccda",
+      "transaction_boot": "bb26cec2-7343-4f01-9ad1-52090b2cccda",
+      "persistence": {
+        "owner_id": "47416ee2-116d-4049-b428-379ea649c464",
+        "owner_boot": "bb26cec2-7343-4f01-9ad1-52090b2cccda",
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-HARDLINKS.conf",
+        "current_file_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22",
+        "file_matches": true,
+        "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "installed_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22",
+        "verified_after_reboot": false,
+        "restoration_verified_after_reboot": false,
+        "configuration_restored": false,
+        "reboot_required": false,
+        "conflicts": [
+          {
+            "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-HARDLINKS.conf",
+            "line": 1,
+            "value": "0",
+            "blocking": false
+          }
+        ]
+      },
+      "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+      "platform": {
+        "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+        "VERSION_ID": "24.04",
+        "VERSION_CODENAME": "noble",
+        "ID": "ubuntu"
+      },
+      "applicable": true,
+      "boot_receipts": [],
+      "local_recoveries": []
+    },
+    "signature": "66wR1g9WSpjGTcHT8NBH3QvKBnRY+vsBdP7DDkaiYu9wDDJ6d24Bb/0MJ954UDSLhbKlcdOUkKvlstHsNSZiBg=="
+  },
+  "booted": {
+    "schema": "sg.controls.receipt.v1",
+    "request": {
+      "schema": 1,
+      "purpose": "sg.controls.runtime.v1",
+      "operation": "status",
+      "parameter": "SG-03-HARDLINKS@1.2.0:223e5c3fe074a38db87dd5276cfd952b9868369168a0a1f246d39abec4d7e1a4:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:0",
+      "request_id": "52e64ec2-e530-4e65-9410-be982aae04b4",
+      "execution_id": "47416ee2-116d-4049-b428-379ea649c464",
+      "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+      "server_id": "a25283f2-c426-4ba1-ae98-563ad508804c",
+      "nonce": "80c84d0c4d39f084d5c956202e56ea93024e67f6c27be2f5",
+      "issued_at": "2026-11-27T17:05:23.221633Z",
+      "expires_at": "2026-11-27T17:06:53.221633Z",
+      "signature": "HZ3MvHgmTZ34HI/Grwrg4TSl53sSO154rzNJJiTTSaxUL2zBmAIUFT71BNZrglT33IlI0CiqmBU7jyLAYEfXDA=="
+    },
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-HARDLINKS",
+      "description": "Restringir cria\u00e7\u00e3o de hardlinks",
+      "desired": 1,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.protected_hardlinks",
+      "privilege": "root_broker",
+      "rationale": "Restringe links para arquivos de outros usu\u00e1rios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.protected_hardlinks",
+      "reversible": true,
+      "risk": "low",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "result": {
+      "value_before": 1,
+      "value_after": 1,
+      "backup": 0,
+      "phase": "applied",
+      "boot_id": "cf6a6c75-6cd3-400b-b58a-6935451d3246",
+      "transaction_boot": "bb26cec2-7343-4f01-9ad1-52090b2cccda",
+      "persistence": {
+        "owner_id": "47416ee2-116d-4049-b428-379ea649c464",
+        "owner_boot": "bb26cec2-7343-4f01-9ad1-52090b2cccda",
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-HARDLINKS.conf",
+        "current_file_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22",
+        "file_matches": true,
+        "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "installed_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22",
+        "verified_after_reboot": true,
+        "restoration_verified_after_reboot": false,
+        "configuration_restored": false,
+        "reboot_required": false,
+        "conflicts": [
+          {
+            "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-HARDLINKS.conf",
+            "line": 1,
+            "value": "0",
+            "blocking": false
+          }
+        ]
+      },
+      "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+      "platform": {
+        "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+        "VERSION_ID": "24.04",
+        "VERSION_CODENAME": "noble",
+        "ID": "ubuntu"
+      },
+      "applicable": true,
+      "boot_receipts": [
+        {
+          "schema": "sg.controls.boot.v1",
+          "server_id": "a25283f2-c426-4ba1-ae98-563ad508804c",
+          "transaction_id": "47416ee2-116d-4049-b428-379ea649c464",
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-HARDLINKS",
+            "description": "Restringir cria\u00e7\u00e3o de hardlinks",
+            "desired": 1,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "fs.protected_hardlinks",
+            "privilege": "root_broker",
+            "rationale": "Restringe links para arquivos de outros usu\u00e1rios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+            "requires_backup": true,
+            "resource": "sysctl.fs.protected_hardlinks",
+            "reversible": true,
+            "risk": "low",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "boot_id": "cf6a6c75-6cd3-400b-b58a-6935451d3246",
+          "actor_uid": 0,
+          "time": "2026-11-27T17:04:40.409765+00:00",
+          "result": {
+            "phase": "boot_applied",
+            "error": null,
+            "value_before": 1,
+            "value_after": 1,
+            "file_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22"
+          },
+          "signature": "Qj8u99sazKjBsRWp25kCplANj9g1hk0mDmruxOiUgugw66PGPSnx7AK2W60qrYIH+uzyCbijdWPGGyGcB5+RDw=="
+        }
+      ],
+      "local_recoveries": []
+    },
+    "signature": "O4QDNb3X1az2g/8rTpJz/s3ftDQfiIt9og+Itc9O/X4b6zapi7zFl5vcQ+K65HmQYiRmWrh188Z61Cmy10oUDA=="
+  },
+  "rollback": {
+    "schema": "sg.controls.receipt.v1",
+    "request": {
+      "schema": 1,
+      "purpose": "sg.controls.runtime.v1",
+      "operation": "rollback",
+      "parameter": "SG-03-HARDLINKS@1.2.0:223e5c3fe074a38db87dd5276cfd952b9868369168a0a1f246d39abec4d7e1a4:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:0",
+      "request_id": "f610ff0c-181b-4bf5-9b86-1cff987d9786",
+      "execution_id": "47416ee2-116d-4049-b428-379ea649c464",
+      "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+      "server_id": "a25283f2-c426-4ba1-ae98-563ad508804c",
+      "nonce": "66a93645eb26452f51a8b53a85055850cec4112d8bab4daf",
+      "issued_at": "2026-11-27T17:05:25.323922Z",
+      "expires_at": "2026-11-27T17:06:55.323922Z",
+      "signature": "TAulfSnJ0vYfGtR4dEAbwq1cP0dZSsli2SNLD1zfm8DZm//5YCuC+a+wvSbsbHGWY/QxKlt8SzuFwRN+8np1BA=="
+    },
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-HARDLINKS",
+      "description": "Restringir cria\u00e7\u00e3o de hardlinks",
+      "desired": 1,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.protected_hardlinks",
+      "privilege": "root_broker",
+      "rationale": "Restringe links para arquivos de outros usu\u00e1rios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.protected_hardlinks",
+      "reversible": true,
+      "risk": "low",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "result": {
+      "value_before": 1,
+      "value_after": 1,
+      "backup": 0,
+      "phase": "restoring",
+      "boot_id": "cf6a6c75-6cd3-400b-b58a-6935451d3246",
+      "transaction_boot": "bb26cec2-7343-4f01-9ad1-52090b2cccda",
+      "persistence": {
+        "owner_id": "47416ee2-116d-4049-b428-379ea649c464",
+        "owner_boot": "bb26cec2-7343-4f01-9ad1-52090b2cccda",
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-HARDLINKS.conf",
+        "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "file_matches": false,
+        "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "installed_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22",
+        "verified_after_reboot": false,
+        "restoration_verified_after_reboot": false,
+        "configuration_restored": true,
+        "reboot_required": true,
+        "conflicts": [
+          {
+            "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-HARDLINKS.conf",
+            "line": 1,
+            "value": "0",
+            "blocking": false
+          }
+        ]
+      },
+      "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+      "platform": {
+        "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+        "VERSION_ID": "24.04",
+        "VERSION_CODENAME": "noble",
+        "ID": "ubuntu"
+      },
+      "applicable": true,
+      "boot_receipts": [
+        {
+          "schema": "sg.controls.boot.v1",
+          "server_id": "a25283f2-c426-4ba1-ae98-563ad508804c",
+          "transaction_id": "47416ee2-116d-4049-b428-379ea649c464",
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-HARDLINKS",
+            "description": "Restringir cria\u00e7\u00e3o de hardlinks",
+            "desired": 1,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "fs.protected_hardlinks",
+            "privilege": "root_broker",
+            "rationale": "Restringe links para arquivos de outros usu\u00e1rios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+            "requires_backup": true,
+            "resource": "sysctl.fs.protected_hardlinks",
+            "reversible": true,
+            "risk": "low",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "boot_id": "cf6a6c75-6cd3-400b-b58a-6935451d3246",
+          "actor_uid": 0,
+          "time": "2026-11-27T17:04:40.409765+00:00",
+          "result": {
+            "phase": "boot_applied",
+            "error": null,
+            "value_before": 1,
+            "value_after": 1,
+            "file_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22"
+          },
+          "signature": "Qj8u99sazKjBsRWp25kCplANj9g1hk0mDmruxOiUgugw66PGPSnx7AK2W60qrYIH+uzyCbijdWPGGyGcB5+RDw=="
+        }
+      ],
+      "local_recoveries": []
+    },
+    "signature": "FuM9lxtcCbsCCbqVnDqHw8diA0NmBr7RDZSD7JScpcwMF3dHDnfIOdVdqu7Y01OD92TeTNPfF4FJZxdx4aeaCw=="
+  },
+  "restored": {
+    "schema": "sg.controls.receipt.v1",
+    "request": {
+      "schema": 1,
+      "purpose": "sg.controls.runtime.v1",
+      "operation": "status",
+      "parameter": "SG-03-HARDLINKS@1.2.0:223e5c3fe074a38db87dd5276cfd952b9868369168a0a1f246d39abec4d7e1a4:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:0",
+      "request_id": "76f44c88-27f1-4245-9c6b-0e374ccebf28",
+      "execution_id": "47416ee2-116d-4049-b428-379ea649c464",
+      "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+      "server_id": "a25283f2-c426-4ba1-ae98-563ad508804c",
+      "nonce": "24d67132869020c02585387c515372064a4d8e4372c05574",
+      "issued_at": "2026-11-27T17:07:40.217102Z",
+      "expires_at": "2026-11-27T17:09:10.217102Z",
+      "signature": "S6yjJragW1jPS9Tq0bfrkb9Xi34d4T53ppCa3nVABOYJOa2qgToJEA5cggMIzg4os/AdDJlKcD5c9KLANxagCg=="
+    },
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-HARDLINKS",
+      "description": "Restringir cria\u00e7\u00e3o de hardlinks",
+      "desired": 1,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.protected_hardlinks",
+      "privilege": "root_broker",
+      "rationale": "Restringe links para arquivos de outros usu\u00e1rios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.protected_hardlinks",
+      "reversible": true,
+      "risk": "low",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "result": {
+      "value_before": 0,
+      "value_after": 0,
+      "backup": 0,
+      "phase": "restored",
+      "boot_id": "1f2378ec-3263-47a8-884f-5b1594f11b2f",
+      "transaction_boot": "bb26cec2-7343-4f01-9ad1-52090b2cccda",
+      "persistence": {
+        "owner_id": "47416ee2-116d-4049-b428-379ea649c464",
+        "owner_boot": "bb26cec2-7343-4f01-9ad1-52090b2cccda",
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-HARDLINKS.conf",
+        "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "file_matches": false,
+        "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "installed_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22",
+        "verified_after_reboot": false,
+        "restoration_verified_after_reboot": true,
+        "configuration_restored": true,
+        "reboot_required": false,
+        "conflicts": [
+          {
+            "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-HARDLINKS.conf",
+            "line": 1,
+            "value": "0",
+            "blocking": false
+          }
+        ]
+      },
+      "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+      "platform": {
+        "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+        "VERSION_ID": "24.04",
+        "VERSION_CODENAME": "noble",
+        "ID": "ubuntu"
+      },
+      "applicable": true,
+      "boot_receipts": [],
+      "local_recoveries": []
+    },
+    "signature": "yMYvxLl9SQbWlie8WSTOPQqYyk7wNUzQ4T/iMLOsW16312y77FCiA0gkiwq2Oah7R/78Ekr4uqamLNyOPulmAw=="
+  },
+  "recovery": {
+    "schema": "sg.controls.local-recovery.v1",
+    "server_id": "a25283f2-c426-4ba1-ae98-563ad508804c",
+    "transaction_id": "47416ee2-116d-4049-b428-379ea649c464",
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-HARDLINKS",
+      "description": "Restringir cria\u00e7\u00e3o de hardlinks",
+      "desired": 1,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.protected_hardlinks",
+      "privilege": "root_broker",
+      "rationale": "Restringe links para arquivos de outros usu\u00e1rios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.protected_hardlinks",
+      "reversible": true,
+      "risk": "low",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "parameter": "fs.protected_hardlinks",
+    "binding": "SG-03-HARDLINKS@1.2.0:223e5c3fe074a38db87dd5276cfd952b9868369168a0a1f246d39abec4d7e1a4:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:0",
+    "actor_uid": 0,
+    "sudo_uid": "1000",
+    "legacy": false,
+    "time": "2026-11-27T17:07:43.603625+00:00",
+    "result": {
+      "value_before": 0,
+      "value_after": 0,
+      "backup": 0,
+      "phase": "restored",
+      "boot_id": "1f2378ec-3263-47a8-884f-5b1594f11b2f",
+      "transaction_boot": "bb26cec2-7343-4f01-9ad1-52090b2cccda",
+      "persistence": {
+        "owner_id": "47416ee2-116d-4049-b428-379ea649c464",
+        "owner_boot": "bb26cec2-7343-4f01-9ad1-52090b2cccda",
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-HARDLINKS.conf",
+        "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "file_matches": false,
+        "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "installed_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22",
+        "verified_after_reboot": false,
+        "restoration_verified_after_reboot": true,
+        "configuration_restored": true,
+        "reboot_required": false,
+        "conflicts": [
+          {
+            "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-HARDLINKS.conf",
+            "line": 1,
+            "value": "0",
+            "blocking": false
+          }
+        ]
+      }
+    },
+    "signature": "ZjiPheQkLInooOZ0s/m0VkPSWoS1EtNyVcJqjOXXUkmNzPhOxjZl0jaxL3VkXV86v3UxJPhsEPHKAk9nmHu+Cg=="
+  },
+  "fixture_removed": true
+}

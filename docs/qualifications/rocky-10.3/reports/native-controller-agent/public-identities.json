@@ -1,0 +1,19 @@
+{
+  "controller": {
+    "id": "d3bfe158-ea11-44ea-bbe5-09dde52dcc76",
+    "public_key": "OBr27TBSQk9blutVj50GHZY9PbBkch5TL0GbXeQAu4Q=",
+    "role": "controller"
+  },
+  "agent": {
+    "id": "7e44c4a9-6fd3-4738-9e0e-e7079e13aadb",
+    "public_key": "1ekj2H4GKD4RjMOmqacaF6UhIf+FXVH0XtwWaoaf7eA=",
+    "role": "agent"
+  },
+  "broker_pin": {
+    "schema": "sg00.p2-receipt-public.v1",
+    "public_key": "4gmJ6P4jxdDn9ol2HBGrRhlfYQ9YoDZMUugNCya+cD8=",
+    "server_id": "7a86c813-aacc-47a6-a88d-b0b482d8effd"
+  },
+  "controller_private_key": "Generated inside Controller VM; never copied to host",
+  "agent_and_broker_private_keys": "Generated inside Agent VM; never copied to host"
+}

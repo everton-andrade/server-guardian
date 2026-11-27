@@ -1,0 +1,10 @@
+{
+  "path": "lab/rocky_cross_vm.py",
+  "sha256": "f912e0019058c3e6b9cb3517e6009f2dd7ef5648405a6f708c8b3a218839777f",
+  "scope": "Maintained negative probe extracted and rerun after complete pair lifecycle and additional boots",
+  "status": "passed",
+  "boots": {
+    "rocky-a": "d7928c4d-4f7e-4f80-8557-da6696af3a0c",
+    "rocky-b": "ed527117-1f92-4710-a6be-b79428fe050f"
+  }
+}

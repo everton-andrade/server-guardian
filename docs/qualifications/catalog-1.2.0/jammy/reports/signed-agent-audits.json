@@ -1,0 +1,233 @@
+[
+  {
+    "signature": "YlamMABZYVbJzxxZKP0uJ0ct3OXpYzmIVTo1VeRmoUoH4TFvls4KG1MRyXdw5xPZpMvyWUgAUlJydHsZr2HPDw==",
+    "protocol_version": "1.0",
+    "response_id": "52343a03-1e95-46db-a7d2-d6373c107411",
+    "request_id": "9fbc6d11-8a3e-4740-b50a-dcf610b74796",
+    "server_id": "2584d5a8-3e90-46ef-8be8-f1b83da72f4b",
+    "agent_version": "0.1.0",
+    "started_at": "2026-11-27T17:15:06.227560Z",
+    "completed_at": "2026-11-27T17:15:06.256409Z",
+    "status": "success",
+    "result": {
+      "evidence_manifest": {
+        "created_at": "2026-11-27T17:15:06.238575Z",
+        "inventory_sha256": "cc4b66115f0b69d31a64b49dabd84e06bfef64c74e875dd3e128bb75dcfb98d7",
+        "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "request_id": "9fbc6d11-8a3e-4740-b50a-dcf610b74796",
+        "schema_version": 1,
+        "sequence": 1,
+        "server_id": "2584d5a8-3e90-46ef-8be8-f1b83da72f4b",
+        "signature": "0pwXb/ZeLNrVtp0NIWjJfjRvXv8UBeDcXZJutDwKIMgLbsVvebuaPfNDBz+zn3Xl8izeKWHcPZy06lh8MQvfCg=="
+      },
+      "inventory": {
+        "architecture": "x86_64",
+        "codename": "jammy",
+        "distribution": "ubuntu",
+        "hostname": "sg-qual-jammy",
+        "kernel": "5.15.0-1113-kvm",
+        "version": "22.04"
+      }
+    },
+    "evidence_manifest_hash": "1c212b4ff9c042c2fa0d535fbfb4912e1e2a9f3afee234d45e27a84e52809620",
+    "error": null
+  },
+  {
+    "signature": "iZJkFXwCeK4G2BMhB3iqAde54dsvINhbddIKD5Cnz3Ajr372DuKohRlaTVyYoU8BorHSPFcZQMLMNcaghzdjAw==",
+    "protocol_version": "1.0",
+    "response_id": "9bf802a7-7a92-42af-b20a-f3ddd8f20a13",
+    "request_id": "7fa9209d-6231-4cb4-9ef2-553f739991c8",
+    "server_id": "2584d5a8-3e90-46ef-8be8-f1b83da72f4b",
+    "agent_version": "0.1.0",
+    "started_at": "2026-11-27T17:20:12.388422Z",
+    "completed_at": "2026-11-27T17:20:12.418894Z",
+    "status": "success",
+    "result": {
+      "evidence_manifest": {
+        "created_at": "2026-11-27T17:20:12.396778Z",
+        "inventory_sha256": "cc4b66115f0b69d31a64b49dabd84e06bfef64c74e875dd3e128bb75dcfb98d7",
+        "previous_hash": "1c212b4ff9c042c2fa0d535fbfb4912e1e2a9f3afee234d45e27a84e52809620",
+        "request_id": "7fa9209d-6231-4cb4-9ef2-553f739991c8",
+        "schema_version": 1,
+        "sequence": 2,
+        "server_id": "2584d5a8-3e90-46ef-8be8-f1b83da72f4b",
+        "signature": "uxHwtqW87FXGSOQWjtgro0TPR7k1OpdnxHuwDpzKQrJ4oGbD3r3kp45GsdmMLp+/17LKKHIuygW541DNsg1JCA=="
+      },
+      "inventory": {
+        "architecture": "x86_64",
+        "codename": "jammy",
+        "distribution": "ubuntu",
+        "hostname": "sg-qual-jammy",
+        "kernel": "5.15.0-1113-kvm",
+        "version": "22.04"
+      }
+    },
+    "evidence_manifest_hash": "51b00584f428d2cbfe1e7df7dcc1f4954397a14893f89881ef39f8ab85b6641b",
+    "error": null
+  },
+  {
+    "signature": "TCqgxhFz1vlBd8pULs6WzE7Gmy3e304Q8Tg9OBV2p10Cp3OnQc9Iu6BlZsAej8UpTJXxwdDgaXM9fBgj3ai4BQ==",
+    "protocol_version": "1.0",
+    "response_id": "99189015-b52f-42be-bf94-dfc1f770afb3",
+    "request_id": "d583a5a2-42e9-4538-bd00-78ee4bd45685",
+    "server_id": "2584d5a8-3e90-46ef-8be8-f1b83da72f4b",
+    "agent_version": "0.1.0",
+    "started_at": "2026-11-27T17:21:13.126262Z",
+    "completed_at": "2026-11-27T17:21:13.144278Z",
+    "status": "success",
+    "result": {
+      "evidence_manifest": {
+        "created_at": "2026-11-27T17:21:13.131165Z",
+        "inventory_sha256": "cc4b66115f0b69d31a64b49dabd84e06bfef64c74e875dd3e128bb75dcfb98d7",
+        "previous_hash": "51b00584f428d2cbfe1e7df7dcc1f4954397a14893f89881ef39f8ab85b6641b",
+        "request_id": "d583a5a2-42e9-4538-bd00-78ee4bd45685",
+        "schema_version": 1,
+        "sequence": 3,
+        "server_id": "2584d5a8-3e90-46ef-8be8-f1b83da72f4b",
+        "signature": "CLfIQPfQ2DSwCDNIWiGIcyEU7octTPuddP9lGrqolmNVLqza/9LUAw3Lz6up808xbfi04bZbiPv8TAS4/NvlDA=="
+      },
+      "inventory": {
+        "architecture": "x86_64",
+        "codename": "jammy",
+        "distribution": "ubuntu",
+        "hostname": "sg-qual-jammy",
+        "kernel": "5.15.0-1113-kvm",
+        "version": "22.04"
+      }
+    },
+    "evidence_manifest_hash": "8853148864161406f053d98b3029e23295cc280edf9aacd5edf1fed6f6624126",
+    "error": null
+  },
+  {
+    "signature": "+jyM0aVnSBaS2FIPp/o+yHhfQffar9Nfatq8z0Pfvx4HXt/JN1uVz6H/o6jTJLD5MqKdmEpWXRnElXkxOBAxDw==",
+    "protocol_version": "1.0",
+    "response_id": "15ec88d3-ad4d-4e23-89e4-a1314bf56a08",
+    "request_id": "e4a3da02-07e7-43c6-a45e-c29a0dea8fc1",
+    "server_id": "2584d5a8-3e90-46ef-8be8-f1b83da72f4b",
+    "agent_version": "0.1.0",
+    "started_at": "2026-11-27T17:22:13.109944Z",
+    "completed_at": "2026-11-27T17:22:13.133589Z",
+    "status": "success",
+    "result": {
+      "evidence_manifest": {
+        "created_at": "2026-11-27T17:22:13.116766Z",
+        "inventory_sha256": "cc4b66115f0b69d31a64b49dabd84e06bfef64c74e875dd3e128bb75dcfb98d7",
+        "previous_hash": "8853148864161406f053d98b3029e23295cc280edf9aacd5edf1fed6f6624126",
+        "request_id": "e4a3da02-07e7-43c6-a45e-c29a0dea8fc1",
+        "schema_version": 1,
+        "sequence": 4,
+        "server_id": "2584d5a8-3e90-46ef-8be8-f1b83da72f4b",
+        "signature": "SOywvm4Nit90RiyrNU8UkrCI4/KOyUKUvBXBS3bTekmnQqRFGbqKpa3cTPM+DWiH1BTHYRUcxLdw+lYjvf1FAg=="
+      },
+      "inventory": {
+        "architecture": "x86_64",
+        "codename": "jammy",
+        "distribution": "ubuntu",
+        "hostname": "sg-qual-jammy",
+        "kernel": "5.15.0-1113-kvm",
+        "version": "22.04"
+      }
+    },
+    "evidence_manifest_hash": "3081ea25884f739276cf1bff045df38a916ed3e2ec4d0472f0ab8ce96763bead",
+    "error": null
+  },
+  {
+    "signature": "fujwKpVK9kNyedYL9pNFAl11hw7LncrmvIoqUbVeDrvCEXR1ls1JtdV0bUYySrP87iU3mvDAUX90vOFLrnBtCQ==",
+    "protocol_version": "1.0",
+    "response_id": "76c20cb8-4d86-421d-95d4-1184968aea89",
+    "request_id": "7556d49f-dfe7-4724-9832-6ed8d6a9af57",
+    "server_id": "2584d5a8-3e90-46ef-8be8-f1b83da72f4b",
+    "agent_version": "0.1.0",
+    "started_at": "2026-11-27T17:22:43.485456Z",
+    "completed_at": "2026-11-27T17:22:43.501352Z",
+    "status": "success",
+    "result": {
+      "evidence_manifest": {
+        "created_at": "2026-11-27T17:22:43.490078Z",
+        "inventory_sha256": "cc4b66115f0b69d31a64b49dabd84e06bfef64c74e875dd3e128bb75dcfb98d7",
+        "previous_hash": "3081ea25884f739276cf1bff045df38a916ed3e2ec4d0472f0ab8ce96763bead",
+        "request_id": "7556d49f-dfe7-4724-9832-6ed8d6a9af57",
+        "schema_version": 1,
+        "sequence": 5,
+        "server_id": "2584d5a8-3e90-46ef-8be8-f1b83da72f4b",
+        "signature": "3TY3vVb9VEo1daBPtAy2N6zXBL59BRY7jIEbo/VSNW3hHVwuOcTDUWddsWZAYqdBRikI4ESH9j7oxDgS7oqoBA=="
+      },
+      "inventory": {
+        "architecture": "x86_64",
+        "codename": "jammy",
+        "distribution": "ubuntu",
+        "hostname": "sg-qual-jammy",
+        "kernel": "5.15.0-1113-kvm",
+        "version": "22.04"
+      }
+    },
+    "evidence_manifest_hash": "6b57bdb64b2af7971ffed4cc8244d47065dffcf2b711da49b5e6b6a5417c0039",
+    "error": null
+  },
+  {
+    "signature": "LBYMwzus0G3KYW1TkjmUNgk1Wrg+z1moGwsIcIUvVskQiERgS/rt53+pgYb5UZWeP69AO1XwF8Tsl8T74uEGDA==",
+    "protocol_version": "1.0",
+    "response_id": "74e3811e-0691-4848-871b-d3113b8f2cfc",
+    "request_id": "8552f85e-0d21-4b9b-a233-849ed829689a",
+    "server_id": "2584d5a8-3e90-46ef-8be8-f1b83da72f4b",
+    "agent_version": "0.1.0",
+    "started_at": "2026-11-27T17:23:42.194731Z",
+    "completed_at": "2026-11-27T17:23:42.217057Z",
+    "status": "success",
+    "result": {
+      "evidence_manifest": {
+        "created_at": "2026-11-27T17:23:42.201842Z",
+        "inventory_sha256": "cc4b66115f0b69d31a64b49dabd84e06bfef64c74e875dd3e128bb75dcfb98d7",
+        "previous_hash": "6b57bdb64b2af7971ffed4cc8244d47065dffcf2b711da49b5e6b6a5417c0039",
+        "request_id": "8552f85e-0d21-4b9b-a233-849ed829689a",
+        "schema_version": 1,
+        "sequence": 6,
+        "server_id": "2584d5a8-3e90-46ef-8be8-f1b83da72f4b",
+        "signature": "KLxyYnj40bYR67jnZtbx7KN6cSiHEQvbwgusmJAF3BbuSWy4OHJnMvIkYiLkORTv2GmXtMLN8he/SycIbRdgCg=="
+      },
+      "inventory": {
+        "architecture": "x86_64",
+        "codename": "jammy",
+        "distribution": "ubuntu",
+        "hostname": "sg-qual-jammy",
+        "kernel": "5.15.0-1113-kvm",
+        "version": "22.04"
+      }
+    },
+    "evidence_manifest_hash": "eb602caac62a2b3b6310e9f2cbbca38169d2ff14dc7c1b71fa4de7bfdab4f354",
+    "error": null
+  },
+  {
+    "signature": "fM51lva+tYd3iILK2Y6f9UpelqUISXKXJ+AFzAQMbr4asgRPi8AOOBaUZzFyI+MbJXRF9eqxPLCwLJ6acSTjAw==",
+    "protocol_version": "1.0",
+    "response_id": "23067a90-d7b7-48a3-900c-873dd3f49d8b",
+    "request_id": "61496fd4-d4fa-4b1f-a2f1-f5d95df3af8a",
+    "server_id": "2584d5a8-3e90-46ef-8be8-f1b83da72f4b",
+    "agent_version": "0.1.0",
+    "started_at": "2026-11-27T17:25:01.806955Z",
+    "completed_at": "2026-11-27T17:25:01.830905Z",
+    "status": "success",
+    "result": {
+      "evidence_manifest": {
+        "created_at": "2026-11-27T17:25:01.812990Z",
+        "inventory_sha256": "cc4b66115f0b69d31a64b49dabd84e06bfef64c74e875dd3e128bb75dcfb98d7",
+        "previous_hash": "eb602caac62a2b3b6310e9f2cbbca38169d2ff14dc7c1b71fa4de7bfdab4f354",
+        "request_id": "61496fd4-d4fa-4b1f-a2f1-f5d95df3af8a",
+        "schema_version": 1,
+        "sequence": 7,
+        "server_id": "2584d5a8-3e90-46ef-8be8-f1b83da72f4b",
+        "signature": "+0/i4K3x8J879nbm3JouVlg7sQtC/f4cvcPs0u5rnDxJPhYWlSEf34hktGAbqAiwxP5N1V/TRiMAHgmvyZOSBQ=="
+      },
+      "inventory": {
+        "architecture": "x86_64",
+        "codename": "jammy",
+        "distribution": "ubuntu",
+        "hostname": "sg-qual-jammy",
+        "kernel": "5.15.0-1113-kvm",
+        "version": "22.04"
+      }
+    },
+    "evidence_manifest_hash": "dab8731521ab7b5e34765c0fd6167f25495c07ad186459acb683437e123c4d38",
+    "error": null
+  }
+]

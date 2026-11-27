@@ -1,0 +1,160 @@
+[
+  {
+    "target": "rocky-a",
+    "receipt": {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "rollback",
+        "parameter": "SG-03-FIFOS@1.2.0:73e42497d98ada399c24ebccff6bb6e3df02edb45911bb7743efb7b12140e716:02c73ab8912ebc1890cdbbe6a6a07a59f0b1f02fc54df70f42ee789607812748:1",
+        "request_id": "509abf20-8649-4bfe-a0e8-1508a6264a13",
+        "execution_id": "6c00300f-720c-472b-bc9c-85f958cf0d8b",
+        "controller_id": "e3973ae9-5a9a-41cd-bd86-74d248713ad7",
+        "server_id": "e3794452-28b7-4cc6-982e-c7d8b397a4a2",
+        "nonce": "defaf9d0b95870e8f8069e9e7b33fa7621e193c6da638a8f",
+        "issued_at": "2026-11-25T16:26:13.491171Z",
+        "expires_at": "2026-11-25T16:27:43.491171Z",
+        "signature": "Q4WYtEHzBlsW2n4l/4hwDq/Ur1JssFcB6l/tHrj3w+O9UonK/d+j9omuZ/iQv3GMiorW18I4YpdP2DHX3JiOAw=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-FIFOS",
+        "description": "Restringir abertura insegura de FIFOs em diretórios compartilhados",
+        "desired": 2,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "fs.protected_fifos",
+        "privilege": "root_broker",
+        "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usuário em diretórios sticky graváveis pelo grupo ou por todos. Pode afetar aplicações que compartilham FIFOs nesses diretórios; revisar IPC antes da aprovação. Configuração persistente de sysctl, com backup e recuperação; serviços e rede não são reconfigurados.",
+        "requires_backup": true,
+        "resource": "sysctl.fs.protected_fifos",
+        "reversible": true,
+        "risk": "medium",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 2,
+        "value_after": 2,
+        "backup": 1,
+        "phase": "restoring",
+        "boot_id": "ced9bae4-c866-453e-b55e-53d86ffb19e7",
+        "transaction_boot": "11270102-54a1-49b6-adfb-078bac6839f5",
+        "persistence": {
+          "owner_id": "6c00300f-720c-472b-bc9c-85f958cf0d8b",
+          "owner_boot": "11270102-54a1-49b6-adfb-078bac6839f5",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-FIFOS.conf",
+          "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "file_matches": false,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": false,
+          "configuration_restored": true,
+          "reboot_required": true,
+          "conflicts": [
+            {
+              "file": "/usr/lib/sysctl.d/50-default.conf",
+              "line": 56,
+              "value": "1",
+              "blocking": false
+            }
+          ]
+        },
+        "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+        "platform": {
+          "ID": "rocky",
+          "VERSION_ID": "10.3",
+          "PRETTY_NAME": "Rocky Linux 10.3 (Red Quartz)"
+        },
+        "applicable": true,
+        "boot_receipts": [
+          {
+            "schema": "sg.controls.boot.v1",
+            "server_id": "e3794452-28b7-4cc6-982e-c7d8b397a4a2",
+            "transaction_id": "6c00300f-720c-472b-bc9c-85f958cf0d8b",
+            "control": {
+              "conditions": [
+                "integer_parameter"
+              ],
+              "control_id": "SG-03-FIFOS",
+              "description": "Restringir abertura insegura de FIFOs em diretórios compartilhados",
+              "desired": 2,
+              "editions": [
+                "free",
+                "paid"
+              ],
+              "family": "sysctl",
+              "module_id": "03",
+              "parameter": "fs.protected_fifos",
+              "privilege": "root_broker",
+              "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usuário em diretórios sticky graváveis pelo grupo ou por todos. Pode afetar aplicações que compartilham FIFOs nesses diretórios; revisar IPC antes da aprovação. Configuração persistente de sysctl, com backup e recuperação; serviços e rede não são reconfigurados.",
+              "requires_backup": true,
+              "resource": "sysctl.fs.protected_fifos",
+              "reversible": true,
+              "risk": "medium",
+              "schema_version": 1,
+              "scope": "persistent",
+              "supported_distributions": [
+                "ubuntu",
+                "debian",
+                "rocky"
+              ],
+              "supported_versions": {
+                "debian": [
+                  "13"
+                ],
+                "rocky": [
+                  "10.3"
+                ],
+                "ubuntu": [
+                  "22.04",
+                  "24.04"
+                ]
+              },
+              "version": "1.2.0"
+            },
+            "boot_id": "ced9bae4-c866-453e-b55e-53d86ffb19e7",
+            "actor_uid": 0,
+            "time": "2026-11-25T16:24:33.170773+00:00",
+            "result": {
+              "phase": "boot_applied",
+              "error": null,
+              "value_before": 2,
+              "value_after": 2,
+              "file_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724"
+            },
+            "signature": "VtXPrgTs/bnfjUe6kXGtp5rzX91EUmUpSsNwz29deVq2T3G4WdKQ9EgHqHwXog3uAriay4po/oIkC0JzPVkCAg=="
+          }
+        ],
+        "local_recoveries": []
+      },
+      "signature": "JE/8UXYZPmT6XCOTgD3Fv51/j20U5sWBNgFuWEEeMboRkf1oghGUM6s3xNGjdPCqmPMY0Q4AqT1AHrbgQ1zDAg=="
+    }
+  }
+]

@@ -1,0 +1,4298 @@
+[
+  {
+    "machine": "qual-jammy-20261127",
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-DMESG",
+      "description": "Restringir acesso ao log do kernel",
+      "desired": 1,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "kernel.dmesg_restrict",
+      "privilege": "root_broker",
+      "rationale": "Limita leitura do log do kernel por usu\u00e1rios sem privil\u00e9gios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+      "requires_backup": true,
+      "resource": "sysctl.kernel.dmesg_restrict",
+      "reversible": true,
+      "risk": "low",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "native_before_fixture": 1,
+    "fixture": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-DMESG.conf",
+    "before": {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "status",
+        "parameter": "SG-03-DMESG@1.2.0:b8bffc22995465106335f2b64fc96277f2f9ac6666acd67ca1748f70e0cf744c:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:any",
+        "request_id": "0ec02e7d-54ac-41d7-931f-1ea8b87355c8",
+        "execution_id": "4ab57158-6e81-4cf0-adc5-02c65ff9888e",
+        "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+        "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+        "nonce": "7678aa19d80c517c98db94712909b7ae794df7647b94e64e",
+        "issued_at": "2026-11-27T17:20:28.134694Z",
+        "expires_at": "2026-11-27T17:21:58.134694Z",
+        "signature": "VdiLJint1CKVDZ6kffv5HWfJ4nJyrqKjwT7GE7slQhNnBmzJCjuxGMOphN06EwLTIVPfCf886j107huHkJzHBw=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-DMESG",
+        "description": "Restringir acesso ao log do kernel",
+        "desired": 1,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "kernel.dmesg_restrict",
+        "privilege": "root_broker",
+        "rationale": "Limita leitura do log do kernel por usu\u00e1rios sem privil\u00e9gios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+        "requires_backup": true,
+        "resource": "sysctl.kernel.dmesg_restrict",
+        "reversible": true,
+        "risk": "low",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 0,
+        "value_after": 0,
+        "backup": null,
+        "phase": "unknown",
+        "boot_id": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "transaction_boot": null,
+        "persistence": {
+          "owner_id": null,
+          "owner_boot": null,
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-DMESG.conf",
+          "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "file_matches": false,
+          "original_sha256": null,
+          "installed_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": false,
+          "configuration_restored": false,
+          "reboot_required": false,
+          "conflicts": [
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-DMESG.conf",
+              "line": 1,
+              "value": "0",
+              "blocking": false
+            }
+          ]
+        },
+        "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+        "platform": {
+          "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+          "VERSION_ID": "22.04",
+          "VERSION_CODENAME": "jammy",
+          "ID": "ubuntu"
+        },
+        "applicable": true,
+        "boot_receipts": [],
+        "local_recoveries": []
+      },
+      "signature": "Kv9TsldJJr0xPsBl2THhrh3WJREVDHIGDRd4COhsQTvHcug+oRrrMN6HIxEKOYT4XgheSf+2mAmjYcGjrRHyBQ=="
+    },
+    "applied": {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "apply",
+        "parameter": "SG-03-DMESG@1.2.0:b8bffc22995465106335f2b64fc96277f2f9ac6666acd67ca1748f70e0cf744c:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:0",
+        "request_id": "77ded824-1a39-49c2-b48d-80d33d51d745",
+        "execution_id": "4ab57158-6e81-4cf0-adc5-02c65ff9888e",
+        "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+        "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+        "nonce": "e7170499ce86c02c02e500d6e395ff45334f2c903cfeeccd",
+        "issued_at": "2026-11-27T17:20:29.843980Z",
+        "expires_at": "2026-11-27T17:21:59.843980Z",
+        "signature": "P35kn/B1Nyof11DdfEY1ZoKAQVxH38peleyqpDq4xv/tZeax5vfOfvvZ1bwSOm4LVPHoBSqK0J9kPd1FcGwMDw=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-DMESG",
+        "description": "Restringir acesso ao log do kernel",
+        "desired": 1,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "kernel.dmesg_restrict",
+        "privilege": "root_broker",
+        "rationale": "Limita leitura do log do kernel por usu\u00e1rios sem privil\u00e9gios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+        "requires_backup": true,
+        "resource": "sysctl.kernel.dmesg_restrict",
+        "reversible": true,
+        "risk": "low",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 0,
+        "value_after": 1,
+        "backup": 0,
+        "phase": "applied",
+        "boot_id": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "transaction_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "persistence": {
+          "owner_id": "4ab57158-6e81-4cf0-adc5-02c65ff9888e",
+          "owner_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-DMESG.conf",
+          "current_file_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b",
+          "file_matches": true,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": false,
+          "configuration_restored": false,
+          "reboot_required": false,
+          "conflicts": [
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-DMESG.conf",
+              "line": 1,
+              "value": "0",
+              "blocking": false
+            }
+          ]
+        },
+        "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+        "platform": {
+          "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+          "VERSION_ID": "22.04",
+          "VERSION_CODENAME": "jammy",
+          "ID": "ubuntu"
+        },
+        "applicable": true,
+        "boot_receipts": [],
+        "local_recoveries": []
+      },
+      "signature": "BeP2gAvDXBVFOBOsXMs3E/ARhXTE+oMM6JQOrSSDyFbs1CTqeo8uHR21K8t0m5fc/M1XXUECDHoOEtA318h+Cw=="
+    },
+    "repeated": {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "apply",
+        "parameter": "SG-03-DMESG@1.2.0:b8bffc22995465106335f2b64fc96277f2f9ac6666acd67ca1748f70e0cf744c:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:0",
+        "request_id": "c76247fa-08e1-4a67-8a18-bac2272b2c7f",
+        "execution_id": "4ab57158-6e81-4cf0-adc5-02c65ff9888e",
+        "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+        "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+        "nonce": "f7678043eafcfe305aff2bc8c9330231689be31ef49337e7",
+        "issued_at": "2026-11-27T17:20:31.579001Z",
+        "expires_at": "2026-11-27T17:22:01.579001Z",
+        "signature": "A2JXsbAuQsZcINWGvnwPPQNuHDe81vI1/kyNHWMXMu+zzAKk1p8ey0B6z3DEtpE4zJN5HXAVJ5gAaTycjH5QAQ=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-DMESG",
+        "description": "Restringir acesso ao log do kernel",
+        "desired": 1,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "kernel.dmesg_restrict",
+        "privilege": "root_broker",
+        "rationale": "Limita leitura do log do kernel por usu\u00e1rios sem privil\u00e9gios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+        "requires_backup": true,
+        "resource": "sysctl.kernel.dmesg_restrict",
+        "reversible": true,
+        "risk": "low",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 1,
+        "value_after": 1,
+        "backup": 0,
+        "phase": "applied",
+        "boot_id": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "transaction_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "persistence": {
+          "owner_id": "4ab57158-6e81-4cf0-adc5-02c65ff9888e",
+          "owner_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-DMESG.conf",
+          "current_file_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b",
+          "file_matches": true,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": false,
+          "configuration_restored": false,
+          "reboot_required": false,
+          "conflicts": [
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-DMESG.conf",
+              "line": 1,
+              "value": "0",
+              "blocking": false
+            }
+          ]
+        },
+        "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+        "platform": {
+          "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+          "VERSION_ID": "22.04",
+          "VERSION_CODENAME": "jammy",
+          "ID": "ubuntu"
+        },
+        "applicable": true,
+        "boot_receipts": [],
+        "local_recoveries": []
+      },
+      "signature": "jRAZslA1YF0wRowg+4leX1vUJ8MU0F46L9q3m6urUe9SAPO3VQOc956JvriYJ+x9euTxNvCEBJZm2NbFqB84Bg=="
+    },
+    "booted": {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "status",
+        "parameter": "SG-03-DMESG@1.2.0:b8bffc22995465106335f2b64fc96277f2f9ac6666acd67ca1748f70e0cf744c:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:0",
+        "request_id": "a1793afe-9987-407d-80e6-b9c7f9581235",
+        "execution_id": "4ab57158-6e81-4cf0-adc5-02c65ff9888e",
+        "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+        "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+        "nonce": "0d30910df0e7f1257c28c1210f3365bec2e978f0ace7f636",
+        "issued_at": "2026-11-27T17:22:14.103323Z",
+        "expires_at": "2026-11-27T17:23:44.103323Z",
+        "signature": "8cdzeT5K3+dFDAgE20YYZP6p2TzD1/M5whQBHzqe3aUT2SmHf/VwAfnDayfysolwh0hVt/yP8CyOTnA+XqUiDg=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-DMESG",
+        "description": "Restringir acesso ao log do kernel",
+        "desired": 1,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "kernel.dmesg_restrict",
+        "privilege": "root_broker",
+        "rationale": "Limita leitura do log do kernel por usu\u00e1rios sem privil\u00e9gios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+        "requires_backup": true,
+        "resource": "sysctl.kernel.dmesg_restrict",
+        "reversible": true,
+        "risk": "low",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 1,
+        "value_after": 1,
+        "backup": 0,
+        "phase": "applied",
+        "boot_id": "f34a7e22-f780-48fc-9ff1-d5c9bd37d98b",
+        "transaction_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "persistence": {
+          "owner_id": "4ab57158-6e81-4cf0-adc5-02c65ff9888e",
+          "owner_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-DMESG.conf",
+          "current_file_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b",
+          "file_matches": true,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b",
+          "verified_after_reboot": true,
+          "restoration_verified_after_reboot": false,
+          "configuration_restored": false,
+          "reboot_required": false,
+          "conflicts": [
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-DMESG.conf",
+              "line": 1,
+              "value": "0",
+              "blocking": false
+            }
+          ]
+        },
+        "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+        "platform": {
+          "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+          "VERSION_ID": "22.04",
+          "VERSION_CODENAME": "jammy",
+          "ID": "ubuntu"
+        },
+        "applicable": true,
+        "boot_receipts": [
+          {
+            "schema": "sg.controls.boot.v1",
+            "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+            "transaction_id": "4ab57158-6e81-4cf0-adc5-02c65ff9888e",
+            "control": {
+              "conditions": [
+                "integer_parameter"
+              ],
+              "control_id": "SG-03-DMESG",
+              "description": "Restringir acesso ao log do kernel",
+              "desired": 1,
+              "editions": [
+                "free",
+                "paid"
+              ],
+              "family": "sysctl",
+              "module_id": "03",
+              "parameter": "kernel.dmesg_restrict",
+              "privilege": "root_broker",
+              "rationale": "Limita leitura do log do kernel por usu\u00e1rios sem privil\u00e9gios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+              "requires_backup": true,
+              "resource": "sysctl.kernel.dmesg_restrict",
+              "reversible": true,
+              "risk": "low",
+              "schema_version": 1,
+              "scope": "persistent",
+              "supported_distributions": [
+                "ubuntu",
+                "debian",
+                "rocky"
+              ],
+              "supported_versions": {
+                "debian": [
+                  "13"
+                ],
+                "rocky": [
+                  "10.3"
+                ],
+                "ubuntu": [
+                  "22.04",
+                  "24.04"
+                ]
+              },
+              "version": "1.2.0"
+            },
+            "boot_id": "f34a7e22-f780-48fc-9ff1-d5c9bd37d98b",
+            "actor_uid": 0,
+            "time": "2026-11-27T17:21:46.761285+00:00",
+            "result": {
+              "phase": "boot_applied",
+              "error": null,
+              "value_before": 1,
+              "value_after": 1,
+              "file_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b"
+            },
+            "signature": "sGnoF9fynHDROO+dalT1Gfl2dxo9VIhQFlUuCFvY7Dd5V+ElhELey3d3LbthnZAPX7tP8k4PT8gzxDR03OwACw=="
+          }
+        ],
+        "local_recoveries": []
+      },
+      "signature": "01dsCxsx0qa/GImZX1QMinThqeH3Rn+BpTT3gRy6IAIA/CmjoOZj5tV5PsA6Xzh7qLoCiOA4zeq2eBxoMdjvBQ=="
+    },
+    "rollback": {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "rollback",
+        "parameter": "SG-03-DMESG@1.2.0:b8bffc22995465106335f2b64fc96277f2f9ac6666acd67ca1748f70e0cf744c:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:0",
+        "request_id": "c2fd2c79-9321-42e0-87d8-59003a0695f1",
+        "execution_id": "4ab57158-6e81-4cf0-adc5-02c65ff9888e",
+        "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+        "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+        "nonce": "dabd883e0cb8af3e253ceb9296aa36bef23758fe33e28f2e",
+        "issued_at": "2026-11-27T17:22:15.795955Z",
+        "expires_at": "2026-11-27T17:23:45.795955Z",
+        "signature": "n//QMreoapEq+qsMyN3c1pD/MJWJwy8p2NevNc2tyPF65TJT5Z88NMMTlkl1HGhrKyWSjZYGG174Rtu7x2HPBg=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-DMESG",
+        "description": "Restringir acesso ao log do kernel",
+        "desired": 1,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "kernel.dmesg_restrict",
+        "privilege": "root_broker",
+        "rationale": "Limita leitura do log do kernel por usu\u00e1rios sem privil\u00e9gios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+        "requires_backup": true,
+        "resource": "sysctl.kernel.dmesg_restrict",
+        "reversible": true,
+        "risk": "low",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 1,
+        "value_after": 1,
+        "backup": 0,
+        "phase": "restoring",
+        "boot_id": "f34a7e22-f780-48fc-9ff1-d5c9bd37d98b",
+        "transaction_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "persistence": {
+          "owner_id": "4ab57158-6e81-4cf0-adc5-02c65ff9888e",
+          "owner_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-DMESG.conf",
+          "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "file_matches": false,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": false,
+          "configuration_restored": true,
+          "reboot_required": true,
+          "conflicts": [
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-DMESG.conf",
+              "line": 1,
+              "value": "0",
+              "blocking": false
+            }
+          ]
+        },
+        "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+        "platform": {
+          "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+          "VERSION_ID": "22.04",
+          "VERSION_CODENAME": "jammy",
+          "ID": "ubuntu"
+        },
+        "applicable": true,
+        "boot_receipts": [
+          {
+            "schema": "sg.controls.boot.v1",
+            "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+            "transaction_id": "4ab57158-6e81-4cf0-adc5-02c65ff9888e",
+            "control": {
+              "conditions": [
+                "integer_parameter"
+              ],
+              "control_id": "SG-03-DMESG",
+              "description": "Restringir acesso ao log do kernel",
+              "desired": 1,
+              "editions": [
+                "free",
+                "paid"
+              ],
+              "family": "sysctl",
+              "module_id": "03",
+              "parameter": "kernel.dmesg_restrict",
+              "privilege": "root_broker",
+              "rationale": "Limita leitura do log do kernel por usu\u00e1rios sem privil\u00e9gios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+              "requires_backup": true,
+              "resource": "sysctl.kernel.dmesg_restrict",
+              "reversible": true,
+              "risk": "low",
+              "schema_version": 1,
+              "scope": "persistent",
+              "supported_distributions": [
+                "ubuntu",
+                "debian",
+                "rocky"
+              ],
+              "supported_versions": {
+                "debian": [
+                  "13"
+                ],
+                "rocky": [
+                  "10.3"
+                ],
+                "ubuntu": [
+                  "22.04",
+                  "24.04"
+                ]
+              },
+              "version": "1.2.0"
+            },
+            "boot_id": "f34a7e22-f780-48fc-9ff1-d5c9bd37d98b",
+            "actor_uid": 0,
+            "time": "2026-11-27T17:21:46.761285+00:00",
+            "result": {
+              "phase": "boot_applied",
+              "error": null,
+              "value_before": 1,
+              "value_after": 1,
+              "file_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b"
+            },
+            "signature": "sGnoF9fynHDROO+dalT1Gfl2dxo9VIhQFlUuCFvY7Dd5V+ElhELey3d3LbthnZAPX7tP8k4PT8gzxDR03OwACw=="
+          }
+        ],
+        "local_recoveries": []
+      },
+      "signature": "aJreQPu+oWgR6aopSlrvuIhbJQdcxHa2aXo0ri7KYPFm0Q2OlDKAXTaMs9c2b+RD+GoIXDGMFiVPEVFcdYGDDA=="
+    },
+    "restored": {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "status",
+        "parameter": "SG-03-DMESG@1.2.0:b8bffc22995465106335f2b64fc96277f2f9ac6666acd67ca1748f70e0cf744c:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:0",
+        "request_id": "a5620282-a489-47c2-a476-69958f8cf69d",
+        "execution_id": "4ab57158-6e81-4cf0-adc5-02c65ff9888e",
+        "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+        "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+        "nonce": "3265bf87218c9e3cc37c20255e7f53a4e4217b1d605b9e1c",
+        "issued_at": "2026-11-27T17:23:43.144276Z",
+        "expires_at": "2026-11-27T17:25:13.144276Z",
+        "signature": "zcsprInMSw4bPuSqwcCrO1U+FNgSobDZkobG8wkW0bHgLsCbKQ6pJfwc4biH8Q+J8ZSwmAsuoyyOJmjlgorGCQ=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-DMESG",
+        "description": "Restringir acesso ao log do kernel",
+        "desired": 1,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "kernel.dmesg_restrict",
+        "privilege": "root_broker",
+        "rationale": "Limita leitura do log do kernel por usu\u00e1rios sem privil\u00e9gios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+        "requires_backup": true,
+        "resource": "sysctl.kernel.dmesg_restrict",
+        "reversible": true,
+        "risk": "low",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 0,
+        "value_after": 0,
+        "backup": 0,
+        "phase": "restored",
+        "boot_id": "8a47f467-c66e-4cbc-8279-652ba4143e6f",
+        "transaction_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "persistence": {
+          "owner_id": "4ab57158-6e81-4cf0-adc5-02c65ff9888e",
+          "owner_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-DMESG.conf",
+          "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "file_matches": false,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": true,
+          "configuration_restored": true,
+          "reboot_required": false,
+          "conflicts": [
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-DMESG.conf",
+              "line": 1,
+              "value": "0",
+              "blocking": false
+            }
+          ]
+        },
+        "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+        "platform": {
+          "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+          "VERSION_ID": "22.04",
+          "VERSION_CODENAME": "jammy",
+          "ID": "ubuntu"
+        },
+        "applicable": true,
+        "boot_receipts": [],
+        "local_recoveries": []
+      },
+      "signature": "/kldZ0802esuTq5Y/7MCN8aT6xoURZutRR17aloSL3IBib6lfwvXxLYJQ34ZIKY1X4xZShjq4SWmCC1+awTNAw=="
+    },
+    "recovery": {
+      "schema": "sg.controls.local-recovery.v1",
+      "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+      "transaction_id": "4ab57158-6e81-4cf0-adc5-02c65ff9888e",
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-DMESG",
+        "description": "Restringir acesso ao log do kernel",
+        "desired": 1,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "kernel.dmesg_restrict",
+        "privilege": "root_broker",
+        "rationale": "Limita leitura do log do kernel por usu\u00e1rios sem privil\u00e9gios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+        "requires_backup": true,
+        "resource": "sysctl.kernel.dmesg_restrict",
+        "reversible": true,
+        "risk": "low",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "parameter": "kernel.dmesg_restrict",
+      "binding": "SG-03-DMESG@1.2.0:b8bffc22995465106335f2b64fc96277f2f9ac6666acd67ca1748f70e0cf744c:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:0",
+      "actor_uid": 0,
+      "sudo_uid": "1000",
+      "legacy": false,
+      "time": "2026-11-27T17:23:45.349103+00:00",
+      "result": {
+        "value_before": 0,
+        "value_after": 0,
+        "backup": 0,
+        "phase": "restored",
+        "boot_id": "8a47f467-c66e-4cbc-8279-652ba4143e6f",
+        "transaction_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "persistence": {
+          "owner_id": "4ab57158-6e81-4cf0-adc5-02c65ff9888e",
+          "owner_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-DMESG.conf",
+          "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "file_matches": false,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": true,
+          "configuration_restored": true,
+          "reboot_required": false,
+          "conflicts": [
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-DMESG.conf",
+              "line": 1,
+              "value": "0",
+              "blocking": false
+            }
+          ]
+        }
+      },
+      "signature": "wmVxx16R8T6NkhzdWXbXqgaqjgvCgiDGLQMAAeHCfQ3BlzcXkXv2CF1Ru71TP3Swx1mlqfkcT7yCCWjmGBQuCA=="
+    },
+    "fixture_removed": true,
+    "runner_machine": "qual-jammy"
+  },
+  {
+    "machine": "qual-jammy-20261127",
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-FIFOS",
+      "description": "Restringir abertura insegura de FIFOs em diret\u00f3rios compartilhados",
+      "desired": 2,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.protected_fifos",
+      "privilege": "root_broker",
+      "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usu\u00e1rio em diret\u00f3rios sticky grav\u00e1veis pelo grupo ou por todos. Pode afetar aplica\u00e7\u00f5es que compartilham FIFOs nesses diret\u00f3rios; revisar IPC antes da aprova\u00e7\u00e3o. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os e rede n\u00e3o s\u00e3o reconfigurados.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.protected_fifos",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "native_before_fixture": 1,
+    "fixture": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-FIFOS.conf",
+    "before": {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "status",
+        "parameter": "SG-03-FIFOS@1.2.0:73e42497d98ada399c24ebccff6bb6e3df02edb45911bb7743efb7b12140e716:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:any",
+        "request_id": "577af838-872f-4513-85c1-517a73787915",
+        "execution_id": "b0c6ef30-3d88-4d2d-af46-5d322c0d26a4",
+        "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+        "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+        "nonce": "cbd23c88efe80443ed2f8d299507db4cafe65f4341709f2e",
+        "issued_at": "2026-11-27T17:20:34.682680Z",
+        "expires_at": "2026-11-27T17:22:04.682680Z",
+        "signature": "wF0hdQh8J1SEPyUS9/8D00EgQjFDjZrrOvVpw6i2YYQjHyS3Qdp5eid/jHneRBdnHdiXox2GHUaJmLRSLDpHCQ=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-FIFOS",
+        "description": "Restringir abertura insegura de FIFOs em diret\u00f3rios compartilhados",
+        "desired": 2,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "fs.protected_fifos",
+        "privilege": "root_broker",
+        "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usu\u00e1rio em diret\u00f3rios sticky grav\u00e1veis pelo grupo ou por todos. Pode afetar aplica\u00e7\u00f5es que compartilham FIFOs nesses diret\u00f3rios; revisar IPC antes da aprova\u00e7\u00e3o. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os e rede n\u00e3o s\u00e3o reconfigurados.",
+        "requires_backup": true,
+        "resource": "sysctl.fs.protected_fifos",
+        "reversible": true,
+        "risk": "medium",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 1,
+        "value_after": 1,
+        "backup": null,
+        "phase": "unknown",
+        "boot_id": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "transaction_boot": null,
+        "persistence": {
+          "owner_id": null,
+          "owner_boot": null,
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-FIFOS.conf",
+          "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "file_matches": false,
+          "original_sha256": null,
+          "installed_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": false,
+          "configuration_restored": false,
+          "reboot_required": false,
+          "conflicts": [
+            {
+              "file": "/usr/lib/sysctl.d/50-default.conf",
+              "line": 56,
+              "value": "1",
+              "blocking": false
+            },
+            {
+              "file": "/usr/lib/sysctl.d/99-protect-links.conf",
+              "line": 7,
+              "value": "1",
+              "blocking": false
+            },
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-FIFOS.conf",
+              "line": 1,
+              "value": "1",
+              "blocking": false
+            }
+          ]
+        },
+        "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+        "platform": {
+          "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+          "VERSION_ID": "22.04",
+          "VERSION_CODENAME": "jammy",
+          "ID": "ubuntu"
+        },
+        "applicable": true,
+        "boot_receipts": [],
+        "local_recoveries": []
+      },
+      "signature": "/sVcBNAKp1kOgghjkkHcxacdjRART6VBgy7msr7tiAXerihiHtSqWFEFArNL7A79LGC+RKNIQWBqB/PmfLF7DQ=="
+    },
+    "applied": {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "apply",
+        "parameter": "SG-03-FIFOS@1.2.0:73e42497d98ada399c24ebccff6bb6e3df02edb45911bb7743efb7b12140e716:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:1",
+        "request_id": "f9941f29-90dd-4e4b-be46-63c2e494204f",
+        "execution_id": "b0c6ef30-3d88-4d2d-af46-5d322c0d26a4",
+        "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+        "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+        "nonce": "6a71f5766862eb982a98b7a3584624bf58019d8a97fdbab8",
+        "issued_at": "2026-11-27T17:20:36.414051Z",
+        "expires_at": "2026-11-27T17:22:06.414051Z",
+        "signature": "Bgws6jGW/mry52oO56wiCDNGN1JvuAeI38tBwouFg4Ixywh2OgxFufu/c4VYgQDyI8fFjRRIcTr4TQwXM5uRCg=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-FIFOS",
+        "description": "Restringir abertura insegura de FIFOs em diret\u00f3rios compartilhados",
+        "desired": 2,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "fs.protected_fifos",
+        "privilege": "root_broker",
+        "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usu\u00e1rio em diret\u00f3rios sticky grav\u00e1veis pelo grupo ou por todos. Pode afetar aplica\u00e7\u00f5es que compartilham FIFOs nesses diret\u00f3rios; revisar IPC antes da aprova\u00e7\u00e3o. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os e rede n\u00e3o s\u00e3o reconfigurados.",
+        "requires_backup": true,
+        "resource": "sysctl.fs.protected_fifos",
+        "reversible": true,
+        "risk": "medium",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 1,
+        "value_after": 2,
+        "backup": 1,
+        "phase": "applied",
+        "boot_id": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "transaction_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "persistence": {
+          "owner_id": "b0c6ef30-3d88-4d2d-af46-5d322c0d26a4",
+          "owner_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-FIFOS.conf",
+          "current_file_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+          "file_matches": true,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": false,
+          "configuration_restored": false,
+          "reboot_required": false,
+          "conflicts": [
+            {
+              "file": "/usr/lib/sysctl.d/50-default.conf",
+              "line": 56,
+              "value": "1",
+              "blocking": false
+            },
+            {
+              "file": "/usr/lib/sysctl.d/99-protect-links.conf",
+              "line": 7,
+              "value": "1",
+              "blocking": false
+            },
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-FIFOS.conf",
+              "line": 1,
+              "value": "1",
+              "blocking": false
+            }
+          ]
+        },
+        "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+        "platform": {
+          "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+          "VERSION_ID": "22.04",
+          "VERSION_CODENAME": "jammy",
+          "ID": "ubuntu"
+        },
+        "applicable": true,
+        "boot_receipts": [],
+        "local_recoveries": []
+      },
+      "signature": "EBcWHuJqZ6XzRS8zYI9MyVx9J7bZvj80rx0J+IHTiJI/4c7aPhZLN83Pnw/igOVl+TkWfoqHfkehwSEC9R/FAg=="
+    },
+    "repeated": {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "apply",
+        "parameter": "SG-03-FIFOS@1.2.0:73e42497d98ada399c24ebccff6bb6e3df02edb45911bb7743efb7b12140e716:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:1",
+        "request_id": "df0140b4-3617-4377-b434-7f9d484cc182",
+        "execution_id": "b0c6ef30-3d88-4d2d-af46-5d322c0d26a4",
+        "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+        "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+        "nonce": "bb2c2c50c58753b68cef53b83559135e2f8445c0e515bb71",
+        "issued_at": "2026-11-27T17:20:38.284222Z",
+        "expires_at": "2026-11-27T17:22:08.284222Z",
+        "signature": "ts0QjaRqywj8kgH+4dfhKivmhNsU6cudwbrCdXiqJvb9XZEg+ouczJzvpHXDaezv42iZlb34py2sF4yB1bZzCA=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-FIFOS",
+        "description": "Restringir abertura insegura de FIFOs em diret\u00f3rios compartilhados",
+        "desired": 2,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "fs.protected_fifos",
+        "privilege": "root_broker",
+        "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usu\u00e1rio em diret\u00f3rios sticky grav\u00e1veis pelo grupo ou por todos. Pode afetar aplica\u00e7\u00f5es que compartilham FIFOs nesses diret\u00f3rios; revisar IPC antes da aprova\u00e7\u00e3o. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os e rede n\u00e3o s\u00e3o reconfigurados.",
+        "requires_backup": true,
+        "resource": "sysctl.fs.protected_fifos",
+        "reversible": true,
+        "risk": "medium",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 2,
+        "value_after": 2,
+        "backup": 1,
+        "phase": "applied",
+        "boot_id": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "transaction_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "persistence": {
+          "owner_id": "b0c6ef30-3d88-4d2d-af46-5d322c0d26a4",
+          "owner_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-FIFOS.conf",
+          "current_file_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+          "file_matches": true,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": false,
+          "configuration_restored": false,
+          "reboot_required": false,
+          "conflicts": [
+            {
+              "file": "/usr/lib/sysctl.d/50-default.conf",
+              "line": 56,
+              "value": "1",
+              "blocking": false
+            },
+            {
+              "file": "/usr/lib/sysctl.d/99-protect-links.conf",
+              "line": 7,
+              "value": "1",
+              "blocking": false
+            },
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-FIFOS.conf",
+              "line": 1,
+              "value": "1",
+              "blocking": false
+            }
+          ]
+        },
+        "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+        "platform": {
+          "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+          "VERSION_ID": "22.04",
+          "VERSION_CODENAME": "jammy",
+          "ID": "ubuntu"
+        },
+        "applicable": true,
+        "boot_receipts": [],
+        "local_recoveries": []
+      },
+      "signature": "g1FfgA8LAcQeMpEPrXbRJGu5BzwEMRx598Hs6MUc4W5mP4jt+9CHClwEYjrhUtDvgnGHvh95abjYmLnlUyvrDg=="
+    },
+    "booted": {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "status",
+        "parameter": "SG-03-FIFOS@1.2.0:73e42497d98ada399c24ebccff6bb6e3df02edb45911bb7743efb7b12140e716:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:1",
+        "request_id": "1d8e1c0f-fe90-44a6-a464-cb886ea5ce1f",
+        "execution_id": "b0c6ef30-3d88-4d2d-af46-5d322c0d26a4",
+        "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+        "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+        "nonce": "4d5886e5ed489ebd273accfd093bff880bf8dcc43315d040",
+        "issued_at": "2026-11-27T17:22:17.506547Z",
+        "expires_at": "2026-11-27T17:23:47.506547Z",
+        "signature": "a2gAAGoFDi5ZfMldez0++23ebwji4kG4cZWNK3kkmnqBc1AUJJTvps5taAyiET4DBwy27SL1i40ehedouNLLAQ=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-FIFOS",
+        "description": "Restringir abertura insegura de FIFOs em diret\u00f3rios compartilhados",
+        "desired": 2,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "fs.protected_fifos",
+        "privilege": "root_broker",
+        "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usu\u00e1rio em diret\u00f3rios sticky grav\u00e1veis pelo grupo ou por todos. Pode afetar aplica\u00e7\u00f5es que compartilham FIFOs nesses diret\u00f3rios; revisar IPC antes da aprova\u00e7\u00e3o. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os e rede n\u00e3o s\u00e3o reconfigurados.",
+        "requires_backup": true,
+        "resource": "sysctl.fs.protected_fifos",
+        "reversible": true,
+        "risk": "medium",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 2,
+        "value_after": 2,
+        "backup": 1,
+        "phase": "applied",
+        "boot_id": "f34a7e22-f780-48fc-9ff1-d5c9bd37d98b",
+        "transaction_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "persistence": {
+          "owner_id": "b0c6ef30-3d88-4d2d-af46-5d322c0d26a4",
+          "owner_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-FIFOS.conf",
+          "current_file_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+          "file_matches": true,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+          "verified_after_reboot": true,
+          "restoration_verified_after_reboot": false,
+          "configuration_restored": false,
+          "reboot_required": false,
+          "conflicts": [
+            {
+              "file": "/usr/lib/sysctl.d/50-default.conf",
+              "line": 56,
+              "value": "1",
+              "blocking": false
+            },
+            {
+              "file": "/usr/lib/sysctl.d/99-protect-links.conf",
+              "line": 7,
+              "value": "1",
+              "blocking": false
+            },
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-FIFOS.conf",
+              "line": 1,
+              "value": "1",
+              "blocking": false
+            }
+          ]
+        },
+        "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+        "platform": {
+          "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+          "VERSION_ID": "22.04",
+          "VERSION_CODENAME": "jammy",
+          "ID": "ubuntu"
+        },
+        "applicable": true,
+        "boot_receipts": [
+          {
+            "schema": "sg.controls.boot.v1",
+            "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+            "transaction_id": "b0c6ef30-3d88-4d2d-af46-5d322c0d26a4",
+            "control": {
+              "conditions": [
+                "integer_parameter"
+              ],
+              "control_id": "SG-03-FIFOS",
+              "description": "Restringir abertura insegura de FIFOs em diret\u00f3rios compartilhados",
+              "desired": 2,
+              "editions": [
+                "free",
+                "paid"
+              ],
+              "family": "sysctl",
+              "module_id": "03",
+              "parameter": "fs.protected_fifos",
+              "privilege": "root_broker",
+              "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usu\u00e1rio em diret\u00f3rios sticky grav\u00e1veis pelo grupo ou por todos. Pode afetar aplica\u00e7\u00f5es que compartilham FIFOs nesses diret\u00f3rios; revisar IPC antes da aprova\u00e7\u00e3o. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os e rede n\u00e3o s\u00e3o reconfigurados.",
+              "requires_backup": true,
+              "resource": "sysctl.fs.protected_fifos",
+              "reversible": true,
+              "risk": "medium",
+              "schema_version": 1,
+              "scope": "persistent",
+              "supported_distributions": [
+                "ubuntu",
+                "debian",
+                "rocky"
+              ],
+              "supported_versions": {
+                "debian": [
+                  "13"
+                ],
+                "rocky": [
+                  "10.3"
+                ],
+                "ubuntu": [
+                  "22.04",
+                  "24.04"
+                ]
+              },
+              "version": "1.2.0"
+            },
+            "boot_id": "f34a7e22-f780-48fc-9ff1-d5c9bd37d98b",
+            "actor_uid": 0,
+            "time": "2026-11-27T17:21:47.260542+00:00",
+            "result": {
+              "phase": "boot_applied",
+              "error": null,
+              "value_before": 2,
+              "value_after": 2,
+              "file_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724"
+            },
+            "signature": "ZskOoTxbgxk51TdUIgcoN6jK6SA7+t5tG6NcFz7cx8AhSnydx4lYmOi5m2E7gmiK4UBs4q/gvvz/9WrEMPRoDg=="
+          }
+        ],
+        "local_recoveries": []
+      },
+      "signature": "1kPFlZoF7/SJE6WwjeftTGnfM23gIcCFqOSpRKpv/S+c6YvPRYLoFS4GzU1pZm1rfhcJuO/6mbDVKqDI0bXsDQ=="
+    },
+    "rollback": {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "rollback",
+        "parameter": "SG-03-FIFOS@1.2.0:73e42497d98ada399c24ebccff6bb6e3df02edb45911bb7743efb7b12140e716:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:1",
+        "request_id": "093cb79e-fdff-4be5-807b-dd8be482d03e",
+        "execution_id": "b0c6ef30-3d88-4d2d-af46-5d322c0d26a4",
+        "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+        "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+        "nonce": "2e39185a0bb4dcd59ca8d157f8a315059b069dbe779fed88",
+        "issued_at": "2026-11-27T17:22:19.150733Z",
+        "expires_at": "2026-11-27T17:23:49.150733Z",
+        "signature": "SSO050Qdcok1BGr4jdG6fZp96tNXM509izXxrNOpLN881Uj2fJOHnnhfqMQD8JmEzmyOVhwblOMMYQklFq4tCQ=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-FIFOS",
+        "description": "Restringir abertura insegura de FIFOs em diret\u00f3rios compartilhados",
+        "desired": 2,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "fs.protected_fifos",
+        "privilege": "root_broker",
+        "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usu\u00e1rio em diret\u00f3rios sticky grav\u00e1veis pelo grupo ou por todos. Pode afetar aplica\u00e7\u00f5es que compartilham FIFOs nesses diret\u00f3rios; revisar IPC antes da aprova\u00e7\u00e3o. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os e rede n\u00e3o s\u00e3o reconfigurados.",
+        "requires_backup": true,
+        "resource": "sysctl.fs.protected_fifos",
+        "reversible": true,
+        "risk": "medium",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 2,
+        "value_after": 2,
+        "backup": 1,
+        "phase": "restoring",
+        "boot_id": "f34a7e22-f780-48fc-9ff1-d5c9bd37d98b",
+        "transaction_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "persistence": {
+          "owner_id": "b0c6ef30-3d88-4d2d-af46-5d322c0d26a4",
+          "owner_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-FIFOS.conf",
+          "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "file_matches": false,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": false,
+          "configuration_restored": true,
+          "reboot_required": true,
+          "conflicts": [
+            {
+              "file": "/usr/lib/sysctl.d/50-default.conf",
+              "line": 56,
+              "value": "1",
+              "blocking": false
+            },
+            {
+              "file": "/usr/lib/sysctl.d/99-protect-links.conf",
+              "line": 7,
+              "value": "1",
+              "blocking": false
+            },
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-FIFOS.conf",
+              "line": 1,
+              "value": "1",
+              "blocking": false
+            }
+          ]
+        },
+        "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+        "platform": {
+          "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+          "VERSION_ID": "22.04",
+          "VERSION_CODENAME": "jammy",
+          "ID": "ubuntu"
+        },
+        "applicable": true,
+        "boot_receipts": [
+          {
+            "schema": "sg.controls.boot.v1",
+            "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+            "transaction_id": "b0c6ef30-3d88-4d2d-af46-5d322c0d26a4",
+            "control": {
+              "conditions": [
+                "integer_parameter"
+              ],
+              "control_id": "SG-03-FIFOS",
+              "description": "Restringir abertura insegura de FIFOs em diret\u00f3rios compartilhados",
+              "desired": 2,
+              "editions": [
+                "free",
+                "paid"
+              ],
+              "family": "sysctl",
+              "module_id": "03",
+              "parameter": "fs.protected_fifos",
+              "privilege": "root_broker",
+              "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usu\u00e1rio em diret\u00f3rios sticky grav\u00e1veis pelo grupo ou por todos. Pode afetar aplica\u00e7\u00f5es que compartilham FIFOs nesses diret\u00f3rios; revisar IPC antes da aprova\u00e7\u00e3o. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os e rede n\u00e3o s\u00e3o reconfigurados.",
+              "requires_backup": true,
+              "resource": "sysctl.fs.protected_fifos",
+              "reversible": true,
+              "risk": "medium",
+              "schema_version": 1,
+              "scope": "persistent",
+              "supported_distributions": [
+                "ubuntu",
+                "debian",
+                "rocky"
+              ],
+              "supported_versions": {
+                "debian": [
+                  "13"
+                ],
+                "rocky": [
+                  "10.3"
+                ],
+                "ubuntu": [
+                  "22.04",
+                  "24.04"
+                ]
+              },
+              "version": "1.2.0"
+            },
+            "boot_id": "f34a7e22-f780-48fc-9ff1-d5c9bd37d98b",
+            "actor_uid": 0,
+            "time": "2026-11-27T17:21:47.260542+00:00",
+            "result": {
+              "phase": "boot_applied",
+              "error": null,
+              "value_before": 2,
+              "value_after": 2,
+              "file_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724"
+            },
+            "signature": "ZskOoTxbgxk51TdUIgcoN6jK6SA7+t5tG6NcFz7cx8AhSnydx4lYmOi5m2E7gmiK4UBs4q/gvvz/9WrEMPRoDg=="
+          }
+        ],
+        "local_recoveries": []
+      },
+      "signature": "k3AnTx+bNjoAciXMJeJX4N9NwpBXeBvC6HT5dY6t20feC25fC2Hr3+2RnnTtz8OzNiMqSHtLV/cVlZTnxDumCw=="
+    },
+    "restored": {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "status",
+        "parameter": "SG-03-FIFOS@1.2.0:73e42497d98ada399c24ebccff6bb6e3df02edb45911bb7743efb7b12140e716:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:1",
+        "request_id": "b958d11e-fbae-43d5-8d35-086b8f124213",
+        "execution_id": "b0c6ef30-3d88-4d2d-af46-5d322c0d26a4",
+        "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+        "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+        "nonce": "22311842c7957439de17f7a785cb868de0bd19567dd448cc",
+        "issued_at": "2026-11-27T17:23:47.173161Z",
+        "expires_at": "2026-11-27T17:25:17.173161Z",
+        "signature": "j42lopzSQl+/cMzn72jVXw9b4pym29XtbT7nEWO+hpRrEr3s7ifsZ1ix0G3WnM2ZxtgyUEu8B+2XhPjyntPvCA=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-FIFOS",
+        "description": "Restringir abertura insegura de FIFOs em diret\u00f3rios compartilhados",
+        "desired": 2,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "fs.protected_fifos",
+        "privilege": "root_broker",
+        "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usu\u00e1rio em diret\u00f3rios sticky grav\u00e1veis pelo grupo ou por todos. Pode afetar aplica\u00e7\u00f5es que compartilham FIFOs nesses diret\u00f3rios; revisar IPC antes da aprova\u00e7\u00e3o. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os e rede n\u00e3o s\u00e3o reconfigurados.",
+        "requires_backup": true,
+        "resource": "sysctl.fs.protected_fifos",
+        "reversible": true,
+        "risk": "medium",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 1,
+        "value_after": 1,
+        "backup": 1,
+        "phase": "restored",
+        "boot_id": "8a47f467-c66e-4cbc-8279-652ba4143e6f",
+        "transaction_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "persistence": {
+          "owner_id": "b0c6ef30-3d88-4d2d-af46-5d322c0d26a4",
+          "owner_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-FIFOS.conf",
+          "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "file_matches": false,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": true,
+          "configuration_restored": true,
+          "reboot_required": false,
+          "conflicts": [
+            {
+              "file": "/usr/lib/sysctl.d/50-default.conf",
+              "line": 56,
+              "value": "1",
+              "blocking": false
+            },
+            {
+              "file": "/usr/lib/sysctl.d/99-protect-links.conf",
+              "line": 7,
+              "value": "1",
+              "blocking": false
+            },
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-FIFOS.conf",
+              "line": 1,
+              "value": "1",
+              "blocking": false
+            }
+          ]
+        },
+        "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+        "platform": {
+          "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+          "VERSION_ID": "22.04",
+          "VERSION_CODENAME": "jammy",
+          "ID": "ubuntu"
+        },
+        "applicable": true,
+        "boot_receipts": [],
+        "local_recoveries": []
+      },
+      "signature": "JygynRS/p2wp7Zn9zagA/y0sI+2VwyHe7QWqG4GMk7fJqKg8Yf3VzRGZsODZa01DgyptPHgY/KLWrSft/TINAQ=="
+    },
+    "recovery": {
+      "schema": "sg.controls.local-recovery.v1",
+      "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+      "transaction_id": "b0c6ef30-3d88-4d2d-af46-5d322c0d26a4",
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-FIFOS",
+        "description": "Restringir abertura insegura de FIFOs em diret\u00f3rios compartilhados",
+        "desired": 2,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "fs.protected_fifos",
+        "privilege": "root_broker",
+        "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usu\u00e1rio em diret\u00f3rios sticky grav\u00e1veis pelo grupo ou por todos. Pode afetar aplica\u00e7\u00f5es que compartilham FIFOs nesses diret\u00f3rios; revisar IPC antes da aprova\u00e7\u00e3o. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os e rede n\u00e3o s\u00e3o reconfigurados.",
+        "requires_backup": true,
+        "resource": "sysctl.fs.protected_fifos",
+        "reversible": true,
+        "risk": "medium",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "parameter": "fs.protected_fifos",
+      "binding": "SG-03-FIFOS@1.2.0:73e42497d98ada399c24ebccff6bb6e3df02edb45911bb7743efb7b12140e716:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:1",
+      "actor_uid": 0,
+      "sudo_uid": "1000",
+      "legacy": false,
+      "time": "2026-11-27T17:23:49.404248+00:00",
+      "result": {
+        "value_before": 1,
+        "value_after": 1,
+        "backup": 1,
+        "phase": "restored",
+        "boot_id": "8a47f467-c66e-4cbc-8279-652ba4143e6f",
+        "transaction_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "persistence": {
+          "owner_id": "b0c6ef30-3d88-4d2d-af46-5d322c0d26a4",
+          "owner_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-FIFOS.conf",
+          "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "file_matches": false,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": true,
+          "configuration_restored": true,
+          "reboot_required": false,
+          "conflicts": [
+            {
+              "file": "/usr/lib/sysctl.d/50-default.conf",
+              "line": 56,
+              "value": "1",
+              "blocking": false
+            },
+            {
+              "file": "/usr/lib/sysctl.d/99-protect-links.conf",
+              "line": 7,
+              "value": "1",
+              "blocking": false
+            },
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-FIFOS.conf",
+              "line": 1,
+              "value": "1",
+              "blocking": false
+            }
+          ]
+        }
+      },
+      "signature": "jYDZHz7qZbhi2lWOmE8lN1WVNWx1Vz8UVPBkdsMI+9MUb6NiIZl7eybsHjUGJzBxV0/NPuHzSSgURU5QOSmcBA=="
+    },
+    "fixture_removed": true,
+    "runner_machine": "qual-jammy"
+  },
+  {
+    "machine": "qual-jammy-20261127",
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-HARDLINKS",
+      "description": "Restringir cria\u00e7\u00e3o de hardlinks",
+      "desired": 1,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.protected_hardlinks",
+      "privilege": "root_broker",
+      "rationale": "Restringe links para arquivos de outros usu\u00e1rios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.protected_hardlinks",
+      "reversible": true,
+      "risk": "low",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "native_before_fixture": 1,
+    "fixture": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-HARDLINKS.conf",
+    "before": {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "status",
+        "parameter": "SG-03-HARDLINKS@1.2.0:223e5c3fe074a38db87dd5276cfd952b9868369168a0a1f246d39abec4d7e1a4:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:any",
+        "request_id": "3b9fe949-72ca-40dd-bdd7-7e583b21d16b",
+        "execution_id": "252f75c7-4ff0-4404-ab8d-6d3713dd2245",
+        "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+        "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+        "nonce": "8782e223a78e8c9c05893b65ff34b4e59bead8bf53ed7d4f",
+        "issued_at": "2026-11-27T17:20:41.843187Z",
+        "expires_at": "2026-11-27T17:22:11.843187Z",
+        "signature": "n86DYaAu9C0/oB7QCSrxnBBjTeBlcUV8GHPSdBz+MEcnVEq34mecgYupFMUy01ra6y5U5Wj0viEYtRuhI07ZCA=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-HARDLINKS",
+        "description": "Restringir cria\u00e7\u00e3o de hardlinks",
+        "desired": 1,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "fs.protected_hardlinks",
+        "privilege": "root_broker",
+        "rationale": "Restringe links para arquivos de outros usu\u00e1rios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+        "requires_backup": true,
+        "resource": "sysctl.fs.protected_hardlinks",
+        "reversible": true,
+        "risk": "low",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 0,
+        "value_after": 0,
+        "backup": null,
+        "phase": "unknown",
+        "boot_id": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "transaction_boot": null,
+        "persistence": {
+          "owner_id": null,
+          "owner_boot": null,
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-HARDLINKS.conf",
+          "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "file_matches": false,
+          "original_sha256": null,
+          "installed_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": false,
+          "configuration_restored": false,
+          "reboot_required": false,
+          "conflicts": [
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-HARDLINKS.conf",
+              "line": 1,
+              "value": "0",
+              "blocking": false
+            }
+          ]
+        },
+        "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+        "platform": {
+          "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+          "VERSION_ID": "22.04",
+          "VERSION_CODENAME": "jammy",
+          "ID": "ubuntu"
+        },
+        "applicable": true,
+        "boot_receipts": [],
+        "local_recoveries": []
+      },
+      "signature": "KWwtwnBVLnn/a8zR1gCqB0lE+UmqacuZJcQjQjnboACjd0Tm6bij/ZFGYXykRBS7BjgVraBeCYlwBwbfAb7kCQ=="
+    },
+    "applied": {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "apply",
+        "parameter": "SG-03-HARDLINKS@1.2.0:223e5c3fe074a38db87dd5276cfd952b9868369168a0a1f246d39abec4d7e1a4:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:0",
+        "request_id": "ef9f1b33-8066-46e2-ad31-f019660d2e02",
+        "execution_id": "252f75c7-4ff0-4404-ab8d-6d3713dd2245",
+        "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+        "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+        "nonce": "a654211e06ca3465c1da7cb957858ec0140b3213e7e2ca51",
+        "issued_at": "2026-11-27T17:20:43.700483Z",
+        "expires_at": "2026-11-27T17:22:13.700483Z",
+        "signature": "Sc0+knectohGMVnZ7Kmv8XTTCV/fjtOUc6MSdQPwRxneq1ZgDxelIWeZE/2SdReTqloSNePfnUboDVihr8EoCQ=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-HARDLINKS",
+        "description": "Restringir cria\u00e7\u00e3o de hardlinks",
+        "desired": 1,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "fs.protected_hardlinks",
+        "privilege": "root_broker",
+        "rationale": "Restringe links para arquivos de outros usu\u00e1rios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+        "requires_backup": true,
+        "resource": "sysctl.fs.protected_hardlinks",
+        "reversible": true,
+        "risk": "low",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 0,
+        "value_after": 1,
+        "backup": 0,
+        "phase": "applied",
+        "boot_id": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "transaction_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "persistence": {
+          "owner_id": "252f75c7-4ff0-4404-ab8d-6d3713dd2245",
+          "owner_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-HARDLINKS.conf",
+          "current_file_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22",
+          "file_matches": true,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": false,
+          "configuration_restored": false,
+          "reboot_required": false,
+          "conflicts": [
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-HARDLINKS.conf",
+              "line": 1,
+              "value": "0",
+              "blocking": false
+            }
+          ]
+        },
+        "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+        "platform": {
+          "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+          "VERSION_ID": "22.04",
+          "VERSION_CODENAME": "jammy",
+          "ID": "ubuntu"
+        },
+        "applicable": true,
+        "boot_receipts": [],
+        "local_recoveries": []
+      },
+      "signature": "UTYtbu2wPKPGYlMxu/b7ZToKy1/+99W0yHM8ZjiBMG4zeRsfpGWFL6WM9jTcKmipw3eG1dCZ8YPZmBO/8edMAQ=="
+    },
+    "repeated": {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "apply",
+        "parameter": "SG-03-HARDLINKS@1.2.0:223e5c3fe074a38db87dd5276cfd952b9868369168a0a1f246d39abec4d7e1a4:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:0",
+        "request_id": "f25388c9-01c7-4907-9170-50a9864f0f63",
+        "execution_id": "252f75c7-4ff0-4404-ab8d-6d3713dd2245",
+        "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+        "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+        "nonce": "812786c5fa0f54701e2c701afb7c80d06c8177b4b84a2ff5",
+        "issued_at": "2026-11-27T17:20:45.692035Z",
+        "expires_at": "2026-11-27T17:22:15.692035Z",
+        "signature": "4pi4oDR5lSqEmM86mgrnqPPvAm2CujCe5vucCRRM8sNgaQrtX6zeOzSjiYOS6y3TosxgMc+eP8BUE55v1ou0CQ=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-HARDLINKS",
+        "description": "Restringir cria\u00e7\u00e3o de hardlinks",
+        "desired": 1,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "fs.protected_hardlinks",
+        "privilege": "root_broker",
+        "rationale": "Restringe links para arquivos de outros usu\u00e1rios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+        "requires_backup": true,
+        "resource": "sysctl.fs.protected_hardlinks",
+        "reversible": true,
+        "risk": "low",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 1,
+        "value_after": 1,
+        "backup": 0,
+        "phase": "applied",
+        "boot_id": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "transaction_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "persistence": {
+          "owner_id": "252f75c7-4ff0-4404-ab8d-6d3713dd2245",
+          "owner_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-HARDLINKS.conf",
+          "current_file_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22",
+          "file_matches": true,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": false,
+          "configuration_restored": false,
+          "reboot_required": false,
+          "conflicts": [
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-HARDLINKS.conf",
+              "line": 1,
+              "value": "0",
+              "blocking": false
+            }
+          ]
+        },
+        "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+        "platform": {
+          "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+          "VERSION_ID": "22.04",
+          "VERSION_CODENAME": "jammy",
+          "ID": "ubuntu"
+        },
+        "applicable": true,
+        "boot_receipts": [],
+        "local_recoveries": []
+      },
+      "signature": "9ThmKqLVpknP3TU4OeBhiW7ottfBmLcs2CZNd+1JkUQrzPiKUebUO2nNLkM1zrOBtUgjXdN89cAJtcAp0USDCw=="
+    },
+    "booted": {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "status",
+        "parameter": "SG-03-HARDLINKS@1.2.0:223e5c3fe074a38db87dd5276cfd952b9868369168a0a1f246d39abec4d7e1a4:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:0",
+        "request_id": "1106841f-be09-46a5-99a3-b0dfb340f988",
+        "execution_id": "252f75c7-4ff0-4404-ab8d-6d3713dd2245",
+        "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+        "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+        "nonce": "6ec8ada8fa0628d82407c99734c2105e8ca2ee931c3012dc",
+        "issued_at": "2026-11-27T17:22:20.852290Z",
+        "expires_at": "2026-11-27T17:23:50.852290Z",
+        "signature": "gac1CR2DFQE+n/xl55E37/ZtP9bewuOKMuJotlJg1CY/bAf3qVYm/hYBo2/0C0Yuhj069DUdakWsqa6yQPk5Ag=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-HARDLINKS",
+        "description": "Restringir cria\u00e7\u00e3o de hardlinks",
+        "desired": 1,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "fs.protected_hardlinks",
+        "privilege": "root_broker",
+        "rationale": "Restringe links para arquivos de outros usu\u00e1rios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+        "requires_backup": true,
+        "resource": "sysctl.fs.protected_hardlinks",
+        "reversible": true,
+        "risk": "low",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 1,
+        "value_after": 1,
+        "backup": 0,
+        "phase": "applied",
+        "boot_id": "f34a7e22-f780-48fc-9ff1-d5c9bd37d98b",
+        "transaction_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "persistence": {
+          "owner_id": "252f75c7-4ff0-4404-ab8d-6d3713dd2245",
+          "owner_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-HARDLINKS.conf",
+          "current_file_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22",
+          "file_matches": true,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22",
+          "verified_after_reboot": true,
+          "restoration_verified_after_reboot": false,
+          "configuration_restored": false,
+          "reboot_required": false,
+          "conflicts": [
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-HARDLINKS.conf",
+              "line": 1,
+              "value": "0",
+              "blocking": false
+            }
+          ]
+        },
+        "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+        "platform": {
+          "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+          "VERSION_ID": "22.04",
+          "VERSION_CODENAME": "jammy",
+          "ID": "ubuntu"
+        },
+        "applicable": true,
+        "boot_receipts": [
+          {
+            "schema": "sg.controls.boot.v1",
+            "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+            "transaction_id": "252f75c7-4ff0-4404-ab8d-6d3713dd2245",
+            "control": {
+              "conditions": [
+                "integer_parameter"
+              ],
+              "control_id": "SG-03-HARDLINKS",
+              "description": "Restringir cria\u00e7\u00e3o de hardlinks",
+              "desired": 1,
+              "editions": [
+                "free",
+                "paid"
+              ],
+              "family": "sysctl",
+              "module_id": "03",
+              "parameter": "fs.protected_hardlinks",
+              "privilege": "root_broker",
+              "rationale": "Restringe links para arquivos de outros usu\u00e1rios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+              "requires_backup": true,
+              "resource": "sysctl.fs.protected_hardlinks",
+              "reversible": true,
+              "risk": "low",
+              "schema_version": 1,
+              "scope": "persistent",
+              "supported_distributions": [
+                "ubuntu",
+                "debian",
+                "rocky"
+              ],
+              "supported_versions": {
+                "debian": [
+                  "13"
+                ],
+                "rocky": [
+                  "10.3"
+                ],
+                "ubuntu": [
+                  "22.04",
+                  "24.04"
+                ]
+              },
+              "version": "1.2.0"
+            },
+            "boot_id": "f34a7e22-f780-48fc-9ff1-d5c9bd37d98b",
+            "actor_uid": 0,
+            "time": "2026-11-27T17:21:47.302790+00:00",
+            "result": {
+              "phase": "boot_applied",
+              "error": null,
+              "value_before": 1,
+              "value_after": 1,
+              "file_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22"
+            },
+            "signature": "zH1FgsATh3XIRi/tmReBLJaRkAleJ1kJ08fubH/cq669UNSe1akzb9F4iNMaoA8Si+zuvQQq/e8Z0zXk9ljeDw=="
+          }
+        ],
+        "local_recoveries": []
+      },
+      "signature": "CKbhM4uOEjJuyIQKfUm2KSa9KvMG4DBNoxoZLmByzwcquAUkp2d1Lyt8oTxojDPzkLg2QuENhTYmibQcOwdkDA=="
+    },
+    "rollback": {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "rollback",
+        "parameter": "SG-03-HARDLINKS@1.2.0:223e5c3fe074a38db87dd5276cfd952b9868369168a0a1f246d39abec4d7e1a4:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:0",
+        "request_id": "020737d2-92d0-49e8-9cd8-5e83d3c39caa",
+        "execution_id": "252f75c7-4ff0-4404-ab8d-6d3713dd2245",
+        "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+        "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+        "nonce": "220666dce0e7f808c6b3a30d4a987e810a74c9daf18229ec",
+        "issued_at": "2026-11-27T17:22:22.483367Z",
+        "expires_at": "2026-11-27T17:23:52.483367Z",
+        "signature": "Pe876W9oJdoct63DnrlqqiWr4Om010BefMhHBiSHn+VLYMD4NheYLXxFgKR0proJNd7XdK9h1b5lQB9AZE3QDQ=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-HARDLINKS",
+        "description": "Restringir cria\u00e7\u00e3o de hardlinks",
+        "desired": 1,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "fs.protected_hardlinks",
+        "privilege": "root_broker",
+        "rationale": "Restringe links para arquivos de outros usu\u00e1rios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+        "requires_backup": true,
+        "resource": "sysctl.fs.protected_hardlinks",
+        "reversible": true,
+        "risk": "low",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 1,
+        "value_after": 1,
+        "backup": 0,
+        "phase": "restoring",
+        "boot_id": "f34a7e22-f780-48fc-9ff1-d5c9bd37d98b",
+        "transaction_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "persistence": {
+          "owner_id": "252f75c7-4ff0-4404-ab8d-6d3713dd2245",
+          "owner_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-HARDLINKS.conf",
+          "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "file_matches": false,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": false,
+          "configuration_restored": true,
+          "reboot_required": true,
+          "conflicts": [
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-HARDLINKS.conf",
+              "line": 1,
+              "value": "0",
+              "blocking": false
+            }
+          ]
+        },
+        "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+        "platform": {
+          "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+          "VERSION_ID": "22.04",
+          "VERSION_CODENAME": "jammy",
+          "ID": "ubuntu"
+        },
+        "applicable": true,
+        "boot_receipts": [
+          {
+            "schema": "sg.controls.boot.v1",
+            "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+            "transaction_id": "252f75c7-4ff0-4404-ab8d-6d3713dd2245",
+            "control": {
+              "conditions": [
+                "integer_parameter"
+              ],
+              "control_id": "SG-03-HARDLINKS",
+              "description": "Restringir cria\u00e7\u00e3o de hardlinks",
+              "desired": 1,
+              "editions": [
+                "free",
+                "paid"
+              ],
+              "family": "sysctl",
+              "module_id": "03",
+              "parameter": "fs.protected_hardlinks",
+              "privilege": "root_broker",
+              "rationale": "Restringe links para arquivos de outros usu\u00e1rios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+              "requires_backup": true,
+              "resource": "sysctl.fs.protected_hardlinks",
+              "reversible": true,
+              "risk": "low",
+              "schema_version": 1,
+              "scope": "persistent",
+              "supported_distributions": [
+                "ubuntu",
+                "debian",
+                "rocky"
+              ],
+              "supported_versions": {
+                "debian": [
+                  "13"
+                ],
+                "rocky": [
+                  "10.3"
+                ],
+                "ubuntu": [
+                  "22.04",
+                  "24.04"
+                ]
+              },
+              "version": "1.2.0"
+            },
+            "boot_id": "f34a7e22-f780-48fc-9ff1-d5c9bd37d98b",
+            "actor_uid": 0,
+            "time": "2026-11-27T17:21:47.302790+00:00",
+            "result": {
+              "phase": "boot_applied",
+              "error": null,
+              "value_before": 1,
+              "value_after": 1,
+              "file_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22"
+            },
+            "signature": "zH1FgsATh3XIRi/tmReBLJaRkAleJ1kJ08fubH/cq669UNSe1akzb9F4iNMaoA8Si+zuvQQq/e8Z0zXk9ljeDw=="
+          }
+        ],
+        "local_recoveries": []
+      },
+      "signature": "ZIh2/4jgm2HmZiEafTOJ33R1vyeu/lOYczxqz9b+ZofK4jtELSvhzSjrEaxVgrwQM734QBFFt1Rx2CNPW8XYBQ=="
+    },
+    "restored": {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "status",
+        "parameter": "SG-03-HARDLINKS@1.2.0:223e5c3fe074a38db87dd5276cfd952b9868369168a0a1f246d39abec4d7e1a4:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:0",
+        "request_id": "08a8cfd9-e78c-4811-bc04-073479012da0",
+        "execution_id": "252f75c7-4ff0-4404-ab8d-6d3713dd2245",
+        "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+        "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+        "nonce": "d8bbdc2acd832696c06d1de5f5a6d28bc5646bc50d3f1d8b",
+        "issued_at": "2026-11-27T17:23:51.287736Z",
+        "expires_at": "2026-11-27T17:25:21.287736Z",
+        "signature": "yPNauZI5+4Oo6hBN3AkIxahbMKeyK3iNrU2SpmCLhRjfZeyjgMIaJm+zKdQeq9T1YpQwzgv3XZA5S/qzHxqGCw=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-HARDLINKS",
+        "description": "Restringir cria\u00e7\u00e3o de hardlinks",
+        "desired": 1,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "fs.protected_hardlinks",
+        "privilege": "root_broker",
+        "rationale": "Restringe links para arquivos de outros usu\u00e1rios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+        "requires_backup": true,
+        "resource": "sysctl.fs.protected_hardlinks",
+        "reversible": true,
+        "risk": "low",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 0,
+        "value_after": 0,
+        "backup": 0,
+        "phase": "restored",
+        "boot_id": "8a47f467-c66e-4cbc-8279-652ba4143e6f",
+        "transaction_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "persistence": {
+          "owner_id": "252f75c7-4ff0-4404-ab8d-6d3713dd2245",
+          "owner_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-HARDLINKS.conf",
+          "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "file_matches": false,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": true,
+          "configuration_restored": true,
+          "reboot_required": false,
+          "conflicts": [
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-HARDLINKS.conf",
+              "line": 1,
+              "value": "0",
+              "blocking": false
+            }
+          ]
+        },
+        "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+        "platform": {
+          "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+          "VERSION_ID": "22.04",
+          "VERSION_CODENAME": "jammy",
+          "ID": "ubuntu"
+        },
+        "applicable": true,
+        "boot_receipts": [],
+        "local_recoveries": []
+      },
+      "signature": "eznnnedbK++XwCh+/sEmnQ9REV/Ej9XHQxPeKsDZjt3EtiMelBKAqLSZthAH8ch4r36pQirbt9xgpjeIyUNBDA=="
+    },
+    "recovery": {
+      "schema": "sg.controls.local-recovery.v1",
+      "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+      "transaction_id": "252f75c7-4ff0-4404-ab8d-6d3713dd2245",
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-HARDLINKS",
+        "description": "Restringir cria\u00e7\u00e3o de hardlinks",
+        "desired": 1,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "fs.protected_hardlinks",
+        "privilege": "root_broker",
+        "rationale": "Restringe links para arquivos de outros usu\u00e1rios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+        "requires_backup": true,
+        "resource": "sysctl.fs.protected_hardlinks",
+        "reversible": true,
+        "risk": "low",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "parameter": "fs.protected_hardlinks",
+      "binding": "SG-03-HARDLINKS@1.2.0:223e5c3fe074a38db87dd5276cfd952b9868369168a0a1f246d39abec4d7e1a4:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:0",
+      "actor_uid": 0,
+      "sudo_uid": "1000",
+      "legacy": false,
+      "time": "2026-11-27T17:23:53.591724+00:00",
+      "result": {
+        "value_before": 0,
+        "value_after": 0,
+        "backup": 0,
+        "phase": "restored",
+        "boot_id": "8a47f467-c66e-4cbc-8279-652ba4143e6f",
+        "transaction_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "persistence": {
+          "owner_id": "252f75c7-4ff0-4404-ab8d-6d3713dd2245",
+          "owner_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-HARDLINKS.conf",
+          "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "file_matches": false,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": true,
+          "configuration_restored": true,
+          "reboot_required": false,
+          "conflicts": [
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-HARDLINKS.conf",
+              "line": 1,
+              "value": "0",
+              "blocking": false
+            }
+          ]
+        }
+      },
+      "signature": "v0nerYFarbpRBizEO/tCO3wb5y/rAGZmMricQ0tEi3MSaITq8qZR9kCB1AhRALkqdhxJnFjXpebVIRAYfhZfAA=="
+    },
+    "fixture_removed": true,
+    "runner_machine": "qual-jammy"
+  },
+  {
+    "machine": "qual-jammy-20261127",
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-KPTR",
+      "description": "Restringir exposi\u00e7\u00e3o de endere\u00e7os do kernel",
+      "desired": 2,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "kernel.kptr_restrict",
+      "privilege": "root_broker",
+      "rationale": "Reduz a divulga\u00e7\u00e3o de endere\u00e7os do kernel, inclusive em interfaces privilegiadas. Pode limitar depura\u00e7\u00e3o, profiling e ferramentas que dependem de s\u00edmbolos do kernel; revisar essas aplica\u00e7\u00f5es antes de aprovar. Configura\u00e7\u00e3o persistente, com backup e recupera\u00e7\u00e3o pelo journal; a restaura\u00e7\u00e3o ap\u00f3s outro boot exige nova reinicializa\u00e7\u00e3o e confer\u00eancia.",
+      "requires_backup": true,
+      "resource": "sysctl.kernel.kptr_restrict",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "native_before_fixture": 1,
+    "fixture": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-KPTR.conf",
+    "before": {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "status",
+        "parameter": "SG-03-KPTR@1.2.0:509d1613dea125a781a81564af17c6cfbd025d44cc452bb8b2a3271e6b8aa228:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:any",
+        "request_id": "3259356b-49dc-4db7-a12e-9119b84432b0",
+        "execution_id": "168398b9-23fc-4bf1-94a1-00094bb0fd7c",
+        "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+        "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+        "nonce": "fc11a75dea573d6921bfcc4e25ae102fe28f3a6e4980cf86",
+        "issued_at": "2026-11-27T17:20:49.009485Z",
+        "expires_at": "2026-11-27T17:22:19.009485Z",
+        "signature": "SBt9b7CRbl5QMzk87woe6U3a06JY7mQcAENLeAWE1GHkNJ45nShanV/ag30wiUz/xBrq7+K96Dnyxb23EilhBQ=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-KPTR",
+        "description": "Restringir exposi\u00e7\u00e3o de endere\u00e7os do kernel",
+        "desired": 2,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "kernel.kptr_restrict",
+        "privilege": "root_broker",
+        "rationale": "Reduz a divulga\u00e7\u00e3o de endere\u00e7os do kernel, inclusive em interfaces privilegiadas. Pode limitar depura\u00e7\u00e3o, profiling e ferramentas que dependem de s\u00edmbolos do kernel; revisar essas aplica\u00e7\u00f5es antes de aprovar. Configura\u00e7\u00e3o persistente, com backup e recupera\u00e7\u00e3o pelo journal; a restaura\u00e7\u00e3o ap\u00f3s outro boot exige nova reinicializa\u00e7\u00e3o e confer\u00eancia.",
+        "requires_backup": true,
+        "resource": "sysctl.kernel.kptr_restrict",
+        "reversible": true,
+        "risk": "medium",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 1,
+        "value_after": 1,
+        "backup": null,
+        "phase": "unknown",
+        "boot_id": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "transaction_boot": null,
+        "persistence": {
+          "owner_id": null,
+          "owner_boot": null,
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-KPTR.conf",
+          "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "file_matches": false,
+          "original_sha256": null,
+          "installed_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": false,
+          "configuration_restored": false,
+          "reboot_required": false,
+          "conflicts": [
+            {
+              "file": "/etc/sysctl.d/10-kernel-hardening.conf",
+              "line": 15,
+              "value": "1",
+              "blocking": false
+            },
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-KPTR.conf",
+              "line": 1,
+              "value": "1",
+              "blocking": false
+            }
+          ]
+        },
+        "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+        "platform": {
+          "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+          "VERSION_ID": "22.04",
+          "VERSION_CODENAME": "jammy",
+          "ID": "ubuntu"
+        },
+        "applicable": true,
+        "boot_receipts": [],
+        "local_recoveries": []
+      },
+      "signature": "EPexyiLcrg+3RnqCfRZbrnPQkVdC3t4fs7Ehos2UEsOeO8ay5VHINrq8UHe0uUUHlzwelnxhwWE93ybCpOClCQ=="
+    },
+    "applied": {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "apply",
+        "parameter": "SG-03-KPTR@1.2.0:509d1613dea125a781a81564af17c6cfbd025d44cc452bb8b2a3271e6b8aa228:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:1",
+        "request_id": "07afca0c-6144-45d8-a59f-fb34ac2fc3a4",
+        "execution_id": "168398b9-23fc-4bf1-94a1-00094bb0fd7c",
+        "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+        "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+        "nonce": "26abca94f459ea42af20cfab8271ce5c031218b3d64ae6ce",
+        "issued_at": "2026-11-27T17:20:50.874708Z",
+        "expires_at": "2026-11-27T17:22:20.874708Z",
+        "signature": "w6oOJWWMCjnlH6y3I8PcsJovB2CTDirOi/nZ+7bycHAyVhC5vK3NF6Krg2n6IIJnHa+ioES7mFeZ0upVKXdZBw=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-KPTR",
+        "description": "Restringir exposi\u00e7\u00e3o de endere\u00e7os do kernel",
+        "desired": 2,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "kernel.kptr_restrict",
+        "privilege": "root_broker",
+        "rationale": "Reduz a divulga\u00e7\u00e3o de endere\u00e7os do kernel, inclusive em interfaces privilegiadas. Pode limitar depura\u00e7\u00e3o, profiling e ferramentas que dependem de s\u00edmbolos do kernel; revisar essas aplica\u00e7\u00f5es antes de aprovar. Configura\u00e7\u00e3o persistente, com backup e recupera\u00e7\u00e3o pelo journal; a restaura\u00e7\u00e3o ap\u00f3s outro boot exige nova reinicializa\u00e7\u00e3o e confer\u00eancia.",
+        "requires_backup": true,
+        "resource": "sysctl.kernel.kptr_restrict",
+        "reversible": true,
+        "risk": "medium",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 1,
+        "value_after": 2,
+        "backup": 1,
+        "phase": "applied",
+        "boot_id": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "transaction_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "persistence": {
+          "owner_id": "168398b9-23fc-4bf1-94a1-00094bb0fd7c",
+          "owner_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-KPTR.conf",
+          "current_file_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+          "file_matches": true,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": false,
+          "configuration_restored": false,
+          "reboot_required": false,
+          "conflicts": [
+            {
+              "file": "/etc/sysctl.d/10-kernel-hardening.conf",
+              "line": 15,
+              "value": "1",
+              "blocking": false
+            },
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-KPTR.conf",
+              "line": 1,
+              "value": "1",
+              "blocking": false
+            }
+          ]
+        },
+        "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+        "platform": {
+          "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+          "VERSION_ID": "22.04",
+          "VERSION_CODENAME": "jammy",
+          "ID": "ubuntu"
+        },
+        "applicable": true,
+        "boot_receipts": [],
+        "local_recoveries": []
+      },
+      "signature": "1lnkEQ0hc542ceNQDiPJU2gBVo3C1ubRXe0SVNUr44b7lbItGZCqIKgkI4xl5rrqK8nmunNBCEqzLq5JArMoDA=="
+    },
+    "repeated": {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "apply",
+        "parameter": "SG-03-KPTR@1.2.0:509d1613dea125a781a81564af17c6cfbd025d44cc452bb8b2a3271e6b8aa228:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:1",
+        "request_id": "df688854-c045-47a3-93e1-d2821394ea98",
+        "execution_id": "168398b9-23fc-4bf1-94a1-00094bb0fd7c",
+        "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+        "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+        "nonce": "1685629533e4dea10ed77f1723bcc97bd4e68a00ca25bc8e",
+        "issued_at": "2026-11-27T17:20:52.668908Z",
+        "expires_at": "2026-11-27T17:22:22.668908Z",
+        "signature": "tR/pCMxRL41BDWO7PJKij9L8ENhQL770RVUMDc41wVE9C4/sVHwcZ1oek9jHtiMuGq8ikqFa0ML+1Lu6O0WUCQ=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-KPTR",
+        "description": "Restringir exposi\u00e7\u00e3o de endere\u00e7os do kernel",
+        "desired": 2,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "kernel.kptr_restrict",
+        "privilege": "root_broker",
+        "rationale": "Reduz a divulga\u00e7\u00e3o de endere\u00e7os do kernel, inclusive em interfaces privilegiadas. Pode limitar depura\u00e7\u00e3o, profiling e ferramentas que dependem de s\u00edmbolos do kernel; revisar essas aplica\u00e7\u00f5es antes de aprovar. Configura\u00e7\u00e3o persistente, com backup e recupera\u00e7\u00e3o pelo journal; a restaura\u00e7\u00e3o ap\u00f3s outro boot exige nova reinicializa\u00e7\u00e3o e confer\u00eancia.",
+        "requires_backup": true,
+        "resource": "sysctl.kernel.kptr_restrict",
+        "reversible": true,
+        "risk": "medium",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 2,
+        "value_after": 2,
+        "backup": 1,
+        "phase": "applied",
+        "boot_id": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "transaction_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "persistence": {
+          "owner_id": "168398b9-23fc-4bf1-94a1-00094bb0fd7c",
+          "owner_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-KPTR.conf",
+          "current_file_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+          "file_matches": true,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": false,
+          "configuration_restored": false,
+          "reboot_required": false,
+          "conflicts": [
+            {
+              "file": "/etc/sysctl.d/10-kernel-hardening.conf",
+              "line": 15,
+              "value": "1",
+              "blocking": false
+            },
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-KPTR.conf",
+              "line": 1,
+              "value": "1",
+              "blocking": false
+            }
+          ]
+        },
+        "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+        "platform": {
+          "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+          "VERSION_ID": "22.04",
+          "VERSION_CODENAME": "jammy",
+          "ID": "ubuntu"
+        },
+        "applicable": true,
+        "boot_receipts": [],
+        "local_recoveries": []
+      },
+      "signature": "OIS9lCwNApId4T0qL1A+UHKKZIzZAB4pFPAF7y4YVB06o6HeKX3RaAp8dVJdq6L4bzKIbez3vH+NOd3+ZZOeBA=="
+    },
+    "booted": {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "status",
+        "parameter": "SG-03-KPTR@1.2.0:509d1613dea125a781a81564af17c6cfbd025d44cc452bb8b2a3271e6b8aa228:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:1",
+        "request_id": "a076aa4f-81d2-49a6-ac12-d480553fae3f",
+        "execution_id": "168398b9-23fc-4bf1-94a1-00094bb0fd7c",
+        "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+        "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+        "nonce": "73f1adfd301d57e28d44ae11d0a6a5a8170ca4995992dfb3",
+        "issued_at": "2026-11-27T17:22:24.316577Z",
+        "expires_at": "2026-11-27T17:23:54.316577Z",
+        "signature": "+mmdeXko/yBsrOy3PBxlcI1toxojNUiP3WKVbUiIyk+4vY2Qu876DRAACDHtYCPoPKkZghSJOCLge0CJCFg4AA=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-KPTR",
+        "description": "Restringir exposi\u00e7\u00e3o de endere\u00e7os do kernel",
+        "desired": 2,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "kernel.kptr_restrict",
+        "privilege": "root_broker",
+        "rationale": "Reduz a divulga\u00e7\u00e3o de endere\u00e7os do kernel, inclusive em interfaces privilegiadas. Pode limitar depura\u00e7\u00e3o, profiling e ferramentas que dependem de s\u00edmbolos do kernel; revisar essas aplica\u00e7\u00f5es antes de aprovar. Configura\u00e7\u00e3o persistente, com backup e recupera\u00e7\u00e3o pelo journal; a restaura\u00e7\u00e3o ap\u00f3s outro boot exige nova reinicializa\u00e7\u00e3o e confer\u00eancia.",
+        "requires_backup": true,
+        "resource": "sysctl.kernel.kptr_restrict",
+        "reversible": true,
+        "risk": "medium",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 2,
+        "value_after": 2,
+        "backup": 1,
+        "phase": "applied",
+        "boot_id": "f34a7e22-f780-48fc-9ff1-d5c9bd37d98b",
+        "transaction_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "persistence": {
+          "owner_id": "168398b9-23fc-4bf1-94a1-00094bb0fd7c",
+          "owner_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-KPTR.conf",
+          "current_file_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+          "file_matches": true,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+          "verified_after_reboot": true,
+          "restoration_verified_after_reboot": false,
+          "configuration_restored": false,
+          "reboot_required": false,
+          "conflicts": [
+            {
+              "file": "/etc/sysctl.d/10-kernel-hardening.conf",
+              "line": 15,
+              "value": "1",
+              "blocking": false
+            },
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-KPTR.conf",
+              "line": 1,
+              "value": "1",
+              "blocking": false
+            }
+          ]
+        },
+        "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+        "platform": {
+          "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+          "VERSION_ID": "22.04",
+          "VERSION_CODENAME": "jammy",
+          "ID": "ubuntu"
+        },
+        "applicable": true,
+        "boot_receipts": [
+          {
+            "schema": "sg.controls.boot.v1",
+            "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+            "transaction_id": "168398b9-23fc-4bf1-94a1-00094bb0fd7c",
+            "control": {
+              "conditions": [
+                "integer_parameter"
+              ],
+              "control_id": "SG-03-KPTR",
+              "description": "Restringir exposi\u00e7\u00e3o de endere\u00e7os do kernel",
+              "desired": 2,
+              "editions": [
+                "free",
+                "paid"
+              ],
+              "family": "sysctl",
+              "module_id": "03",
+              "parameter": "kernel.kptr_restrict",
+              "privilege": "root_broker",
+              "rationale": "Reduz a divulga\u00e7\u00e3o de endere\u00e7os do kernel, inclusive em interfaces privilegiadas. Pode limitar depura\u00e7\u00e3o, profiling e ferramentas que dependem de s\u00edmbolos do kernel; revisar essas aplica\u00e7\u00f5es antes de aprovar. Configura\u00e7\u00e3o persistente, com backup e recupera\u00e7\u00e3o pelo journal; a restaura\u00e7\u00e3o ap\u00f3s outro boot exige nova reinicializa\u00e7\u00e3o e confer\u00eancia.",
+              "requires_backup": true,
+              "resource": "sysctl.kernel.kptr_restrict",
+              "reversible": true,
+              "risk": "medium",
+              "schema_version": 1,
+              "scope": "persistent",
+              "supported_distributions": [
+                "ubuntu",
+                "debian",
+                "rocky"
+              ],
+              "supported_versions": {
+                "debian": [
+                  "13"
+                ],
+                "rocky": [
+                  "10.3"
+                ],
+                "ubuntu": [
+                  "22.04",
+                  "24.04"
+                ]
+              },
+              "version": "1.2.0"
+            },
+            "boot_id": "f34a7e22-f780-48fc-9ff1-d5c9bd37d98b",
+            "actor_uid": 0,
+            "time": "2026-11-27T17:21:47.347895+00:00",
+            "result": {
+              "phase": "boot_applied",
+              "error": null,
+              "value_before": 2,
+              "value_after": 2,
+              "file_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f"
+            },
+            "signature": "dLNn8/YaXEgQxoNMpPAb6Ff8B0/URZfSJlzUrKqJNL6x2Tvnsci3odnJMZuTsTfJNfDdZ/U5zR4Sjz4KUJ/fBg=="
+          }
+        ],
+        "local_recoveries": []
+      },
+      "signature": "0rguMB82ypxxUHm1+Wf2mfMeTUo7ko2o+D0X7w8ocliw8qzH6qBvq4iMIq6zvDO+MYgMtFa8U5KyTM2/MRBSBA=="
+    },
+    "rollback": {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "rollback",
+        "parameter": "SG-03-KPTR@1.2.0:509d1613dea125a781a81564af17c6cfbd025d44cc452bb8b2a3271e6b8aa228:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:1",
+        "request_id": "663b7e35-a1f2-4969-9d68-eec95e58d1a6",
+        "execution_id": "168398b9-23fc-4bf1-94a1-00094bb0fd7c",
+        "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+        "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+        "nonce": "583c8b9a0d28905705a0d935e699c02aa911f8cd0e157093",
+        "issued_at": "2026-11-27T17:22:26.062874Z",
+        "expires_at": "2026-11-27T17:23:56.062874Z",
+        "signature": "uXnq62t24WYKebtE7ZavbsprYnm16yj5d7BfgGSddO55SL3qia7su8kY+jpEtPZ7ypvTzTC7UhomnPXfXpctAg=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-KPTR",
+        "description": "Restringir exposi\u00e7\u00e3o de endere\u00e7os do kernel",
+        "desired": 2,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "kernel.kptr_restrict",
+        "privilege": "root_broker",
+        "rationale": "Reduz a divulga\u00e7\u00e3o de endere\u00e7os do kernel, inclusive em interfaces privilegiadas. Pode limitar depura\u00e7\u00e3o, profiling e ferramentas que dependem de s\u00edmbolos do kernel; revisar essas aplica\u00e7\u00f5es antes de aprovar. Configura\u00e7\u00e3o persistente, com backup e recupera\u00e7\u00e3o pelo journal; a restaura\u00e7\u00e3o ap\u00f3s outro boot exige nova reinicializa\u00e7\u00e3o e confer\u00eancia.",
+        "requires_backup": true,
+        "resource": "sysctl.kernel.kptr_restrict",
+        "reversible": true,
+        "risk": "medium",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 2,
+        "value_after": 2,
+        "backup": 1,
+        "phase": "restoring",
+        "boot_id": "f34a7e22-f780-48fc-9ff1-d5c9bd37d98b",
+        "transaction_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "persistence": {
+          "owner_id": "168398b9-23fc-4bf1-94a1-00094bb0fd7c",
+          "owner_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-KPTR.conf",
+          "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "file_matches": false,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": false,
+          "configuration_restored": true,
+          "reboot_required": true,
+          "conflicts": [
+            {
+              "file": "/etc/sysctl.d/10-kernel-hardening.conf",
+              "line": 15,
+              "value": "1",
+              "blocking": false
+            },
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-KPTR.conf",
+              "line": 1,
+              "value": "1",
+              "blocking": false
+            }
+          ]
+        },
+        "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+        "platform": {
+          "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+          "VERSION_ID": "22.04",
+          "VERSION_CODENAME": "jammy",
+          "ID": "ubuntu"
+        },
+        "applicable": true,
+        "boot_receipts": [
+          {
+            "schema": "sg.controls.boot.v1",
+            "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+            "transaction_id": "168398b9-23fc-4bf1-94a1-00094bb0fd7c",
+            "control": {
+              "conditions": [
+                "integer_parameter"
+              ],
+              "control_id": "SG-03-KPTR",
+              "description": "Restringir exposi\u00e7\u00e3o de endere\u00e7os do kernel",
+              "desired": 2,
+              "editions": [
+                "free",
+                "paid"
+              ],
+              "family": "sysctl",
+              "module_id": "03",
+              "parameter": "kernel.kptr_restrict",
+              "privilege": "root_broker",
+              "rationale": "Reduz a divulga\u00e7\u00e3o de endere\u00e7os do kernel, inclusive em interfaces privilegiadas. Pode limitar depura\u00e7\u00e3o, profiling e ferramentas que dependem de s\u00edmbolos do kernel; revisar essas aplica\u00e7\u00f5es antes de aprovar. Configura\u00e7\u00e3o persistente, com backup e recupera\u00e7\u00e3o pelo journal; a restaura\u00e7\u00e3o ap\u00f3s outro boot exige nova reinicializa\u00e7\u00e3o e confer\u00eancia.",
+              "requires_backup": true,
+              "resource": "sysctl.kernel.kptr_restrict",
+              "reversible": true,
+              "risk": "medium",
+              "schema_version": 1,
+              "scope": "persistent",
+              "supported_distributions": [
+                "ubuntu",
+                "debian",
+                "rocky"
+              ],
+              "supported_versions": {
+                "debian": [
+                  "13"
+                ],
+                "rocky": [
+                  "10.3"
+                ],
+                "ubuntu": [
+                  "22.04",
+                  "24.04"
+                ]
+              },
+              "version": "1.2.0"
+            },
+            "boot_id": "f34a7e22-f780-48fc-9ff1-d5c9bd37d98b",
+            "actor_uid": 0,
+            "time": "2026-11-27T17:21:47.347895+00:00",
+            "result": {
+              "phase": "boot_applied",
+              "error": null,
+              "value_before": 2,
+              "value_after": 2,
+              "file_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f"
+            },
+            "signature": "dLNn8/YaXEgQxoNMpPAb6Ff8B0/URZfSJlzUrKqJNL6x2Tvnsci3odnJMZuTsTfJNfDdZ/U5zR4Sjz4KUJ/fBg=="
+          }
+        ],
+        "local_recoveries": []
+      },
+      "signature": "ltql/D3ODkrr5l6ebGbFnzNGYCeZGoH2PF+H6tOsjAFYbIOHveLrLnZrlqJ1xQQhhiOB9QCRDnsvhtdHRxVnBQ=="
+    },
+    "restored": {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "status",
+        "parameter": "SG-03-KPTR@1.2.0:509d1613dea125a781a81564af17c6cfbd025d44cc452bb8b2a3271e6b8aa228:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:1",
+        "request_id": "710f3fbd-0b68-4f7a-ace4-a5d5c5911b9a",
+        "execution_id": "168398b9-23fc-4bf1-94a1-00094bb0fd7c",
+        "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+        "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+        "nonce": "1bfc5100c3223cd75708c57dd52fb949081b2e6e0590cb64",
+        "issued_at": "2026-11-27T17:23:55.459756Z",
+        "expires_at": "2026-11-27T17:25:25.459756Z",
+        "signature": "WbMnmNhzLCSZjTjUhBTiYYg6NRgKvpjE8eQ84JZjT3/U1z3D6wlPwzRXH0CyBVrybujupsfEPJoL7BCZJ9qrAg=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-KPTR",
+        "description": "Restringir exposi\u00e7\u00e3o de endere\u00e7os do kernel",
+        "desired": 2,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "kernel.kptr_restrict",
+        "privilege": "root_broker",
+        "rationale": "Reduz a divulga\u00e7\u00e3o de endere\u00e7os do kernel, inclusive em interfaces privilegiadas. Pode limitar depura\u00e7\u00e3o, profiling e ferramentas que dependem de s\u00edmbolos do kernel; revisar essas aplica\u00e7\u00f5es antes de aprovar. Configura\u00e7\u00e3o persistente, com backup e recupera\u00e7\u00e3o pelo journal; a restaura\u00e7\u00e3o ap\u00f3s outro boot exige nova reinicializa\u00e7\u00e3o e confer\u00eancia.",
+        "requires_backup": true,
+        "resource": "sysctl.kernel.kptr_restrict",
+        "reversible": true,
+        "risk": "medium",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 1,
+        "value_after": 1,
+        "backup": 1,
+        "phase": "restored",
+        "boot_id": "8a47f467-c66e-4cbc-8279-652ba4143e6f",
+        "transaction_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "persistence": {
+          "owner_id": "168398b9-23fc-4bf1-94a1-00094bb0fd7c",
+          "owner_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-KPTR.conf",
+          "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "file_matches": false,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": true,
+          "configuration_restored": true,
+          "reboot_required": false,
+          "conflicts": [
+            {
+              "file": "/etc/sysctl.d/10-kernel-hardening.conf",
+              "line": 15,
+              "value": "1",
+              "blocking": false
+            },
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-KPTR.conf",
+              "line": 1,
+              "value": "1",
+              "blocking": false
+            }
+          ]
+        },
+        "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+        "platform": {
+          "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+          "VERSION_ID": "22.04",
+          "VERSION_CODENAME": "jammy",
+          "ID": "ubuntu"
+        },
+        "applicable": true,
+        "boot_receipts": [],
+        "local_recoveries": []
+      },
+      "signature": "oUSzLPO8tmZ94872OT57l4xGYB8yhDMnSmsmosS2cmr7aGbCASHD7lzpQ/bgtgcRLK7gx0lmbkmlKhP+vlnBBw=="
+    },
+    "recovery": {
+      "schema": "sg.controls.local-recovery.v1",
+      "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+      "transaction_id": "168398b9-23fc-4bf1-94a1-00094bb0fd7c",
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-KPTR",
+        "description": "Restringir exposi\u00e7\u00e3o de endere\u00e7os do kernel",
+        "desired": 2,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "kernel.kptr_restrict",
+        "privilege": "root_broker",
+        "rationale": "Reduz a divulga\u00e7\u00e3o de endere\u00e7os do kernel, inclusive em interfaces privilegiadas. Pode limitar depura\u00e7\u00e3o, profiling e ferramentas que dependem de s\u00edmbolos do kernel; revisar essas aplica\u00e7\u00f5es antes de aprovar. Configura\u00e7\u00e3o persistente, com backup e recupera\u00e7\u00e3o pelo journal; a restaura\u00e7\u00e3o ap\u00f3s outro boot exige nova reinicializa\u00e7\u00e3o e confer\u00eancia.",
+        "requires_backup": true,
+        "resource": "sysctl.kernel.kptr_restrict",
+        "reversible": true,
+        "risk": "medium",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "parameter": "kernel.kptr_restrict",
+      "binding": "SG-03-KPTR@1.2.0:509d1613dea125a781a81564af17c6cfbd025d44cc452bb8b2a3271e6b8aa228:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:1",
+      "actor_uid": 0,
+      "sudo_uid": "1000",
+      "legacy": false,
+      "time": "2026-11-27T17:23:57.581103+00:00",
+      "result": {
+        "value_before": 1,
+        "value_after": 1,
+        "backup": 1,
+        "phase": "restored",
+        "boot_id": "8a47f467-c66e-4cbc-8279-652ba4143e6f",
+        "transaction_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "persistence": {
+          "owner_id": "168398b9-23fc-4bf1-94a1-00094bb0fd7c",
+          "owner_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-KPTR.conf",
+          "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "file_matches": false,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": true,
+          "configuration_restored": true,
+          "reboot_required": false,
+          "conflicts": [
+            {
+              "file": "/etc/sysctl.d/10-kernel-hardening.conf",
+              "line": 15,
+              "value": "1",
+              "blocking": false
+            },
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-KPTR.conf",
+              "line": 1,
+              "value": "1",
+              "blocking": false
+            }
+          ]
+        }
+      },
+      "signature": "sg0suWHjmHXGUBjzPNq5DrfHxWDwfRfs4BCETRwLH6AhHnQqEVkGVCEK1LYUz5JRKp1LczK11LoNfllxnuuXCA=="
+    },
+    "fixture_removed": true,
+    "runner_machine": "qual-jammy"
+  },
+  {
+    "machine": "qual-jammy-20261127",
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-SUID-DUMPS",
+      "description": "Restringir dumps de processos privilegiados",
+      "desired": 0,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.suid_dumpable",
+      "privilege": "root_broker",
+      "rationale": "Evita gera\u00e7\u00e3o de core dumps por execut\u00e1veis setuid ou setgid ap\u00f3s mudan\u00e7a de credenciais. Pode limitar investiga\u00e7\u00e3o de falhas e pipelines de coleta de dumps; revisar essas depend\u00eancias com o operador. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os, rede e DNSSEC n\u00e3o s\u00e3o reconfigurados.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.suid_dumpable",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "native_before_fixture": 2,
+    "fixture": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-SUID-DUMPS.conf",
+    "before": {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "status",
+        "parameter": "SG-03-SUID-DUMPS@1.2.0:48859b9f2f13f97a3f0599407259e985a763c7c63d65fa1b6368c785293bc62c:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:any",
+        "request_id": "3c9b9367-af52-4c15-aca9-ab319ff15389",
+        "execution_id": "b958fedf-90a9-4b09-8813-33d0073780d2",
+        "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+        "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+        "nonce": "c85526e07a7b6efbf2e5d0dce12a22a80965a60c8e283778",
+        "issued_at": "2026-11-27T17:20:55.897926Z",
+        "expires_at": "2026-11-27T17:22:25.897926Z",
+        "signature": "j3LTNtyEhBE55gais2jSmdpq+XELr9RYJ4pL19GrU+fsVdQsqqgmw2pc3JOAGhZ8EGmysxCwfFv4M1z8lzVTDA=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-SUID-DUMPS",
+        "description": "Restringir dumps de processos privilegiados",
+        "desired": 0,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "fs.suid_dumpable",
+        "privilege": "root_broker",
+        "rationale": "Evita gera\u00e7\u00e3o de core dumps por execut\u00e1veis setuid ou setgid ap\u00f3s mudan\u00e7a de credenciais. Pode limitar investiga\u00e7\u00e3o de falhas e pipelines de coleta de dumps; revisar essas depend\u00eancias com o operador. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os, rede e DNSSEC n\u00e3o s\u00e3o reconfigurados.",
+        "requires_backup": true,
+        "resource": "sysctl.fs.suid_dumpable",
+        "reversible": true,
+        "risk": "medium",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 2,
+        "value_after": 2,
+        "backup": null,
+        "phase": "unknown",
+        "boot_id": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "transaction_boot": null,
+        "persistence": {
+          "owner_id": null,
+          "owner_boot": null,
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-SUID-DUMPS.conf",
+          "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "file_matches": false,
+          "original_sha256": null,
+          "installed_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": false,
+          "configuration_restored": false,
+          "reboot_required": false,
+          "conflicts": [
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-SUID-DUMPS.conf",
+              "line": 1,
+              "value": "2",
+              "blocking": false
+            }
+          ]
+        },
+        "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+        "platform": {
+          "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+          "VERSION_ID": "22.04",
+          "VERSION_CODENAME": "jammy",
+          "ID": "ubuntu"
+        },
+        "applicable": true,
+        "boot_receipts": [],
+        "local_recoveries": []
+      },
+      "signature": "B9eGgll1f2NwtaM1fi1594WxMnbBr9wivVKGcTxS3V+5FYkcHyTpitQPdKI4UT8XhCFMVqvzP1wH8Gj4fT8cAQ=="
+    },
+    "applied": {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "apply",
+        "parameter": "SG-03-SUID-DUMPS@1.2.0:48859b9f2f13f97a3f0599407259e985a763c7c63d65fa1b6368c785293bc62c:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:2",
+        "request_id": "663a00a6-e286-48cb-92f2-687934854cf2",
+        "execution_id": "b958fedf-90a9-4b09-8813-33d0073780d2",
+        "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+        "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+        "nonce": "23983621d3cd995bb84f80a55fb5a0499dff098efb70047b",
+        "issued_at": "2026-11-27T17:20:57.587161Z",
+        "expires_at": "2026-11-27T17:22:27.587161Z",
+        "signature": "V17i6x70cuAdhG9jISLWMniW+YGB6cvXtXd0N9dFEao98xkKTNS4ioIFI1Hyj3nAL3snFQUqj7UyXOSe5R2hAA=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-SUID-DUMPS",
+        "description": "Restringir dumps de processos privilegiados",
+        "desired": 0,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "fs.suid_dumpable",
+        "privilege": "root_broker",
+        "rationale": "Evita gera\u00e7\u00e3o de core dumps por execut\u00e1veis setuid ou setgid ap\u00f3s mudan\u00e7a de credenciais. Pode limitar investiga\u00e7\u00e3o de falhas e pipelines de coleta de dumps; revisar essas depend\u00eancias com o operador. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os, rede e DNSSEC n\u00e3o s\u00e3o reconfigurados.",
+        "requires_backup": true,
+        "resource": "sysctl.fs.suid_dumpable",
+        "reversible": true,
+        "risk": "medium",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 2,
+        "value_after": 0,
+        "backup": 2,
+        "phase": "applied",
+        "boot_id": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "transaction_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "persistence": {
+          "owner_id": "b958fedf-90a9-4b09-8813-33d0073780d2",
+          "owner_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-SUID-DUMPS.conf",
+          "current_file_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8",
+          "file_matches": true,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": false,
+          "configuration_restored": false,
+          "reboot_required": false,
+          "conflicts": [
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-SUID-DUMPS.conf",
+              "line": 1,
+              "value": "2",
+              "blocking": false
+            }
+          ]
+        },
+        "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+        "platform": {
+          "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+          "VERSION_ID": "22.04",
+          "VERSION_CODENAME": "jammy",
+          "ID": "ubuntu"
+        },
+        "applicable": true,
+        "boot_receipts": [],
+        "local_recoveries": []
+      },
+      "signature": "57x6OqD0x1vuu/jk0E9yK+H9xJXvZqERx2Uc6gOwjWzZNzDpdRMhT2/zEj3SxGrX9o5pSV5KKJZaV/wOyB2WDg=="
+    },
+    "repeated": {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "apply",
+        "parameter": "SG-03-SUID-DUMPS@1.2.0:48859b9f2f13f97a3f0599407259e985a763c7c63d65fa1b6368c785293bc62c:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:2",
+        "request_id": "f52baad7-3a39-4f88-ac11-5ac18dbd2bd5",
+        "execution_id": "b958fedf-90a9-4b09-8813-33d0073780d2",
+        "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+        "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+        "nonce": "1c232807e89cf76b96cc9e91cd9cd2eb0a218a6ace88f56c",
+        "issued_at": "2026-11-27T17:20:59.262515Z",
+        "expires_at": "2026-11-27T17:22:29.262515Z",
+        "signature": "uSH2tus3gwQDVfeyM/m4OdHs8o/9NXQrZngwSYJi9qwu4XYfigIQO+DG7ItPU3NIC3WnWnHyT1ZHSAwt74WkCA=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-SUID-DUMPS",
+        "description": "Restringir dumps de processos privilegiados",
+        "desired": 0,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "fs.suid_dumpable",
+        "privilege": "root_broker",
+        "rationale": "Evita gera\u00e7\u00e3o de core dumps por execut\u00e1veis setuid ou setgid ap\u00f3s mudan\u00e7a de credenciais. Pode limitar investiga\u00e7\u00e3o de falhas e pipelines de coleta de dumps; revisar essas depend\u00eancias com o operador. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os, rede e DNSSEC n\u00e3o s\u00e3o reconfigurados.",
+        "requires_backup": true,
+        "resource": "sysctl.fs.suid_dumpable",
+        "reversible": true,
+        "risk": "medium",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 0,
+        "value_after": 0,
+        "backup": 2,
+        "phase": "applied",
+        "boot_id": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "transaction_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "persistence": {
+          "owner_id": "b958fedf-90a9-4b09-8813-33d0073780d2",
+          "owner_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-SUID-DUMPS.conf",
+          "current_file_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8",
+          "file_matches": true,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": false,
+          "configuration_restored": false,
+          "reboot_required": false,
+          "conflicts": [
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-SUID-DUMPS.conf",
+              "line": 1,
+              "value": "2",
+              "blocking": false
+            }
+          ]
+        },
+        "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+        "platform": {
+          "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+          "VERSION_ID": "22.04",
+          "VERSION_CODENAME": "jammy",
+          "ID": "ubuntu"
+        },
+        "applicable": true,
+        "boot_receipts": [],
+        "local_recoveries": []
+      },
+      "signature": "R82Yd158glNp3+FMsIdaAQB4RFMo2Y3IW/6aG2uprMpYokkIonnbzheiFE9Yjd0kejWlTq/D3HUu6U9khZ7OBQ=="
+    },
+    "booted": {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "status",
+        "parameter": "SG-03-SUID-DUMPS@1.2.0:48859b9f2f13f97a3f0599407259e985a763c7c63d65fa1b6368c785293bc62c:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:2",
+        "request_id": "5d8519fe-a281-4238-af4e-ba430c697a9d",
+        "execution_id": "b958fedf-90a9-4b09-8813-33d0073780d2",
+        "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+        "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+        "nonce": "ca837764781d43e909c4c6921ebcf737967fa376af1889d0",
+        "issued_at": "2026-11-27T17:22:27.867121Z",
+        "expires_at": "2026-11-27T17:23:57.867121Z",
+        "signature": "+Qxg1kPN6GUQAmGczTFrAq8RLX+FeG+Podu4WUWnmBJQ/P7Tj/9vgrEzOng3VPRN3vHicGSTUK2U+EWfe+NBAg=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-SUID-DUMPS",
+        "description": "Restringir dumps de processos privilegiados",
+        "desired": 0,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "fs.suid_dumpable",
+        "privilege": "root_broker",
+        "rationale": "Evita gera\u00e7\u00e3o de core dumps por execut\u00e1veis setuid ou setgid ap\u00f3s mudan\u00e7a de credenciais. Pode limitar investiga\u00e7\u00e3o de falhas e pipelines de coleta de dumps; revisar essas depend\u00eancias com o operador. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os, rede e DNSSEC n\u00e3o s\u00e3o reconfigurados.",
+        "requires_backup": true,
+        "resource": "sysctl.fs.suid_dumpable",
+        "reversible": true,
+        "risk": "medium",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 0,
+        "value_after": 0,
+        "backup": 2,
+        "phase": "applied",
+        "boot_id": "f34a7e22-f780-48fc-9ff1-d5c9bd37d98b",
+        "transaction_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "persistence": {
+          "owner_id": "b958fedf-90a9-4b09-8813-33d0073780d2",
+          "owner_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-SUID-DUMPS.conf",
+          "current_file_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8",
+          "file_matches": true,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8",
+          "verified_after_reboot": true,
+          "restoration_verified_after_reboot": false,
+          "configuration_restored": false,
+          "reboot_required": false,
+          "conflicts": [
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-SUID-DUMPS.conf",
+              "line": 1,
+              "value": "2",
+              "blocking": false
+            }
+          ]
+        },
+        "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+        "platform": {
+          "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+          "VERSION_ID": "22.04",
+          "VERSION_CODENAME": "jammy",
+          "ID": "ubuntu"
+        },
+        "applicable": true,
+        "boot_receipts": [
+          {
+            "schema": "sg.controls.boot.v1",
+            "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+            "transaction_id": "b958fedf-90a9-4b09-8813-33d0073780d2",
+            "control": {
+              "conditions": [
+                "integer_parameter"
+              ],
+              "control_id": "SG-03-SUID-DUMPS",
+              "description": "Restringir dumps de processos privilegiados",
+              "desired": 0,
+              "editions": [
+                "free",
+                "paid"
+              ],
+              "family": "sysctl",
+              "module_id": "03",
+              "parameter": "fs.suid_dumpable",
+              "privilege": "root_broker",
+              "rationale": "Evita gera\u00e7\u00e3o de core dumps por execut\u00e1veis setuid ou setgid ap\u00f3s mudan\u00e7a de credenciais. Pode limitar investiga\u00e7\u00e3o de falhas e pipelines de coleta de dumps; revisar essas depend\u00eancias com o operador. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os, rede e DNSSEC n\u00e3o s\u00e3o reconfigurados.",
+              "requires_backup": true,
+              "resource": "sysctl.fs.suid_dumpable",
+              "reversible": true,
+              "risk": "medium",
+              "schema_version": 1,
+              "scope": "persistent",
+              "supported_distributions": [
+                "ubuntu",
+                "debian",
+                "rocky"
+              ],
+              "supported_versions": {
+                "debian": [
+                  "13"
+                ],
+                "rocky": [
+                  "10.3"
+                ],
+                "ubuntu": [
+                  "22.04",
+                  "24.04"
+                ]
+              },
+              "version": "1.2.0"
+            },
+            "boot_id": "f34a7e22-f780-48fc-9ff1-d5c9bd37d98b",
+            "actor_uid": 0,
+            "time": "2026-11-27T17:21:47.374465+00:00",
+            "result": {
+              "phase": "boot_applied",
+              "error": null,
+              "value_before": 2,
+              "value_after": 0,
+              "file_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8"
+            },
+            "signature": "5ORCJv/WIVaUxUzAndl0lJBbF0rLkfNxbqhXH0HottJ7HpDI1ecfYTT9KYc0IHzLMf4hcq6E9crz0/fLNfBaDQ=="
+          }
+        ],
+        "local_recoveries": []
+      },
+      "signature": "NG37NF4iUC2BJiL3dXrfG6/Vtd5UXQdv3cj/BzySV5vCBdRsWQLeFBJL+DGE9uvCbz36ucLcHdjfgM9Za70rDg=="
+    },
+    "rollback": {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "rollback",
+        "parameter": "SG-03-SUID-DUMPS@1.2.0:48859b9f2f13f97a3f0599407259e985a763c7c63d65fa1b6368c785293bc62c:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:2",
+        "request_id": "aa0a3fb1-7e79-4dbd-8e47-96523128b79d",
+        "execution_id": "b958fedf-90a9-4b09-8813-33d0073780d2",
+        "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+        "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+        "nonce": "850bfdee74e7f7bc4341c96d5918d59555bd7714427d1a5c",
+        "issued_at": "2026-11-27T17:22:29.488947Z",
+        "expires_at": "2026-11-27T17:23:59.488947Z",
+        "signature": "SyA7oMuy4j9fterkO60Uq/xWS81YS7zEGYFgY6CSzq8Tx6m10pHbhXfAJpPX0lbfloM+xjIoCpvITD0Nxw4fAw=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-SUID-DUMPS",
+        "description": "Restringir dumps de processos privilegiados",
+        "desired": 0,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "fs.suid_dumpable",
+        "privilege": "root_broker",
+        "rationale": "Evita gera\u00e7\u00e3o de core dumps por execut\u00e1veis setuid ou setgid ap\u00f3s mudan\u00e7a de credenciais. Pode limitar investiga\u00e7\u00e3o de falhas e pipelines de coleta de dumps; revisar essas depend\u00eancias com o operador. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os, rede e DNSSEC n\u00e3o s\u00e3o reconfigurados.",
+        "requires_backup": true,
+        "resource": "sysctl.fs.suid_dumpable",
+        "reversible": true,
+        "risk": "medium",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 0,
+        "value_after": 0,
+        "backup": 2,
+        "phase": "restoring",
+        "boot_id": "f34a7e22-f780-48fc-9ff1-d5c9bd37d98b",
+        "transaction_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "persistence": {
+          "owner_id": "b958fedf-90a9-4b09-8813-33d0073780d2",
+          "owner_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-SUID-DUMPS.conf",
+          "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "file_matches": false,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": false,
+          "configuration_restored": true,
+          "reboot_required": true,
+          "conflicts": [
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-SUID-DUMPS.conf",
+              "line": 1,
+              "value": "2",
+              "blocking": false
+            }
+          ]
+        },
+        "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+        "platform": {
+          "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+          "VERSION_ID": "22.04",
+          "VERSION_CODENAME": "jammy",
+          "ID": "ubuntu"
+        },
+        "applicable": true,
+        "boot_receipts": [
+          {
+            "schema": "sg.controls.boot.v1",
+            "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+            "transaction_id": "b958fedf-90a9-4b09-8813-33d0073780d2",
+            "control": {
+              "conditions": [
+                "integer_parameter"
+              ],
+              "control_id": "SG-03-SUID-DUMPS",
+              "description": "Restringir dumps de processos privilegiados",
+              "desired": 0,
+              "editions": [
+                "free",
+                "paid"
+              ],
+              "family": "sysctl",
+              "module_id": "03",
+              "parameter": "fs.suid_dumpable",
+              "privilege": "root_broker",
+              "rationale": "Evita gera\u00e7\u00e3o de core dumps por execut\u00e1veis setuid ou setgid ap\u00f3s mudan\u00e7a de credenciais. Pode limitar investiga\u00e7\u00e3o de falhas e pipelines de coleta de dumps; revisar essas depend\u00eancias com o operador. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os, rede e DNSSEC n\u00e3o s\u00e3o reconfigurados.",
+              "requires_backup": true,
+              "resource": "sysctl.fs.suid_dumpable",
+              "reversible": true,
+              "risk": "medium",
+              "schema_version": 1,
+              "scope": "persistent",
+              "supported_distributions": [
+                "ubuntu",
+                "debian",
+                "rocky"
+              ],
+              "supported_versions": {
+                "debian": [
+                  "13"
+                ],
+                "rocky": [
+                  "10.3"
+                ],
+                "ubuntu": [
+                  "22.04",
+                  "24.04"
+                ]
+              },
+              "version": "1.2.0"
+            },
+            "boot_id": "f34a7e22-f780-48fc-9ff1-d5c9bd37d98b",
+            "actor_uid": 0,
+            "time": "2026-11-27T17:21:47.374465+00:00",
+            "result": {
+              "phase": "boot_applied",
+              "error": null,
+              "value_before": 2,
+              "value_after": 0,
+              "file_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8"
+            },
+            "signature": "5ORCJv/WIVaUxUzAndl0lJBbF0rLkfNxbqhXH0HottJ7HpDI1ecfYTT9KYc0IHzLMf4hcq6E9crz0/fLNfBaDQ=="
+          }
+        ],
+        "local_recoveries": []
+      },
+      "signature": "9zPA+JVGuVyhyaufrdK/qysrQtj+e30Pn3OHQmXxWbomxKFjuctvApiFgENhZNwQjCUQzLW6Yule3Avw3QJRDA=="
+    },
+    "restored": {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "status",
+        "parameter": "SG-03-SUID-DUMPS@1.2.0:48859b9f2f13f97a3f0599407259e985a763c7c63d65fa1b6368c785293bc62c:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:2",
+        "request_id": "948041e8-758c-42b3-8693-97ee57b5e504",
+        "execution_id": "b958fedf-90a9-4b09-8813-33d0073780d2",
+        "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+        "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+        "nonce": "1f30efc07a79d3263077c22fe0b66eb5fe8e5b0caef2eb8e",
+        "issued_at": "2026-11-27T17:23:59.383894Z",
+        "expires_at": "2026-11-27T17:25:29.383894Z",
+        "signature": "Qj3SH+atZrshkdEt43m12YMJNYm2QXc8neReA+e3rPiVUM54BEt/hg6rAKayUlTNlxI1wiQ+4vuhyAXoO5L9AQ=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-SUID-DUMPS",
+        "description": "Restringir dumps de processos privilegiados",
+        "desired": 0,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "fs.suid_dumpable",
+        "privilege": "root_broker",
+        "rationale": "Evita gera\u00e7\u00e3o de core dumps por execut\u00e1veis setuid ou setgid ap\u00f3s mudan\u00e7a de credenciais. Pode limitar investiga\u00e7\u00e3o de falhas e pipelines de coleta de dumps; revisar essas depend\u00eancias com o operador. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os, rede e DNSSEC n\u00e3o s\u00e3o reconfigurados.",
+        "requires_backup": true,
+        "resource": "sysctl.fs.suid_dumpable",
+        "reversible": true,
+        "risk": "medium",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 2,
+        "value_after": 2,
+        "backup": 2,
+        "phase": "restored",
+        "boot_id": "8a47f467-c66e-4cbc-8279-652ba4143e6f",
+        "transaction_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "persistence": {
+          "owner_id": "b958fedf-90a9-4b09-8813-33d0073780d2",
+          "owner_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-SUID-DUMPS.conf",
+          "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "file_matches": false,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": true,
+          "configuration_restored": true,
+          "reboot_required": false,
+          "conflicts": [
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-SUID-DUMPS.conf",
+              "line": 1,
+              "value": "2",
+              "blocking": false
+            }
+          ]
+        },
+        "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+        "platform": {
+          "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+          "VERSION_ID": "22.04",
+          "VERSION_CODENAME": "jammy",
+          "ID": "ubuntu"
+        },
+        "applicable": true,
+        "boot_receipts": [],
+        "local_recoveries": []
+      },
+      "signature": "QbCI1GTrsh1xz/mNJWugk9Rg159VRTrbHQHT1vdCqysveB5wB8meu209IiCkbNwN/xvfhq90cTKREFbPSUcHAQ=="
+    },
+    "recovery": {
+      "schema": "sg.controls.local-recovery.v1",
+      "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f",
+      "transaction_id": "b958fedf-90a9-4b09-8813-33d0073780d2",
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-SUID-DUMPS",
+        "description": "Restringir dumps de processos privilegiados",
+        "desired": 0,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "fs.suid_dumpable",
+        "privilege": "root_broker",
+        "rationale": "Evita gera\u00e7\u00e3o de core dumps por execut\u00e1veis setuid ou setgid ap\u00f3s mudan\u00e7a de credenciais. Pode limitar investiga\u00e7\u00e3o de falhas e pipelines de coleta de dumps; revisar essas depend\u00eancias com o operador. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os, rede e DNSSEC n\u00e3o s\u00e3o reconfigurados.",
+        "requires_backup": true,
+        "resource": "sysctl.fs.suid_dumpable",
+        "reversible": true,
+        "risk": "medium",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "parameter": "fs.suid_dumpable",
+      "binding": "SG-03-SUID-DUMPS@1.2.0:48859b9f2f13f97a3f0599407259e985a763c7c63d65fa1b6368c785293bc62c:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:2",
+      "actor_uid": 0,
+      "sudo_uid": "1000",
+      "legacy": false,
+      "time": "2026-11-27T17:24:01.549080+00:00",
+      "result": {
+        "value_before": 2,
+        "value_after": 2,
+        "backup": 2,
+        "phase": "restored",
+        "boot_id": "8a47f467-c66e-4cbc-8279-652ba4143e6f",
+        "transaction_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+        "persistence": {
+          "owner_id": "b958fedf-90a9-4b09-8813-33d0073780d2",
+          "owner_boot": "08336a2f-ac6f-4fd8-9285-12baf674de9e",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-SUID-DUMPS.conf",
+          "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "file_matches": false,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": true,
+          "configuration_restored": true,
+          "reboot_required": false,
+          "conflicts": [
+            {
+              "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-SUID-DUMPS.conf",
+              "line": 1,
+              "value": "2",
+              "blocking": false
+            }
+          ]
+        }
+      },
+      "signature": "fkBAFhjH0weaVjlq1+lW8S9SDEfOhbD9sL86VHotW9FmA42jsqUAYMjD0Zx/l1XfRCMTrZc5oK8a8UK8Ldg5Aw=="
+    },
+    "fixture_removed": true,
+    "runner_machine": "qual-jammy"
+  }
+]

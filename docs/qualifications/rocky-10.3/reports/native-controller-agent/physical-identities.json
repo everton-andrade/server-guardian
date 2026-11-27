@@ -1,0 +1,5 @@
+{
+  "controller_machine_id": "25c9377d359e4c03958a5d0e55855d5a",
+  "agent_machine_id": "98b78a72a83248c0ab8020b9b96155a5",
+  "scope": "Two ephemeral QEMU guests with distinct pinned host keys"
+}

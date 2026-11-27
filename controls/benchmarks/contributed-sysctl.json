@@ -1,0 +1,263 @@
+{
+  "schema": "sg.control-benchmark-summary.v1",
+  "controls": [
+    {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-KPTR",
+      "description": "Restringir exposição de endereços do kernel",
+      "desired": 2,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "kernel.kptr_restrict",
+      "privilege": "root_broker",
+      "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Ajuste apenas em runtime, revertido pelo journal e pelo reboot.",
+      "requires_backup": true,
+      "resource": "sysctl.kernel.kptr_restrict",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "runtime",
+      "supported_distributions": [
+        "ubuntu",
+        "debian"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.0.0"
+    },
+    {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-SUID-DUMPS",
+      "description": "Restringir dumps de processos privilegiados",
+      "desired": 0,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.suid_dumpable",
+      "privilege": "root_broker",
+      "rationale": "Evita geração de core dumps por executáveis setuid ou setgid após mudança de credenciais. Pode limitar investigação de falhas e pipelines de coleta de dumps; revisar essas dependências com o operador. Ajuste runtime reversível, sem alterar arquivos, serviços, rede ou DNSSEC.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.suid_dumpable",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "runtime",
+      "supported_distributions": [
+        "ubuntu",
+        "debian"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.0.0"
+    },
+    {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-FIFOS",
+      "description": "Restringir abertura insegura de FIFOs em diretórios compartilhados",
+      "desired": 2,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.protected_fifos",
+      "privilege": "root_broker",
+      "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usuário em diretórios sticky graváveis pelo grupo ou por todos. Pode afetar aplicações que compartilham FIFOs nesses diretórios; revisar IPC antes da aprovação. Ajuste runtime reversível, sem alterar serviços ou rede.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.protected_fifos",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "runtime",
+      "supported_distributions": [
+        "ubuntu",
+        "debian"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.0.0"
+    }
+  ],
+  "lynis_source_sha256": "73561279f1556945975fee7f2ceff0c92107aed44be12da6b3118b83d192176f",
+  "baseline_reused": true,
+  "auditor_attestation": "raw_files_and_hashes_not_broker_signed_execution",
+  "evidence_artifact": {
+    "name": "evidencias-lynis.zip",
+    "sha256": "7277885dca667a7562887242e0f7c57e55e4aaada77aa1513ff529f576679cff"
+  },
+  "machines": [
+    {
+      "name": "ubuntu",
+      "platform": {
+        "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+        "VERSION_ID": "22.04",
+        "VERSION_CODENAME": "jammy",
+        "ID": "ubuntu"
+      },
+      "initial_values": {
+        "SG-03-KPTR": 1,
+        "SG-03-SUID-DUMPS": 2,
+        "SG-03-FIFOS": 1
+      },
+      "lynis_version": "3.1.6",
+      "comparison": {
+        "schema_version": "sg07-benchmark-2",
+        "server_id": "a6e9ef6a-2459-42f4-96cc-c9fefbf2b928",
+        "hardening_index_before": 66,
+        "hardening_index_after": 67,
+        "hardening_index_delta": 1,
+        "new_warnings": [],
+        "resolved_warnings": [],
+        "new_suggestions": [],
+        "resolved_suggestions": [],
+        "newly_executed_tests": [],
+        "no_longer_executed_tests": [],
+        "newly_skipped_tests": [],
+        "regression_status": "NOT_DETECTED",
+        "regression_basis": "warnings_and_test_coverage_only",
+        "limitations": [
+          "No control PASS/FAIL status inferred from Lynis tests_executed.",
+          "Changed applicability and Lynis versions may affect comparability.",
+          "NOT_DETECTED does not prove absence of security regressions."
+        ]
+      },
+      "before_sha256": {
+        "report.dat": "9504c7693c31817bbdabf86f09fe98a3e19fddb1ccb23efca868268a44d27af0",
+        "lynis.log": "dc3b9641d3155141d75bc5bd8b623f9b0d75e920cbb5796a05c896dffd93846c"
+      },
+      "after_sha256": {
+        "report.dat": "124f8a96b9b2b7fec6abae4db3c9858e80663402797233d143071cc6beabc9f4",
+        "lynis.log": "3c54bf8e7381def3bf5d2646e607820469ee80dcda45a4272d51c16aa81178da"
+      },
+      "values_restored": true,
+      "post_rollback_audit_performed": false
+    },
+    {
+      "name": "noble",
+      "platform": {
+        "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+        "VERSION_ID": "24.04",
+        "VERSION_CODENAME": "noble",
+        "ID": "ubuntu"
+      },
+      "initial_values": {
+        "SG-03-KPTR": 1,
+        "SG-03-SUID-DUMPS": 2,
+        "SG-03-FIFOS": 1
+      },
+      "lynis_version": "3.1.6",
+      "comparison": {
+        "schema_version": "sg07-benchmark-2",
+        "server_id": "b2876de5-7fa4-4388-868e-27a4e1415488",
+        "hardening_index_before": 67,
+        "hardening_index_after": 68,
+        "hardening_index_delta": 1,
+        "new_warnings": [],
+        "resolved_warnings": [],
+        "new_suggestions": [],
+        "resolved_suggestions": [],
+        "newly_executed_tests": [],
+        "no_longer_executed_tests": [],
+        "newly_skipped_tests": [],
+        "regression_status": "NOT_DETECTED",
+        "regression_basis": "warnings_and_test_coverage_only",
+        "limitations": [
+          "No control PASS/FAIL status inferred from Lynis tests_executed.",
+          "Changed applicability and Lynis versions may affect comparability.",
+          "NOT_DETECTED does not prove absence of security regressions."
+        ]
+      },
+      "before_sha256": {
+        "report.dat": "933b54f229f5bad6fed1826500ff968356ebb37590bd6a5ac647641897af7fc9",
+        "lynis.log": "df7b752d16ca58218d3bc6d522cadea28720e6703390e65d136da9ce85fb060a"
+      },
+      "after_sha256": {
+        "report.dat": "e227154d4d2aa4181c4e28004da0440be8d0085c469a58240cab48a81561f21a",
+        "lynis.log": "57dc20a7830a62fd145921e66027c6e48ee58fe5788df63bd273544ccde24651"
+      },
+      "values_restored": true,
+      "post_rollback_audit_performed": false
+    },
+    {
+      "name": "debian",
+      "platform": {
+        "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+        "VERSION_ID": "13",
+        "VERSION_CODENAME": "trixie",
+        "ID": "debian"
+      },
+      "initial_values": {
+        "SG-03-KPTR": 0,
+        "SG-03-SUID-DUMPS": 0,
+        "SG-03-FIFOS": 1
+      },
+      "lynis_version": "3.1.6",
+      "comparison": {
+        "schema_version": "sg07-benchmark-2",
+        "server_id": "14ffe5e6-6fb3-476f-95d9-a33aec403d20",
+        "hardening_index_before": 66,
+        "hardening_index_after": 67,
+        "hardening_index_delta": 1,
+        "new_warnings": [],
+        "resolved_warnings": [],
+        "new_suggestions": [],
+        "resolved_suggestions": [],
+        "newly_executed_tests": [],
+        "no_longer_executed_tests": [],
+        "newly_skipped_tests": [],
+        "regression_status": "NOT_DETECTED",
+        "regression_basis": "warnings_and_test_coverage_only",
+        "limitations": [
+          "No control PASS/FAIL status inferred from Lynis tests_executed.",
+          "Changed applicability and Lynis versions may affect comparability.",
+          "NOT_DETECTED does not prove absence of security regressions."
+        ]
+      },
+      "before_sha256": {
+        "report.dat": "7c9fd96e235635e87044d011b105d516ac179faa5f60e084290af2b8a185d94e",
+        "lynis.log": "517a47e0ca70ef722bcaee20ce741fe367f48b972a6cb5485dd5f0a682eb4d35"
+      },
+      "after_sha256": {
+        "report.dat": "cc7f18a639d2cddc4bc555fa259fadac9a4972cc14aabdc8e41d345ff899e6a0",
+        "lynis.log": "291dc6794444a44e985b379645bf332fc5226bfeb5350b34337f99e85ddfd693"
+      },
+      "values_restored": true,
+      "post_rollback_audit_performed": false
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+[
+  {
+    "signature": "rYdxkhKy+5GtCxtlaNHFxEw+ACyLa/UiTdv0e4h5v5nZMA301tSdgJi9SZCRwA1tZZYq1z/az37iXr7IoPNkAA==",
+    "protocol_version": "1.0",
+    "response_id": "8e48a34d-c484-481e-990b-a3ee8782d9fd",
+    "request_id": "47be0c99-8c6e-4344-b389-8d50d4a6405a",
+    "server_id": "aa614488-148e-4004-a621-e4e6cbca0a49",
+    "agent_version": "0.1.0",
+    "started_at": "2026-11-27T17:28:23.194180Z",
+    "completed_at": "2026-11-27T17:28:23.224918Z",
+    "status": "success",
+    "result": {
+      "evidence_manifest": {
+        "created_at": "2026-11-27T17:28:23.205426Z",
+        "inventory_sha256": "5d9fa7624853dd41cf94ccd85c2e5ffb10ee410d350a26f8add865ec3a35a0ae",
+        "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "request_id": "47be0c99-8c6e-4344-b389-8d50d4a6405a",
+        "schema_version": 1,
+        "sequence": 1,
+        "server_id": "aa614488-148e-4004-a621-e4e6cbca0a49",
+        "signature": "+9cou70VhOpvZJ0tr0CaVxDR7qNshplNSNBBFCTM5/+J1Jyy3S+01bqVbSFxATtblyysIpqW0cq7It7AaJ5MAQ=="
+      },
+      "inventory": {
+        "architecture": "x86_64",
+        "codename": "trixie",
+        "distribution": "debian",
+        "hostname": "sg-qual-debian",
+        "kernel": "6.12.118+deb13-cloud-amd64",
+        "version": "13"
+      }
+    },
+    "evidence_manifest_hash": "41e3dbc6af3942fe3b5596bb2e7e09082ea142af33e7a955203c13f85727eb75",
+    "error": null
+  },
+  {
+    "signature": "ohoRDeLX7Ipx4D0PYs9+kQsFMXLhkOx+Bgt1Ix8IJw/DdreF8v7xRCZejVqY8QeWbk+jeIk07a8za7bQvzu2Cw==",
+    "protocol_version": "1.0",
+    "response_id": "70b91c1a-aa81-41c2-9343-0c11ea2485cc",
+    "request_id": "002e27d5-a018-4207-8575-0ac285bb4124",
+    "server_id": "aa614488-148e-4004-a621-e4e6cbca0a49",
+    "agent_version": "0.1.0",
+    "started_at": "2026-11-27T17:32:03.396600Z",
+    "completed_at": "2026-11-27T17:32:03.419103Z",
+    "status": "success",
+    "result": {
+      "evidence_manifest": {
+        "created_at": "2026-11-27T17:32:03.403103Z",
+        "inventory_sha256": "5d9fa7624853dd41cf94ccd85c2e5ffb10ee410d350a26f8add865ec3a35a0ae",
+        "previous_hash": "41e3dbc6af3942fe3b5596bb2e7e09082ea142af33e7a955203c13f85727eb75",
+        "request_id": "002e27d5-a018-4207-8575-0ac285bb4124",
+        "schema_version": 1,
+        "sequence": 2,
+        "server_id": "aa614488-148e-4004-a621-e4e6cbca0a49",
+        "signature": "Mlv6odo5yGi63gx1wMrHG7+QZUm7b4NXMTOcVMUmB8kldDdMPkR5QAWTiDdI0Vkjv8yhYbsNnmu/6ciE7qhgBQ=="
+      },
+      "inventory": {
+        "architecture": "x86_64",
+        "codename": "trixie",
+        "distribution": "debian",
+        "hostname": "sg-qual-debian",
+        "kernel": "6.12.118+deb13-cloud-amd64",
+        "version": "13"
+      }
+    },
+    "evidence_manifest_hash": "a5e0b7c0fe0e72ce9f9c7e9a1334eacafa49e9de23258b25d093ee1298e6d4f9",
+    "error": null
+  },
+  {
+    "signature": "oHfM3iZkOFWiLs+608WKa39Gfe7Sk2N8MOdx7NT4vbxBJY54pKlCoj5jtQWI+i6LlVmYvyk+s05vaXWZB6tSDA==",
+    "protocol_version": "1.0",
+    "response_id": "54e1281a-8c77-49cf-9d3f-67d46668ae69",
+    "request_id": "84282ea6-954f-4a71-a695-3cb0c2816bca",
+    "server_id": "aa614488-148e-4004-a621-e4e6cbca0a49",
+    "agent_version": "0.1.0",
+    "started_at": "2026-11-27T17:32:54.827773Z",
+    "completed_at": "2026-11-27T17:32:54.845110Z",
+    "status": "success",
+    "result": {
+      "evidence_manifest": {
+        "created_at": "2026-11-27T17:32:54.832881Z",
+        "inventory_sha256": "5d9fa7624853dd41cf94ccd85c2e5ffb10ee410d350a26f8add865ec3a35a0ae",
+        "previous_hash": "a5e0b7c0fe0e72ce9f9c7e9a1334eacafa49e9de23258b25d093ee1298e6d4f9",
+        "request_id": "84282ea6-954f-4a71-a695-3cb0c2816bca",
+        "schema_version": 1,
+        "sequence": 3,
+        "server_id": "aa614488-148e-4004-a621-e4e6cbca0a49",
+        "signature": "8eSl9/X6rkIAHUMFQNU41ajH+RKeJEfx/wGSTznVzoyZb5YGXd7NUTwpB5DPeR4S12Rv0jKIj/QWPRUXJLRUDw=="
+      },
+      "inventory": {
+        "architecture": "x86_64",
+        "codename": "trixie",
+        "distribution": "debian",
+        "hostname": "sg-qual-debian",
+        "kernel": "6.12.118+deb13-cloud-amd64",
+        "version": "13"
+      }
+    },
+    "evidence_manifest_hash": "0502c6d7d2aa4b44ab08d0824f9d2ebfbda058868ada1bbd9fb7838b5f63b672",
+    "error": null
+  },
+  {
+    "signature": "YU+zHXApNsVOlBXDNSlqGPb378LrsMV3IW8bvlMh7FGYVi5FPRFtILcXvEvQxS7ZVZs61W/mWEnuljNbdJSMCg==",
+    "protocol_version": "1.0",
+    "response_id": "0567827d-6769-4e09-adae-82e44e57401d",
+    "request_id": "e800d0a6-a7f1-406a-9c68-742b0997af1c",
+    "server_id": "aa614488-148e-4004-a621-e4e6cbca0a49",
+    "agent_version": "0.1.0",
+    "started_at": "2026-11-27T17:33:57.856331Z",
+    "completed_at": "2026-11-27T17:33:57.886651Z",
+    "status": "success",
+    "result": {
+      "evidence_manifest": {
+        "created_at": "2026-11-27T17:33:57.865350Z",
+        "inventory_sha256": "5d9fa7624853dd41cf94ccd85c2e5ffb10ee410d350a26f8add865ec3a35a0ae",
+        "previous_hash": "0502c6d7d2aa4b44ab08d0824f9d2ebfbda058868ada1bbd9fb7838b5f63b672",
+        "request_id": "e800d0a6-a7f1-406a-9c68-742b0997af1c",
+        "schema_version": 1,
+        "sequence": 4,
+        "server_id": "aa614488-148e-4004-a621-e4e6cbca0a49",
+        "signature": "o2U7SWTVYwvO8ABuDLPOfN7+8pcRn20MGy9jvOvWgaEiUdLh2rWKzh7vC+3abaSlkJXiUWc3IOQ6MYaGE+CpDQ=="
+      },
+      "inventory": {
+        "architecture": "x86_64",
+        "codename": "trixie",
+        "distribution": "debian",
+        "hostname": "sg-qual-debian",
+        "kernel": "6.12.118+deb13-cloud-amd64",
+        "version": "13"
+      }
+    },
+    "evidence_manifest_hash": "bff8926b8c3efe227eeb0c535b6386b5d1b412146a6c2940070f42d3adc98a07",
+    "error": null
+  },
+  {
+    "signature": "R44VW84YJNhWWrqguWBCgMNcl80rThmLG0kyle6rJRnv4MlFNOfHcy49U5D7QxeeaOYMSSiNM7uVTFduWEulDw==",
+    "protocol_version": "1.0",
+    "response_id": "d64d1b8d-9ebe-4f9c-bd14-50495af6655f",
+    "request_id": "a94bdeb4-e8f3-4c11-b467-726d1e8905cb",
+    "server_id": "aa614488-148e-4004-a621-e4e6cbca0a49",
+    "agent_version": "0.1.0",
+    "started_at": "2026-11-27T17:34:23.617915Z",
+    "completed_at": "2026-11-27T17:34:23.635813Z",
+    "status": "success",
+    "result": {
+      "evidence_manifest": {
+        "created_at": "2026-11-27T17:34:23.622404Z",
+        "inventory_sha256": "5d9fa7624853dd41cf94ccd85c2e5ffb10ee410d350a26f8add865ec3a35a0ae",
+        "previous_hash": "bff8926b8c3efe227eeb0c535b6386b5d1b412146a6c2940070f42d3adc98a07",
+        "request_id": "a94bdeb4-e8f3-4c11-b467-726d1e8905cb",
+        "schema_version": 1,
+        "sequence": 5,
+        "server_id": "aa614488-148e-4004-a621-e4e6cbca0a49",
+        "signature": "cPftFN0iYIq4QYSjE9l4QV6P6oJMaPPNSee23CHgHjM/3wDtDAIY0za/r98Al7WUZlJg4ldj2MVF2VcTPJvQAw=="
+      },
+      "inventory": {
+        "architecture": "x86_64",
+        "codename": "trixie",
+        "distribution": "debian",
+        "hostname": "sg-qual-debian",
+        "kernel": "6.12.118+deb13-cloud-amd64",
+        "version": "13"
+      }
+    },
+    "evidence_manifest_hash": "fc50739803a0eb6ade985c4057173643911b14c3dc0935a6945d660acc183d08",
+    "error": null
+  },
+  {
+    "signature": "HgmzKWHip/IBDiBB28VMSuUWqFCJqGQ5vP/svTBG21FQlq/NRPp3PQOi+IuFqjGkT1mK3xW7b43dAuiXvXCODA==",
+    "protocol_version": "1.0",
+    "response_id": "ade5a8ad-611f-497d-9470-e2816c321981",
+    "request_id": "5739852d-d76a-4624-b121-e332bb362e8b",
+    "server_id": "aa614488-148e-4004-a621-e4e6cbca0a49",
+    "agent_version": "0.1.0",
+    "started_at": "2026-11-27T17:35:30.834125Z",
+    "completed_at": "2026-11-27T17:35:30.860212Z",
+    "status": "success",
+    "result": {
+      "evidence_manifest": {
+        "created_at": "2026-11-27T17:35:30.842292Z",
+        "inventory_sha256": "5d9fa7624853dd41cf94ccd85c2e5ffb10ee410d350a26f8add865ec3a35a0ae",
+        "previous_hash": "fc50739803a0eb6ade985c4057173643911b14c3dc0935a6945d660acc183d08",
+        "request_id": "5739852d-d76a-4624-b121-e332bb362e8b",
+        "schema_version": 1,
+        "sequence": 6,
+        "server_id": "aa614488-148e-4004-a621-e4e6cbca0a49",
+        "signature": "kO/QMpJ2AvMfbV7eZW9A3ZutvipiwIH7QE3iL1i4ejNBHH5c7Zs9dF75+ZRkrk+AbqqLBRvniz+9E0RTsqyRCA=="
+      },
+      "inventory": {
+        "architecture": "x86_64",
+        "codename": "trixie",
+        "distribution": "debian",
+        "hostname": "sg-qual-debian",
+        "kernel": "6.12.118+deb13-cloud-amd64",
+        "version": "13"
+      }
+    },
+    "evidence_manifest_hash": "75af7662d56526910499a809460e8bce14282d98f7a8c53d9a778adcdb0dfac9",
+    "error": null
+  },
+  {
+    "signature": "r/nx3B35o/Ql8WspoTgtFGXr6lwQqNrGXSHjHVWEeWopR5Q/Ddu7f3H6BYLcQrjSYQ5GW6YPjgjRpQm9fxWlCA==",
+    "protocol_version": "1.0",
+    "response_id": "10f77d30-e184-4b32-87fc-ad7c19fd4f9f",
+    "request_id": "fa4f90f8-b7ad-4058-b732-e28659a77591",
+    "server_id": "aa614488-148e-4004-a621-e4e6cbca0a49",
+    "agent_version": "0.1.0",
+    "started_at": "2026-11-27T17:36:49.110502Z",
+    "completed_at": "2026-11-27T17:36:49.136106Z",
+    "status": "success",
+    "result": {
+      "evidence_manifest": {
+        "created_at": "2026-11-27T17:36:49.118343Z",
+        "inventory_sha256": "5d9fa7624853dd41cf94ccd85c2e5ffb10ee410d350a26f8add865ec3a35a0ae",
+        "previous_hash": "75af7662d56526910499a809460e8bce14282d98f7a8c53d9a778adcdb0dfac9",
+        "request_id": "fa4f90f8-b7ad-4058-b732-e28659a77591",
+        "schema_version": 1,
+        "sequence": 7,
+        "server_id": "aa614488-148e-4004-a621-e4e6cbca0a49",
+        "signature": "f/qjRprburNoYqYxqBP8WLy5Yni/igjbbaXLjqkNVfuM/PhdbKJp2ajG4UkC1DmWwBPEU+1/THVkSTBsQ1iyCA=="
+      },
+      "inventory": {
+        "architecture": "x86_64",
+        "codename": "trixie",
+        "distribution": "debian",
+        "hostname": "sg-qual-debian",
+        "kernel": "6.12.118+deb13-cloud-amd64",
+        "version": "13"
+      }
+    },
+    "evidence_manifest_hash": "983a5bc60fdd441e8d52421999948c400ab32eb780f62753fe0e8137d6d46300",
+    "error": null
+  }
+]

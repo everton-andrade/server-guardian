@@ -1,0 +1,9 @@
+# Synthetic representative Lynis report (not a real audit)
+lynis_version=3.1.2
+hardening_index=62
+warning[]=AUTH-1000|password authentication enabled
+warning[]=FIRE-4512|firewall policy requires review
+suggestion[]=SSH-7408|harden ssh configuration
+suggestion[]=FIRE-4512|review firewall rules
+tests_executed[]=AUTH-1000|FIRE-4512|SSH-7408
+tests_skipped[]=KRNL-5820

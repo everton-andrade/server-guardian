@@ -1,0 +1,160 @@
+[
+  {
+    "target": "rocky-a",
+    "receipt": {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "rollback",
+        "parameter": "SG-03-KPTR@1.2.0:509d1613dea125a781a81564af17c6cfbd025d44cc452bb8b2a3271e6b8aa228:2f6232442887dfc38d62ccef07477403b2dd0278c7c780921c3f4280e34caeba:1",
+        "request_id": "6e8a6142-4ff1-4560-8db1-669100fe487a",
+        "execution_id": "deb68542-1018-4605-8584-8a50635ec1d6",
+        "controller_id": "e3973ae9-5a9a-41cd-bd86-74d248713ad7",
+        "server_id": "e3794452-28b7-4cc6-982e-c7d8b397a4a2",
+        "nonce": "5ebd5395387a3a5083ee73faa103c8eaa4c1e2e504b8f641",
+        "issued_at": "2026-11-25T16:26:06.046614Z",
+        "expires_at": "2026-11-25T16:27:36.046614Z",
+        "signature": "kocykpBLibd+fUAlVsbf32lSdghyyyCNu5C55Ick2IdhKoJVLkSF/FIy1i7N+ZUC9injY0sIqj/+SuM+30WqAw=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-KPTR",
+        "description": "Restringir exposição de endereços do kernel",
+        "desired": 2,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "kernel.kptr_restrict",
+        "privilege": "root_broker",
+        "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Configuração persistente, com backup e recuperação pelo journal; a restauração após outro boot exige nova reinicialização e conferência.",
+        "requires_backup": true,
+        "resource": "sysctl.kernel.kptr_restrict",
+        "reversible": true,
+        "risk": "medium",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 2,
+        "value_after": 2,
+        "backup": 1,
+        "phase": "restoring",
+        "boot_id": "ced9bae4-c866-453e-b55e-53d86ffb19e7",
+        "transaction_boot": "11270102-54a1-49b6-adfb-078bac6839f5",
+        "persistence": {
+          "owner_id": "deb68542-1018-4605-8584-8a50635ec1d6",
+          "owner_boot": "11270102-54a1-49b6-adfb-078bac6839f5",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-KPTR.conf",
+          "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "file_matches": false,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": false,
+          "configuration_restored": true,
+          "reboot_required": true,
+          "conflicts": [
+            {
+              "file": "/usr/lib/sysctl.d/50-redhat.conf",
+              "line": 2,
+              "value": "1",
+              "blocking": false
+            }
+          ]
+        },
+        "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+        "platform": {
+          "ID": "rocky",
+          "VERSION_ID": "10.3",
+          "PRETTY_NAME": "Rocky Linux 10.3 (Red Quartz)"
+        },
+        "applicable": true,
+        "boot_receipts": [
+          {
+            "schema": "sg.controls.boot.v1",
+            "server_id": "e3794452-28b7-4cc6-982e-c7d8b397a4a2",
+            "transaction_id": "deb68542-1018-4605-8584-8a50635ec1d6",
+            "control": {
+              "conditions": [
+                "integer_parameter"
+              ],
+              "control_id": "SG-03-KPTR",
+              "description": "Restringir exposição de endereços do kernel",
+              "desired": 2,
+              "editions": [
+                "free",
+                "paid"
+              ],
+              "family": "sysctl",
+              "module_id": "03",
+              "parameter": "kernel.kptr_restrict",
+              "privilege": "root_broker",
+              "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Configuração persistente, com backup e recuperação pelo journal; a restauração após outro boot exige nova reinicialização e conferência.",
+              "requires_backup": true,
+              "resource": "sysctl.kernel.kptr_restrict",
+              "reversible": true,
+              "risk": "medium",
+              "schema_version": 1,
+              "scope": "persistent",
+              "supported_distributions": [
+                "ubuntu",
+                "debian",
+                "rocky"
+              ],
+              "supported_versions": {
+                "debian": [
+                  "13"
+                ],
+                "rocky": [
+                  "10.3"
+                ],
+                "ubuntu": [
+                  "22.04",
+                  "24.04"
+                ]
+              },
+              "version": "1.2.0"
+            },
+            "boot_id": "ced9bae4-c866-453e-b55e-53d86ffb19e7",
+            "actor_uid": 0,
+            "time": "2026-11-25T16:24:33.318565+00:00",
+            "result": {
+              "phase": "boot_applied",
+              "error": null,
+              "value_before": 2,
+              "value_after": 2,
+              "file_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f"
+            },
+            "signature": "KznH/J5xOooGT4vjMvic4fZqVAoU0wwGnSwTuWTOUjugWiTrAQnKnqAWWNHf1d2LQRTkXU0gM8bY6bloqOQeBg=="
+          }
+        ],
+        "local_recoveries": []
+      },
+      "signature": "wIokhmUaiAdyZToMiJbl4X4lVRLLKwgXhumXY+Rj0x4qtW79p4XyLTwtpLHhXSmGwD0T3R3qH9rBcXSMGmDZAw=="
+    }
+  }
+]

@@ -1,0 +1,609 @@
+{
+  "id": "74dbb1d9-293d-4adc-b7cc-cef9319e937f",
+  "group_id": "337d8cf3-c589-55a2-8ae9-e92b15d3e220",
+  "plan": {
+    "schema": "sg.control-plan.v1",
+    "id": "74dbb1d9-293d-4adc-b7cc-cef9319e937f",
+    "group_id": "337d8cf3-c589-55a2-8ae9-e92b15d3e220",
+    "group": "combined-SG-03-FIFOS",
+    "created_at": "2026-11-25T16:22:07.304924Z",
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-FIFOS",
+      "description": "Restringir abertura insegura de FIFOs em diret\u00f3rios compartilhados",
+      "desired": 2,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.protected_fifos",
+      "privilege": "root_broker",
+      "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usu\u00e1rio em diret\u00f3rios sticky grav\u00e1veis pelo grupo ou por todos. Pode afetar aplica\u00e7\u00f5es que compartilham FIFOs nesses diret\u00f3rios; revisar IPC antes da aprova\u00e7\u00e3o. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os e rede n\u00e3o s\u00e3o reconfigurados.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.protected_fifos",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "configuration_hash": "072a704a40e9e0e993a585f6091a83c661b1eb0bcf5f9f40ebd2c32585d6f91d",
+    "approved_checks_hash": "5448e0506cba415c7a759d349c4f4e654eac069e004e0a096f9b90ebf62cc6ff",
+    "registry_hash": "4a5b29a19ce18d17412d5a6bfe13a6dd764e3de491d97dad5575a251d6d76614",
+    "pilot": "rocky-a",
+    "targets": [
+      {
+        "name": "rocky-a",
+        "transaction_id": "6c00300f-720c-472b-bc9c-85f958cf0d8b",
+        "broker_id": "e3794452-28b7-4cc6-982e-c7d8b397a4a2",
+        "initial": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "status",
+            "parameter": "SG-03-FIFOS@1.2.0:73e42497d98ada399c24ebccff6bb6e3df02edb45911bb7743efb7b12140e716:0000000000000000000000000000000000000000000000000000000000000000:any",
+            "request_id": "72c1017e-ea7b-4ba6-83c4-ab1524010b2f",
+            "execution_id": "6c00300f-720c-472b-bc9c-85f958cf0d8b",
+            "controller_id": "e3973ae9-5a9a-41cd-bd86-74d248713ad7",
+            "server_id": "e3794452-28b7-4cc6-982e-c7d8b397a4a2",
+            "nonce": "30f347be678c8f6b8f8db40dd2e5de190156c9bbcde7b6c4",
+            "issued_at": "2026-11-25T16:22:05.376594Z",
+            "expires_at": "2026-11-25T16:23:35.376594Z",
+            "signature": "i9pt3/+6M7Bb0Q3RopOWFWTDRNSiGqvw1EzPj2klWAWGEYBz9sa2XO7XMAy7/MhwdWyrwIyGgRVbE8QBfD9/Cg=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-FIFOS",
+            "description": "Restringir abertura insegura de FIFOs em diret\u00f3rios compartilhados",
+            "desired": 2,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "fs.protected_fifos",
+            "privilege": "root_broker",
+            "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usu\u00e1rio em diret\u00f3rios sticky grav\u00e1veis pelo grupo ou por todos. Pode afetar aplica\u00e7\u00f5es que compartilham FIFOs nesses diret\u00f3rios; revisar IPC antes da aprova\u00e7\u00e3o. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os e rede n\u00e3o s\u00e3o reconfigurados.",
+            "requires_backup": true,
+            "resource": "sysctl.fs.protected_fifos",
+            "reversible": true,
+            "risk": "medium",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 1,
+            "value_after": 1,
+            "backup": null,
+            "phase": "unknown",
+            "boot_id": "11270102-54a1-49b6-adfb-078bac6839f5",
+            "transaction_boot": null,
+            "persistence": {
+              "owner_id": null,
+              "owner_boot": null,
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-FIFOS.conf",
+              "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "file_matches": false,
+              "original_sha256": null,
+              "installed_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": false,
+              "configuration_restored": false,
+              "reboot_required": false,
+              "conflicts": [
+                {
+                  "file": "/usr/lib/sysctl.d/50-default.conf",
+                  "line": 56,
+                  "value": "1",
+                  "blocking": false
+                }
+              ]
+            },
+            "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+            "platform": {
+              "ID": "rocky",
+              "VERSION_ID": "10.3",
+              "PRETTY_NAME": "Rocky Linux 10.3 (Red Quartz)"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "/ek15noXDeMQENdbBhPzzEyQY+AF2hvKTESSShYZCKau1XSzrScj5nWfvu7V8sFx8mfYE99uR+gP19WMAmyKCA=="
+        },
+        "edition": "free",
+        "decision": "apply"
+      }
+    ],
+    "plan_hash": "02c73ab8912ebc1890cdbbe6a6a07a59f0b1f02fc54df70f42ee789607812748"
+  },
+  "status": "restored",
+  "actor": "operator-cli",
+  "time": "2026-11-25T16:22:07.312715Z",
+  "steps": [
+    {
+      "target": "rocky-a",
+      "status": "restored",
+      "detail": {
+        "before": [
+          {
+            "name": "API rocky-a",
+            "passed": true
+          },
+          {
+            "name": "Agent autenticado",
+            "passed": true,
+            "signed_response": {
+              "signature": "b0ASW3c6DMz9V/yyPFtxqPfRQjeOvSdq/qNav59oF3BV6U7D3pYo8CtHnA/rRAthL3mSJ59Yh50AL1kA7j/hAQ==",
+              "protocol_version": "1.0",
+              "response_id": "436bcfde-a130-4908-b458-d34a6750db32",
+              "request_id": "b342f95d-25e8-425a-89c2-a69297cc365b",
+              "server_id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+              "agent_version": "0.1.0",
+              "started_at": "2026-11-25T16:22:09.644564Z",
+              "completed_at": "2026-11-25T16:22:09.668041Z",
+              "status": "success",
+              "result": {
+                "evidence_manifest": {
+                  "created_at": "2026-11-25T16:22:09.651459Z",
+                  "inventory_sha256": "7f60fe169e22ead56a36fd2f196227332fbe9a9cd7fcc08bb7b19ca573d41e85",
+                  "previous_hash": "8fcd226fe91fa37803e93ab7a0d7b741bae887ed25f66f75038d3e2c8fffff7e",
+                  "request_id": "b342f95d-25e8-425a-89c2-a69297cc365b",
+                  "schema_version": 1,
+                  "sequence": 8,
+                  "server_id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+                  "signature": "SOzJkcAADwAaLAfs77SlkW00jK3Ts9szYdWg0f9t+BJDiJR4E1RRZiA39hfrmy5YKD6m/J93BT1g6RxS7tGSCg=="
+                },
+                "inventory": {
+                  "architecture": "x86_64",
+                  "codename": "unknown",
+                  "distribution": "rocky",
+                  "hostname": "sg-rocky-a",
+                  "kernel": "6.12.0-264.16.1.el10_3.x86_64",
+                  "version": "10.3"
+                }
+              },
+              "evidence_manifest_hash": "c937ba147e0eec8837cb29b85c3a42db3c75f2afe82c9f1bb1bc6ef84aee8684",
+              "error": null
+            },
+            "agent_public": {
+              "id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+              "public_key": "+GWo0V0idyvm+9ib0XnJIMfPOHgNVrIJMRwd9uPoq0U=",
+              "role": "agent"
+            }
+          }
+        ],
+        "preflight": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "status",
+            "parameter": "SG-03-FIFOS@1.2.0:73e42497d98ada399c24ebccff6bb6e3df02edb45911bb7743efb7b12140e716:02c73ab8912ebc1890cdbbe6a6a07a59f0b1f02fc54df70f42ee789607812748:1",
+            "request_id": "1ce9eaf9-ddc3-410d-a583-589eddbcfa19",
+            "execution_id": "6c00300f-720c-472b-bc9c-85f958cf0d8b",
+            "controller_id": "e3973ae9-5a9a-41cd-bd86-74d248713ad7",
+            "server_id": "e3794452-28b7-4cc6-982e-c7d8b397a4a2",
+            "nonce": "fef39646b95b1842d59bb4c95954398d1136b65ee4f731fa",
+            "issued_at": "2026-11-25T16:22:10.624165Z",
+            "expires_at": "2026-11-25T16:23:40.624165Z",
+            "signature": "3J2i/QifHuz9Sw5rJEyEWdzGdm26tojtY4cUlzwBwBS+O/+up9TwD4sRYfDxa45VaiW0sgSwS7JiKWwLR7WrBg=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-FIFOS",
+            "description": "Restringir abertura insegura de FIFOs em diret\u00f3rios compartilhados",
+            "desired": 2,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "fs.protected_fifos",
+            "privilege": "root_broker",
+            "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usu\u00e1rio em diret\u00f3rios sticky grav\u00e1veis pelo grupo ou por todos. Pode afetar aplica\u00e7\u00f5es que compartilham FIFOs nesses diret\u00f3rios; revisar IPC antes da aprova\u00e7\u00e3o. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os e rede n\u00e3o s\u00e3o reconfigurados.",
+            "requires_backup": true,
+            "resource": "sysctl.fs.protected_fifos",
+            "reversible": true,
+            "risk": "medium",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 1,
+            "value_after": 1,
+            "backup": null,
+            "phase": "unknown",
+            "boot_id": "11270102-54a1-49b6-adfb-078bac6839f5",
+            "transaction_boot": null,
+            "persistence": {
+              "owner_id": null,
+              "owner_boot": null,
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-FIFOS.conf",
+              "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "file_matches": false,
+              "original_sha256": null,
+              "installed_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": false,
+              "configuration_restored": false,
+              "reboot_required": false,
+              "conflicts": [
+                {
+                  "file": "/usr/lib/sysctl.d/50-default.conf",
+                  "line": 56,
+                  "value": "1",
+                  "blocking": false
+                }
+              ]
+            },
+            "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+            "platform": {
+              "ID": "rocky",
+              "VERSION_ID": "10.3",
+              "PRETTY_NAME": "Rocky Linux 10.3 (Red Quartz)"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "moFfyNhTo9BEEJ7w57v4YebgJ6MouFtQmbSSxuNFt+zT/zbrI3fnN6C3NA7SrXnoUulIwGAHS1Y7udE7lr44BA=="
+        },
+        "receipt": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "apply",
+            "parameter": "SG-03-FIFOS@1.2.0:73e42497d98ada399c24ebccff6bb6e3df02edb45911bb7743efb7b12140e716:02c73ab8912ebc1890cdbbe6a6a07a59f0b1f02fc54df70f42ee789607812748:1",
+            "request_id": "8e178371-c141-4507-af62-070caf46415b",
+            "execution_id": "6c00300f-720c-472b-bc9c-85f958cf0d8b",
+            "controller_id": "e3973ae9-5a9a-41cd-bd86-74d248713ad7",
+            "server_id": "e3794452-28b7-4cc6-982e-c7d8b397a4a2",
+            "nonce": "827038ca6ba421b00974b392c280b87dcccb0ae744a20907",
+            "issued_at": "2026-11-25T16:22:12.594385Z",
+            "expires_at": "2026-11-25T16:23:42.594385Z",
+            "signature": "Er0U6EUyP475CDof18nNcBGZLWGeQoASLJSAHQzt54m4kAG+yv1AbZN9FpcHVHYI/zM3QzH9mu9y/isTw8G5Dg=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-FIFOS",
+            "description": "Restringir abertura insegura de FIFOs em diret\u00f3rios compartilhados",
+            "desired": 2,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "fs.protected_fifos",
+            "privilege": "root_broker",
+            "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usu\u00e1rio em diret\u00f3rios sticky grav\u00e1veis pelo grupo ou por todos. Pode afetar aplica\u00e7\u00f5es que compartilham FIFOs nesses diret\u00f3rios; revisar IPC antes da aprova\u00e7\u00e3o. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os e rede n\u00e3o s\u00e3o reconfigurados.",
+            "requires_backup": true,
+            "resource": "sysctl.fs.protected_fifos",
+            "reversible": true,
+            "risk": "medium",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 1,
+            "value_after": 2,
+            "backup": 1,
+            "phase": "applied",
+            "boot_id": "11270102-54a1-49b6-adfb-078bac6839f5",
+            "transaction_boot": "11270102-54a1-49b6-adfb-078bac6839f5",
+            "persistence": {
+              "owner_id": "6c00300f-720c-472b-bc9c-85f958cf0d8b",
+              "owner_boot": "11270102-54a1-49b6-adfb-078bac6839f5",
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-FIFOS.conf",
+              "current_file_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+              "file_matches": true,
+              "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "installed_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": false,
+              "configuration_restored": false,
+              "reboot_required": false,
+              "conflicts": [
+                {
+                  "file": "/usr/lib/sysctl.d/50-default.conf",
+                  "line": 56,
+                  "value": "1",
+                  "blocking": false
+                }
+              ]
+            },
+            "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+            "platform": {
+              "ID": "rocky",
+              "VERSION_ID": "10.3",
+              "PRETTY_NAME": "Rocky Linux 10.3 (Red Quartz)"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "L+L3dIfEm6Cqa3cr9Yw/W8YQYGLNQgNLdP+JJ6dGSFkZpnRhTC0ROqgA6l8hLczU27PPGe8WLu7LXchFlst4AA=="
+        },
+        "after": [
+          {
+            "name": "API rocky-a",
+            "passed": true
+          },
+          {
+            "name": "Agent autenticado",
+            "passed": true,
+            "signed_response": {
+              "signature": "SKP98d0IjP/8ekqgfBeohbfg/1tHyRkXX2qY2olDruVe0QMYd8HLdDGtF4hI/lM8cbFbNfQk9zTRfqAlWg3ACw==",
+              "protocol_version": "1.0",
+              "response_id": "a74e5278-be84-44dc-937f-caaa3f0ca8ea",
+              "request_id": "e3112c2a-f6e7-4a79-a4ab-78649acf318b",
+              "server_id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+              "agent_version": "0.1.0",
+              "started_at": "2026-11-25T16:22:17.732014Z",
+              "completed_at": "2026-11-25T16:22:17.753663Z",
+              "status": "success",
+              "result": {
+                "evidence_manifest": {
+                  "created_at": "2026-11-25T16:22:17.739490Z",
+                  "inventory_sha256": "7f60fe169e22ead56a36fd2f196227332fbe9a9cd7fcc08bb7b19ca573d41e85",
+                  "previous_hash": "c937ba147e0eec8837cb29b85c3a42db3c75f2afe82c9f1bb1bc6ef84aee8684",
+                  "request_id": "e3112c2a-f6e7-4a79-a4ab-78649acf318b",
+                  "schema_version": 1,
+                  "sequence": 9,
+                  "server_id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+                  "signature": "31CLraRsuIbET93r0CuyQ/WSmNNkH5LaUjbHK8I213nNorJCwAfIUTg1UNf7ERlJLavNHdr0d5x0CSU8YNKPAA=="
+                },
+                "inventory": {
+                  "architecture": "x86_64",
+                  "codename": "unknown",
+                  "distribution": "rocky",
+                  "hostname": "sg-rocky-a",
+                  "kernel": "6.12.0-264.16.1.el10_3.x86_64",
+                  "version": "10.3"
+                }
+              },
+              "evidence_manifest_hash": "7288867f8fcda7b3eb699ac5f9abbc2ccb91d7332f8d2800c8eb8970e76b19d5",
+              "error": null
+            },
+            "agent_public": {
+              "id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+              "public_key": "+GWo0V0idyvm+9ib0XnJIMfPOHgNVrIJMRwd9uPoq0U=",
+              "role": "agent"
+            }
+          }
+        ],
+        "reconciliation": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "status",
+            "parameter": "SG-03-FIFOS@1.2.0:73e42497d98ada399c24ebccff6bb6e3df02edb45911bb7743efb7b12140e716:02c73ab8912ebc1890cdbbe6a6a07a59f0b1f02fc54df70f42ee789607812748:1",
+            "request_id": "1af9fa04-ebba-46b9-8e45-5e1129e39c03",
+            "execution_id": "6c00300f-720c-472b-bc9c-85f958cf0d8b",
+            "controller_id": "e3973ae9-5a9a-41cd-bd86-74d248713ad7",
+            "server_id": "e3794452-28b7-4cc6-982e-c7d8b397a4a2",
+            "nonce": "b997abb7900a6fa5ca48b9e0254897a9b72733a404dc5ab4",
+            "issued_at": "2026-11-25T16:28:20.096915Z",
+            "expires_at": "2026-11-25T16:29:50.096915Z",
+            "signature": "VDtrWGRshetRn+bmtgw88mvhKfGUrlZa9ivKerExQrHvwU3Nur1beLYmU/4J1LUeDGXplcp7R80Cw4nboJItDw=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-FIFOS",
+            "description": "Restringir abertura insegura de FIFOs em diret\u00f3rios compartilhados",
+            "desired": 2,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "fs.protected_fifos",
+            "privilege": "root_broker",
+            "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usu\u00e1rio em diret\u00f3rios sticky grav\u00e1veis pelo grupo ou por todos. Pode afetar aplica\u00e7\u00f5es que compartilham FIFOs nesses diret\u00f3rios; revisar IPC antes da aprova\u00e7\u00e3o. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os e rede n\u00e3o s\u00e3o reconfigurados.",
+            "requires_backup": true,
+            "resource": "sysctl.fs.protected_fifos",
+            "reversible": true,
+            "risk": "medium",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 1,
+            "value_after": 1,
+            "backup": 1,
+            "phase": "restored",
+            "boot_id": "aa36f321-15de-41c4-b285-8945505b6a02",
+            "transaction_boot": "11270102-54a1-49b6-adfb-078bac6839f5",
+            "persistence": {
+              "owner_id": "6c00300f-720c-472b-bc9c-85f958cf0d8b",
+              "owner_boot": "11270102-54a1-49b6-adfb-078bac6839f5",
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-FIFOS.conf",
+              "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "file_matches": false,
+              "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "installed_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": true,
+              "configuration_restored": true,
+              "reboot_required": false,
+              "conflicts": [
+                {
+                  "file": "/usr/lib/sysctl.d/50-default.conf",
+                  "line": 56,
+                  "value": "1",
+                  "blocking": false
+                }
+              ]
+            },
+            "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+            "platform": {
+              "ID": "rocky",
+              "VERSION_ID": "10.3",
+              "PRETTY_NAME": "Rocky Linux 10.3 (Red Quartz)"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "OX6Rm/bpaAmf4RIBE1Tn7j6SywYd0Ewf7A50H0Ew9/x+yFmN6e7No46bnAMnpiwkW+AACXCIbYdwcg9kphnPCw=="
+        },
+        "after_reboot": [
+          {
+            "name": "API rocky-a",
+            "passed": true
+          },
+          {
+            "name": "Agent autenticado",
+            "passed": true,
+            "signed_response": {
+              "signature": "Q8DdU4VeP/XGHyoE6iOKP82nfXZ/6WGDmt3Wx7w92JNeENAuWAzIsf52PlSFrCXg9HyAh1rqEC+AGEqiVxZ5Bw==",
+              "protocol_version": "1.0",
+              "response_id": "d6c941e0-1d5c-46c2-b579-8cfe9784b688",
+              "request_id": "0920ced4-e297-41b6-9dd5-3f6db7afdf90",
+              "server_id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+              "agent_version": "0.1.0",
+              "started_at": "2026-11-25T16:25:46.597010Z",
+              "completed_at": "2026-11-25T16:25:46.617708Z",
+              "status": "success",
+              "result": {
+                "evidence_manifest": {
+                  "created_at": "2026-11-25T16:25:46.603668Z",
+                  "inventory_sha256": "7f60fe169e22ead56a36fd2f196227332fbe9a9cd7fcc08bb7b19ca573d41e85",
+                  "previous_hash": "bdbab920c4cfe3c0d33bf0d03332b73eff5eec1fec89e56fe04c23988d0d2c94",
+                  "request_id": "0920ced4-e297-41b6-9dd5-3f6db7afdf90",
+                  "schema_version": 1,
+                  "sequence": 25,
+                  "server_id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+                  "signature": "dYNsoebau0CyeCf98FtuTGYMvrbNqm6nstL/raB2a+jZxaZwyGzsx0wixTAoxs1mzAxHMUc4DfHqJtX9tYnVDw=="
+                },
+                "inventory": {
+                  "architecture": "x86_64",
+                  "codename": "unknown",
+                  "distribution": "rocky",
+                  "hostname": "sg-rocky-a",
+                  "kernel": "6.12.0-264.16.1.el10_3.x86_64",
+                  "version": "10.3"
+                }
+              },
+              "evidence_manifest_hash": "f1592a3eaa0a8ab25f357d7849eaf7be40292e3ea366e454a293c94897d55285",
+              "error": null
+            },
+            "agent_public": {
+              "id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+              "public_key": "+GWo0V0idyvm+9ib0XnJIMfPOHgNVrIJMRwd9uPoq0U=",
+              "role": "agent"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

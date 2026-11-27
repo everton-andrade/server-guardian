@@ -1,0 +1,889 @@
+{
+  "schema": "sg.control-homologation.v1",
+  "control_id": "SG-03-KPTR",
+  "version": "1.1.0",
+  "control_sha256": "963724162093799791c5c26ccfb0094d2dc99d1d23f07effbac2373045be512b",
+  "controller_public": {
+    "id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+    "public_key": "5Iyb2jA494ggojOiolTipTgrLLwhXUIkzydquT524zc=",
+    "role": "controller"
+  },
+  "machines": [
+    {
+      "name": "debian",
+      "platform": {
+        "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+        "VERSION_ID": "13",
+        "VERSION_CODENAME": "trixie",
+        "ID": "debian"
+      },
+      "applied": {
+        "schema": "sg.controls.receipt.v1",
+        "request": {
+          "schema": 1,
+          "purpose": "sg.controls.runtime.v1",
+          "operation": "apply",
+          "parameter": "SG-03-KPTR@1.1.0:963724162093799791c5c26ccfb0094d2dc99d1d23f07effbac2373045be512b:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:0",
+          "request_id": "48a84452-eafc-4198-b6b2-8efa293af08f",
+          "execution_id": "28149d99-8e55-41ca-80a6-7d6fa85ef25a",
+          "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+          "server_id": "14ffe5e6-6fb3-476f-95d9-a33aec403d20",
+          "nonce": "a8bc41292576985f2133c012a82ea5fe3a1d96fe5c43c95d",
+          "issued_at": "2026-11-20T11:11:33.314734Z",
+          "expires_at": "2026-11-20T11:13:03.314734Z",
+          "signature": "AGeAQOH9XyOHAdBps7JahI5aETOg7UoZj1/ourafOlk/e0V0vB4kplKXOtYTEQayKwQj/tDtiMled/XS1120BQ=="
+        },
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-KPTR",
+          "description": "Restringir exposição de endereços do kernel",
+          "desired": 2,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "kernel.kptr_restrict",
+          "privilege": "root_broker",
+          "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Configuração persistente, com backup e recuperação pelo journal; a restauração após outro boot exige nova reinicialização e conferência.",
+          "requires_backup": true,
+          "resource": "sysctl.kernel.kptr_restrict",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "persistent",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.1.0"
+        },
+        "result": {
+          "value_before": 0,
+          "value_after": 2,
+          "backup": 0,
+          "phase": "applied",
+          "boot_id": "bf355431-0b4c-4d83-b621-9dbcf43261bc",
+          "transaction_boot": "bf355431-0b4c-4d83-b621-9dbcf43261bc",
+          "persistence": {
+            "owner_id": "28149d99-8e55-41ca-80a6-7d6fa85ef25a",
+            "owner_boot": "bf355431-0b4c-4d83-b621-9dbcf43261bc",
+            "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-KPTR.conf",
+            "current_file_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+            "file_matches": true,
+            "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "installed_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+            "verified_after_reboot": false,
+            "restoration_verified_after_reboot": false,
+            "configuration_restored": false,
+            "reboot_required": false,
+            "conflicts": [
+              {
+                "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-KPTR.conf",
+                "line": 1,
+                "value": "0",
+                "blocking": false
+              }
+            ]
+          },
+          "executor_build": "build-2251473066b71d604de0b37c8feffd4ca982bf70bafe57ce4e470b409e210a89",
+          "platform": {
+            "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+            "VERSION_ID": "13",
+            "VERSION_CODENAME": "trixie",
+            "ID": "debian"
+          },
+          "applicable": true,
+          "boot_receipts": [],
+          "local_recoveries": []
+        },
+        "signature": "XlE0nt4qHKIbboE5rutegdEtmTmSo6LUZt36JvCFe/viDLowCf6FbpPEIV+6rdRy6d/Hh5RucQjSrlnbPk7YCg=="
+      },
+      "repeated": {
+        "schema": "sg.controls.receipt.v1",
+        "request": {
+          "schema": 1,
+          "purpose": "sg.controls.runtime.v1",
+          "operation": "apply",
+          "parameter": "SG-03-KPTR@1.1.0:963724162093799791c5c26ccfb0094d2dc99d1d23f07effbac2373045be512b:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:0",
+          "request_id": "1a202814-e769-4543-bfe6-79911dbe2d35",
+          "execution_id": "28149d99-8e55-41ca-80a6-7d6fa85ef25a",
+          "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+          "server_id": "14ffe5e6-6fb3-476f-95d9-a33aec403d20",
+          "nonce": "90f3836874e0585f6b78d8236350794e0d9388bf267e3621",
+          "issued_at": "2026-11-20T11:11:40.024376Z",
+          "expires_at": "2026-11-20T11:13:10.024376Z",
+          "signature": "IJYMBWVErte8NkjtmFC+5hJ6Co7J90svJormpHrrBjxjAg2OL9CPE6/oCOQBq7MigKUIDww9JI7b42JYeckUBA=="
+        },
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-KPTR",
+          "description": "Restringir exposição de endereços do kernel",
+          "desired": 2,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "kernel.kptr_restrict",
+          "privilege": "root_broker",
+          "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Configuração persistente, com backup e recuperação pelo journal; a restauração após outro boot exige nova reinicialização e conferência.",
+          "requires_backup": true,
+          "resource": "sysctl.kernel.kptr_restrict",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "persistent",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.1.0"
+        },
+        "result": {
+          "value_before": 2,
+          "value_after": 2,
+          "backup": 0,
+          "phase": "applied",
+          "boot_id": "bf355431-0b4c-4d83-b621-9dbcf43261bc",
+          "transaction_boot": "bf355431-0b4c-4d83-b621-9dbcf43261bc",
+          "persistence": {
+            "owner_id": "28149d99-8e55-41ca-80a6-7d6fa85ef25a",
+            "owner_boot": "bf355431-0b4c-4d83-b621-9dbcf43261bc",
+            "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-KPTR.conf",
+            "current_file_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+            "file_matches": true,
+            "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "installed_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+            "verified_after_reboot": false,
+            "restoration_verified_after_reboot": false,
+            "configuration_restored": false,
+            "reboot_required": false,
+            "conflicts": [
+              {
+                "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-KPTR.conf",
+                "line": 1,
+                "value": "0",
+                "blocking": false
+              }
+            ]
+          },
+          "executor_build": "build-2251473066b71d604de0b37c8feffd4ca982bf70bafe57ce4e470b409e210a89",
+          "platform": {
+            "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+            "VERSION_ID": "13",
+            "VERSION_CODENAME": "trixie",
+            "ID": "debian"
+          },
+          "applicable": true,
+          "boot_receipts": [],
+          "local_recoveries": []
+        },
+        "signature": "/f6E8c1BidSPxSt3NYqIlytz7OGTXk5iMvBICmPm82jbRsRST6aJddoURiNxLSLlsTVIyXWftstU9yTUGdTsAQ=="
+      },
+      "local_recovery": {
+        "schema": "sg.controls.local-recovery.v1",
+        "server_id": "14ffe5e6-6fb3-476f-95d9-a33aec403d20",
+        "transaction_id": "28149d99-8e55-41ca-80a6-7d6fa85ef25a",
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-KPTR",
+          "description": "Restringir exposição de endereços do kernel",
+          "desired": 2,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "kernel.kptr_restrict",
+          "privilege": "root_broker",
+          "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Configuração persistente, com backup e recuperação pelo journal; a restauração após outro boot exige nova reinicialização e conferência.",
+          "requires_backup": true,
+          "resource": "sysctl.kernel.kptr_restrict",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "persistent",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.1.0"
+        },
+        "parameter": "kernel.kptr_restrict",
+        "binding": "SG-03-KPTR@1.1.0:963724162093799791c5c26ccfb0094d2dc99d1d23f07effbac2373045be512b:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:0",
+        "actor_uid": 0,
+        "sudo_uid": "1000",
+        "legacy": false,
+        "time": "2026-11-20T11:24:24.600131+00:00",
+        "result": {
+          "value_before": 0,
+          "value_after": 0,
+          "backup": 0,
+          "phase": "restored",
+          "boot_id": "8a2dbabe-26bf-4b78-b98c-3c4469f14517",
+          "transaction_boot": "bf355431-0b4c-4d83-b621-9dbcf43261bc",
+          "persistence": {
+            "owner_id": "28149d99-8e55-41ca-80a6-7d6fa85ef25a",
+            "owner_boot": "bf355431-0b4c-4d83-b621-9dbcf43261bc",
+            "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-KPTR.conf",
+            "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "file_matches": false,
+            "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "installed_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+            "verified_after_reboot": false,
+            "restoration_verified_after_reboot": true,
+            "configuration_restored": true,
+            "reboot_required": false,
+            "conflicts": [
+              {
+                "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-KPTR.conf",
+                "line": 1,
+                "value": "0",
+                "blocking": false
+              }
+            ]
+          }
+        },
+        "signature": "ftrDMWO7S3PBcM3aTQBnbyrtm/kDy7b/zYn0F2mzNplEvqFyVIu+i7qMOUK2qI87A9Gko4oqaxwFsN6D24jCBg=="
+      },
+      "pin": {
+        "public_key": "ui8rkkap8TdNhF2f0oCa/n3ELahqSWx7kWlDmbUN5Qc=",
+        "schema": "sg00.p2-receipt-public.v1",
+        "server_id": "14ffe5e6-6fb3-476f-95d9-a33aec403d20"
+      }
+    },
+    {
+      "name": "noble",
+      "platform": {
+        "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+        "VERSION_ID": "24.04",
+        "VERSION_CODENAME": "noble",
+        "ID": "ubuntu"
+      },
+      "applied": {
+        "schema": "sg.controls.receipt.v1",
+        "request": {
+          "schema": 1,
+          "purpose": "sg.controls.runtime.v1",
+          "operation": "apply",
+          "parameter": "SG-03-KPTR@1.1.0:963724162093799791c5c26ccfb0094d2dc99d1d23f07effbac2373045be512b:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:1",
+          "request_id": "4f1fbdfa-62bb-4db9-916a-4e7ce894c2ae",
+          "execution_id": "6dd757aa-e386-45fd-8c10-de02f9fd0e02",
+          "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+          "server_id": "b2876de5-7fa4-4388-868e-27a4e1415488",
+          "nonce": "9d94e88cd9b16ef47fa889b5d0c323fff1ac7d02f2ff5408",
+          "issued_at": "2026-11-20T11:12:42.670962Z",
+          "expires_at": "2026-11-20T11:14:12.670962Z",
+          "signature": "940i4/4goqFDrLhHungrP17DvdMKbJZ4sPNPON9HmlosjLdbSz7B0qO37BJ+9eSmB57PyolGG/eaJ24hISAzCQ=="
+        },
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-KPTR",
+          "description": "Restringir exposição de endereços do kernel",
+          "desired": 2,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "kernel.kptr_restrict",
+          "privilege": "root_broker",
+          "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Configuração persistente, com backup e recuperação pelo journal; a restauração após outro boot exige nova reinicialização e conferência.",
+          "requires_backup": true,
+          "resource": "sysctl.kernel.kptr_restrict",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "persistent",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.1.0"
+        },
+        "result": {
+          "value_before": 1,
+          "value_after": 2,
+          "backup": 1,
+          "phase": "applied",
+          "boot_id": "9e1b8fc4-f7cb-449f-acc8-fa8b16fe2a31",
+          "transaction_boot": "9e1b8fc4-f7cb-449f-acc8-fa8b16fe2a31",
+          "persistence": {
+            "owner_id": "6dd757aa-e386-45fd-8c10-de02f9fd0e02",
+            "owner_boot": "9e1b8fc4-f7cb-449f-acc8-fa8b16fe2a31",
+            "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-KPTR.conf",
+            "current_file_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+            "file_matches": true,
+            "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "installed_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+            "verified_after_reboot": false,
+            "restoration_verified_after_reboot": false,
+            "configuration_restored": false,
+            "reboot_required": false,
+            "conflicts": [
+              {
+                "file": "/etc/sysctl.d/10-kernel-hardening.conf",
+                "line": 15,
+                "value": "1",
+                "blocking": false
+              },
+              {
+                "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-KPTR.conf",
+                "line": 1,
+                "value": "1",
+                "blocking": false
+              }
+            ]
+          },
+          "executor_build": "build-ab46ec089acf0defd3badc8efddd3d94fc4ef36085eb7e699f1a3fbe4df26dc2",
+          "platform": {
+            "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+            "VERSION_ID": "24.04",
+            "VERSION_CODENAME": "noble",
+            "ID": "ubuntu"
+          },
+          "applicable": true,
+          "boot_receipts": [],
+          "local_recoveries": []
+        },
+        "signature": "MTxECWcRlvBkPyEb9lNdZgB1644JKRZ/j+EB9uefd154GAZd5chngca5xAz1VG+EmoEuWNQCTwZEcw7LRsmlCg=="
+      },
+      "repeated": {
+        "schema": "sg.controls.receipt.v1",
+        "request": {
+          "schema": 1,
+          "purpose": "sg.controls.runtime.v1",
+          "operation": "apply",
+          "parameter": "SG-03-KPTR@1.1.0:963724162093799791c5c26ccfb0094d2dc99d1d23f07effbac2373045be512b:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:1",
+          "request_id": "16780e87-e018-43b2-ba43-08bd5fc17c0a",
+          "execution_id": "6dd757aa-e386-45fd-8c10-de02f9fd0e02",
+          "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+          "server_id": "b2876de5-7fa4-4388-868e-27a4e1415488",
+          "nonce": "71d81345d3b25a117f3fd3e6614e4030b614696327dcd7ee",
+          "issued_at": "2026-11-20T11:12:46.104127Z",
+          "expires_at": "2026-11-20T11:14:16.104127Z",
+          "signature": "tUZAafmff3Ow2Fo06Naml4pJj2n/SbL+K/SBOc8LcpKPRLh5okNzNKr6dFsu/Kv/GlHePU/HUBtHVPKVqWEsDg=="
+        },
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-KPTR",
+          "description": "Restringir exposição de endereços do kernel",
+          "desired": 2,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "kernel.kptr_restrict",
+          "privilege": "root_broker",
+          "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Configuração persistente, com backup e recuperação pelo journal; a restauração após outro boot exige nova reinicialização e conferência.",
+          "requires_backup": true,
+          "resource": "sysctl.kernel.kptr_restrict",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "persistent",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.1.0"
+        },
+        "result": {
+          "value_before": 2,
+          "value_after": 2,
+          "backup": 1,
+          "phase": "applied",
+          "boot_id": "9e1b8fc4-f7cb-449f-acc8-fa8b16fe2a31",
+          "transaction_boot": "9e1b8fc4-f7cb-449f-acc8-fa8b16fe2a31",
+          "persistence": {
+            "owner_id": "6dd757aa-e386-45fd-8c10-de02f9fd0e02",
+            "owner_boot": "9e1b8fc4-f7cb-449f-acc8-fa8b16fe2a31",
+            "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-KPTR.conf",
+            "current_file_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+            "file_matches": true,
+            "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "installed_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+            "verified_after_reboot": false,
+            "restoration_verified_after_reboot": false,
+            "configuration_restored": false,
+            "reboot_required": false,
+            "conflicts": [
+              {
+                "file": "/etc/sysctl.d/10-kernel-hardening.conf",
+                "line": 15,
+                "value": "1",
+                "blocking": false
+              },
+              {
+                "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-KPTR.conf",
+                "line": 1,
+                "value": "1",
+                "blocking": false
+              }
+            ]
+          },
+          "executor_build": "build-ab46ec089acf0defd3badc8efddd3d94fc4ef36085eb7e699f1a3fbe4df26dc2",
+          "platform": {
+            "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+            "VERSION_ID": "24.04",
+            "VERSION_CODENAME": "noble",
+            "ID": "ubuntu"
+          },
+          "applicable": true,
+          "boot_receipts": [],
+          "local_recoveries": []
+        },
+        "signature": "xAcDrcaC4vESxhqq+MVG56vbnWShh6I3DgF+HubwNd110sCGwAObiFKeYUxwy/KLmcZicFV979hcMZ1zMo/VAA=="
+      },
+      "local_recovery": {
+        "schema": "sg.controls.local-recovery.v1",
+        "server_id": "b2876de5-7fa4-4388-868e-27a4e1415488",
+        "transaction_id": "6dd757aa-e386-45fd-8c10-de02f9fd0e02",
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-KPTR",
+          "description": "Restringir exposição de endereços do kernel",
+          "desired": 2,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "kernel.kptr_restrict",
+          "privilege": "root_broker",
+          "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Configuração persistente, com backup e recuperação pelo journal; a restauração após outro boot exige nova reinicialização e conferência.",
+          "requires_backup": true,
+          "resource": "sysctl.kernel.kptr_restrict",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "persistent",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.1.0"
+        },
+        "parameter": "kernel.kptr_restrict",
+        "binding": "SG-03-KPTR@1.1.0:963724162093799791c5c26ccfb0094d2dc99d1d23f07effbac2373045be512b:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:1",
+        "actor_uid": 0,
+        "sudo_uid": "1000",
+        "legacy": false,
+        "time": "2026-11-20T11:17:03.954823+00:00",
+        "result": {
+          "value_before": 1,
+          "value_after": 1,
+          "backup": 1,
+          "phase": "restored",
+          "boot_id": "407a11eb-e976-4eb5-adc0-4aa3bb6354b4",
+          "transaction_boot": "9e1b8fc4-f7cb-449f-acc8-fa8b16fe2a31",
+          "persistence": {
+            "owner_id": "6dd757aa-e386-45fd-8c10-de02f9fd0e02",
+            "owner_boot": "9e1b8fc4-f7cb-449f-acc8-fa8b16fe2a31",
+            "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-KPTR.conf",
+            "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "file_matches": false,
+            "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "installed_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+            "verified_after_reboot": false,
+            "restoration_verified_after_reboot": true,
+            "configuration_restored": true,
+            "reboot_required": false,
+            "conflicts": [
+              {
+                "file": "/etc/sysctl.d/10-kernel-hardening.conf",
+                "line": 15,
+                "value": "1",
+                "blocking": false
+              },
+              {
+                "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-KPTR.conf",
+                "line": 1,
+                "value": "1",
+                "blocking": false
+              }
+            ]
+          }
+        },
+        "signature": "TkbeacSj5NrpxV85K1+sbTzOBsSi2IxHxJbGUBbuh6tZPYs/o9KyRPa15LW+68ZN3CTSJHEUi0/WA79TTGoIDQ=="
+      },
+      "pin": {
+        "public_key": "f+aRW1rOxDLlgdz+nw3qTS1cF4J52bh6pMM5ciEpPWY=",
+        "schema": "sg00.p2-receipt-public.v1",
+        "server_id": "b2876de5-7fa4-4388-868e-27a4e1415488"
+      }
+    },
+    {
+      "name": "ubuntu",
+      "platform": {
+        "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+        "VERSION_ID": "22.04",
+        "VERSION_CODENAME": "jammy",
+        "ID": "ubuntu"
+      },
+      "applied": {
+        "schema": "sg.controls.receipt.v1",
+        "request": {
+          "schema": 1,
+          "purpose": "sg.controls.runtime.v1",
+          "operation": "apply",
+          "parameter": "SG-03-KPTR@1.1.0:963724162093799791c5c26ccfb0094d2dc99d1d23f07effbac2373045be512b:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:1",
+          "request_id": "7bc273d1-b489-491d-8e49-926b4bc3cbc5",
+          "execution_id": "6ac35e37-97aa-43da-af8f-c5ea464349ec",
+          "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+          "server_id": "a6e9ef6a-2459-42f4-96cc-c9fefbf2b928",
+          "nonce": "f5e6fb2ca54dae258fe7d48b6b2ac3e96719b9a4f3173ed1",
+          "issued_at": "2026-11-20T11:12:20.715397Z",
+          "expires_at": "2026-11-20T11:13:50.715397Z",
+          "signature": "BZs7GR1jCk0c/JC8pTnCMHrJqWZo1UWa346atQb3i6IMN1S433wRH+4c/bJ6EewzPV2ESj6kGtLok7O7kjBqAw=="
+        },
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-KPTR",
+          "description": "Restringir exposição de endereços do kernel",
+          "desired": 2,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "kernel.kptr_restrict",
+          "privilege": "root_broker",
+          "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Configuração persistente, com backup e recuperação pelo journal; a restauração após outro boot exige nova reinicialização e conferência.",
+          "requires_backup": true,
+          "resource": "sysctl.kernel.kptr_restrict",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "persistent",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.1.0"
+        },
+        "result": {
+          "value_before": 1,
+          "value_after": 2,
+          "backup": 1,
+          "phase": "applied",
+          "boot_id": "6a49813d-3905-431d-b360-3d149e3ef033",
+          "transaction_boot": "6a49813d-3905-431d-b360-3d149e3ef033",
+          "persistence": {
+            "owner_id": "6ac35e37-97aa-43da-af8f-c5ea464349ec",
+            "owner_boot": "6a49813d-3905-431d-b360-3d149e3ef033",
+            "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-KPTR.conf",
+            "current_file_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+            "file_matches": true,
+            "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "installed_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+            "verified_after_reboot": false,
+            "restoration_verified_after_reboot": false,
+            "configuration_restored": false,
+            "reboot_required": false,
+            "conflicts": [
+              {
+                "file": "/etc/sysctl.d/10-kernel-hardening.conf",
+                "line": 15,
+                "value": "1",
+                "blocking": false
+              },
+              {
+                "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-KPTR.conf",
+                "line": 1,
+                "value": "1",
+                "blocking": false
+              }
+            ]
+          },
+          "executor_build": "build-ab46ec089acf0defd3badc8efddd3d94fc4ef36085eb7e699f1a3fbe4df26dc2",
+          "platform": {
+            "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+            "VERSION_ID": "22.04",
+            "VERSION_CODENAME": "jammy",
+            "ID": "ubuntu"
+          },
+          "applicable": true,
+          "boot_receipts": [],
+          "local_recoveries": []
+        },
+        "signature": "5V9GoFsxNFq5I7Mkw7fUG+MIAnEdNsxnqsOCe58hvI3O/iComnNCQ39EtTPmuEaymU1lun2PuBLfp4W3RSbyDA=="
+      },
+      "repeated": {
+        "schema": "sg.controls.receipt.v1",
+        "request": {
+          "schema": 1,
+          "purpose": "sg.controls.runtime.v1",
+          "operation": "apply",
+          "parameter": "SG-03-KPTR@1.1.0:963724162093799791c5c26ccfb0094d2dc99d1d23f07effbac2373045be512b:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:1",
+          "request_id": "48e3f7bc-8a15-42c0-a0dd-a3a09051718d",
+          "execution_id": "6ac35e37-97aa-43da-af8f-c5ea464349ec",
+          "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+          "server_id": "a6e9ef6a-2459-42f4-96cc-c9fefbf2b928",
+          "nonce": "14f84207814dff3be3ca82e1344d3b086f73890fb1f92bbf",
+          "issued_at": "2026-11-20T11:12:31.031758Z",
+          "expires_at": "2026-11-20T11:14:01.031758Z",
+          "signature": "ol7fQN/2eSe3twpguUZ4MvpNLQSp+gpXCkXApyIupyNJcYx4PtJWUi66/uIKwSCFxvu2JWWYFrCtDGw0SnB7BQ=="
+        },
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-KPTR",
+          "description": "Restringir exposição de endereços do kernel",
+          "desired": 2,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "kernel.kptr_restrict",
+          "privilege": "root_broker",
+          "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Configuração persistente, com backup e recuperação pelo journal; a restauração após outro boot exige nova reinicialização e conferência.",
+          "requires_backup": true,
+          "resource": "sysctl.kernel.kptr_restrict",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "persistent",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.1.0"
+        },
+        "result": {
+          "value_before": 2,
+          "value_after": 2,
+          "backup": 1,
+          "phase": "applied",
+          "boot_id": "6a49813d-3905-431d-b360-3d149e3ef033",
+          "transaction_boot": "6a49813d-3905-431d-b360-3d149e3ef033",
+          "persistence": {
+            "owner_id": "6ac35e37-97aa-43da-af8f-c5ea464349ec",
+            "owner_boot": "6a49813d-3905-431d-b360-3d149e3ef033",
+            "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-KPTR.conf",
+            "current_file_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+            "file_matches": true,
+            "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "installed_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+            "verified_after_reboot": false,
+            "restoration_verified_after_reboot": false,
+            "configuration_restored": false,
+            "reboot_required": false,
+            "conflicts": [
+              {
+                "file": "/etc/sysctl.d/10-kernel-hardening.conf",
+                "line": 15,
+                "value": "1",
+                "blocking": false
+              },
+              {
+                "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-KPTR.conf",
+                "line": 1,
+                "value": "1",
+                "blocking": false
+              }
+            ]
+          },
+          "executor_build": "build-ab46ec089acf0defd3badc8efddd3d94fc4ef36085eb7e699f1a3fbe4df26dc2",
+          "platform": {
+            "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+            "VERSION_ID": "22.04",
+            "VERSION_CODENAME": "jammy",
+            "ID": "ubuntu"
+          },
+          "applicable": true,
+          "boot_receipts": [],
+          "local_recoveries": []
+        },
+        "signature": "7drIcg4L1JNqCEl/SK2OSsvtZqB+Mi+NNIkEg96rWOleJYPtEf1EWA+eaKt5Abt+xSV7tI4sPyYAU+FQrBohDQ=="
+      },
+      "local_recovery": {
+        "schema": "sg.controls.local-recovery.v1",
+        "server_id": "a6e9ef6a-2459-42f4-96cc-c9fefbf2b928",
+        "transaction_id": "6ac35e37-97aa-43da-af8f-c5ea464349ec",
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-KPTR",
+          "description": "Restringir exposição de endereços do kernel",
+          "desired": 2,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "kernel.kptr_restrict",
+          "privilege": "root_broker",
+          "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Configuração persistente, com backup e recuperação pelo journal; a restauração após outro boot exige nova reinicialização e conferência.",
+          "requires_backup": true,
+          "resource": "sysctl.kernel.kptr_restrict",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "persistent",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.1.0"
+        },
+        "parameter": "kernel.kptr_restrict",
+        "binding": "SG-03-KPTR@1.1.0:963724162093799791c5c26ccfb0094d2dc99d1d23f07effbac2373045be512b:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:1",
+        "actor_uid": 0,
+        "sudo_uid": "1000",
+        "legacy": false,
+        "time": "2026-11-20T11:16:11.675629+00:00",
+        "result": {
+          "value_before": 1,
+          "value_after": 1,
+          "backup": 1,
+          "phase": "restored",
+          "boot_id": "2288ccdf-4827-40e4-99be-6d50eae6c02e",
+          "transaction_boot": "6a49813d-3905-431d-b360-3d149e3ef033",
+          "persistence": {
+            "owner_id": "6ac35e37-97aa-43da-af8f-c5ea464349ec",
+            "owner_boot": "6a49813d-3905-431d-b360-3d149e3ef033",
+            "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-KPTR.conf",
+            "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "file_matches": false,
+            "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "installed_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+            "verified_after_reboot": false,
+            "restoration_verified_after_reboot": true,
+            "configuration_restored": true,
+            "reboot_required": false,
+            "conflicts": [
+              {
+                "file": "/etc/sysctl.d/10-kernel-hardening.conf",
+                "line": 15,
+                "value": "1",
+                "blocking": false
+              },
+              {
+                "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-KPTR.conf",
+                "line": 1,
+                "value": "1",
+                "blocking": false
+              }
+            ]
+          }
+        },
+        "signature": "BvlMFeATAYWULP84MoBBomB1e1A2kB2HHs3WhY3Md00EL9YNkn0lCKhRYM0TlZfUKJEGeB/fe9/HD05kf8ggDg=="
+      },
+      "pin": {
+        "public_key": "Jow8arWSua+XgnoCBCJ/A94aOKYHIHL3G3jU+rpti3w=",
+        "schema": "sg00.p2-receipt-public.v1",
+        "server_id": "a6e9ef6a-2459-42f4-96cc-c9fefbf2b928"
+      }
+    }
+  ]
+}

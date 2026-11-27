@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "batch": "50bcf3ba-6e1d-4f7a-b324-91b0d89bdaf6",
+  "status": "restored",
+  "control": "SG-03-SUID-DUMPS",
+  "machines": [
+    {
+      "name": "rocky-a",
+      "status": "restored"
+    }
+  ],
+  "guidance": "Pending reboot is not completion. Reboot outside the broker, then verify. Use recover --confirm for the owned changes; keep console access.",
+  "batch_status": "restored"
+}
