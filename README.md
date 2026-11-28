@@ -1,3 +1,7 @@
+Este programa nunca foi testado em ambiente real e desconheço as consequências que podem surgir.
+
+O objetivo é criar um programa capaz de endurecer um sistema operacional automaticamente e é voltado para usuários que não querem configurar manualmente a segurança de seu próprio PC ou servidor.
+
 # Server Guardian
 
 Comece pelo [guia de testes](TESTAR.md). O catálogo 1.2.0 tem [homologação nativa nas quatro plataformas](docs/RESULTADOS-HOMOLOGACAO-1.2.0.md); a base é destinada ao piloto acompanhado.
