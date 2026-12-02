@@ -12,9 +12,9 @@ A versão atual usa **um código compartilhado** para os quatro perfis ativos, c
 ## Download
 
 - [Pré-release com todos os arquivos](https://github.com/everton-andrade/server-guardian/releases/tag/piloto-20261202-base-unificada).
-- [Código comum atualizado](https://github.com/everton-andrade/server-guardian/releases/download/piloto-20261202-base-unificada/server-guardian-base-unificada.zip).
-- [Entrega Debian GUI com relatório e instruções](https://github.com/everton-andrade/server-guardian/releases/download/piloto-20261202-base-unificada/server-guardian-debian13-desktop-etapa2.zip).
-- [Pacote histórico do catálogo 1.2.0](https://github.com/everton-andrade/server-guardian/releases/download/piloto-20261202-base-unificada/server-guardian-catalogo-historico-20261127.zip).
+- [Código comum atualizado](https://github.com/everton-andrade/server-guardian/raw/refs/heads/main/release/artifacts/server-guardian-sg-base-20261201-01.zip).
+- [Entrega Debian GUI com relatório e instruções](https://github.com/everton-andrade/server-guardian/raw/refs/heads/main/release/downloads/server-guardian-debian13-desktop-etapa2.zip).
+- [Pacote histórico do catálogo 1.2.0](https://github.com/everton-andrade/server-guardian/raw/refs/heads/main/release/downloads/server-guardian-catalogo-historico-20261127.zip).
 
 O pacote histórico é o ZIP obtido do GitHub no commit 77de40d, com ciclo de instalação verificado e fontes do catálogo da rodada anterior. Sua versão é anterior à central de eventos atual. A execução nativa do catálogo usou o artefato cdc1ce...; os hashes e o escopo completos constam em RESULTADOS-HOMOLOGACAO-1.2.0.md e qualifications/catalog-1.2.0/sources.json. Não se transfere automaticamente aquela homologação para toda funcionalidade nova.
 

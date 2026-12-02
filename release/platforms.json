@@ -10,7 +10,7 @@
       "version_id": "13",
       "environment": "GNOME",
       "current_code_sha256": "2356a9704096d84d2af56b502809cf905b096c73e6482e45fb3410462d331b8d",
-      "current_code_asset": "https://github.com/everton-andrade/server-guardian/releases/download/piloto-20261202-base-unificada/server-guardian-base-unificada.zip",
+      "current_code_asset": "https://github.com/everton-andrade/server-guardian/raw/refs/heads/main/release/artifacts/server-guardian-sg-base-20261201-01.zip",
       "native_validation": "passed_bounded_scope",
       "configuration_document": "docs/DEBIAN-GUI-TESTADO.md",
       "limits": [
@@ -32,7 +32,7 @@
       "version_id": "13",
       "environment": "multi-user.target",
       "current_code_sha256": "2356a9704096d84d2af56b502809cf905b096c73e6482e45fb3410462d331b8d",
-      "current_code_asset": "https://github.com/everton-andrade/server-guardian/releases/download/piloto-20261202-base-unificada/server-guardian-base-unificada.zip",
+      "current_code_asset": "https://github.com/everton-andrade/server-guardian/raw/refs/heads/main/release/artifacts/server-guardian-sg-base-20261201-01.zip",
       "native_validation": "passed_bounded_scope",
       "configuration_document": "docs/CENTRAL-DE-EVENTOS-CLI.md",
       "limits": "Reused Debian cloud/GNOME base without a graphical session or active web dashboard; not a fresh minimal ISO or multi-VM qualification"
@@ -43,7 +43,7 @@
       "version_id": "24.04",
       "environment": "server",
       "current_code_sha256": "2356a9704096d84d2af56b502809cf905b096c73e6482e45fb3410462d331b8d",
-      "current_code_asset": "https://github.com/everton-andrade/server-guardian/releases/download/piloto-20261202-base-unificada/server-guardian-base-unificada.zip",
+      "current_code_asset": "https://github.com/everton-andrade/server-guardian/raw/refs/heads/main/release/artifacts/server-guardian-sg-base-20261201-01.zip",
       "native_validation": "pending",
       "configuration_document": "INICIO-RAPIDO.md",
       "limits": "Five maintained controls qualified on an earlier package; the experimental Lynis 87 clone is not the common product baseline"
@@ -54,7 +54,7 @@
       "version_id": "24.04",
       "environment": "GNOME",
       "current_code_sha256": "2356a9704096d84d2af56b502809cf905b096c73e6482e45fb3410462d331b8d",
-      "current_code_asset": "https://github.com/everton-andrade/server-guardian/releases/download/piloto-20261202-base-unificada/server-guardian-base-unificada.zip",
+      "current_code_asset": "https://github.com/everton-andrade/server-guardian/raw/refs/heads/main/release/artifacts/server-guardian-sg-base-20261201-01.zip",
       "native_validation": "pending",
       "configuration_document": "docs/BASE-UNIFICADA.md",
       "limits": "Desktop environment preparation exists; complete current-package acceptance is pending"
