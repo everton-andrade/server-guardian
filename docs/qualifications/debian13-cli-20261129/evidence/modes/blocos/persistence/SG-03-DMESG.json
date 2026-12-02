@@ -1,0 +1,834 @@
+{
+  "machine": "debian13-cli",
+  "control": {
+    "conditions": [
+      "integer_parameter"
+    ],
+    "control_id": "SG-03-DMESG",
+    "description": "Restringir acesso ao log do kernel",
+    "desired": 1,
+    "editions": [
+      "free",
+      "paid"
+    ],
+    "family": "sysctl",
+    "module_id": "03",
+    "parameter": "kernel.dmesg_restrict",
+    "privilege": "root_broker",
+    "rationale": "Limita leitura do log do kernel por usuários sem privilégios. Configuração persistente de sysctl, com backup e verificação após reinicialização.",
+    "requires_backup": true,
+    "resource": "sysctl.kernel.dmesg_restrict",
+    "reversible": true,
+    "risk": "low",
+    "schema_version": 1,
+    "scope": "persistent",
+    "supported_distributions": [
+      "ubuntu",
+      "debian",
+      "rocky"
+    ],
+    "supported_versions": {
+      "debian": [
+        "13"
+      ],
+      "rocky": [
+        "10.3"
+      ],
+      "ubuntu": [
+        "22.04",
+        "24.04"
+      ]
+    },
+    "version": "1.2.0"
+  },
+  "native_before_fixture": 1,
+  "fixture": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-DMESG.conf",
+  "before": {
+    "schema": "sg.controls.receipt.v1",
+    "request": {
+      "schema": 1,
+      "purpose": "sg.controls.runtime.v1",
+      "operation": "status",
+      "parameter": "SG-03-DMESG@1.2.0:b8bffc22995465106335f2b64fc96277f2f9ac6666acd67ca1748f70e0cf744c:0000000000000000000000000000000000000000000000000000000000000000:any",
+      "request_id": "77e8c60c-9862-4e0d-b81a-5edae0da7192",
+      "execution_id": "33880f60-d231-42ed-9e46-c76c9516d754",
+      "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+      "server_id": "b6e2a543-b752-41d2-8f15-1f18197d370a",
+      "nonce": "5ee0c9806ddb535b87ea1009f4b9b529256306d979d34b52",
+      "issued_at": "2026-11-29T21:05:37.231556Z",
+      "expires_at": "2026-11-29T21:07:07.231556Z",
+      "signature": "ZwRJpKHmKPptNdAjuvk7QSXZAEX7ceWt7WvH0BYNCr/c4ZRH1yYHWMaoQkL8+wSnkVv2eF2IXNWjf6JUoQbIBQ=="
+    },
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-DMESG",
+      "description": "Restringir acesso ao log do kernel",
+      "desired": 1,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "kernel.dmesg_restrict",
+      "privilege": "root_broker",
+      "rationale": "Limita leitura do log do kernel por usuários sem privilégios. Configuração persistente de sysctl, com backup e verificação após reinicialização.",
+      "requires_backup": true,
+      "resource": "sysctl.kernel.dmesg_restrict",
+      "reversible": true,
+      "risk": "low",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "result": {
+      "value_before": 0,
+      "value_after": 0,
+      "backup": null,
+      "phase": "unknown",
+      "boot_id": "a286be08-197e-4a9b-9ba8-bf13e3b07150",
+      "transaction_boot": null,
+      "persistence": {
+        "owner_id": null,
+        "owner_boot": null,
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-DMESG.conf",
+        "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "file_matches": false,
+        "original_sha256": null,
+        "installed_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b",
+        "verified_after_reboot": false,
+        "restoration_verified_after_reboot": false,
+        "configuration_restored": false,
+        "reboot_required": false,
+        "conflicts": [
+          {
+            "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-DMESG.conf",
+            "line": 1,
+            "value": "0",
+            "blocking": false
+          }
+        ]
+      },
+      "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+      "platform": {
+        "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+        "VERSION_ID": "13",
+        "VERSION_CODENAME": "trixie",
+        "ID": "debian"
+      },
+      "applicable": true,
+      "boot_receipts": [],
+      "local_recoveries": []
+    },
+    "signature": "w8HqIjmUtFjNEVSH4wiS1k+srSbYcvNeNg/igm18/nERHKubJgsVjkgZuAIYKXzBPiT2tGAOqbDbHMAMS8/CCw=="
+  },
+  "applied": {
+    "schema": "sg.controls.receipt.v1",
+    "request": {
+      "schema": 1,
+      "purpose": "sg.controls.runtime.v1",
+      "operation": "apply",
+      "parameter": "SG-03-DMESG@1.2.0:b8bffc22995465106335f2b64fc96277f2f9ac6666acd67ca1748f70e0cf744c:cd6ecfacb68aeff44a1cd28bd511f84a5a002330a9988388ccad6e97ad1f5e75:0",
+      "request_id": "d70fad2d-14f1-4a73-abc8-42b5f164a5b5",
+      "execution_id": "33880f60-d231-42ed-9e46-c76c9516d754",
+      "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+      "server_id": "b6e2a543-b752-41d2-8f15-1f18197d370a",
+      "nonce": "85a4082f939a047d4ba5d64441f750657a3cc7fcd8ba4497",
+      "issued_at": "2026-11-29T21:05:44.844830Z",
+      "expires_at": "2026-11-29T21:07:14.844830Z",
+      "signature": "LY+PuGjnYUbZSf+QRsASaZFQg37b+gWnEf3rRQU1xoNSctV0cHinQ1HNjkMyLXtDRNDPd3NCAkLAyawvJ7mdBw=="
+    },
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-DMESG",
+      "description": "Restringir acesso ao log do kernel",
+      "desired": 1,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "kernel.dmesg_restrict",
+      "privilege": "root_broker",
+      "rationale": "Limita leitura do log do kernel por usuários sem privilégios. Configuração persistente de sysctl, com backup e verificação após reinicialização.",
+      "requires_backup": true,
+      "resource": "sysctl.kernel.dmesg_restrict",
+      "reversible": true,
+      "risk": "low",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "result": {
+      "value_before": 0,
+      "value_after": 1,
+      "backup": 0,
+      "phase": "applied",
+      "boot_id": "a286be08-197e-4a9b-9ba8-bf13e3b07150",
+      "transaction_boot": "a286be08-197e-4a9b-9ba8-bf13e3b07150",
+      "persistence": {
+        "owner_id": "33880f60-d231-42ed-9e46-c76c9516d754",
+        "owner_boot": "a286be08-197e-4a9b-9ba8-bf13e3b07150",
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-DMESG.conf",
+        "current_file_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b",
+        "file_matches": true,
+        "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "installed_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b",
+        "verified_after_reboot": false,
+        "restoration_verified_after_reboot": false,
+        "configuration_restored": false,
+        "reboot_required": false,
+        "conflicts": [
+          {
+            "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-DMESG.conf",
+            "line": 1,
+            "value": "0",
+            "blocking": false
+          }
+        ]
+      },
+      "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+      "platform": {
+        "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+        "VERSION_ID": "13",
+        "VERSION_CODENAME": "trixie",
+        "ID": "debian"
+      },
+      "applicable": true,
+      "boot_receipts": [],
+      "local_recoveries": []
+    },
+    "signature": "rowB8WyDGMleyx/gX5OFRAj8r9fkJWANTXd4a09g77LWSy0Y+aQ0rKllK4t2TcVtfuxh0l4TViottjZmCwSsDA=="
+  },
+  "repeated": {
+    "schema": "sg.controls.receipt.v1",
+    "request": {
+      "schema": 1,
+      "purpose": "sg.controls.runtime.v1",
+      "operation": "apply",
+      "parameter": "SG-03-DMESG@1.2.0:b8bffc22995465106335f2b64fc96277f2f9ac6666acd67ca1748f70e0cf744c:cd6ecfacb68aeff44a1cd28bd511f84a5a002330a9988388ccad6e97ad1f5e75:0",
+      "request_id": "b324098b-656e-44cd-86a1-7634046e78bc",
+      "execution_id": "33880f60-d231-42ed-9e46-c76c9516d754",
+      "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+      "server_id": "b6e2a543-b752-41d2-8f15-1f18197d370a",
+      "nonce": "84b449e5eab9a32ead0ca98ba9c3f7ec2f41177567bf3773",
+      "issued_at": "2026-11-29T21:05:57.692541Z",
+      "expires_at": "2026-11-29T21:07:27.692541Z",
+      "signature": "jVuMgh7Vhhq/XZqrlNPX7Cst1fhhdMnejH1bv9y7EML98P/7l7oVz2uj/J18AK9tdCukSOo3kjhoBgiQRwcYAA=="
+    },
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-DMESG",
+      "description": "Restringir acesso ao log do kernel",
+      "desired": 1,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "kernel.dmesg_restrict",
+      "privilege": "root_broker",
+      "rationale": "Limita leitura do log do kernel por usuários sem privilégios. Configuração persistente de sysctl, com backup e verificação após reinicialização.",
+      "requires_backup": true,
+      "resource": "sysctl.kernel.dmesg_restrict",
+      "reversible": true,
+      "risk": "low",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "result": {
+      "value_before": 1,
+      "value_after": 1,
+      "backup": 0,
+      "phase": "applied",
+      "boot_id": "a286be08-197e-4a9b-9ba8-bf13e3b07150",
+      "transaction_boot": "a286be08-197e-4a9b-9ba8-bf13e3b07150",
+      "persistence": {
+        "owner_id": "33880f60-d231-42ed-9e46-c76c9516d754",
+        "owner_boot": "a286be08-197e-4a9b-9ba8-bf13e3b07150",
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-DMESG.conf",
+        "current_file_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b",
+        "file_matches": true,
+        "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "installed_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b",
+        "verified_after_reboot": false,
+        "restoration_verified_after_reboot": false,
+        "configuration_restored": false,
+        "reboot_required": false,
+        "conflicts": [
+          {
+            "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-DMESG.conf",
+            "line": 1,
+            "value": "0",
+            "blocking": false
+          }
+        ]
+      },
+      "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+      "platform": {
+        "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+        "VERSION_ID": "13",
+        "VERSION_CODENAME": "trixie",
+        "ID": "debian"
+      },
+      "applicable": true,
+      "boot_receipts": [],
+      "local_recoveries": []
+    },
+    "signature": "jO2iIWum9oiiYXRJ18r1X41ozsUbdeEKovbFJIgD/nBLzhwqLHsNAg77ibzZQL0UrsJV5zZTQZamzeVB/NDuDw=="
+  },
+  "batch": "82864482-2d24-45d3-985e-d708e129e082",
+  "booted": {
+    "schema": "sg.controls.receipt.v1",
+    "request": {
+      "schema": 1,
+      "purpose": "sg.controls.runtime.v1",
+      "operation": "status",
+      "parameter": "SG-03-DMESG@1.2.0:b8bffc22995465106335f2b64fc96277f2f9ac6666acd67ca1748f70e0cf744c:cd6ecfacb68aeff44a1cd28bd511f84a5a002330a9988388ccad6e97ad1f5e75:0",
+      "request_id": "26a2f447-e2c3-49da-86d3-a613475d733a",
+      "execution_id": "33880f60-d231-42ed-9e46-c76c9516d754",
+      "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+      "server_id": "b6e2a543-b752-41d2-8f15-1f18197d370a",
+      "nonce": "930ad69f4040a05d58ad3d571781b4ccc0bcccf1881712bf",
+      "issued_at": "2026-11-29T21:07:30.680132Z",
+      "expires_at": "2026-11-29T21:09:00.680132Z",
+      "signature": "90c/aODwMcvhVZ2LsYcIBreEdgFtxB+YhRwgvUahL1kktVfktF/01JKnOlYA9DdWJXKbS1R052QrqX/okuQPCg=="
+    },
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-DMESG",
+      "description": "Restringir acesso ao log do kernel",
+      "desired": 1,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "kernel.dmesg_restrict",
+      "privilege": "root_broker",
+      "rationale": "Limita leitura do log do kernel por usuários sem privilégios. Configuração persistente de sysctl, com backup e verificação após reinicialização.",
+      "requires_backup": true,
+      "resource": "sysctl.kernel.dmesg_restrict",
+      "reversible": true,
+      "risk": "low",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "result": {
+      "value_before": 1,
+      "value_after": 1,
+      "backup": 0,
+      "phase": "applied",
+      "boot_id": "0f1f2d45-6776-4dc5-84e8-87c5d471fcc5",
+      "transaction_boot": "a286be08-197e-4a9b-9ba8-bf13e3b07150",
+      "persistence": {
+        "owner_id": "33880f60-d231-42ed-9e46-c76c9516d754",
+        "owner_boot": "a286be08-197e-4a9b-9ba8-bf13e3b07150",
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-DMESG.conf",
+        "current_file_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b",
+        "file_matches": true,
+        "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "installed_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b",
+        "verified_after_reboot": true,
+        "restoration_verified_after_reboot": false,
+        "configuration_restored": false,
+        "reboot_required": false,
+        "conflicts": [
+          {
+            "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-DMESG.conf",
+            "line": 1,
+            "value": "0",
+            "blocking": false
+          }
+        ]
+      },
+      "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+      "platform": {
+        "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+        "VERSION_ID": "13",
+        "VERSION_CODENAME": "trixie",
+        "ID": "debian"
+      },
+      "applicable": true,
+      "boot_receipts": [
+        {
+          "schema": "sg.controls.boot.v1",
+          "server_id": "b6e2a543-b752-41d2-8f15-1f18197d370a",
+          "transaction_id": "33880f60-d231-42ed-9e46-c76c9516d754",
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-DMESG",
+            "description": "Restringir acesso ao log do kernel",
+            "desired": 1,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "kernel.dmesg_restrict",
+            "privilege": "root_broker",
+            "rationale": "Limita leitura do log do kernel por usuários sem privilégios. Configuração persistente de sysctl, com backup e verificação após reinicialização.",
+            "requires_backup": true,
+            "resource": "sysctl.kernel.dmesg_restrict",
+            "reversible": true,
+            "risk": "low",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "boot_id": "0f1f2d45-6776-4dc5-84e8-87c5d471fcc5",
+          "actor_uid": 0,
+          "time": "2026-11-29T21:07:14.995859+00:00",
+          "result": {
+            "phase": "boot_applied",
+            "error": null,
+            "value_before": 1,
+            "value_after": 1,
+            "file_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b"
+          },
+          "signature": "xLlHEk56JtX6tc4MVjf//m9fXJCKjMsIlbY6suQO/4hlUcxCP5hW4rlOJXYkVn8W79GyrjkJkZ+dpCqt2I6bBg=="
+        }
+      ],
+      "local_recoveries": []
+    },
+    "signature": "Cq8Wq3hk2gCyfS8ltKokBddyFBeQmoN1D8Hw8E2vi/SlwiFofLO7D6fydmaLYm4ybeM+2TPlqP5vlMnA727dCA=="
+  },
+  "rollback": {
+    "schema": "sg.controls.receipt.v1",
+    "request": {
+      "schema": 1,
+      "purpose": "sg.controls.runtime.v1",
+      "operation": "rollback",
+      "parameter": "SG-03-DMESG@1.2.0:b8bffc22995465106335f2b64fc96277f2f9ac6666acd67ca1748f70e0cf744c:cd6ecfacb68aeff44a1cd28bd511f84a5a002330a9988388ccad6e97ad1f5e75:0",
+      "request_id": "9f3acd1f-f8e8-47c3-a6eb-003b58093538",
+      "execution_id": "33880f60-d231-42ed-9e46-c76c9516d754",
+      "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+      "server_id": "b6e2a543-b752-41d2-8f15-1f18197d370a",
+      "nonce": "b69d6f986479b88a1d29f900067a4acb8c1eba9806165416",
+      "issued_at": "2026-11-29T21:12:39.853999Z",
+      "expires_at": "2026-11-29T21:14:09.853999Z",
+      "signature": "kKfyP+2g8ggl9ZGTuwQqcOGI+Rp6AofCm5dqJ4GWR6fnODCZ4A8RX9dCQU0sN6FROirO+boh6iglxQHU+H4MBA=="
+    },
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-DMESG",
+      "description": "Restringir acesso ao log do kernel",
+      "desired": 1,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "kernel.dmesg_restrict",
+      "privilege": "root_broker",
+      "rationale": "Limita leitura do log do kernel por usuários sem privilégios. Configuração persistente de sysctl, com backup e verificação após reinicialização.",
+      "requires_backup": true,
+      "resource": "sysctl.kernel.dmesg_restrict",
+      "reversible": true,
+      "risk": "low",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "result": {
+      "value_before": 1,
+      "value_after": 1,
+      "backup": 0,
+      "phase": "restoring",
+      "boot_id": "767e7ca1-6d80-4e8c-9cec-3a5ba7fd8c09",
+      "transaction_boot": "a286be08-197e-4a9b-9ba8-bf13e3b07150",
+      "persistence": {
+        "owner_id": "33880f60-d231-42ed-9e46-c76c9516d754",
+        "owner_boot": "a286be08-197e-4a9b-9ba8-bf13e3b07150",
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-DMESG.conf",
+        "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "file_matches": false,
+        "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "installed_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b",
+        "verified_after_reboot": false,
+        "restoration_verified_after_reboot": false,
+        "configuration_restored": true,
+        "reboot_required": true,
+        "conflicts": [
+          {
+            "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-DMESG.conf",
+            "line": 1,
+            "value": "0",
+            "blocking": false
+          }
+        ]
+      },
+      "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+      "platform": {
+        "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+        "VERSION_ID": "13",
+        "VERSION_CODENAME": "trixie",
+        "ID": "debian"
+      },
+      "applicable": true,
+      "boot_receipts": [
+        {
+          "schema": "sg.controls.boot.v1",
+          "server_id": "b6e2a543-b752-41d2-8f15-1f18197d370a",
+          "transaction_id": "33880f60-d231-42ed-9e46-c76c9516d754",
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-DMESG",
+            "description": "Restringir acesso ao log do kernel",
+            "desired": 1,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "kernel.dmesg_restrict",
+            "privilege": "root_broker",
+            "rationale": "Limita leitura do log do kernel por usuários sem privilégios. Configuração persistente de sysctl, com backup e verificação após reinicialização.",
+            "requires_backup": true,
+            "resource": "sysctl.kernel.dmesg_restrict",
+            "reversible": true,
+            "risk": "low",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "boot_id": "767e7ca1-6d80-4e8c-9cec-3a5ba7fd8c09",
+          "actor_uid": 0,
+          "time": "2026-11-29T21:11:59.096504+00:00",
+          "result": {
+            "phase": "boot_applied",
+            "error": null,
+            "value_before": 1,
+            "value_after": 1,
+            "file_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b"
+          },
+          "signature": "AGiyIoH9e9RzGTGwHW5RtcXp2Rb5bUMqEBDV2LgYq5xWlKnau9g8lOWyPC0XoDRZOeDE12jbe7KmZJiuqNNiAA=="
+        }
+      ],
+      "local_recoveries": []
+    },
+    "signature": "1KwhWpQe6/lOc6BmsZ+WV0+YBtHFKfmg7sLB7FobEsmsCWAg9J0zPY87s4GTCEOVKgjoFVvcoD/Uj4VCJhLsAA=="
+  },
+  "restored": {
+    "schema": "sg.controls.receipt.v1",
+    "request": {
+      "schema": 1,
+      "purpose": "sg.controls.runtime.v1",
+      "operation": "status",
+      "parameter": "SG-03-DMESG@1.2.0:b8bffc22995465106335f2b64fc96277f2f9ac6666acd67ca1748f70e0cf744c:cd6ecfacb68aeff44a1cd28bd511f84a5a002330a9988388ccad6e97ad1f5e75:0",
+      "request_id": "542724a6-197a-499c-a110-4ce1e2180401",
+      "execution_id": "33880f60-d231-42ed-9e46-c76c9516d754",
+      "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+      "server_id": "b6e2a543-b752-41d2-8f15-1f18197d370a",
+      "nonce": "88ad5f030d199808397791cf77dee3259f911bf9e6591c7d",
+      "issued_at": "2026-11-29T21:14:18.412259Z",
+      "expires_at": "2026-11-29T21:15:48.412259Z",
+      "signature": "97wGgJUGiiWpW6vE3z9AJ5OYg9FNBIdBgZjlYQgxItMQgsPhdZjyuoFInguFgO59GuXxSF4tPMWNLEdrUz6xAQ=="
+    },
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-DMESG",
+      "description": "Restringir acesso ao log do kernel",
+      "desired": 1,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "kernel.dmesg_restrict",
+      "privilege": "root_broker",
+      "rationale": "Limita leitura do log do kernel por usuários sem privilégios. Configuração persistente de sysctl, com backup e verificação após reinicialização.",
+      "requires_backup": true,
+      "resource": "sysctl.kernel.dmesg_restrict",
+      "reversible": true,
+      "risk": "low",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "result": {
+      "value_before": 0,
+      "value_after": 0,
+      "backup": 0,
+      "phase": "restored",
+      "boot_id": "c25f1124-5389-418e-82e9-360369180174",
+      "transaction_boot": "a286be08-197e-4a9b-9ba8-bf13e3b07150",
+      "persistence": {
+        "owner_id": "33880f60-d231-42ed-9e46-c76c9516d754",
+        "owner_boot": "a286be08-197e-4a9b-9ba8-bf13e3b07150",
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-DMESG.conf",
+        "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "file_matches": false,
+        "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "installed_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b",
+        "verified_after_reboot": false,
+        "restoration_verified_after_reboot": true,
+        "configuration_restored": true,
+        "reboot_required": false,
+        "conflicts": [
+          {
+            "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-DMESG.conf",
+            "line": 1,
+            "value": "0",
+            "blocking": false
+          }
+        ]
+      },
+      "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+      "platform": {
+        "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+        "VERSION_ID": "13",
+        "VERSION_CODENAME": "trixie",
+        "ID": "debian"
+      },
+      "applicable": true,
+      "boot_receipts": [],
+      "local_recoveries": []
+    },
+    "signature": "Jr+GXz/mVoWHSQShUH1jePpGQxdOBdqXiXt/rbzF1kMnOHBk5nJ1U9h7nimCteobSUk3Uo7P/8dWwNC+2LDoDw=="
+  },
+  "recovery": {
+    "schema": "sg.controls.local-recovery.v1",
+    "server_id": "b6e2a543-b752-41d2-8f15-1f18197d370a",
+    "transaction_id": "33880f60-d231-42ed-9e46-c76c9516d754",
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-DMESG",
+      "description": "Restringir acesso ao log do kernel",
+      "desired": 1,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "kernel.dmesg_restrict",
+      "privilege": "root_broker",
+      "rationale": "Limita leitura do log do kernel por usuários sem privilégios. Configuração persistente de sysctl, com backup e verificação após reinicialização.",
+      "requires_backup": true,
+      "resource": "sysctl.kernel.dmesg_restrict",
+      "reversible": true,
+      "risk": "low",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "parameter": "kernel.dmesg_restrict",
+    "binding": "SG-03-DMESG@1.2.0:b8bffc22995465106335f2b64fc96277f2f9ac6666acd67ca1748f70e0cf744c:cd6ecfacb68aeff44a1cd28bd511f84a5a002330a9988388ccad6e97ad1f5e75:0",
+    "actor_uid": 0,
+    "sudo_uid": "1000",
+    "legacy": false,
+    "time": "2026-11-29T21:14:20.488861+00:00",
+    "result": {
+      "value_before": 0,
+      "value_after": 0,
+      "backup": 0,
+      "phase": "restored",
+      "boot_id": "c25f1124-5389-418e-82e9-360369180174",
+      "transaction_boot": "a286be08-197e-4a9b-9ba8-bf13e3b07150",
+      "persistence": {
+        "owner_id": "33880f60-d231-42ed-9e46-c76c9516d754",
+        "owner_boot": "a286be08-197e-4a9b-9ba8-bf13e3b07150",
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-DMESG.conf",
+        "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "file_matches": false,
+        "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "installed_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b",
+        "verified_after_reboot": false,
+        "restoration_verified_after_reboot": true,
+        "configuration_restored": true,
+        "reboot_required": false,
+        "conflicts": [
+          {
+            "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-DMESG.conf",
+            "line": 1,
+            "value": "0",
+            "blocking": false
+          }
+        ]
+      }
+    },
+    "signature": "m59mIwle3s0FtBCJVxfHwJn9053z8J4XLO/BDS1KebupvyJY//ApPDDSNX8nkoSjj/QA1SoDsSWD3mCAT2x2CA=="
+  },
+  "fixture_removed": true
+}

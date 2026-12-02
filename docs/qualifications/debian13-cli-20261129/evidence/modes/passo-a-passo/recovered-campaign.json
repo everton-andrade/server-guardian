@@ -1,0 +1,364 @@
+{
+  "schema_version": 1,
+  "mode": "passo-a-passo",
+  "selection": {
+    "schema_version": 1,
+    "blocks": [
+      "kernel-diagnostico",
+      "arquivos-compartilhados",
+      "dumps-privilegiados",
+      "kernel-completo"
+    ],
+    "controls": [
+      {
+        "id": "SG-03-DMESG",
+        "declaration": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-DMESG",
+          "description": "Restringir acesso ao log do kernel",
+          "desired": 1,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "kernel.dmesg_restrict",
+          "privilege": "root_broker",
+          "rationale": "Limita leitura do log do kernel por usuários sem privilégios. Configuração persistente de sysctl, com backup e verificação após reinicialização.",
+          "requires_backup": true,
+          "resource": "sysctl.kernel.dmesg_restrict",
+          "reversible": true,
+          "risk": "low",
+          "schema_version": 1,
+          "scope": "persistent",
+          "supported_distributions": [
+            "ubuntu",
+            "debian",
+            "rocky"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "rocky": [
+              "10.3"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.2.0"
+        },
+        "selected_by": [
+          "kernel-diagnostico"
+        ]
+      },
+      {
+        "id": "SG-03-KPTR",
+        "declaration": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-KPTR",
+          "description": "Restringir exposição de endereços do kernel",
+          "desired": 2,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "kernel.kptr_restrict",
+          "privilege": "root_broker",
+          "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Configuração persistente, com backup e recuperação pelo journal; a restauração após outro boot exige nova reinicialização e conferência.",
+          "requires_backup": true,
+          "resource": "sysctl.kernel.kptr_restrict",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "persistent",
+          "supported_distributions": [
+            "ubuntu",
+            "debian",
+            "rocky"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "rocky": [
+              "10.3"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.2.0"
+        },
+        "selected_by": [
+          "kernel-diagnostico"
+        ]
+      },
+      {
+        "id": "SG-03-HARDLINKS",
+        "declaration": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-HARDLINKS",
+          "description": "Restringir criação de hardlinks",
+          "desired": 1,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "fs.protected_hardlinks",
+          "privilege": "root_broker",
+          "rationale": "Restringe links para arquivos de outros usuários. Configuração persistente de sysctl, com backup e verificação após reinicialização.",
+          "requires_backup": true,
+          "resource": "sysctl.fs.protected_hardlinks",
+          "reversible": true,
+          "risk": "low",
+          "schema_version": 1,
+          "scope": "persistent",
+          "supported_distributions": [
+            "ubuntu",
+            "debian",
+            "rocky"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "rocky": [
+              "10.3"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.2.0"
+        },
+        "selected_by": [
+          "arquivos-compartilhados"
+        ]
+      },
+      {
+        "id": "SG-03-FIFOS",
+        "declaration": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-FIFOS",
+          "description": "Restringir abertura insegura de FIFOs em diretórios compartilhados",
+          "desired": 2,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "fs.protected_fifos",
+          "privilege": "root_broker",
+          "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usuário em diretórios sticky graváveis pelo grupo ou por todos. Pode afetar aplicações que compartilham FIFOs nesses diretórios; revisar IPC antes da aprovação. Configuração persistente de sysctl, com backup e recuperação; serviços e rede não são reconfigurados.",
+          "requires_backup": true,
+          "resource": "sysctl.fs.protected_fifos",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "persistent",
+          "supported_distributions": [
+            "ubuntu",
+            "debian",
+            "rocky"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "rocky": [
+              "10.3"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.2.0"
+        },
+        "selected_by": [
+          "arquivos-compartilhados"
+        ]
+      },
+      {
+        "id": "SG-03-SUID-DUMPS",
+        "declaration": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-SUID-DUMPS",
+          "description": "Restringir dumps de processos privilegiados",
+          "desired": 0,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "fs.suid_dumpable",
+          "privilege": "root_broker",
+          "rationale": "Evita geração de core dumps por executáveis setuid ou setgid após mudança de credenciais. Pode limitar investigação de falhas e pipelines de coleta de dumps; revisar essas dependências com o operador. Configuração persistente de sysctl, com backup e recuperação; serviços, rede e DNSSEC não são reconfigurados.",
+          "requires_backup": true,
+          "resource": "sysctl.fs.suid_dumpable",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "persistent",
+          "supported_distributions": [
+            "ubuntu",
+            "debian",
+            "rocky"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "rocky": [
+              "10.3"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.2.0"
+        },
+        "selected_by": [
+          "dumps-privilegiados"
+        ]
+      }
+    ],
+    "effects": [
+      "compartilhamento",
+      "diagnostico"
+    ],
+    "blocked": [],
+    "executable": true,
+    "atomic_bundle": false
+  },
+  "units": [
+    {
+      "name": "SG-03-DMESG",
+      "controls": [
+        "SG-03-DMESG"
+      ]
+    },
+    {
+      "name": "SG-03-KPTR",
+      "controls": [
+        "SG-03-KPTR"
+      ]
+    },
+    {
+      "name": "SG-03-HARDLINKS",
+      "controls": [
+        "SG-03-HARDLINKS"
+      ]
+    },
+    {
+      "name": "SG-03-FIFOS",
+      "controls": [
+        "SG-03-FIFOS"
+      ]
+    },
+    {
+      "name": "SG-03-SUID-DUMPS",
+      "controls": [
+        "SG-03-SUID-DUMPS"
+      ]
+    }
+  ],
+  "index": 5,
+  "status": "recuperado",
+  "history": [
+    {
+      "unit": "SG-03-DMESG",
+      "plans": [
+        {
+          "control": "SG-03-DMESG",
+          "path": "unit-0/SG-03-DMESG.json",
+          "id": "70dbcf46-45ba-46f7-a9b9-103fcec4a6c9",
+          "hash": "cd9927d2d75c2cf7726c6dda163fc02c1cdcb5d984e2a2f6a8c435fc7ca37539",
+          "status": "revertido"
+        }
+      ],
+      "configuration_hash": "ec8196b31a5f3a718248ad4c6625b261a929cdce28f55bc5a5ead203cac3f986",
+      "approval": "393dcab1500df7b77c8c73c487b7c167c0276ad56d8e1d08a6514155d801fb97"
+    },
+    {
+      "unit": "SG-03-KPTR",
+      "plans": [
+        {
+          "control": "SG-03-KPTR",
+          "path": "unit-1/SG-03-KPTR.json",
+          "id": "cf8c1185-3653-4aac-a27c-01e4232e26d1",
+          "hash": "c237cfc373eb250b387ac728c31c57c1aeca5244f8c3bfde3a6bacf1c4774c8c",
+          "status": "revertido"
+        }
+      ],
+      "configuration_hash": "ec8196b31a5f3a718248ad4c6625b261a929cdce28f55bc5a5ead203cac3f986",
+      "approval": "b031d1e95e3c8f46b17d55cedd9675505c3fc934f0dda52acb7c1add3c4d0b41"
+    },
+    {
+      "unit": "SG-03-HARDLINKS",
+      "plans": [
+        {
+          "control": "SG-03-HARDLINKS",
+          "path": "unit-2/SG-03-HARDLINKS.json",
+          "id": "8cecfa47-6252-47e4-ad85-161cf539e943",
+          "hash": "760adfcf5e34ec83955d84af73af14e41ab54d6c15716b9aa512c190e6ea7a69",
+          "status": "revertido"
+        }
+      ],
+      "configuration_hash": "ec8196b31a5f3a718248ad4c6625b261a929cdce28f55bc5a5ead203cac3f986",
+      "approval": "f3cb106238588b92425977ae84c5677c89aadf07895f9d683bcb4819b273757f"
+    },
+    {
+      "unit": "SG-03-FIFOS",
+      "plans": [
+        {
+          "control": "SG-03-FIFOS",
+          "path": "unit-3/SG-03-FIFOS.json",
+          "id": "b861150a-bfcb-491c-ac5c-947c6c41ce97",
+          "hash": "17b4b70498b74fcf4a95e05deb480d62c01682f4479ee501c890509f404cd3ff",
+          "status": "revertido"
+        }
+      ],
+      "configuration_hash": "ec8196b31a5f3a718248ad4c6625b261a929cdce28f55bc5a5ead203cac3f986",
+      "approval": "5776d24cbafa52af9bcdae2df4334dd7aa5ed716fc080b2bbf07603f78a4c268"
+    },
+    {
+      "unit": "SG-03-SUID-DUMPS",
+      "plans": [
+        {
+          "control": "SG-03-SUID-DUMPS",
+          "path": "unit-4/SG-03-SUID-DUMPS.json",
+          "id": "5efcdad3-21bd-4710-9712-f5015c17b93e",
+          "hash": "356c35a1164256a71bd5d6d51a1de988ce4def0e8f2543cbcc32794b634e9bd8",
+          "status": "revertido"
+        }
+      ],
+      "configuration_hash": "ec8196b31a5f3a718248ad4c6625b261a929cdce28f55bc5a5ead203cac3f986",
+      "approval": "0a40dd5383eb23eaedeb70533ff2e0e1871e0015337f22a018bf18d52b175a8c"
+    }
+  ],
+  "active": null
+}

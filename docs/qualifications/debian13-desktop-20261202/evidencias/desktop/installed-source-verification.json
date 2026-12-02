@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "source_sha256": "2356a9704096d84d2af56b502809cf905b096c73e6482e45fb3410462d331b8d",
+  "installed_roles": [
+    {
+      "role": "agent",
+      "verified_source_files": 1317,
+      "release_id": "a11aa078f43b50dd8ff3676e5cdea52c755ec9cd9e39b8b8620d237b75a4af46"
+    },
+    {
+      "role": "controller",
+      "verified_source_files": 1317,
+      "release_id": "498da32ee3eb87ab6a90f3091186f9da045ebf4c11db706f2a2c36b7e8756dc7"
+    }
+  ]
+}

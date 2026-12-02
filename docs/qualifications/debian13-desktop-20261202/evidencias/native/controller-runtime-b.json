@@ -1,0 +1,6 @@
+{
+  "status": "passed",
+  "active_build_marker": "B",
+  "cli_help_started": true,
+  "scope": "Read-only startup probe under the actual active B release before exact private-state comparison"
+}

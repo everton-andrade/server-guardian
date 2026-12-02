@@ -1,0 +1,7 @@
+{
+  "status": "resolved",
+  "cause": "Fresh Epiphany exposed an active New Tab; the previous private adapter only recognized Blank page. Late navigation reached and authenticated the real dashboard after its acceptance deadline.",
+  "change": "Recognize observed New Tab before address navigation; original timings and all authentication, exact username, rendered heading, editor save and active-page checks retained.",
+  "runtime_source_modified": false,
+  "manual_diagnostic": "Observed authenticated Frota and verified exact heading match before retry; no direct HTTP authentication used to substitute the GUI checks."
+}

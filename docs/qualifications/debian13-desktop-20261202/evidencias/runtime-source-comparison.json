@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "source_sha256": "2356a9704096d84d2af56b502809cf905b096c73e6482e45fb3410462d331b8d",
+  "compared_runtime_files": 576,
+  "compared_configuration_files": 606,
+  "scope": "Host driver runtime and declared configuration match the frozen source; private QA adapters and updated planning documents remain outside the frozen archive"
+}

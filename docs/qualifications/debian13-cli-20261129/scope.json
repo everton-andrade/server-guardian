@@ -1,0 +1,26 @@
+{
+  "platform": "Debian 13",
+  "profile": "native CLI",
+  "artifact_sha256": "aeb67df8012232132ad66cf065ac014ec6e989ec31d9a9f41326e78492d1d514",
+  "modes": {
+    "completo": 1,
+    "blocos": 3,
+    "passo-a-passo": 5
+  },
+  "controls": [
+    "SG-03-DMESG",
+    "SG-03-FIFOS",
+    "SG-03-HARDLINKS",
+    "SG-03-KPTR",
+    "SG-03-SUID-DUMPS"
+  ],
+  "not_qualified": [
+    "GNOME/Desktop by this CLI run",
+    "multi-VM groups by this single-target run",
+    "physical hardware",
+    "every subset/permutation",
+    "independent CIS certification"
+  ],
+  "metadata_correction": "Generic harness descriptive GNOME baseline label replaced by actual CLI profile; signed receipts unchanged",
+  "trust": "Lab signatures and reproducible records; not independent certification"
+}

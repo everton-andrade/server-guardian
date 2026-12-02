@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "mode": "completo",
+  "selection": {
+    "schema_version": 1,
+    "blocks": [
+      "kernel-diagnostico"
+    ],
+    "controls": [
+      {
+        "id": "SG-03-DMESG",
+        "declaration": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-DMESG",
+          "description": "Restringir acesso ao log do kernel",
+          "desired": 1,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "kernel.dmesg_restrict",
+          "privilege": "root_broker",
+          "rationale": "Limita leitura do log do kernel por usuários sem privilégios. Configuração persistente de sysctl, com backup e verificação após reinicialização.",
+          "requires_backup": true,
+          "resource": "sysctl.kernel.dmesg_restrict",
+          "reversible": true,
+          "risk": "low",
+          "schema_version": 1,
+          "scope": "persistent",
+          "supported_distributions": [
+            "ubuntu",
+            "debian",
+            "rocky"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "rocky": [
+              "10.3"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.2.0"
+        },
+        "selected_by": [
+          "kernel-diagnostico"
+        ]
+      },
+      {
+        "id": "SG-03-KPTR",
+        "declaration": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-KPTR",
+          "description": "Restringir exposição de endereços do kernel",
+          "desired": 2,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "kernel.kptr_restrict",
+          "privilege": "root_broker",
+          "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Configuração persistente, com backup e recuperação pelo journal; a restauração após outro boot exige nova reinicialização e conferência.",
+          "requires_backup": true,
+          "resource": "sysctl.kernel.kptr_restrict",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "persistent",
+          "supported_distributions": [
+            "ubuntu",
+            "debian",
+            "rocky"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "rocky": [
+              "10.3"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.2.0"
+        },
+        "selected_by": [
+          "kernel-diagnostico"
+        ]
+      }
+    ],
+    "effects": [
+      "diagnostico"
+    ],
+    "blocked": [],
+    "executable": true,
+    "atomic_bundle": false
+  },
+  "units": [
+    {
+      "name": "completo",
+      "controls": [
+        "SG-03-DMESG",
+        "SG-03-KPTR"
+      ]
+    }
+  ],
+  "index": 0,
+  "status": "interrompido",
+  "history": [],
+  "active": {
+    "unit": "completo",
+    "plans": [
+      {
+        "control": "SG-03-DMESG",
+        "path": "unit-0/SG-03-DMESG.json",
+        "id": "62108b9b-af03-472c-8da6-95b7503c9b08",
+        "hash": "9029371c861a1e27850d4fe82f6445a825fa2da61c4cf0f78977855b492ec183",
+        "status": "interrompido"
+      },
+      {
+        "control": "SG-03-KPTR",
+        "path": "unit-0/SG-03-KPTR.json",
+        "id": "2e176278-1af3-4b5b-b5bc-15e62a32a890",
+        "hash": "424da952f59a76ab844403df34858fdda0e02cc26f0dad1f9f9fde586a3065a7"
+      }
+    ],
+    "configuration_hash": "7cff08576f3cdc3a750c7ad5d8103f0c5549ec691e8daf966bca1ad5c6a36a94",
+    "approval": "23f16e47a49a96eaf1953d3b7ee01fff901a278e240671656ed22c2b3a47ca0d"
+  }
+}

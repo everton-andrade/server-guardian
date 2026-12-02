@@ -181,7 +181,7 @@ def download(url, path, checksum_name, algorithm):
 
 
 def prepare_vm(
-    base, root, name, url, checksum, algorithm, cached_image=None, port=32331
+    base, root, name, url, checksum, algorithm, cached_image=None, port=32331, disk_directory=None
 ):
     root.mkdir(mode=0o700, parents=True)
     env = os.environ.copy()
@@ -192,6 +192,7 @@ def prepare_vm(
         subprocess.run(
             ["ssh-keygen", "-q", "-t", "ed25519", "-N", "", "-f", str(path)], check=True
         )
+    disk = (Path(disk_directory) / (name + ".qcow2")) if disk_directory is not None else root / "disk.qcow2"
     image = root / "base.qcow2"
     if cached_image is None:
         provenance = download(url, image, checksum, algorithm)
@@ -214,7 +215,7 @@ def prepare_vm(
             "qcow2",
             "-b",
             str(image),
-            str(root / "disk.qcow2"),
+            str(disk),
             "12G",
         ],
         env=env,
@@ -265,7 +266,7 @@ def prepare_vm(
         name=name,
         port=port,
         user="tester",
-        image=str(root / "disk.qcow2"),
+        image=str(disk),
         seed=str(root / "seed.iso"),
         group="fresh",
     )
@@ -359,12 +360,13 @@ def provision_machine(
     controller_state=None,
     system_bootstrap=None,
     memory_mb=640,
+    disk_directory=None,
 ):
     private = args.output / "private" / name
     public = args.output / "reports" / name
     public.mkdir(parents=True, exist_ok=True)
     lab, vm, provenance = prepare_vm(
-        base, private, name, url, checksum, algorithm, cached_image, port
+        base, private, name, url, checksum, algorithm, cached_image, port, disk_directory
     )
     vm["memory_mb"] = memory_mb
     lab.config["vms"][0]["memory_mb"] = memory_mb

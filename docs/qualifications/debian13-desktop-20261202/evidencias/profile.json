@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "base_id": "sg-base-20261201-01",
+  "source_sha256": "2356a9704096d84d2af56b502809cf905b096c73e6482e45fb3410462d331b8d",
+  "profile": "debian13-desktop",
+  "platform": "Official Debian13 genericcloud + official GNOME packages and generic kernel",
+  "native_result": {
+    "status": "passed",
+    "source_sha256": "2356a9704096d84d2af56b502809cf905b096c73e6482e45fb3410462d331b8d",
+    "modes": [
+      "completo",
+      "blocos",
+      "passo-a-passo"
+    ],
+    "scope": "Native Debian cloud+GNOME; graphical and CLI integration, control apply/reboot/rollback, feature disable/reboot and controlled Controller release rollback"
+  },
+  "targeted_local_tests": {
+    "passed": 74,
+    "python": "3.12",
+    "executed_at": "2026-12-01",
+    "reused_for_unchanged_frozen_source": true,
+    "scope": "Unit and local integration on the same frozen source; separate from current native VM execution"
+  },
+  "limitations": [
+    "Hardware emulado e base cloud com GNOME; não é uma certificação da ISO Desktop ou de hardware físico.",
+    "Uma VM. Os dois grupos lógicos de eventos apontam para o mesmo Agent com chave fixada; não é uma homologação de frota com várias VMs.",
+    "Cinco controles sysctl mantidos. As demais recomendações CIS/OpenSCAP estão fora deste ensaio; nenhum novo índice Lynis foi medido.",
+    "Os modos GNOME foram executados sequencialmente, restaurando valores nativos e removendo configurações de teste entre modos; não foi criado um sistema limpo por controle.",
+    "A detecção é passiva. Fontes parciais ou sem permissão continuam visíveis; não é uma validação de IDS/IPS completo.",
+    "A validação deste pacote limita-se aos perfis Debian descritos. As validações Ubuntu da base comum permanecem pendentes.",
+    "As campanhas usam o driver do laboratório contra o broker real da VM; o Controller instalado no Debian é conferido separadamente para painel, auditoria, eventos e ciclo de releases.",
+    "Os discos privados da bancada residem em armazenamento persistente e não integram a distribuição. Os WAVs publicados contêm apenas trechos dos ensaios de reprodução sintética, vinculados aos respectivos boots.",
+    "O perfil Epiphany restaurando cinco abas travou nesta VM emulada; o mesmo boot endurecido passou com perfil nativo isolado. Estabilidade multitab permanece sem homologação.",
+    "A versão B do ensaio adiciona apenas ACCEPTANCE_BUILD_MARKER ao código; migrações de esquema ficam para ensaios próprios."
+  ],
+  "browser_profile_limit": "O perfil Epiphany restaurando cinco abas travou nesta VM emulada; o mesmo boot endurecido passou com perfil nativo isolado. Estabilidade multitab permanece sem homologação.",
+  "github_published": false,
+  "vm_image_included": false,
+  "browser_transport": {
+    "scheme": "HTTP",
+    "bind": "guest loopback",
+    "native_insecure_form_warning_observed": true,
+    "warning_not_hidden": true,
+    "remote_https_access_not_qualified": true
+  },
+  "controller_update_scope": "A versão B do ensaio adiciona apenas ACCEPTANCE_BUILD_MARKER ao código; migrações de esquema ficam para ensaios próprios."
+}

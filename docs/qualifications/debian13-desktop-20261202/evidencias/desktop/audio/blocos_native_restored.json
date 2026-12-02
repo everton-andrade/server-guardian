@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "sample_rate": 44100,
+  "channels": 2,
+  "peak_rms": 7727.21,
+  "tone_1000hz_ratio": 1.0,
+  "phases": [
+    {
+      "phase": "blocos_native_restored",
+      "status": "passed",
+      "peak_rms": 7727.21,
+      "tone_1000hz_ratio": 1.0,
+      "first_frame": 0,
+      "last_frame": 73728
+    }
+  ],
+  "scope": "Exact PCM copied from the active QEMU output during the recorded guest boot; copy container finalized separately, samples unchanged; no microphone capture",
+  "boot_id": "e3768ec6-4de2-4aa0-b499-c1582b708477",
+  "source_capture_bytes": [
+    6782976,
+    7077888
+  ],
+  "copied_pcm_sha256": "0dc80a656d0848c2fc5014cfe3192ce560e04c8d78a6cecda4845d7a830e0c4d",
+  "capture_sha256": "69e764d8d8d3b6c8158507d6ae8eef51b2a909c4028aa566657e9597364a7a74",
+  "capture": "blocos_native_restored.wav"
+}

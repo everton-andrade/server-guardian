@@ -54,6 +54,22 @@ jobs:
             echo "No previous catalog on this event; current catalog validation still applies."
           fi
 
+  published-evidence:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install ./sg-module00-controller-agent-v0.1
+      - name: Verify shared source and public native evidence
+        env:
+          PYTHONPATH: ".:tools:sg-module00-controller-agent-v0.1"
+        run: |
+          echo '2356a9704096d84d2af56b502809cf905b096c73e6482e45fb3410462d331b8d  release/artifacts/server-guardian-sg-base-20261201-01.zip' | sha256sum -c -
+          python docs/qualifications/debian13-desktop-20261202/verificar-evidencias.py docs/qualifications/debian13-desktop-20261202/evidencias --project-root . --source release/artifacts/server-guardian-sg-base-20261201-01.zip
+          python docs/qualifications/debian13-cli-20261130/verificar-evidencias.py docs/qualifications/debian13-cli-20261130/evidencias --project-root .
+
   install-and-audit:
     if: github.event_name != 'pull_request'
     strategy:
@@ -93,7 +109,7 @@ jobs:
           done
 
   package:
-    needs: [test, install-and-audit, reference-api]
+    needs: [test, install-and-audit, reference-api, published-evidence]
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4

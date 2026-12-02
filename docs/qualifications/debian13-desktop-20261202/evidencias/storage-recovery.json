@@ -1,0 +1,7 @@
+{
+  "status": "completed_guest_boot_verified",
+  "guest_disk_bytes_unchanged": true,
+  "virtual_disk_comparison_exit_code": 0,
+  "original_ssh_host_and_agent_identity_preserved": true,
+  "all_vm_disk_dependencies_persistent": true
+}

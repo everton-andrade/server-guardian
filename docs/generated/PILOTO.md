@@ -81,7 +81,7 @@ Contrato atual:
 | tools/control_plans.py | d83ab11df8621c20147344ba737ba7059e9a2d4ab8410200c717dfa4c331bd25 |
 | tests/test_persistent_sysctl.py | 2bfbd198bb7725c66d28a1e9c920cdaa6f3085cb31e63c3f271b720697f92130 |
 | tests/test_sysctl_selinux.py | 9bd68eb2ebecf07fa43b5b374424f5585f86698518ab651700f761447d9d1e98 |
-| lab/persistence_acceptance.py | 866e24083d37e2675b9818526709bf1bf6d9d7d5b5e447640b3e1ca0063670f5 |
+| lab/persistence_acceptance.py | b58b1d26cfb2add0a6b42b9d20e94589dca03d980b96b6c391bdc1a591afe200 |
 | lab/api_vm_acceptance.py | 46ac5367048bb419e03974e051c24ec7943b4b76fb613c5bd676eedf2b9245f7 |
 | hardening/PERSISTENCIA.md | 734b408d9bccd6e2b2e58e71d2143b19618f697482172caa879b108cfe8f6806 |
 | controls/CONTRIBUTING.md | d4b6be91a879384631d971dadd5a9be321fddf76d7e505726d078c8972bb42de |
@@ -232,7 +232,7 @@ Contrato atual:
 |---|---|
 | lab/reference_api/report.schema.json | 26e4dfae436244f6a57322fafe253457563b0c6df76fd85d950cd53a205131de |
 | tools/application_probe.py | 312ec6d9506588ed143918eeba900ebcad7829b32ef84f1a75193b1f4e5ea9ae |
-| tools/fleet_service.py | 8c35945d036254dbdcf217441e30fa613ce7cb2fe78d5179fff467cebfdb4218 |
+| tools/fleet_service.py | 3c303024b3f0d0b412b4f134ccd997339d2881655347155171705fd5785b021b |
 | lab/reference_api/acceptance.py | 3e3ec59c4341e0b873b6fc2b0325b4b695a8f40502ad736c3894a5cff1485879 |
 | tests/test_application_probe.py | 871698116a8ab0e06047567fae882d12032b4bee053d7dbe9806ab207a516a1a |
 | lab/reference_api/tests/test_api.py | 146014b140edb5485d83105d4f9ddc6a4403005b8d82d4da48d41ef1471acb71 |

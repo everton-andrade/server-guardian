@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "source_archive_sha256": "2356a9704096d84d2af56b502809cf905b096c73e6482e45fb3410462d331b8d",
+  "files": {
+    "alerts.txt": "cf0f76b1e5e932d7fa7fea7ad9bb2f2ed72a271581bc7be08a5bd0091b030eb1",
+    "api-sql.json": "d0bdefe05883ab49183a8d4174608a91a51cb74302bc7d0ff7a340f4c50ef9f1",
+    "code-rollback.json": "4dce842eb2e17801747ebb2351feccf9c16408fa32269d650f2905daacf32974",
+    "disabled-check.json": "8feb83b041504a44e75ca3d6b90b23e487ff8b52f4f44a00713019a65dc82035",
+    "disabled-reboot.json": "cf7d16a00ef8b7bd65f43cb944a4cccbeb257e5f35252f3e1dd404e99ed49b89",
+    "enabled-check.json": "75e3c81cbc802f264a7f3eaecd1b1ba72cf66b9a0669d8af81a1c42f5ba7584f",
+    "enabled-reboot.json": "7d277a58543fd2ec2cb02b8f102875fbf64435bba0c4973c11a650e8752bf073",
+    "final-document.json": "a1a5dea1c4103a122abe7b0b81cdf57412b4b3090416673b7d10a75b7f74511b",
+    "headless-preparation.json": "48f6d0db39860a92271c1acae3fb9232ad99c62929787d80044ec2836909320c",
+    "native-cli.json": "e8df35bd90a5b2288f2cf62b4182797b46a436118d7876d093613ba4210c75d2",
+    "signed-audits.json": "e92cdc59d40e78f7bea4312c17593e645de210dde2d258d93e2032decb09a8b2",
+    "status.txt": "1e05a08e965a4d3c9bd5ba71287f3bcafef4787aec9c704927a8d93c541a06fd",
+    "update-agent.json": "7e90813b2dcd6e734b38a18dfa75fd4851cac8491fb9687ffcb3e49df63e3aea",
+    "update-controller.json": "31ac7d68eab3451bb8d2bd3cfba6ea548edf1024e18870fb85fba24c9294d60f",
+    "user-services.json": "ca30c0b9893e5a80c3bf0f9a16c788d89dd7ab38abd7a56f6684f5d814b8a68c"
+  }
+}

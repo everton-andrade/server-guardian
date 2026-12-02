@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "sample_rate": 44100,
+  "channels": 2,
+  "peak_rms": 7727.21,
+  "tone_1000hz_ratio": 1.0,
+  "phases": [
+    {
+      "phase": "passo-a-passo_native_restored",
+      "status": "passed",
+      "peak_rms": 7727.21,
+      "tone_1000hz_ratio": 1.0,
+      "first_frame": 0,
+      "last_frame": 83968
+    }
+  ],
+  "scope": "Exact PCM copied from the active QEMU output during the recorded guest boot; copy container finalized separately, samples unchanged; no microphone capture",
+  "boot_id": "6e8e13da-59a7-4598-bfe3-ffb217669813",
+  "source_capture_bytes": [
+    11804672,
+    12140544
+  ],
+  "copied_pcm_sha256": "8fde20dd05e0512f6734b0f556fe448aa7721862e56f80380b2c6ed07faec727",
+  "capture_sha256": "ba00e482d679f6a7ba51572e8b27186f3f59614a69d95b6da832c91bdafc0725",
+  "capture": "passo-a-passo_native_restored.wav"
+}
