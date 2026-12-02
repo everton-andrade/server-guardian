@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "mode": "blocos",
+  "controls": [
+    "SG-03-DMESG",
+    "SG-03-FIFOS",
+    "SG-03-HARDLINKS",
+    "SG-03-KPTR",
+    "SG-03-SUID-DUMPS"
+  ],
+  "units": 3,
+  "apply_reboots": [
+    {
+      "before": "a286be08-197e-4a9b-9ba8-bf13e3b07150",
+      "after": "0f1f2d45-6776-4dc5-84e8-87c5d471fcc5",
+      "kernel": "6.12.118+deb13-cloud-amd64"
+    },
+    {
+      "before": "0f1f2d45-6776-4dc5-84e8-87c5d471fcc5",
+      "after": "58207a67-5122-47de-bb7d-e2637ac5ee73",
+      "kernel": "6.12.118+deb13-cloud-amd64"
+    },
+    {
+      "before": "58207a67-5122-47de-bb7d-e2637ac5ee73",
+      "after": "767e7ca1-6d80-4e8c-9cec-3a5ba7fd8c09",
+      "kernel": "6.12.118+deb13-cloud-amd64"
+    }
+  ],
+  "recovery_reboot": {
+    "before": "767e7ca1-6d80-4e8c-9cec-3a5ba7fd8c09",
+    "after": "c25f1124-5389-418e-82e9-360369180174",
+    "kernel": "6.12.118+deb13-cloud-amd64"
+  },
+  "native_before": {
+    "kernel.dmesg_restrict": 1,
+    "fs.protected_fifos": 1,
+    "fs.protected_hardlinks": 1,
+    "kernel.kptr_restrict": 0,
+    "fs.suid_dumpable": 0
+  },
+  "native_after": {
+    "kernel.dmesg_restrict": 1,
+    "fs.protected_fifos": 1,
+    "fs.protected_hardlinks": 1,
+    "kernel.kptr_restrict": 0,
+    "fs.suid_dumpable": 0
+  },
+  "baseline": "Prepared Debian 13 CLI VM; native values and absence of installed control policy checked between modes; historical lab journals retained",
+  "group_scope": "One native Desktop target; not a multi-VM group qualification",
+  "profile": "CLI; GNOME not qualified by this run"
+}

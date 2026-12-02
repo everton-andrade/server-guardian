@@ -1,6 +1,7 @@
 """Read-only observations sized for the signed SG00 audit envelope."""
 import hashlib
 import json
+import os
 import subprocess
 
 
@@ -30,7 +31,8 @@ def observe():
             items = sorted(set(lines))
             encoded = json.dumps(items, ensure_ascii=True).encode()
             section = {"count": len(items), "sha256": hashlib.sha256(encoded).hexdigest()}
-            if len(encoded) <= {"packages": 40000, "services": 6000, "ports": 6000}[name]:
+            budgets = {"packages": 16000, "services": 4000, "ports": 4000} if os.environ.get('SG_SECURITY_EVENTS_STATE') else {"packages": 40000, "services": 6000, "ports": 6000}
+            if len(encoded) <= budgets[name]:
                 section["items"] = items
             sections[name] = section
         except (OSError, subprocess.SubprocessError, IndexError, UnicodeError):

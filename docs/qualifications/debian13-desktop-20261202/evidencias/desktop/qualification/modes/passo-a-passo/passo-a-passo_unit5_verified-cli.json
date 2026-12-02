@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "action": "status",
+  "generated_at": 1796216567,
+  "machines": [
+    {
+      "server": "d5d8d894-421a-49e2-b99c-15505da1e98d",
+      "name": "debian-local",
+      "epoch": "236b3ce9-2a80-4345-b7f2-24ed77b3410a",
+      "seq": 93,
+      "collected": 1796216560,
+      "contact": 1796216565,
+      "status": "received",
+      "coverage": {
+        "administrators": "available",
+        "files": {
+          "/etc/group": "available",
+          "/etc/passwd": "available",
+          "/etc/ssh/sshd_config": "available",
+          "/etc/sudoers": "unavailable"
+        },
+        "journal": "partial",
+        "listeners": "available"
+      },
+      "fresh": true
+    }
+  ],
+  "open_alerts": 91,
+  "attention_required": true,
+  "retention": {
+    "events_days": 7,
+    "events_max": 10000,
+    "alerts_days": 30,
+    "alerts_max": 2000,
+    "agent_events_max": 64
+  }
+}

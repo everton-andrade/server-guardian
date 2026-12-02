@@ -27,7 +27,7 @@ STYLE = """*{box-sizing:border-box}body{margin:0;background:#eef3f4;color:#19333
 def panel(docs, token, messages, role="operator", profiles=None):
     out = [
         '<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Frota · Server Guardian</title>',
-        f'<style>{STYLE}</style><header>Server Guardian · Controller</header><main><h1>Frota</h1><p>Versão piloto: comece verificando um grupo e lendo seu relatório.</p><a href="/">Atualizar estado</a> · <a href="/feedback">Conte sua experiência</a>',
+        f'<style>{STYLE}</style><header>Server Guardian · Controller</header><main><h1>Frota</h1><p>Versão piloto: comece verificando um grupo e lendo seu relatório.</p><a href="/">Atualizar estado</a> · <a href="/feedback">Conte sua experiência</a> · <a href="/security">Eventos e alertas</a>',
     ]
     out.append(
         f'<form method="post" action="/logout"><input type="hidden" name="token" value="{token}"><button>Sair</button></form>'
@@ -249,7 +249,7 @@ def make_server(groups, journal, port, auth):
         def end_headers(self):
             self.send_header("Cache-Control", "no-store")
             self.send_header("X-Content-Type-Options", "nosniff")
-            self.send_header("Referrer-Policy", "no-referrer")
+            self.send_header("Referrer-Policy", "same-origin")
             super().end_headers()
 
         def identity(self):
@@ -301,7 +301,15 @@ def make_server(groups, journal, port, auth):
                 return self.redirect("/login")
             try:
                 mime = "text/html"
-                if route in ("feedback", "feedback/export"):
+                if route in ("security", "security/export"):
+                    from security_events import EventStore, render as event_page
+                    doc = EventStore(Path(journal).parent / 'security-events.sqlite').document()
+                    if route.endswith('/export'):
+                        mime = 'application/json'
+                        data = json.dumps(doc, ensure_ascii=False, indent=2)
+                    else:
+                        data = event_page(doc, user['csrf'], user['role'] == 'operator', STYLE)
+                elif route in ("feedback", "feedback/export"):
                     if route == "feedback/export":
                         if user["role"] != "operator":
                             return self.send_error(403)
@@ -452,6 +460,17 @@ def make_server(groups, journal, port, auth):
                 return self.send_error(401)
             if form.get("token") != [user["csrf"]]:
                 return self.send_error(403)
+            if self.path == '/security/ack':
+                if user['role'] != 'operator':
+                    auth.event(user['name'], 'acknowledge', '', 'denied')
+                    return self.send_error(403)
+                alert_id = form.get('id', [''])[0]
+                if len(form.get('id', [])) != 1 or not re.fullmatch('[0-9a-f]{64}', alert_id):
+                    return self.send_error(400)
+                from security_events import EventStore
+                changed = EventStore(Path(journal).parent / 'security-events.sqlite').acknowledge(alert_id, user['name'])
+                auth.event(user['name'], 'acknowledge', alert_id, 'success' if changed else 'unchanged')
+                return self.redirect('/security')
             if self.path == "/feedback":
                 try:
                     if any(len(values) != 1 for values in form.values()):

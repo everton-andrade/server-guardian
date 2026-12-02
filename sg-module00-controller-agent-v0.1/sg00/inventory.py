@@ -21,7 +21,10 @@ def os_release(path: Path = Path('/etc/os-release')) -> dict[str, str]:
 
 def collect() -> dict:
     release = os_release()
+    from .event_sensor import snapshot
+    event_state = os.environ.get('SG_SECURITY_EVENTS_STATE')
     return {
+        **({'security_events': snapshot(event_state)} if event_state else {}),
         **({"fleet": observe()} if os.environ.get("SG_FLEET_INVENTORY") == "1" else {}),
         'distribution': release.get('ID', 'unknown'),
         'version': release.get('VERSION_ID', 'unknown'),

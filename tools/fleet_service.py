@@ -119,6 +119,19 @@ def fleet_document(path, journal_path, action="report", phase="routine", stale_h
             os.environ["SG_FLEET_INVENTORY"] = "1"
             batch = run_targets(selected, journal, 2, run_id)
             ok = all(row["status"] == "success" for row in batch["results"])
+            from security_events import EventStore
+            store = EventStore(Path(journal_path).parent / 'security-events.sqlite')
+            for target in selected:
+                row = db.execute('SELECT response FROM observations WHERE run_id=? AND target=?', (run_id, target['name'])).fetchone()
+                if row:
+                    inventory = json.loads(row[0])['result']['inventory']
+                    batch_events = inventory.get('security_events', {'schema': 1, 'status': 'unavailable'})
+                    try:
+                        store.ingest(target['server_id'], target['name'], batch_events)
+                    except ValueError:
+                        pass  # Isolate malformed optional telemetry from the verified base audit.
+                else:
+                    store.failure(target['server_id'], target['name'])
             results = []
             for spec in config.get("checks", []):
                 try:

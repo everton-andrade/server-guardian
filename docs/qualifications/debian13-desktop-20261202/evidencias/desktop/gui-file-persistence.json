@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "files": [
+    {
+      "filename": "guardian-blocos_native_restored.txt",
+      "sha256": "e72feb12a88737b049485cb5719675a8dcab9c10f17fc2c3c5ba2b629c010323"
+    },
+    {
+      "filename": "guardian-blocos_unit3_verified.txt",
+      "sha256": "47e259d22d1a858b0f93a1c949396b098381577fe61d5922fc1d73d8ecaf16c9"
+    },
+    {
+      "filename": "guardian-completo_native_restored.txt",
+      "sha256": "6604303a167f9d40b97fb9d165abde31471cf9a80f80506f1344daa7ce0d35ca"
+    },
+    {
+      "filename": "guardian-completo_unit1_verified.txt",
+      "sha256": "0148b2f5bb50ef23c4e5486ea9ed72bc2af452f70af4882e1ef3d36d448435c3"
+    },
+    {
+      "filename": "guardian-passos_native_restored.txt",
+      "sha256": "c383e4cc9acd04dade6186ed084f6eb0fa5e30084889d8ac98423be8c9f44063"
+    },
+    {
+      "filename": "guardian-passos_unit5_verified.txt",
+      "sha256": "b38762bc0d619f649e3de2345b07d7e5b47d814dd753eaa3cbe8103884d01b39"
+    },
+    {
+      "filename": "guardian-step2-final.txt",
+      "sha256": "77e86e4d37d0e127bca8d7ad2a3a98d7bca88148578f78e85b06e15f8cfc7abc"
+    },
+    {
+      "filename": "guardian-step2-initial.txt",
+      "sha256": "cc077a9a6af194049aa50235c2c405a57dd06c027876aea622f4cf6d922ae7b6"
+    }
+  ],
+  "scope": "Earlier editor saves remain exact after later native reboots; final checkpoint is newly saved"
+}

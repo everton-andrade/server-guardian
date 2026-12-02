@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "base_id": "sg-base-20261201-01",
+  "purpose": "Single frozen source package for the four active validation profiles; not a certification of all profiles",
+  "source": {
+    "filename": "server-guardian.zip",
+    "root_directory": "server-guardian",
+    "sha256": "2356a9704096d84d2af56b502809cf905b096c73e6482e45fb3410462d331b8d",
+    "provenance": "Exact source archive from the Debian CLI qualification of 2026-11-30; byte-for-byte preserved"
+  },
+  "contracts": {
+    "state": "sg00-state-v1",
+    "controller_agent_protocol": "1.0",
+    "maintained_control_catalog": "1.2.0",
+    "roles": [
+      "controller",
+      "agent"
+    ],
+    "tested_python": [
+      "3.10",
+      "3.12",
+      "3.13"
+    ]
+  },
+  "shared_entrypoints": [
+    "guardian-install.py",
+    "guardian-eventos.py",
+    "guardian-executar.py",
+    "guardian-ops.py",
+    "tools/fleet_dashboard.py"
+  ],
+  "active_profiles": [
+    {
+      "priority": 1,
+      "id": "debian13-desktop",
+      "os_id": "debian",
+      "version_id": "13",
+      "environment": "GNOME",
+      "current_source_native_validation": "passed_bounded_scope",
+      "prior_evidence": "Previous GUI evidence preserved; current shared source qualified on 2026-12-02 in the documented emulated scope",
+      "latest_qualification": "debian13-desktop-etapa2-20261202",
+      "limitations": [
+        "Hardware emulado e base cloud com GNOME; não é uma certificação da ISO Desktop ou de hardware físico.",
+        "Uma VM. Os dois grupos lógicos de eventos apontam para o mesmo Agent com chave fixada; não é uma homologação de frota com várias VMs.",
+        "Cinco controles sysctl mantidos. As demais recomendações CIS/OpenSCAP estão fora deste ensaio; nenhum novo índice Lynis foi medido.",
+        "Os modos GNOME foram executados sequencialmente, restaurando valores nativos e removendo configurações de teste entre modos; não foi criado um sistema limpo por controle.",
+        "A detecção é passiva. Fontes parciais ou sem permissão continuam visíveis; não é uma validação de IDS/IPS completo.",
+        "A validação deste pacote limita-se aos perfis Debian descritos. As validações Ubuntu da base comum permanecem pendentes.",
+        "As campanhas usam o driver do laboratório contra o broker real da VM; o Controller instalado no Debian é conferido separadamente para painel, auditoria, eventos e ciclo de releases.",
+        "Os discos privados da bancada residem em armazenamento persistente e não integram a distribuição. Os WAVs publicados contêm apenas trechos dos ensaios de reprodução sintética, vinculados aos respectivos boots.",
+        "O perfil Epiphany restaurando cinco abas travou nesta VM emulada; o mesmo boot endurecido passou com perfil nativo isolado. Estabilidade multitab permanece sem homologação.",
+        "A versão B do ensaio adiciona apenas ACCEPTANCE_BUILD_MARKER ao código; migrações de esquema ficam para ensaios próprios."
+      ]
+    },
+    {
+      "priority": 2,
+      "id": "debian13-cli",
+      "os_id": "debian",
+      "version_id": "13",
+      "environment": "multi-user.target",
+      "current_source_native_validation": "passed_bounded_scope",
+      "limitations": "Reused Debian cloud/GNOME base without a graphical session or active web dashboard; not a fresh minimal ISO or multi-VM qualification"
+    },
+    {
+      "priority": 3,
+      "id": "ubuntu2404-server",
+      "os_id": "ubuntu",
+      "version_id": "24.04",
+      "environment": "server",
+      "current_source_native_validation": "pending",
+      "prior_evidence": "Five maintained controls qualified on an earlier package; the experimental Lynis 87 clone is not the common product baseline"
+    },
+    {
+      "priority": 4,
+      "id": "ubuntu2404-desktop",
+      "os_id": "ubuntu",
+      "version_id": "24.04",
+      "environment": "GNOME",
+      "current_source_native_validation": "pending",
+      "prior_evidence": "Desktop environment preparation exists; complete current-package acceptance is pending"
+    }
+  ],
+  "regression_for_selected_source": {
+    "passed_per_python": 1708,
+    "skipped_per_python": 3,
+    "scope": "Local Python suites, separate from native profile acceptance"
+  },
+  "distribution": {
+    "github_published": true,
+    "contains_vm_images": false,
+    "contains_private_lab_state": false,
+    "publication_channel": "prerelease",
+    "tag": "piloto-20261202-base-unificada",
+    "shared_source_asset": "server-guardian-base-unificada.zip",
+    "debian_gui_bundle_asset": "server-guardian-debian13-desktop-etapa2.zip"
+  },
+  "scope_policy": "Only these four profiles are in the active validation queue. Historical platforms, tests and evidence are retained; this metadata does not remove existing runtime compatibility or activate experimental controls.",
+  "historical_native_evidence": {
+    "profile": "debian13-cli",
+    "directory": "evidencias-cli",
+    "result": "resultado-cli-original.json",
+    "actual_reboots": 2,
+    "api_sql_checks": 7,
+    "agent_responses_verified": 54,
+    "controller_code_rollback": true,
+    "artifact": "server-guardian-base-unificada.zip"
+  },
+  "native_evidence": {
+    "profile": "debian13-desktop",
+    "directory": "evidencias",
+    "result": "resultado.json",
+    "hardening_reboots": 15,
+    "api_sql_checks": 231,
+    "agent_responses_verified": 139,
+    "controller_code_rollback": true
+  },
+  "latest_qualification": {
+    "profile": "debian13-desktop",
+    "source_sha256": "2356a9704096d84d2af56b502809cf905b096c73e6482e45fb3410462d331b8d",
+    "evidence": "evidencias",
+    "verification": {
+      "status": "passed",
+      "files": 223,
+      "source_sha256": "2356a9704096d84d2af56b502809cf905b096c73e6482e45fb3410462d331b8d",
+      "modes": 3,
+      "controls_per_mode": 5,
+      "hardening_reboots": 15,
+      "feature_rollback_reboots": 1,
+      "api_reports": 33,
+      "api_sql_checks": 231,
+      "broker_receipts": 128,
+      "agent_responses": 139,
+      "scope": "Offline verification of recorded native execution using supplied public pins; not a new VM test or independent identity certification"
+    }
+  }
+}

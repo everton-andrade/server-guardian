@@ -1,0 +1,25 @@
+[
+  {
+    "stage": "image_verified",
+    "url": "https://cloud.debian.org/images/cloud/trixie/latest/debian-13-genericcloud-amd64.qcow2",
+    "algorithm": "sha512",
+    "digest": "f5bb8e84eb2b99de53f38b2cfaad68364bdcebace3007235c367678f03b628d18b09fc20ee214c25c85a6f3e6eb4cdb68fce9978337e8939ca1f35d76ecf8407",
+    "trust": "HTTPS and published checksum; checksum signature not independently verified"
+  },
+  {
+    "stage": "first_ssh",
+    "trust": "Host public key generated into private NoCloud seed before first connection; StrictHostKeyChecking=yes"
+  },
+  {
+    "stage": "system_dependencies_installed",
+    "os": "PRETTY_NAME=\"Debian GNU/Linux 13 (trixie)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"13\"\nVERSION=\"13 (trixie)\"\nVERSION_CODENAME=trixie\nDEBIAN_VERSION_FULL=13.8\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\""
+  },
+  {
+    "stage": "fresh_agent_installed"
+  },
+  {
+    "stage": "first_signed_ssh_audit",
+    "agent_id": "71b155f5-e5d9-4ec5-a7da-98db02584836",
+    "broker_id": "600a9f41-0032-46a8-ac93-aed4e3a292f0"
+  }
+]

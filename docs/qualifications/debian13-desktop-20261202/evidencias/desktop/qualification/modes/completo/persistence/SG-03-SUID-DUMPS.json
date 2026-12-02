@@ -1,0 +1,834 @@
+{
+  "machine": "debian13-step2",
+  "control": {
+    "conditions": [
+      "integer_parameter"
+    ],
+    "control_id": "SG-03-SUID-DUMPS",
+    "description": "Restringir dumps de processos privilegiados",
+    "desired": 0,
+    "editions": [
+      "free",
+      "paid"
+    ],
+    "family": "sysctl",
+    "module_id": "03",
+    "parameter": "fs.suid_dumpable",
+    "privilege": "root_broker",
+    "rationale": "Evita geração de core dumps por executáveis setuid ou setgid após mudança de credenciais. Pode limitar investigação de falhas e pipelines de coleta de dumps; revisar essas dependências com o operador. Configuração persistente de sysctl, com backup e recuperação; serviços, rede e DNSSEC não são reconfigurados.",
+    "requires_backup": true,
+    "resource": "sysctl.fs.suid_dumpable",
+    "reversible": true,
+    "risk": "medium",
+    "schema_version": 1,
+    "scope": "persistent",
+    "supported_distributions": [
+      "ubuntu",
+      "debian",
+      "rocky"
+    ],
+    "supported_versions": {
+      "debian": [
+        "13"
+      ],
+      "rocky": [
+        "10.3"
+      ],
+      "ubuntu": [
+        "22.04",
+        "24.04"
+      ]
+    },
+    "version": "1.2.0"
+  },
+  "native_before_fixture": 0,
+  "fixture": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-SUID-DUMPS.conf",
+  "before": {
+    "schema": "sg.controls.receipt.v1",
+    "request": {
+      "schema": 1,
+      "purpose": "sg.controls.runtime.v1",
+      "operation": "status",
+      "parameter": "SG-03-SUID-DUMPS@1.2.0:48859b9f2f13f97a3f0599407259e985a763c7c63d65fa1b6368c785293bc62c:0000000000000000000000000000000000000000000000000000000000000000:any",
+      "request_id": "2a4dcf5a-1bc3-4af4-88c9-69cd3b453303",
+      "execution_id": "51489ecf-7aed-4b50-b239-bec6f504dedc",
+      "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+      "server_id": "600a9f41-0032-46a8-ac93-aed4e3a292f0",
+      "nonce": "df24bbe25b05abd8d36e5dfc745db8d9b5080cfd6149eabc",
+      "issued_at": "2026-12-02T11:49:55.131327Z",
+      "expires_at": "2026-12-02T11:51:25.131327Z",
+      "signature": "V7CU1VQuCNveV4YSF3shkUTX34WoI4Ja5kmx/Z62lH48QEDA6BfvErsnl7eKjX7c9c5Xv4KJRFf8DP925cHSCw=="
+    },
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-SUID-DUMPS",
+      "description": "Restringir dumps de processos privilegiados",
+      "desired": 0,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.suid_dumpable",
+      "privilege": "root_broker",
+      "rationale": "Evita geração de core dumps por executáveis setuid ou setgid após mudança de credenciais. Pode limitar investigação de falhas e pipelines de coleta de dumps; revisar essas dependências com o operador. Configuração persistente de sysctl, com backup e recuperação; serviços, rede e DNSSEC não são reconfigurados.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.suid_dumpable",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "result": {
+      "value_before": 1,
+      "value_after": 1,
+      "backup": null,
+      "phase": "unknown",
+      "boot_id": "307fe0b5-23ec-4460-b603-1495ebb9d2bc",
+      "transaction_boot": null,
+      "persistence": {
+        "owner_id": null,
+        "owner_boot": null,
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-SUID-DUMPS.conf",
+        "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "file_matches": false,
+        "original_sha256": null,
+        "installed_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8",
+        "verified_after_reboot": false,
+        "restoration_verified_after_reboot": false,
+        "configuration_restored": false,
+        "reboot_required": false,
+        "conflicts": [
+          {
+            "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-SUID-DUMPS.conf",
+            "line": 1,
+            "value": "1",
+            "blocking": false
+          }
+        ]
+      },
+      "executor_build": "build-35a585e3e227c50295abd3ee70b16e83ad1a7f68b6eaef9d94f940dffe7bba20",
+      "platform": {
+        "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+        "VERSION_ID": "13",
+        "VERSION_CODENAME": "trixie",
+        "ID": "debian"
+      },
+      "applicable": true,
+      "boot_receipts": [],
+      "local_recoveries": []
+    },
+    "signature": "KOFW7h3DSQt3fmiyhLIRXgYdR48PpNTekv2TBKhmMxOlP2ERjUNnzbrhI2GFSz8yjJfzxs+MnxklOadHeLZEDA=="
+  },
+  "applied": {
+    "schema": "sg.controls.receipt.v1",
+    "request": {
+      "schema": 1,
+      "purpose": "sg.controls.runtime.v1",
+      "operation": "apply",
+      "parameter": "SG-03-SUID-DUMPS@1.2.0:48859b9f2f13f97a3f0599407259e985a763c7c63d65fa1b6368c785293bc62c:dce41591a99438081dc5baead4dc0a1c5404c7d1267175b7f0f72e979f4aba28:1",
+      "request_id": "cc517bdc-d9b6-499a-8882-22081c0683ce",
+      "execution_id": "51489ecf-7aed-4b50-b239-bec6f504dedc",
+      "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+      "server_id": "600a9f41-0032-46a8-ac93-aed4e3a292f0",
+      "nonce": "2ebe6c7dfddd3f745befc3cf66b304ba760cfb533b882f8f",
+      "issued_at": "2026-12-02T11:50:29.023986Z",
+      "expires_at": "2026-12-02T11:51:59.023986Z",
+      "signature": "TwQP88g0gOK0zfi9zgItWJdeiUVaGq7kwEKErqsFv2lQxUoFx1OY05aMc3iRF0v6qb4gdi1JIRBnryw8BTi6Dg=="
+    },
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-SUID-DUMPS",
+      "description": "Restringir dumps de processos privilegiados",
+      "desired": 0,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.suid_dumpable",
+      "privilege": "root_broker",
+      "rationale": "Evita geração de core dumps por executáveis setuid ou setgid após mudança de credenciais. Pode limitar investigação de falhas e pipelines de coleta de dumps; revisar essas dependências com o operador. Configuração persistente de sysctl, com backup e recuperação; serviços, rede e DNSSEC não são reconfigurados.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.suid_dumpable",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "result": {
+      "value_before": 1,
+      "value_after": 0,
+      "backup": 1,
+      "phase": "applied",
+      "boot_id": "307fe0b5-23ec-4460-b603-1495ebb9d2bc",
+      "transaction_boot": "307fe0b5-23ec-4460-b603-1495ebb9d2bc",
+      "persistence": {
+        "owner_id": "51489ecf-7aed-4b50-b239-bec6f504dedc",
+        "owner_boot": "307fe0b5-23ec-4460-b603-1495ebb9d2bc",
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-SUID-DUMPS.conf",
+        "current_file_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8",
+        "file_matches": true,
+        "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "installed_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8",
+        "verified_after_reboot": false,
+        "restoration_verified_after_reboot": false,
+        "configuration_restored": false,
+        "reboot_required": false,
+        "conflicts": [
+          {
+            "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-SUID-DUMPS.conf",
+            "line": 1,
+            "value": "1",
+            "blocking": false
+          }
+        ]
+      },
+      "executor_build": "build-35a585e3e227c50295abd3ee70b16e83ad1a7f68b6eaef9d94f940dffe7bba20",
+      "platform": {
+        "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+        "VERSION_ID": "13",
+        "VERSION_CODENAME": "trixie",
+        "ID": "debian"
+      },
+      "applicable": true,
+      "boot_receipts": [],
+      "local_recoveries": []
+    },
+    "signature": "RgnK1LYs80235ILRa2/prMSFSIBTYg9KFSoE2jnpZwMVLznha7T5+SKlRE7M0xIkN38+aXlJFVGCGp2ed8UvDQ=="
+  },
+  "repeated": {
+    "schema": "sg.controls.receipt.v1",
+    "request": {
+      "schema": 1,
+      "purpose": "sg.controls.runtime.v1",
+      "operation": "apply",
+      "parameter": "SG-03-SUID-DUMPS@1.2.0:48859b9f2f13f97a3f0599407259e985a763c7c63d65fa1b6368c785293bc62c:dce41591a99438081dc5baead4dc0a1c5404c7d1267175b7f0f72e979f4aba28:1",
+      "request_id": "e74a2526-c238-47d8-b2a1-9e2eba6f268a",
+      "execution_id": "51489ecf-7aed-4b50-b239-bec6f504dedc",
+      "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+      "server_id": "600a9f41-0032-46a8-ac93-aed4e3a292f0",
+      "nonce": "ccf54e6694767e9e4f826eff51adf39ad5b9754fe4d79b38",
+      "issued_at": "2026-12-02T11:50:37.828881Z",
+      "expires_at": "2026-12-02T11:52:07.828881Z",
+      "signature": "Uz9Y6xyUe38LNQSaKtfV9gnhHEg3IO9psPsv0bG8JaPODz2vicHOrKcVbZ2eaBF62mNSIqnhCot+pUFs3c+8Bw=="
+    },
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-SUID-DUMPS",
+      "description": "Restringir dumps de processos privilegiados",
+      "desired": 0,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.suid_dumpable",
+      "privilege": "root_broker",
+      "rationale": "Evita geração de core dumps por executáveis setuid ou setgid após mudança de credenciais. Pode limitar investigação de falhas e pipelines de coleta de dumps; revisar essas dependências com o operador. Configuração persistente de sysctl, com backup e recuperação; serviços, rede e DNSSEC não são reconfigurados.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.suid_dumpable",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "result": {
+      "value_before": 0,
+      "value_after": 0,
+      "backup": 1,
+      "phase": "applied",
+      "boot_id": "307fe0b5-23ec-4460-b603-1495ebb9d2bc",
+      "transaction_boot": "307fe0b5-23ec-4460-b603-1495ebb9d2bc",
+      "persistence": {
+        "owner_id": "51489ecf-7aed-4b50-b239-bec6f504dedc",
+        "owner_boot": "307fe0b5-23ec-4460-b603-1495ebb9d2bc",
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-SUID-DUMPS.conf",
+        "current_file_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8",
+        "file_matches": true,
+        "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "installed_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8",
+        "verified_after_reboot": false,
+        "restoration_verified_after_reboot": false,
+        "configuration_restored": false,
+        "reboot_required": false,
+        "conflicts": [
+          {
+            "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-SUID-DUMPS.conf",
+            "line": 1,
+            "value": "1",
+            "blocking": false
+          }
+        ]
+      },
+      "executor_build": "build-35a585e3e227c50295abd3ee70b16e83ad1a7f68b6eaef9d94f940dffe7bba20",
+      "platform": {
+        "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+        "VERSION_ID": "13",
+        "VERSION_CODENAME": "trixie",
+        "ID": "debian"
+      },
+      "applicable": true,
+      "boot_receipts": [],
+      "local_recoveries": []
+    },
+    "signature": "sNhlpsKcDv/bEeID6UR3wQVlFRTZmLiOE5C6Hfpx4IU6A0XuUHIq7/u6w3Hbp80c5ZrOfj4bp2flUhyczXRcDA=="
+  },
+  "batch": "78bfbe44-eeae-4d45-8ddf-8ce5db24152e",
+  "booted": {
+    "schema": "sg.controls.receipt.v1",
+    "request": {
+      "schema": 1,
+      "purpose": "sg.controls.runtime.v1",
+      "operation": "status",
+      "parameter": "SG-03-SUID-DUMPS@1.2.0:48859b9f2f13f97a3f0599407259e985a763c7c63d65fa1b6368c785293bc62c:dce41591a99438081dc5baead4dc0a1c5404c7d1267175b7f0f72e979f4aba28:1",
+      "request_id": "114c37dc-8e62-4a06-b4a2-63ae22f57775",
+      "execution_id": "51489ecf-7aed-4b50-b239-bec6f504dedc",
+      "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+      "server_id": "600a9f41-0032-46a8-ac93-aed4e3a292f0",
+      "nonce": "82196e5af2bc032122f39eea10f8dd11779715ae4250049c",
+      "issued_at": "2026-12-02T11:53:46.004901Z",
+      "expires_at": "2026-12-02T11:55:16.004901Z",
+      "signature": "qDLzPpGAS4uCt763IbVotNR2ebImTmwzTBd1mSHJe22R8mI5ACad17gnosDszz1zejZathoL9vvVc+WdZcllBA=="
+    },
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-SUID-DUMPS",
+      "description": "Restringir dumps de processos privilegiados",
+      "desired": 0,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.suid_dumpable",
+      "privilege": "root_broker",
+      "rationale": "Evita geração de core dumps por executáveis setuid ou setgid após mudança de credenciais. Pode limitar investigação de falhas e pipelines de coleta de dumps; revisar essas dependências com o operador. Configuração persistente de sysctl, com backup e recuperação; serviços, rede e DNSSEC não são reconfigurados.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.suid_dumpable",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "result": {
+      "value_before": 0,
+      "value_after": 0,
+      "backup": 1,
+      "phase": "applied",
+      "boot_id": "d87550ad-e510-4104-ab91-0bc59f26c024",
+      "transaction_boot": "307fe0b5-23ec-4460-b603-1495ebb9d2bc",
+      "persistence": {
+        "owner_id": "51489ecf-7aed-4b50-b239-bec6f504dedc",
+        "owner_boot": "307fe0b5-23ec-4460-b603-1495ebb9d2bc",
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-SUID-DUMPS.conf",
+        "current_file_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8",
+        "file_matches": true,
+        "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "installed_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8",
+        "verified_after_reboot": true,
+        "restoration_verified_after_reboot": false,
+        "configuration_restored": false,
+        "reboot_required": false,
+        "conflicts": [
+          {
+            "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-SUID-DUMPS.conf",
+            "line": 1,
+            "value": "1",
+            "blocking": false
+          }
+        ]
+      },
+      "executor_build": "build-35a585e3e227c50295abd3ee70b16e83ad1a7f68b6eaef9d94f940dffe7bba20",
+      "platform": {
+        "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+        "VERSION_ID": "13",
+        "VERSION_CODENAME": "trixie",
+        "ID": "debian"
+      },
+      "applicable": true,
+      "boot_receipts": [
+        {
+          "schema": "sg.controls.boot.v1",
+          "server_id": "600a9f41-0032-46a8-ac93-aed4e3a292f0",
+          "transaction_id": "51489ecf-7aed-4b50-b239-bec6f504dedc",
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-SUID-DUMPS",
+            "description": "Restringir dumps de processos privilegiados",
+            "desired": 0,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "fs.suid_dumpable",
+            "privilege": "root_broker",
+            "rationale": "Evita geração de core dumps por executáveis setuid ou setgid após mudança de credenciais. Pode limitar investigação de falhas e pipelines de coleta de dumps; revisar essas dependências com o operador. Configuração persistente de sysctl, com backup e recuperação; serviços, rede e DNSSEC não são reconfigurados.",
+            "requires_backup": true,
+            "resource": "sysctl.fs.suid_dumpable",
+            "reversible": true,
+            "risk": "medium",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "boot_id": "d87550ad-e510-4104-ab91-0bc59f26c024",
+          "actor_uid": 0,
+          "time": "2026-12-02T11:51:51.576223+00:00",
+          "result": {
+            "phase": "boot_applied",
+            "error": null,
+            "value_before": 0,
+            "value_after": 0,
+            "file_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8"
+          },
+          "signature": "U9d6AfoF+dMBQ5AiEmEFnZBcIq8GifRlIcwDR876LOxMd/m6axHgiBp7+dILicXXH92/Yx1ESwUGK1sCV2bHCA=="
+        }
+      ],
+      "local_recoveries": []
+    },
+    "signature": "5/w/w3LiRmyDqHxlhmQ1KkdaOJQYsJwvTsx5+WI6cGOpWQlLNtlbL3jvi50/X0lfzhxQtQXX9ys1W9zHJXFSBA=="
+  },
+  "rollback": {
+    "schema": "sg.controls.receipt.v1",
+    "request": {
+      "schema": 1,
+      "purpose": "sg.controls.runtime.v1",
+      "operation": "rollback",
+      "parameter": "SG-03-SUID-DUMPS@1.2.0:48859b9f2f13f97a3f0599407259e985a763c7c63d65fa1b6368c785293bc62c:dce41591a99438081dc5baead4dc0a1c5404c7d1267175b7f0f72e979f4aba28:1",
+      "request_id": "0345ccc6-8516-4463-ac85-c2ecb976ee29",
+      "execution_id": "51489ecf-7aed-4b50-b239-bec6f504dedc",
+      "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+      "server_id": "600a9f41-0032-46a8-ac93-aed4e3a292f0",
+      "nonce": "0ac5abdfb5726d6dac15512c7283f76a47f0c89caedce9f8",
+      "issued_at": "2026-12-02T11:57:08.258880Z",
+      "expires_at": "2026-12-02T11:58:38.258880Z",
+      "signature": "0bdmNbzsoS0tPvEAbA6G8osgwLeHOSXsShCA9YZy1NXCsIJJ2btM7ShPToRU0EsN6vzgu6ifONA1AzW1f/D7Bg=="
+    },
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-SUID-DUMPS",
+      "description": "Restringir dumps de processos privilegiados",
+      "desired": 0,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.suid_dumpable",
+      "privilege": "root_broker",
+      "rationale": "Evita geração de core dumps por executáveis setuid ou setgid após mudança de credenciais. Pode limitar investigação de falhas e pipelines de coleta de dumps; revisar essas dependências com o operador. Configuração persistente de sysctl, com backup e recuperação; serviços, rede e DNSSEC não são reconfigurados.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.suid_dumpable",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "result": {
+      "value_before": 0,
+      "value_after": 0,
+      "backup": 1,
+      "phase": "restoring",
+      "boot_id": "d87550ad-e510-4104-ab91-0bc59f26c024",
+      "transaction_boot": "307fe0b5-23ec-4460-b603-1495ebb9d2bc",
+      "persistence": {
+        "owner_id": "51489ecf-7aed-4b50-b239-bec6f504dedc",
+        "owner_boot": "307fe0b5-23ec-4460-b603-1495ebb9d2bc",
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-SUID-DUMPS.conf",
+        "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "file_matches": false,
+        "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "installed_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8",
+        "verified_after_reboot": false,
+        "restoration_verified_after_reboot": false,
+        "configuration_restored": true,
+        "reboot_required": true,
+        "conflicts": [
+          {
+            "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-SUID-DUMPS.conf",
+            "line": 1,
+            "value": "1",
+            "blocking": false
+          }
+        ]
+      },
+      "executor_build": "build-35a585e3e227c50295abd3ee70b16e83ad1a7f68b6eaef9d94f940dffe7bba20",
+      "platform": {
+        "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+        "VERSION_ID": "13",
+        "VERSION_CODENAME": "trixie",
+        "ID": "debian"
+      },
+      "applicable": true,
+      "boot_receipts": [
+        {
+          "schema": "sg.controls.boot.v1",
+          "server_id": "600a9f41-0032-46a8-ac93-aed4e3a292f0",
+          "transaction_id": "51489ecf-7aed-4b50-b239-bec6f504dedc",
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-SUID-DUMPS",
+            "description": "Restringir dumps de processos privilegiados",
+            "desired": 0,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "fs.suid_dumpable",
+            "privilege": "root_broker",
+            "rationale": "Evita geração de core dumps por executáveis setuid ou setgid após mudança de credenciais. Pode limitar investigação de falhas e pipelines de coleta de dumps; revisar essas dependências com o operador. Configuração persistente de sysctl, com backup e recuperação; serviços, rede e DNSSEC não são reconfigurados.",
+            "requires_backup": true,
+            "resource": "sysctl.fs.suid_dumpable",
+            "reversible": true,
+            "risk": "medium",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "boot_id": "d87550ad-e510-4104-ab91-0bc59f26c024",
+          "actor_uid": 0,
+          "time": "2026-12-02T11:51:51.576223+00:00",
+          "result": {
+            "phase": "boot_applied",
+            "error": null,
+            "value_before": 0,
+            "value_after": 0,
+            "file_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8"
+          },
+          "signature": "U9d6AfoF+dMBQ5AiEmEFnZBcIq8GifRlIcwDR876LOxMd/m6axHgiBp7+dILicXXH92/Yx1ESwUGK1sCV2bHCA=="
+        }
+      ],
+      "local_recoveries": []
+    },
+    "signature": "7Van3J8Z99xAUK/GjJTC3RE/nZfzj4ARU3VODxbetYgYmwHvH/UF2hnrHjvCjBfjfL5DumcNkEQHxTgMseaGBA=="
+  },
+  "restored": {
+    "schema": "sg.controls.receipt.v1",
+    "request": {
+      "schema": 1,
+      "purpose": "sg.controls.runtime.v1",
+      "operation": "status",
+      "parameter": "SG-03-SUID-DUMPS@1.2.0:48859b9f2f13f97a3f0599407259e985a763c7c63d65fa1b6368c785293bc62c:dce41591a99438081dc5baead4dc0a1c5404c7d1267175b7f0f72e979f4aba28:1",
+      "request_id": "d206734d-0155-4b26-960a-32155bce6a62",
+      "execution_id": "51489ecf-7aed-4b50-b239-bec6f504dedc",
+      "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+      "server_id": "600a9f41-0032-46a8-ac93-aed4e3a292f0",
+      "nonce": "cbe07a2da6da6a16cb6bbc00b1a2de0bceeb19591f611f58",
+      "issued_at": "2026-12-02T12:00:25.771368Z",
+      "expires_at": "2026-12-02T12:01:55.771368Z",
+      "signature": "89h2z/8tUyM00K5hSVubfAqg7OzCyg2gkSVsTTAidr9UNAkbnLOYXLHI7IR0vuKfdCitqKY7qViqHR20HIa/AA=="
+    },
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-SUID-DUMPS",
+      "description": "Restringir dumps de processos privilegiados",
+      "desired": 0,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.suid_dumpable",
+      "privilege": "root_broker",
+      "rationale": "Evita geração de core dumps por executáveis setuid ou setgid após mudança de credenciais. Pode limitar investigação de falhas e pipelines de coleta de dumps; revisar essas dependências com o operador. Configuração persistente de sysctl, com backup e recuperação; serviços, rede e DNSSEC não são reconfigurados.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.suid_dumpable",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "result": {
+      "value_before": 1,
+      "value_after": 1,
+      "backup": 1,
+      "phase": "restored",
+      "boot_id": "c8c24382-0d6f-44e1-a9dd-7ed6c22294e9",
+      "transaction_boot": "307fe0b5-23ec-4460-b603-1495ebb9d2bc",
+      "persistence": {
+        "owner_id": "51489ecf-7aed-4b50-b239-bec6f504dedc",
+        "owner_boot": "307fe0b5-23ec-4460-b603-1495ebb9d2bc",
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-SUID-DUMPS.conf",
+        "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "file_matches": false,
+        "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "installed_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8",
+        "verified_after_reboot": false,
+        "restoration_verified_after_reboot": true,
+        "configuration_restored": true,
+        "reboot_required": false,
+        "conflicts": [
+          {
+            "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-SUID-DUMPS.conf",
+            "line": 1,
+            "value": "1",
+            "blocking": false
+          }
+        ]
+      },
+      "executor_build": "build-35a585e3e227c50295abd3ee70b16e83ad1a7f68b6eaef9d94f940dffe7bba20",
+      "platform": {
+        "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+        "VERSION_ID": "13",
+        "VERSION_CODENAME": "trixie",
+        "ID": "debian"
+      },
+      "applicable": true,
+      "boot_receipts": [],
+      "local_recoveries": []
+    },
+    "signature": "yaGBUJCyASUJUC8uN9G2T7dneHXnVr7UCHhW0XssMlavFL1BIN8d8BZCcph/xYbydE5SChZcZuRnZr2ShPXlBA=="
+  },
+  "recovery": {
+    "schema": "sg.controls.local-recovery.v1",
+    "server_id": "600a9f41-0032-46a8-ac93-aed4e3a292f0",
+    "transaction_id": "51489ecf-7aed-4b50-b239-bec6f504dedc",
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-SUID-DUMPS",
+      "description": "Restringir dumps de processos privilegiados",
+      "desired": 0,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.suid_dumpable",
+      "privilege": "root_broker",
+      "rationale": "Evita geração de core dumps por executáveis setuid ou setgid após mudança de credenciais. Pode limitar investigação de falhas e pipelines de coleta de dumps; revisar essas dependências com o operador. Configuração persistente de sysctl, com backup e recuperação; serviços, rede e DNSSEC não são reconfigurados.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.suid_dumpable",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "parameter": "fs.suid_dumpable",
+    "binding": "SG-03-SUID-DUMPS@1.2.0:48859b9f2f13f97a3f0599407259e985a763c7c63d65fa1b6368c785293bc62c:dce41591a99438081dc5baead4dc0a1c5404c7d1267175b7f0f72e979f4aba28:1",
+    "actor_uid": 0,
+    "sudo_uid": "1000",
+    "legacy": false,
+    "time": "2026-12-02T12:00:29.418612+00:00",
+    "result": {
+      "value_before": 1,
+      "value_after": 1,
+      "backup": 1,
+      "phase": "restored",
+      "boot_id": "c8c24382-0d6f-44e1-a9dd-7ed6c22294e9",
+      "transaction_boot": "307fe0b5-23ec-4460-b603-1495ebb9d2bc",
+      "persistence": {
+        "owner_id": "51489ecf-7aed-4b50-b239-bec6f504dedc",
+        "owner_boot": "307fe0b5-23ec-4460-b603-1495ebb9d2bc",
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-SUID-DUMPS.conf",
+        "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "file_matches": false,
+        "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "installed_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8",
+        "verified_after_reboot": false,
+        "restoration_verified_after_reboot": true,
+        "configuration_restored": true,
+        "reboot_required": false,
+        "conflicts": [
+          {
+            "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-SUID-DUMPS.conf",
+            "line": 1,
+            "value": "1",
+            "blocking": false
+          }
+        ]
+      }
+    },
+    "signature": "0rf0f5Lu2jjpXXHC8a2HQfC/VelO75cWcSzZWdrny9wfMloit8auDiGkzmuZfm6InYGxV6rdWS26UxLBjSZDAw=="
+  },
+  "fixture_removed": true
+}

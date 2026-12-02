@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "boot_id": "c3b62bea-64b8-4b46-80c0-8c65e4a98b1a",
+  "all_five_controls_active": true,
+  "api_and_functional_same_boot": true,
+  "isolated_native_browser_profile": true,
+  "privileged_operations_repeated": false,
+  "sandbox_unchanged": true,
+  "limitations": "The five-tab restored Epiphany profile hung; stability with restored multiple tabs remains unqualified in this emulator."
+}

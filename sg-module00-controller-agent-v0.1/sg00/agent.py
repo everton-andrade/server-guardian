@@ -15,6 +15,10 @@ def main() -> int:
     args = parser.parse_args()
     os.umask(0o077)
     try:
+        if (args.state / 'security-events.enabled').is_file():
+            os.environ['SG_SECURITY_EVENTS_STATE'] = str(args.state / 'security-events')
+        else:
+            os.environ.pop('SG_SECURITY_EVENTS_STATE', None)
         request = sys.stdin.buffer.read(MAX_REQUEST_BYTES + 1)
         reply = process(args.state, request)
         sys.stdout.buffer.write(reply + b'\n')

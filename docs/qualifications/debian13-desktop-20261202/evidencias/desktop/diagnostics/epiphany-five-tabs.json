@@ -1,0 +1,11 @@
+{
+  "status": "observed_failure",
+  "page": "Controller login",
+  "restored_tabs": 5,
+  "vm_memory_available_mib": 2351,
+  "controller_login_http_success": true,
+  "reference_api_ready": true,
+  "hardening_controls_persisted": true,
+  "rollback_completed": false,
+  "scope": "Observed native browser hang; cause not yet established. No claim of all-tabs browser stability."
+}

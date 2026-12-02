@@ -6,11 +6,20 @@ O projeto ainda está em fase de implementação e não deve ser utilizado para 
 
 # Server Guardian
 
-Comece pelo [guia de testes](TESTAR.md). O catálogo 1.2.0 tem [homologação nativa nas quatro plataformas](docs/RESULTADOS-HOMOLOGACAO-1.2.0.md); a base é destinada ao piloto acompanhado.
+**Atualização de 02/12/2026:** Debian 13 com GNOME concluído no escopo testado. Consulte [versões disponíveis por sistema](docs/VERSOES-DISPONIVEIS.md), [como abrir o painel](docs/DEBIAN-GUI-TESTADO.md) e a [pré-release para download](https://github.com/everton-andrade/server-guardian/releases/tag/piloto-20261202-base-unificada). Debian e Ubuntu compartilham o código; a homologação completa desta base no Ubuntu permanece pendente.
 
-Ubuntu Server 24.04 continua como referência. Para Debian 13, comece pelo [guia de adaptação e instalação](docs/DEBIAN.md). Diagnóstico local: `python3 guardian-platform.py`.
 
-Rocky Linux 10.3 tem testes nativos dos dois papéis, cinco controles sysctl, grupos, reboot e rollback. Veja o [relatório da rodada](docs/RESULTADOS-ROCKY.md), o [guia Rocky](docs/ROCKY.md) e a [matriz reproduzível de testes](docs/ROCKY-TESTES.md). A pendência de recibos 1.2.0 foi resolvida pela rodada completa de homologação do catálogo. Senhas e outros blocos adicionais permanecem experimentais.
+A fila ativa tem quatro perfis, nesta ordem: **Debian 13 com GNOME, Debian 13 CLI, Ubuntu Server 24.04 LTS e Ubuntu Desktop 24.04 LTS**. Todos usarão a [mesma base de código congelada](docs/BASE-UNIFICADA.md); a situação de validação é registrada separadamente por perfil.
+
+Comece pelo [guia de testes](TESTAR.md). A [homologação histórica do catálogo 1.2.0](docs/RESULTADOS-HOMOLOGACAO-1.2.0.md) cobre cinco controles e não representa validação do pacote atual inteiro nos quatro perfis ativos. A base é destinada ao piloto acompanhado.
+
+Para Debian 13, consulte o [guia de adaptação e instalação](docs/DEBIAN.md). Diagnóstico local: `python3 guardian-platform.py`.
+
+Central de eventos no Debian pelo terminal: [consultas, filtros e confirmação autenticada](docs/CENTRAL-DE-EVENTOS-CLI.md).
+
+Central de eventos no Debian com interface gráfica: [ativação, painel e desativação](docs/CENTRAL-DE-EVENTOS.md). Usa o canal assinado existente para observar eventos e orientar a revisão humana. Não aplica bloqueios automáticos.
+
+Fora da fila ativa, o histórico do Rocky Linux 10.3 mantém testes nativos dos dois papéis, cinco controles sysctl, grupos, reboot e rollback. Veja o [relatório da rodada](docs/RESULTADOS-ROCKY.md), o [guia Rocky](docs/ROCKY.md) e a [matriz reproduzível de testes](docs/ROCKY-TESTES.md). A pendência de recibos 1.2.0 foi resolvida pela rodada completa de homologação do catálogo. Senhas e outros blocos adicionais permanecem experimentais.
 
 Para o teste com participantes, comece pelo [piloto assistido](PILOTO.md).
 

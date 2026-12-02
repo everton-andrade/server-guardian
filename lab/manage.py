@@ -10,6 +10,27 @@ import time
 from pathlib import Path
 
 
+def desktop_arguments(vm, root):
+    """Opt-in guest console; never expose VNC outside this lab computer."""
+    port = vm.get("desktop_vnc_port")
+    if port is None:
+        return []
+    if type(port) is not int or not 5901 <= port <= 5999:
+        raise ValueError("desktop_vnc_port must be an integer between 5901 and 5999")
+    video = vm.get("desktop_vga", "std")
+    if video not in {"std", "virtio"}:
+        raise ValueError("Unsupported desktop_vga")
+    with socket.socket() as sock:
+        sock.bind(("127.0.0.1", port))
+    return ["-vnc", "127.0.0.1:" + str(port - 5900),
+            "-qmp", "unix:" + str(root / (vm["name"] + ".qmp")) + ",server=on,wait=off",
+            "-vga", video, "-device", "qemu-xhci,id=desktop-usb",
+            "-device", "usb-tablet,bus=desktop-usb.0",
+            "-device", "usb-kbd,bus=desktop-usb.0",
+            "-audiodev", "wav,id=desktop-audio,path=" + str(root / (vm["name"] + "-audio.wav")),
+            "-device", "intel-hda", "-device", "hda-output,audiodev=desktop-audio"]
+
+
 class Lab:
     def __init__(self, manifest):
         self.config = json.loads(manifest.read_text())
@@ -17,6 +38,9 @@ class Lab:
         self.environment = os.environ.copy()
         if self.config.get("library_path"):
             self.environment["LD_LIBRARY_PATH"] = self.config["library_path"]
+            modules = Path(self.config["library_path"]) / "qemu"
+            if modules.is_dir():
+                self.environment["QEMU_MODULE_DIR"] = str(modules)
         self.root.mkdir(mode=0o700, exist_ok=True)
 
     def process(self, vm):
@@ -49,16 +73,21 @@ class Lab:
                 sock.bind(("127.0.0.1", vm["port"]))
             pidfile = self.root / (vm["name"] + ".pid")
             pidfile.unlink(missing_ok=True)
-            subprocess.run([
+            drive = "file=" + vm["image"] + ",format=qcow2,if=virtio"
+            if vm.get("desktop_vnc_port") is not None:
+                drive += ",discard=unmap,detect-zeroes=unmap"
+            arguments = [
                 self.config["qemu"], "-L", self.config["firmware"],
                 "-accel", "tcg", "-cpu", "max", "-m", str(memory), "-smp", "2",
                 "-display", "none", "-serial", "file:" + str(self.root / (vm["name"] + ".console")),
-                "-drive", "file=" + vm["image"] + ",format=qcow2,if=virtio",
+                "-drive", drive,
                 "-drive", "file=" + vm["seed"] + ",media=cdrom,readonly=on",
                 "-netdev", f"user,id=n,hostfwd=tcp:127.0.0.1:{vm['port']}-:22",
                 "-device", "virtio-net-pci,netdev=n,romfile=",
                 "-daemonize", "-pidfile", str(pidfile),
-            ], env=self.environment, check=True)
+            ]
+            arguments += desktop_arguments(vm, self.root)
+            subprocess.run(arguments, env=self.environment, check=True)
         deadline = time.monotonic() + 300
         while time.monotonic() < deadline:
             try:

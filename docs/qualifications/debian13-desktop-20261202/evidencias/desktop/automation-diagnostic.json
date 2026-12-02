@@ -1,0 +1,9 @@
+{
+  "status": "resolved",
+  "cause": "Initial New Tab was not recognized by the old private adapter; authenticated dashboard was reached after its first deadline.",
+  "resolution": "Recognized New Tab and used isolated native Epiphany profiles after the restored five-tab profile hung; standard sandbox and all authentication/content checks retained. Original keyboard preference restored.",
+  "unqualified_limit": "Restored multi-tab Epiphany stability in this emulator remains unqualified; failed screenshot and successful same-boot isolated-profile retry preserved",
+  "runtime_source_modified": false,
+  "authorization_checks_preserved": true,
+  "keyboard_preference_restored": true
+}

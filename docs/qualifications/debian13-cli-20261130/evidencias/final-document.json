@@ -1,0 +1,762 @@
+{
+  "schema": 1,
+  "generated_at": 1796073733,
+  "machines": [
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "name": "debian-local",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 41,
+      "collected": 1796073718,
+      "contact": 1796073723,
+      "status": "received",
+      "coverage": {
+        "administrators": "available",
+        "files": {
+          "/etc/group": "available",
+          "/etc/passwd": "available",
+          "/etc/ssh/sshd_config": "available",
+          "/etc/sudoers": "unavailable"
+        },
+        "journal": "partial",
+        "listeners": "available"
+      },
+      "fresh": true
+    }
+  ],
+  "alerts": [
+    {
+      "id": "a7d5e5cb80f4432946ce9d7e62cab23c6dead9931c2e03c87a07063ec8446504",
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "rule": "listener_opened",
+      "subject": "127.0.0.1:18766",
+      "at": 1796073510,
+      "severity": "medium",
+      "title": "Nova porta TCP",
+      "advice": "Confirme endereço, aplicação e necessidade da exposição.",
+      "state": "open",
+      "actor": null,
+      "acknowledged": null
+    },
+    {
+      "id": "bb3ebcd0d71b6f3dfecc706a6853c5ac440d57dc2cfd3f111dba70c25bf84624",
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "rule": "listener_opened",
+      "subject": "127.0.0.1:18765",
+      "at": 1796073510,
+      "severity": "medium",
+      "title": "Nova porta TCP",
+      "advice": "Confirme endereço, aplicação e necessidade da exposição.",
+      "state": "open",
+      "actor": null,
+      "acknowledged": null
+    },
+    {
+      "id": "de4e97c7e8875c733db2d490787a34082caa788ee056b7cdee1a457c9436963d",
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "rule": "listener_opened",
+      "subject": "[::1]:631",
+      "at": 1796073498,
+      "severity": "medium",
+      "title": "Nova porta TCP",
+      "advice": "Confirme endereço, aplicação e necessidade da exposição.",
+      "state": "open",
+      "actor": null,
+      "acknowledged": null
+    },
+    {
+      "id": "e4be3f65006e190f80543cd1660e883eaa4dd8d2159b5fcf2cf61dbc2eeaf355",
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "rule": "listener_opened",
+      "subject": "127.0.0.1:631",
+      "at": 1796073498,
+      "severity": "medium",
+      "title": "Nova porta TCP",
+      "advice": "Confirme endereço, aplicação e necessidade da exposição.",
+      "state": "open",
+      "actor": null,
+      "acknowledged": null
+    },
+    {
+      "id": "6533b3dd4d85fb310bb5fdc79e5eda91a592afc4f71bfee6f6ac33cb7950b509",
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "rule": "listener_opened",
+      "subject": "127.0.0.1:59237",
+      "at": 1796073291,
+      "severity": "medium",
+      "title": "Nova porta TCP",
+      "advice": "Confirme endereço, aplicação e necessidade da exposição.",
+      "state": "acknowledged",
+      "actor": "cli-operator-5b997a",
+      "acknowledged": 1796073301
+    },
+    {
+      "id": "3b31eff076b583f08a627d4d31785b8c1883ecb39698ac4babdae85363547250",
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "rule": "listener_opened",
+      "subject": "[::1]:631",
+      "at": 1796073123,
+      "severity": "medium",
+      "title": "Nova porta TCP",
+      "advice": "Confirme endereço, aplicação e necessidade da exposição.",
+      "state": "open",
+      "actor": null,
+      "acknowledged": null
+    },
+    {
+      "id": "6510e7b572f578934f669aa6b1518a61342a3727fd91a36a6b251dd47a87b4a6",
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "rule": "listener_opened",
+      "subject": "127.0.0.1:8766",
+      "at": 1796073123,
+      "severity": "medium",
+      "title": "Nova porta TCP",
+      "advice": "Confirme endereço, aplicação e necessidade da exposição.",
+      "state": "open",
+      "actor": null,
+      "acknowledged": null
+    },
+    {
+      "id": "7ae29456411716f6fe64a586679aee8cf9c9c34a89154e700506f311210c9f30",
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "rule": "listener_opened",
+      "subject": "127.0.0.1:18766",
+      "at": 1796073123,
+      "severity": "medium",
+      "title": "Nova porta TCP",
+      "advice": "Confirme endereço, aplicação e necessidade da exposição.",
+      "state": "open",
+      "actor": null,
+      "acknowledged": null
+    },
+    {
+      "id": "8b2dd645633686d47ddaea4bf7a25cd042bca626c38122e08938020f7c4e226b",
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "rule": "listener_opened",
+      "subject": "127.0.0.1:18765",
+      "at": 1796073123,
+      "severity": "medium",
+      "title": "Nova porta TCP",
+      "advice": "Confirme endereço, aplicação e necessidade da exposição.",
+      "state": "open",
+      "actor": null,
+      "acknowledged": null
+    },
+    {
+      "id": "a12ef72f293722a036b30b1e0a00f21fb61a01b4a5bbda052851398c3afe2678",
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "rule": "listener_opened",
+      "subject": "127.0.0.1:631",
+      "at": 1796073123,
+      "severity": "medium",
+      "title": "Nova porta TCP",
+      "advice": "Confirme endereço, aplicação e necessidade da exposição.",
+      "state": "open",
+      "actor": null,
+      "acknowledged": null
+    },
+    {
+      "id": "d1fb8fc6e61a86885e3b0970c11c86747b623463fe9f3ff1b61096cbc9387238",
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "rule": "listener_opened",
+      "subject": "127.0.0.1:5432",
+      "at": 1796073123,
+      "severity": "medium",
+      "title": "Nova porta TCP",
+      "advice": "Confirme endereço, aplicação e necessidade da exposição.",
+      "state": "open",
+      "actor": null,
+      "acknowledged": null
+    },
+    {
+      "id": "f5359d59a60764f2b6be885506d6dfa4c0a5f2ab66b44f031f6fa8aa0350a969",
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "rule": "listener_opened",
+      "subject": "[::1]:5432",
+      "at": 1796073123,
+      "severity": "medium",
+      "title": "Nova porta TCP",
+      "advice": "Confirme endereço, aplicação e necessidade da exposição.",
+      "state": "open",
+      "actor": null,
+      "acknowledged": null
+    },
+    {
+      "id": "29fea6496c4a2597506989d3a1fb11bc58443d0de44f1acd3a2a027534a028d5",
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "rule": "listener_opened",
+      "subject": "[::1]:5432",
+      "at": 1796067638,
+      "severity": "medium",
+      "title": "Nova porta TCP",
+      "advice": "Confirme endereço, aplicação e necessidade da exposição.",
+      "state": "open",
+      "actor": null,
+      "acknowledged": null
+    },
+    {
+      "id": "2e630c34bcec1af528533d10f7ab1c277b0a22dd12db406e8ff9dcebb0ec908a",
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "rule": "listener_opened",
+      "subject": "127.0.0.1:5432",
+      "at": 1796067638,
+      "severity": "medium",
+      "title": "Nova porta TCP",
+      "advice": "Confirme endereço, aplicação e necessidade da exposição.",
+      "state": "open",
+      "actor": null,
+      "acknowledged": null
+    },
+    {
+      "id": "49feb28a2830c8df6edc733a7b3f6a641c042d8b019968ae3800e702cf5372d5",
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "rule": "listener_opened",
+      "subject": "127.0.0.1:18766",
+      "at": 1796067638,
+      "severity": "medium",
+      "title": "Nova porta TCP",
+      "advice": "Confirme endereço, aplicação e necessidade da exposição.",
+      "state": "open",
+      "actor": null,
+      "acknowledged": null
+    },
+    {
+      "id": "6dd6b2c6c8b882c07be52dea2a1e1a0cf044e8e749a67df9697c0772d4f77f7c",
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "rule": "listener_opened",
+      "subject": "127.0.0.1:631",
+      "at": 1796067638,
+      "severity": "medium",
+      "title": "Nova porta TCP",
+      "advice": "Confirme endereço, aplicação e necessidade da exposição.",
+      "state": "open",
+      "actor": null,
+      "acknowledged": null
+    },
+    {
+      "id": "7bce054c06e035373f3adce35fd8f29cad096fec8ed9e343c4eb9f46ba5a2d2b",
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "rule": "listener_opened",
+      "subject": "127.0.0.1:8766",
+      "at": 1796067638,
+      "severity": "medium",
+      "title": "Nova porta TCP",
+      "advice": "Confirme endereço, aplicação e necessidade da exposição.",
+      "state": "open",
+      "actor": null,
+      "acknowledged": null
+    },
+    {
+      "id": "a70d3ccdd9e1e4aa2c948b7566395c3db840330891d1bb6adc8bb51265867e10",
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "rule": "listener_opened",
+      "subject": "127.0.0.1:18765",
+      "at": 1796067638,
+      "severity": "medium",
+      "title": "Nova porta TCP",
+      "advice": "Confirme endereço, aplicação e necessidade da exposição.",
+      "state": "open",
+      "actor": null,
+      "acknowledged": null
+    },
+    {
+      "id": "d4517c35a6f32e79f05f304ce294143a3258e23889e38761cd0ad533aa427971",
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "rule": "listener_opened",
+      "subject": "[::1]:631",
+      "at": 1796067638,
+      "severity": "medium",
+      "title": "Nova porta TCP",
+      "advice": "Confirme endereço, aplicação e necessidade da exposição.",
+      "state": "open",
+      "actor": null,
+      "acknowledged": null
+    },
+    {
+      "id": "095f79a2bb83d20b909820836176820a44e98789186908ca3d776da5cb699b5d",
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "rule": "admin_changed",
+      "subject": "administradores locais",
+      "at": 1796067417,
+      "severity": "high",
+      "title": "Administradores alterados",
+      "advice": "Confirme a mudança com o responsável pela máquina.",
+      "state": "acknowledged",
+      "actor": "event-operator",
+      "acknowledged": 1796067421
+    },
+    {
+      "id": "4ad924d03cedde68c2042a7b3fcf706953c4a930c64a46d1a036cb65b67355a7",
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "rule": "file_changed",
+      "subject": "/etc/group",
+      "at": 1796067417,
+      "severity": "medium",
+      "title": "Arquivo monitorado alterado",
+      "advice": "Compare com uma mudança autorizada; não restaure automaticamente.",
+      "state": "open",
+      "actor": null,
+      "acknowledged": null
+    },
+    {
+      "id": "3e018ebe2f86e85ab89526cc53ea5c8eb11a492a3623d0b37348db34d9139f9a",
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "rule": "file_changed",
+      "subject": "/etc/group",
+      "at": 1796067416,
+      "severity": "medium",
+      "title": "Arquivo monitorado alterado",
+      "advice": "Compare com uma mudança autorizada; não restaure automaticamente.",
+      "state": "open",
+      "actor": null,
+      "acknowledged": null
+    },
+    {
+      "id": "d54f8f2ce6c3e5023203950635b96ba8cab222d0c7dd9b1657b082eed0417a3e",
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "rule": "admin_changed",
+      "subject": "administradores locais",
+      "at": 1796067416,
+      "severity": "high",
+      "title": "Administradores alterados",
+      "advice": "Confirme a mudança com o responsável pela máquina.",
+      "state": "open",
+      "actor": null,
+      "acknowledged": null
+    },
+    {
+      "id": "3c3b581bc001c8fa0925fc3fa3d6b7fed76101d6b1c7e65529e8c30564e95e6d",
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "rule": "file_changed",
+      "subject": "/etc/ssh/sshd_config",
+      "at": 1796067411,
+      "severity": "medium",
+      "title": "Arquivo monitorado alterado",
+      "advice": "Compare com uma mudança autorizada; não restaure automaticamente.",
+      "state": "open",
+      "actor": null,
+      "acknowledged": null
+    },
+    {
+      "id": "65541ac9b03ee6c8f4224492e779b2d43d2a3aed97d39271ae865f9c0e33fbce",
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "rule": "file_changed",
+      "subject": "/etc/ssh/sshd_config",
+      "at": 1796067410,
+      "severity": "medium",
+      "title": "Arquivo monitorado alterado",
+      "advice": "Compare com uma mudança autorizada; não restaure automaticamente.",
+      "state": "open",
+      "actor": null,
+      "acknowledged": null
+    },
+    {
+      "id": "60cb7b5a7dc0cb347947d052586785ef1fc669bdd4840c22c38b6ea3d468178b",
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "rule": "listener_opened",
+      "subject": "127.0.0.1:58343",
+      "at": 1796067406,
+      "severity": "medium",
+      "title": "Nova porta TCP",
+      "advice": "Confirme endereço, aplicação e necessidade da exposição.",
+      "state": "open",
+      "actor": null,
+      "acknowledged": null
+    },
+    {
+      "id": "16ce7792c74a847bf68d9f3cc03e9b6559283e7ae6b7975b47ef102cca790557",
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "rule": "ssh_burst",
+      "subject": "127.0.0.1",
+      "at": 1796067238,
+      "severity": "high",
+      "title": "Falhas SSH repetidas",
+      "advice": "Revise a origem e o acesso SSH antes de alterar o firewall.",
+      "state": "open",
+      "actor": null,
+      "acknowledged": null
+    }
+  ],
+  "events": [
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 41,
+      "at": 1796073510,
+      "kind": "listener_opened",
+      "subject": "127.0.0.1:18766",
+      "info": "Novo listener TCP observado; confirme exposição e necessidade."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 40,
+      "at": 1796073510,
+      "kind": "listener_opened",
+      "subject": "127.0.0.1:18765",
+      "info": "Novo listener TCP observado; confirme exposição e necessidade."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 39,
+      "at": 1796073498,
+      "kind": "listener_opened",
+      "subject": "[::1]:631",
+      "info": "Novo listener TCP observado; confirme exposição e necessidade."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 38,
+      "at": 1796073498,
+      "kind": "listener_opened",
+      "subject": "127.0.0.1:631",
+      "info": "Novo listener TCP observado; confirme exposição e necessidade."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 37,
+      "at": 1796073291,
+      "kind": "listener_opened",
+      "subject": "127.0.0.1:59237",
+      "info": "Novo listener TCP observado; confirme exposição e necessidade."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 36,
+      "at": 1796073123,
+      "kind": "listener_opened",
+      "subject": "[::1]:631",
+      "info": "Novo listener TCP observado; confirme exposição e necessidade."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 35,
+      "at": 1796073123,
+      "kind": "listener_opened",
+      "subject": "[::1]:5432",
+      "info": "Novo listener TCP observado; confirme exposição e necessidade."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 34,
+      "at": 1796073123,
+      "kind": "listener_opened",
+      "subject": "127.0.0.1:8766",
+      "info": "Novo listener TCP observado; confirme exposição e necessidade."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 33,
+      "at": 1796073123,
+      "kind": "listener_opened",
+      "subject": "127.0.0.1:631",
+      "info": "Novo listener TCP observado; confirme exposição e necessidade."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 32,
+      "at": 1796073123,
+      "kind": "listener_opened",
+      "subject": "127.0.0.1:5432",
+      "info": "Novo listener TCP observado; confirme exposição e necessidade."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 31,
+      "at": 1796073123,
+      "kind": "listener_opened",
+      "subject": "127.0.0.1:18766",
+      "info": "Novo listener TCP observado; confirme exposição e necessidade."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 30,
+      "at": 1796073123,
+      "kind": "listener_opened",
+      "subject": "127.0.0.1:18765",
+      "info": "Novo listener TCP observado; confirme exposição e necessidade."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 29,
+      "at": 1796067638,
+      "kind": "listener_opened",
+      "subject": "[::1]:631",
+      "info": "Novo listener TCP observado; confirme exposição e necessidade."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 28,
+      "at": 1796067638,
+      "kind": "listener_opened",
+      "subject": "[::1]:5432",
+      "info": "Novo listener TCP observado; confirme exposição e necessidade."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 27,
+      "at": 1796067638,
+      "kind": "listener_opened",
+      "subject": "127.0.0.1:8766",
+      "info": "Novo listener TCP observado; confirme exposição e necessidade."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 26,
+      "at": 1796067638,
+      "kind": "listener_opened",
+      "subject": "127.0.0.1:631",
+      "info": "Novo listener TCP observado; confirme exposição e necessidade."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 25,
+      "at": 1796067638,
+      "kind": "listener_opened",
+      "subject": "127.0.0.1:5432",
+      "info": "Novo listener TCP observado; confirme exposição e necessidade."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 24,
+      "at": 1796067638,
+      "kind": "listener_opened",
+      "subject": "127.0.0.1:18766",
+      "info": "Novo listener TCP observado; confirme exposição e necessidade."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 23,
+      "at": 1796067638,
+      "kind": "listener_opened",
+      "subject": "127.0.0.1:18765",
+      "info": "Novo listener TCP observado; confirme exposição e necessidade."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 22,
+      "at": 1796067417,
+      "kind": "admin_changed",
+      "subject": "administradores locais",
+      "info": "Configuração alterada; confira se houve uma mudança autorizada."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 21,
+      "at": 1796067417,
+      "kind": "file_changed",
+      "subject": "/etc/group",
+      "info": "Configuração alterada; confira se houve uma mudança autorizada."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 20,
+      "at": 1796067416,
+      "kind": "admin_changed",
+      "subject": "administradores locais",
+      "info": "Configuração alterada; confira se houve uma mudança autorizada."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 19,
+      "at": 1796067416,
+      "kind": "file_changed",
+      "subject": "/etc/group",
+      "info": "Configuração alterada; confira se houve uma mudança autorizada."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 18,
+      "at": 1796067411,
+      "kind": "file_changed",
+      "subject": "/etc/ssh/sshd_config",
+      "info": "Configuração alterada; confira se houve uma mudança autorizada."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 17,
+      "at": 1796067410,
+      "kind": "file_changed",
+      "subject": "/etc/ssh/sshd_config",
+      "info": "Configuração alterada; confira se houve uma mudança autorizada."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 16,
+      "at": 1796067406,
+      "kind": "listener_opened",
+      "subject": "127.0.0.1:58343",
+      "info": "Novo listener TCP observado; confirme exposição e necessidade."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 15,
+      "at": 1796067405,
+      "kind": "auth_failure",
+      "subject": "127.0.0.1",
+      "info": "Autenticação SSH recusada."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 14,
+      "at": 1796067400,
+      "kind": "auth_failure",
+      "subject": "127.0.0.1",
+      "info": "Autenticação SSH recusada."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 13,
+      "at": 1796067395,
+      "kind": "auth_failure",
+      "subject": "127.0.0.1",
+      "info": "Autenticação SSH recusada."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 12,
+      "at": 1796067389,
+      "kind": "auth_failure",
+      "subject": "127.0.0.1",
+      "info": "Autenticação SSH recusada."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 11,
+      "at": 1796067384,
+      "kind": "auth_failure",
+      "subject": "127.0.0.1",
+      "info": "Autenticação SSH recusada."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 10,
+      "at": 1796067378,
+      "kind": "auth_failure",
+      "subject": "127.0.0.1",
+      "info": "Autenticação SSH recusada."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 1,
+      "at": 1796067365,
+      "kind": "sensor_started",
+      "subject": "sensor",
+      "info": "Linha de referência criada; alterações anteriores não são inferidas."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 9,
+      "at": 1796067241,
+      "kind": "auth_failure",
+      "subject": "127.0.0.1",
+      "info": "Autenticação SSH recusada."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 8,
+      "at": 1796067240,
+      "kind": "auth_failure",
+      "subject": "127.0.0.1",
+      "info": "Autenticação SSH recusada."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 7,
+      "at": 1796067239,
+      "kind": "auth_failure",
+      "subject": "127.0.0.1",
+      "info": "Autenticação SSH recusada."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 6,
+      "at": 1796067238,
+      "kind": "auth_failure",
+      "subject": "127.0.0.1",
+      "info": "Autenticação SSH recusada."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 5,
+      "at": 1796067045,
+      "kind": "auth_failure",
+      "subject": "127.0.0.1",
+      "info": "Autenticação SSH recusada."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 4,
+      "at": 1796067045,
+      "kind": "auth_failure",
+      "subject": "127.0.0.1",
+      "info": "Autenticação SSH recusada."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 3,
+      "at": 1796067045,
+      "kind": "auth_failure",
+      "subject": "127.0.0.1",
+      "info": "Autenticação SSH recusada."
+    },
+    {
+      "server": "c5f23b62-f79a-4132-8c48-027417f1af96",
+      "epoch": "72942621-1770-4810-86d7-30e16a373e36",
+      "seq": 2,
+      "at": 1796067044,
+      "kind": "auth_failure",
+      "subject": "127.0.0.1",
+      "info": "Autenticação SSH recusada."
+    }
+  ],
+  "retention": {
+    "events_days": 7,
+    "events_max": 10000,
+    "alerts_days": 30,
+    "alerts_max": 2000,
+    "agent_events_max": 64
+  },
+  "limitations": [
+    "Observações limitadas às fontes e permissões declaradas; não constitui prova de ausência de invasão.",
+    "Não bloqueia IPs nem altera firewall, contas ou serviços."
+  ]
+}

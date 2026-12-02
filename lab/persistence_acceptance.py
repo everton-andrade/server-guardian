@@ -20,7 +20,7 @@ from control_catalog import Catalog, digest
 from controls_cli import remote
 
 
-def verify_machine(lab, vm, controls, output, observer=None):
+def verify_machine(lab, vm, controls, output, observer=None, restart=None):
     def observe(stage):
         if observer is not None:
             observer(stage)
@@ -44,6 +44,13 @@ def verify_machine(lab, vm, controls, output, observer=None):
         if time.monotonic() > deadline:
             raise RuntimeError("Installed catalog differs from maintained source")
         time.sleep(3)
+    def reboot():
+        if restart is None:
+            lab.down(vm)
+            lab.up(vm)
+        else:
+            restart(lab, vm)
+
     entries = []
     observe("native_baseline")
     # All five resources are independent; one pair of boots proves every file.
@@ -95,8 +102,7 @@ def verify_machine(lab, vm, controls, output, observer=None):
         assert entry["applied"]["result"]["persistence"]["file_matches"]
         entry["repeated"] = run(entry, "apply", baseline)
     observe("applied_and_repeated")
-    lab.down(vm)
-    lab.up(vm)
+    reboot()
     deadline = time.monotonic() + 90
     while lab.ssh(
         vm,
@@ -113,8 +119,7 @@ def verify_machine(lab, vm, controls, output, observer=None):
         entry["rollback"] = run(entry, "rollback", entry["baseline"])
         assert entry["rollback"]["result"]["persistence"]["reboot_required"]
     observe("rollback_pending_reboot")
-    lab.down(vm)
-    lab.up(vm)
+    reboot()
     deadline = time.monotonic() + 90
     while lab.ssh(
         vm,

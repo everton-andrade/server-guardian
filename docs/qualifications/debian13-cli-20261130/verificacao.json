@@ -1,0 +1,6 @@
+{
+  "status": "passed",
+  "files": 15,
+  "verified_agent_responses": 54,
+  "scope": "Offline integrity/signature checks using the supplied public pin; not a replay of native tests or independent identity certification."
+}

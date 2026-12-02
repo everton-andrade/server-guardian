@@ -1,0 +1,96 @@
+{
+  "status": "passed",
+  "mode": "passo-a-passo",
+  "controls": [
+    "SG-03-DMESG",
+    "SG-03-FIFOS",
+    "SG-03-HARDLINKS",
+    "SG-03-KPTR",
+    "SG-03-SUID-DUMPS"
+  ],
+  "units": 5,
+  "apply_reboots": [
+    {
+      "before": "e3768ec6-4de2-4aa0-b499-c1582b708477",
+      "after": "6dd35382-e48d-4972-8e9e-836e956dfa74",
+      "kernel": "6.12.118+deb13-amd64",
+      "graphical_login": {
+        "status": "passed",
+        "username": "sgdesktop",
+        "via": "Observed GDM password form and QMP keyboard",
+        "password_exported": false
+      }
+    },
+    {
+      "before": "6dd35382-e48d-4972-8e9e-836e956dfa74",
+      "after": "dbdc4e3c-0bda-47fe-ad6b-7ef62f70d4a4",
+      "kernel": "6.12.118+deb13-amd64",
+      "graphical_login": {
+        "status": "passed",
+        "username": "sgdesktop",
+        "via": "Observed GDM password form and QMP keyboard",
+        "password_exported": false
+      }
+    },
+    {
+      "before": "dbdc4e3c-0bda-47fe-ad6b-7ef62f70d4a4",
+      "after": "8cbd0768-f023-4a68-be7d-adab7c2154fe",
+      "kernel": "6.12.118+deb13-amd64",
+      "graphical_login": {
+        "status": "passed",
+        "username": "sgdesktop",
+        "via": "Observed GDM password form and QMP keyboard",
+        "password_exported": false
+      }
+    },
+    {
+      "before": "8cbd0768-f023-4a68-be7d-adab7c2154fe",
+      "after": "c2ed5e14-1f4b-4507-bdca-c10cf6c807b9",
+      "kernel": "6.12.118+deb13-amd64",
+      "graphical_login": {
+        "status": "passed",
+        "username": "sgdesktop",
+        "via": "Observed GDM password form and QMP keyboard",
+        "password_exported": false
+      }
+    },
+    {
+      "before": "c2ed5e14-1f4b-4507-bdca-c10cf6c807b9",
+      "after": "cea2aca0-8ecf-4986-a45c-8e4c54a09f7c",
+      "kernel": "6.12.118+deb13-amd64",
+      "graphical_login": {
+        "status": "passed",
+        "username": "sgdesktop",
+        "via": "Observed GDM password form and QMP keyboard",
+        "password_exported": false
+      }
+    }
+  ],
+  "recovery_reboot": {
+    "before": "cea2aca0-8ecf-4986-a45c-8e4c54a09f7c",
+    "after": "b13189fb-22c4-4b6f-a3d9-c1e4b103205d",
+    "kernel": "6.12.118+deb13-amd64",
+    "graphical_login": {
+      "status": "passed",
+      "username": "sgdesktop",
+      "via": "Observed GDM password form and QMP keyboard",
+      "password_exported": false
+    }
+  },
+  "native_before": {
+    "kernel.dmesg_restrict": 1,
+    "fs.protected_fifos": 1,
+    "fs.protected_hardlinks": 1,
+    "kernel.kptr_restrict": 0,
+    "fs.suid_dumpable": 0
+  },
+  "native_after": {
+    "kernel.dmesg_restrict": 1,
+    "fs.protected_fifos": 1,
+    "fs.protected_hardlinks": 1,
+    "kernel.kptr_restrict": 0,
+    "fs.suid_dumpable": 0
+  },
+  "baseline": "Same prepared GNOME VM, verified native values and no installed control policy before each mode; historical lab journals retained",
+  "group_scope": "One native Desktop target; not a multi-VM group qualification"
+}

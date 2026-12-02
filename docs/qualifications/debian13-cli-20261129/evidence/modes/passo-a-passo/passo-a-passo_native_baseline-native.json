@@ -1,0 +1,5 @@
+{
+  "boot_id": "c7b985b3-6ef4-4d85-ba9b-72eb12274508",
+  "platform": "PRETTY_NAME=\"Debian GNU/Linux 13 (trixie)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"13\"\nVERSION=\"13 (trixie)\"\nVERSION_CODENAME=trixie\nDEBIAN_VERSION_FULL=13.8\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"\n6.12.118+deb13-cloud-amd64\n",
+  "scope": "CLI only; no graphical-session assertion"
+}

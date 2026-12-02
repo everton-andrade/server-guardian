@@ -45,3 +45,9 @@ Os cinco controles catalogados são o escopo integrado desta base. Senhas, firew
 Antes de aplicar em uma carga diferente, configure verificações próprias da aplicação e do banco no grupo. O Guardian recupera suas configurações de hardening; não deve apagar pedidos nem restaurar automaticamente o banco da aplicação. Guarde chaves e estado fora das releases e conserve os relatórios de cada operação.
 
 O estado da homologação e os comandos para repeti-la ficam no relatório correspondente da entrega. A publicação de uma tag/release assinada é uma etapa própria; um artefato de testes não deve ser apresentado como release comercial.
+
+## Aplicar em etapas, blocos ou seleção completa
+
+Veja [os três modos de aplicação do hardening](docs/MODOS-DE-EXECUCAO.md).
+`guardian-executar.py` reutiliza o executor aprovado e registra relatórios HTML/JSON;
+reboot pendente ou recuperação incerta não são tratados como sucesso.

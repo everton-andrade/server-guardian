@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "real_capture_tone_detected": true,
+  "silent_replacement_rejected": true,
+  "positive_peak_rms": 7727.21,
+  "negative_peak_rms": 0.0,
+  "scope": "Meaningful negative check of the original audio analyzer using the actual native capture and a silent replacement; separate from broker signature verification"
+}
