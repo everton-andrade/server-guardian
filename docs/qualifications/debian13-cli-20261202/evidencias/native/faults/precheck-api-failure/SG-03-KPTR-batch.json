@@ -1,0 +1,227 @@
+{
+  "id": "4616af27-a138-4fdd-9db1-dbbd157ebd97",
+  "group_id": "27d6f227-f5ee-5708-bd75-553646b74a84",
+  "plan": {
+    "schema": "sg.control-plan.v1",
+    "id": "4616af27-a138-4fdd-9db1-dbbd157ebd97",
+    "group_id": "27d6f227-f5ee-5708-bd75-553646b74a84",
+    "group": "Native Debian precheck-api-failure",
+    "created_at": "2026-12-02T18:40:27.148930Z",
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-KPTR",
+      "description": "Restringir exposição de endereços do kernel",
+      "desired": 2,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "kernel.kptr_restrict",
+      "privilege": "root_broker",
+      "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Configuração persistente, com backup e recuperação pelo journal; a restauração após outro boot exige nova reinicialização e conferência.",
+      "requires_backup": true,
+      "resource": "sysctl.kernel.kptr_restrict",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "configuration_hash": "6580e79f2a6310c4f59ea84f3ff7f520611996aea8ef9d2dd8399dfacca4a203",
+    "approved_checks_hash": "51e5af4f35ba8ccd0d0268434ad6ce11289ba331f542d30d1817bffa2e4becd2",
+    "registry_hash": "265ad38f960b95ba9dc6bf43016ee6d13c2a633a47cb9e4cfbd3e06e4e76681e",
+    "pilot": "debian13-cli",
+    "targets": [
+      {
+        "name": "debian13-cli",
+        "transaction_id": "03fc1a95-1c44-446f-a6a9-48eed1c07799",
+        "broker_id": "4eaada90-87d5-4cc5-9607-5c96a28a1882",
+        "initial": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "status",
+            "parameter": "SG-03-KPTR@1.2.0:509d1613dea125a781a81564af17c6cfbd025d44cc452bb8b2a3271e6b8aa228:0000000000000000000000000000000000000000000000000000000000000000:any",
+            "request_id": "09080b20-3a16-47bf-b63b-dac618a651e8",
+            "execution_id": "03fc1a95-1c44-446f-a6a9-48eed1c07799",
+            "controller_id": "de204a99-6cd9-41ef-b87c-9ede4bc0bbaa",
+            "server_id": "4eaada90-87d5-4cc5-9607-5c96a28a1882",
+            "nonce": "470fdd3cb40bb43bd93095f154e78ae35e19522f52f3b3f2",
+            "issued_at": "2026-12-02T18:40:25.605849Z",
+            "expires_at": "2026-12-02T18:41:55.605849Z",
+            "signature": "yFKbaCrry2vzuuTj6Ddzz39XX8iGP0boQf3kyCRCgzDlk0LJcYR1RjkgpcTkqb4/5yGbi1Dk+BA8Vaoyf+5QBA=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-KPTR",
+            "description": "Restringir exposição de endereços do kernel",
+            "desired": 2,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "kernel.kptr_restrict",
+            "privilege": "root_broker",
+            "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Configuração persistente, com backup e recuperação pelo journal; a restauração após outro boot exige nova reinicialização e conferência.",
+            "requires_backup": true,
+            "resource": "sysctl.kernel.kptr_restrict",
+            "reversible": true,
+            "risk": "medium",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 0,
+            "value_after": 0,
+            "backup": null,
+            "phase": "unknown",
+            "boot_id": "75a320cb-0fe6-4a11-a8a4-04f50853ec63",
+            "transaction_boot": null,
+            "persistence": {
+              "owner_id": null,
+              "owner_boot": null,
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-KPTR.conf",
+              "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "file_matches": false,
+              "original_sha256": null,
+              "installed_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": false,
+              "configuration_restored": false,
+              "reboot_required": false,
+              "conflicts": [
+                {
+                  "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-KPTR.conf",
+                  "line": 1,
+                  "value": "0",
+                  "blocking": false
+                }
+              ]
+            },
+            "executor_build": "build-35a585e3e227c50295abd3ee70b16e83ad1a7f68b6eaef9d94f940dffe7bba20",
+            "platform": {
+              "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+              "VERSION_ID": "13",
+              "VERSION_CODENAME": "trixie",
+              "ID": "debian"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "cJ6nlMNncYkyeM8aE9vmyPai8KV6vtn9oY7ddL4lo5awluyrkkRTYSB122tkyWIC6e/gf+kQ3wYthXDFU60WDA=="
+        },
+        "edition": "free",
+        "decision": "apply"
+      }
+    ],
+    "plan_hash": "49cd0a3b46989dd38ff2ece5b7ab19c3a7a413ee4aae9d801bee5aa7b16d9de0"
+  },
+  "status": "paused",
+  "actor": "campaign",
+  "time": "2026-12-02T18:40:32.922956Z",
+  "steps": [
+    {
+      "target": "debian13-cli",
+      "status": "precheck_failed",
+      "detail": {
+        "before": [
+          {
+            "name": "DNS localhost",
+            "passed": true
+          },
+          {
+            "name": "API PostgreSQL pronta",
+            "passed": false
+          },
+          {
+            "name": "Agent autenticado",
+            "passed": true,
+            "signed_response": {
+              "signature": "3bAAKNgXXPr8dBAQ+BOAR8Kt2q7t9E2MHkzKENlaskzf9xU/+ntxeJNASmznqOkmfidpxXnZ4OFG/6VZKrzIDQ==",
+              "protocol_version": "1.0",
+              "response_id": "4ee61d2e-fecb-46f7-af1f-99e9fde66ee8",
+              "request_id": "a51dc6c1-f98e-4666-8190-768bae82a0d6",
+              "server_id": "05bb926f-707d-41ff-8608-a905e8be2a05",
+              "agent_version": "0.1.0",
+              "started_at": "2026-12-02T18:40:34.256461Z",
+              "completed_at": "2026-12-02T18:40:34.275800Z",
+              "status": "success",
+              "result": {
+                "evidence_manifest": {
+                  "created_at": "2026-12-02T18:40:34.264856Z",
+                  "inventory_sha256": "3ea672988abc4d90381064c3e4e269befd63f3cd93f63e4e6acf932eb3257b4b",
+                  "previous_hash": "7be6ea52ebaf8e17ddc77fedc4a9cc11357098df74f9ce770310bb9529321549",
+                  "request_id": "a51dc6c1-f98e-4666-8190-768bae82a0d6",
+                  "schema_version": 1,
+                  "sequence": 39,
+                  "server_id": "05bb926f-707d-41ff-8608-a905e8be2a05",
+                  "signature": "aMQsKFgfZo8NN0qPnPVXlvLTntMnqcIvE+5xf/4wFS8qpLZfGCx1A7Bg8UmxFOKZIDt8tnBN6kcIOt1GTHyzBA=="
+                },
+                "inventory": {
+                  "architecture": "x86_64",
+                  "codename": "trixie",
+                  "distribution": "debian",
+                  "hostname": "sg-debian13-cli",
+                  "kernel": "6.12.118+deb13-cloud-amd64",
+                  "version": "13"
+                }
+              },
+              "evidence_manifest_hash": "2a5d5d2948105c90a5fc69723020e413b02ba47878a881aeadccb101cd573d41",
+              "error": null
+            },
+            "agent_public": {
+              "id": "05bb926f-707d-41ff-8608-a905e8be2a05",
+              "public_key": "fUIDCtTfEMwoNBrWYdlHLoG75+EMeXq6v7nxhlf/5xo=",
+              "role": "agent"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "expected_campaign_status": "concluido_parcialmente",
+  "observed_campaign_status": "concluido_parcialmente",
+  "no_mutation": true,
+  "native_values_restored": true
+}

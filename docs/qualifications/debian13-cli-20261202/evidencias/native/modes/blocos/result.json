@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "mode": "blocos",
+  "controls": [
+    "SG-03-DMESG",
+    "SG-03-FIFOS",
+    "SG-03-HARDLINKS",
+    "SG-03-KPTR",
+    "SG-03-SUID-DUMPS"
+  ],
+  "units": 3,
+  "apply_reboots": [
+    {
+      "before": "7da76df7-6fdd-4ecb-b79e-e82c267c83d1",
+      "after": "d598ccfe-4d4e-4fa5-936f-d7dc46837182",
+      "kernel": "6.12.118+deb13-cloud-amd64"
+    },
+    {
+      "before": "d598ccfe-4d4e-4fa5-936f-d7dc46837182",
+      "after": "9ec8b957-7402-4a72-be16-32289ccffb23",
+      "kernel": "6.12.118+deb13-cloud-amd64"
+    },
+    {
+      "before": "9ec8b957-7402-4a72-be16-32289ccffb23",
+      "after": "99a70428-fb45-4159-9e13-478413636687",
+      "kernel": "6.12.118+deb13-cloud-amd64"
+    }
+  ],
+  "recovery_reboot": {
+    "before": "99a70428-fb45-4159-9e13-478413636687",
+    "after": "a2571be8-33a2-440f-9483-b570baffec7e",
+    "kernel": "6.12.118+deb13-cloud-amd64"
+  },
+  "native_before": {
+    "kernel.dmesg_restrict": 1,
+    "fs.protected_fifos": 1,
+    "fs.protected_hardlinks": 1,
+    "kernel.kptr_restrict": 0,
+    "fs.suid_dumpable": 0
+  },
+  "native_after": {
+    "kernel.dmesg_restrict": 1,
+    "fs.protected_fifos": 1,
+    "fs.protected_hardlinks": 1,
+    "kernel.kptr_restrict": 0,
+    "fs.suid_dumpable": 0
+  },
+  "entrypoint": "Installed Controller guardian-executar.py executed inside Debian CLI via real SSH",
+  "baseline": "Fresh official genericcloud CLI VM. Same prepared VM reused between modes with native sysctl values restored, fixtures removed and rebooted; not a fresh VM per control",
+  "group_scope": "One real Debian CLI VM and pinned localhost Agent; not multiple VMs"
+}

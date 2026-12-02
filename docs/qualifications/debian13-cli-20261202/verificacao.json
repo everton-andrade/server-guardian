@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "files": 260,
+  "source_sha256": "2356a9704096d84d2af56b502809cf905b096c73e6482e45fb3410462d331b8d",
+  "modes": 3,
+  "controls_per_mode": 5,
+  "native_reboots": 19,
+  "api_reports": 39,
+  "api_sql_checks": 273,
+  "native_cli_checks": 32,
+  "broker_receipts_verified": 123,
+  "agent_responses_verified": 166,
+  "scope": "Offline verification of saved real execution, using supplied public pins and original signature verifiers; not a new VM run or independent identity certification"
+}

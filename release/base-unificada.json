@@ -59,7 +59,9 @@
       "version_id": "13",
       "environment": "multi-user.target",
       "current_source_native_validation": "passed_bounded_scope",
-      "limitations": "Reused Debian cloud/GNOME base without a graphical session or active web dashboard; not a fresh minimal ISO or multi-VM qualification"
+      "limitations": "Fresh official Debian13 genericcloud image, native installed Controller CLI, five controls in three modes,19 guest reboots. One VM with localhost Agent; not an ISO or multi-VM qualification.",
+      "latest_qualification": "docs/qualifications/debian13-cli-20261202",
+      "configuration_document": "docs/DEBIAN-CLI-TESTADO.md"
     },
     {
       "priority": 3,
@@ -92,7 +94,8 @@
     "publication_channel": "prerelease",
     "tag": "piloto-20261202-base-unificada",
     "shared_source_asset": "server-guardian-base-unificada.zip",
-    "debian_gui_bundle_asset": "server-guardian-debian13-desktop-etapa2.zip"
+    "debian_gui_bundle_asset": "server-guardian-debian13-desktop-etapa2.zip",
+    "debian_cli_bundle_asset": "server-guardian-debian13-cli-20261202.zip"
   },
   "scope_policy": "Only these four profiles are in the active validation queue. Historical platforms, tests and evidence are retained; this metadata does not remove existing runtime compatibility or activate experimental controls.",
   "historical_native_evidence": {
@@ -115,22 +118,43 @@
     "controller_code_rollback": true
   },
   "latest_qualification": {
-    "profile": "debian13-desktop",
+    "profile": "debian13-cli",
     "source_sha256": "2356a9704096d84d2af56b502809cf905b096c73e6482e45fb3410462d331b8d",
-    "evidence": "evidencias",
+    "evidence": "docs/qualifications/debian13-cli-20261202/evidencias",
     "verification": {
       "status": "passed",
-      "files": 223,
+      "files": 260,
       "source_sha256": "2356a9704096d84d2af56b502809cf905b096c73e6482e45fb3410462d331b8d",
       "modes": 3,
       "controls_per_mode": 5,
-      "hardening_reboots": 15,
-      "feature_rollback_reboots": 1,
-      "api_reports": 33,
-      "api_sql_checks": 231,
-      "broker_receipts": 128,
-      "agent_responses": 139,
-      "scope": "Offline verification of recorded native execution using supplied public pins; not a new VM test or independent identity certification"
+      "native_reboots": 19,
+      "api_reports": 39,
+      "api_sql_checks": 273,
+      "native_cli_checks": 32,
+      "broker_receipts_verified": 123,
+      "agent_responses_verified": 166,
+      "scope": "Offline verification of saved real execution, using supplied public pins and original signature verifiers; not a new VM run or independent identity certification"
+    }
+  },
+  "qualification_history": {
+    "debian13-desktop": {
+      "profile": "debian13-desktop",
+      "source_sha256": "2356a9704096d84d2af56b502809cf905b096c73e6482e45fb3410462d331b8d",
+      "evidence": "evidencias",
+      "verification": {
+        "status": "passed",
+        "files": 223,
+        "source_sha256": "2356a9704096d84d2af56b502809cf905b096c73e6482e45fb3410462d331b8d",
+        "modes": 3,
+        "controls_per_mode": 5,
+        "hardening_reboots": 15,
+        "feature_rollback_reboots": 1,
+        "api_reports": 33,
+        "api_sql_checks": 231,
+        "broker_receipts": 128,
+        "agent_responses": 139,
+        "scope": "Offline verification of recorded native execution using supplied public pins; not a new VM test or independent identity certification"
+      }
     }
   }
 }

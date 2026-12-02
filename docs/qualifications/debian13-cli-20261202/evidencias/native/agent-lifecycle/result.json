@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "old_release": "releases/a11aa078f43b50dd8ff3676e5cdea52c755ec9cd9e39b8b8620d237b75a4af46",
+  "new_release": "releases/5feb8cab8843286c8afc34e258b917c092f68d4b0a05b9e7ef78d3fadc2c3b36",
+  "update_preserved_private_state": true,
+  "rollback_preserved_private_state": true,
+  "rollback": {
+    "status": "previous_code_activated",
+    "state_restored": false
+  },
+  "scope": "Controlled build marker B; unchanged data schema; signed Agent audits and seven API checks after each action"
+}

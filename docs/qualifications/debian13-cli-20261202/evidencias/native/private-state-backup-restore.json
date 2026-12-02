@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "restored_regular_files": 82,
+  "hashes_modes_and_owners_preserved": true,
+  "sqlite_integrity_checks": 13,
+  "archive_sha256": "3020e9a259f01f5598ba75689f2dd758f23eb764b4a26a33460ff166d5a65ff4",
+  "archive_bytes": 304591,
+  "scope": "Cold private application state restored to separate directory; not an in-place recovery or full OS image; private archive never distributed"
+}

@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "mode": "completo",
+  "controls": [
+    "SG-03-DMESG",
+    "SG-03-FIFOS",
+    "SG-03-HARDLINKS",
+    "SG-03-KPTR",
+    "SG-03-SUID-DUMPS"
+  ],
+  "units": 1,
+  "apply_reboots": [
+    {
+      "before": "f40bd710-a7e6-47e2-accb-7f58856aaab2",
+      "after": "fe567985-2608-4f3e-8b90-93f705e4e6d9",
+      "kernel": "6.12.118+deb13-cloud-amd64"
+    }
+  ],
+  "recovery_reboot": {
+    "before": "fe567985-2608-4f3e-8b90-93f705e4e6d9",
+    "after": "bd9d6bac-c219-4152-a16c-52bf99e5d046",
+    "kernel": "6.12.118+deb13-cloud-amd64"
+  },
+  "native_before": {
+    "kernel.dmesg_restrict": 1,
+    "fs.protected_fifos": 1,
+    "fs.protected_hardlinks": 1,
+    "kernel.kptr_restrict": 0,
+    "fs.suid_dumpable": 0
+  },
+  "native_after": {
+    "kernel.dmesg_restrict": 1,
+    "fs.protected_fifos": 1,
+    "fs.protected_hardlinks": 1,
+    "kernel.kptr_restrict": 0,
+    "fs.suid_dumpable": 0
+  },
+  "entrypoint": "Installed Controller guardian-executar.py executed inside Debian CLI via real SSH",
+  "baseline": "Fresh official genericcloud CLI VM. Same prepared VM reused between modes with native sysctl values restored, fixtures removed and rebooted; not a fresh VM per control",
+  "group_scope": "One real Debian CLI VM and pinned localhost Agent; not multiple VMs"
+}
