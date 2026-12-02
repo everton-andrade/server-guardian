@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-02T18:06:19.973213+00:00",
+  "boot_id": "7da76df7-6fdd-4ecb-b79e-e82c267c83d1",
+  "database": {
+    "version": "17.12 (Debian 17.12-0+deb13u1)",
+    "migrations": [
+      {
+        "name": "001_initial.sql",
+        "sha256": "73dde924be90a7da6473d8b209bb231d3d81b7a199b289cb5108c23f0ce3b0ea"
+      }
+    ],
+    "counts": {
+      "customers": 1,
+      "products": 1,
+      "orders": 41,
+      "payments": 41,
+      "refunds": 8,
+      "webhook_events": 8
+    }
+  },
+  "environment": {
+    "os": "Debian GNU/Linux 13 (trixie)",
+    "python": "3.13.5",
+    "contract": "v1"
+  },
+  "mode": "verify",
+  "simulation": true,
+  "status": "passed",
+  "checks": [
+    {
+      "name": "API e PostgreSQL dispon\u00edveis",
+      "status": "passed",
+      "duration_ms": 59.83
+    },
+    {
+      "name": "Dados de refer\u00eancia e idempot\u00eancia preservados",
+      "status": "passed",
+      "duration_ms": 750.78
+    },
+    {
+      "name": "Autentica\u00e7\u00e3o e isolamento entre clientes",
+      "status": "passed",
+      "duration_ms": 105.16
+    },
+    {
+      "name": "Pagamentos concorrentes e conflito de idempot\u00eancia",
+      "status": "passed",
+      "duration_ms": 672.78
+    },
+    {
+      "name": "Recusa, indisponibilidade, timeout e nova tentativa",
+      "status": "passed",
+      "duration_ms": 2768.19
+    },
+    {
+      "name": "Webhook autenticado, entrega duplicada e estorno",
+      "status": "passed",
+      "duration_ms": 1020.24
+    },
+    {
+      "name": "Constraints SQL, \u00edndices e invariantes de neg\u00f3cio",
+      "status": "passed",
+      "duration_ms": 75.03
+    }
+  ],
+  "latency_ms": {
+    "samples": 32,
+    "median": 112.9,
+    "p95": 443.08
+  },
+  "latency_scope": "Functional requests, includes expected timeout/error scenarios; not a load benchmark"
+}

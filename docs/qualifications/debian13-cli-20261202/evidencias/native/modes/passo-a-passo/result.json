@@ -1,0 +1,61 @@
+{
+  "status": "passed",
+  "mode": "passo-a-passo",
+  "controls": [
+    "SG-03-DMESG",
+    "SG-03-FIFOS",
+    "SG-03-HARDLINKS",
+    "SG-03-KPTR",
+    "SG-03-SUID-DUMPS"
+  ],
+  "units": 5,
+  "apply_reboots": [
+    {
+      "before": "24ba046a-f04f-413e-8ded-bfd345fceeba",
+      "after": "f6c57dca-a7bb-4bc4-93ad-6987800e7b25",
+      "kernel": "6.12.118+deb13-cloud-amd64"
+    },
+    {
+      "before": "f6c57dca-a7bb-4bc4-93ad-6987800e7b25",
+      "after": "1ca03028-6b1d-4804-8eff-b1a2b230b5fe",
+      "kernel": "6.12.118+deb13-cloud-amd64"
+    },
+    {
+      "before": "1ca03028-6b1d-4804-8eff-b1a2b230b5fe",
+      "after": "2298cf42-ca2d-44d7-a8a6-9ef13971077f",
+      "kernel": "6.12.118+deb13-cloud-amd64"
+    },
+    {
+      "before": "2298cf42-ca2d-44d7-a8a6-9ef13971077f",
+      "after": "3f827cb8-fbda-4385-8a27-7ce858d9c6d6",
+      "kernel": "6.12.118+deb13-cloud-amd64"
+    },
+    {
+      "before": "3f827cb8-fbda-4385-8a27-7ce858d9c6d6",
+      "after": "ff3f88ce-71c2-4f65-8284-2fc4590b986d",
+      "kernel": "6.12.118+deb13-cloud-amd64"
+    }
+  ],
+  "recovery_reboot": {
+    "before": "ff3f88ce-71c2-4f65-8284-2fc4590b986d",
+    "after": "c53c9cce-0ef2-488b-8007-ea08e1a34223",
+    "kernel": "6.12.118+deb13-cloud-amd64"
+  },
+  "native_before": {
+    "kernel.dmesg_restrict": 1,
+    "fs.protected_fifos": 1,
+    "fs.protected_hardlinks": 1,
+    "kernel.kptr_restrict": 0,
+    "fs.suid_dumpable": 0
+  },
+  "native_after": {
+    "kernel.dmesg_restrict": 1,
+    "fs.protected_fifos": 1,
+    "fs.protected_hardlinks": 1,
+    "kernel.kptr_restrict": 0,
+    "fs.suid_dumpable": 0
+  },
+  "entrypoint": "Installed Controller guardian-executar.py executed inside Debian CLI via real SSH",
+  "baseline": "Fresh official genericcloud CLI VM. Same prepared VM reused between modes with native sysctl values restored, fixtures removed and rebooted; not a fresh VM per control",
+  "group_scope": "One real Debian CLI VM and pinned localhost Agent; not multiple VMs"
+}

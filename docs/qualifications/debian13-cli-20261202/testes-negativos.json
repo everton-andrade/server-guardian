@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "tests": [
+    {
+      "test": "changed_file_bytes",
+      "status": "passed",
+      "rejected": true,
+      "reason": "Evidence changed: profile.json"
+    },
+    {
+      "test": "broker_signature_with_recomputed_index",
+      "status": "passed",
+      "rejected": true,
+      "reason": "Invalid broker receipt signature"
+    },
+    {
+      "test": "agent_signature_with_recomputed_index",
+      "status": "passed",
+      "rejected": true,
+      "reason": "Agent signature failed"
+    },
+    {
+      "test": "failed_api_with_recomputed_index",
+      "status": "passed",
+      "rejected": true,
+      "reason": "API/PostgreSQL coverage incomplete"
+    },
+    {
+      "test": "same_boot_with_recomputed_index",
+      "status": "passed",
+      "rejected": true,
+      "reason": "Incomplete native boot coverage"
+    },
+    {
+      "test": "wrong_source_archive",
+      "status": "passed",
+      "rejected": true,
+      "reason": "Wrong frozen source package"
+    }
+  ]
+}

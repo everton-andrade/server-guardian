@@ -1,0 +1,853 @@
+{
+  "id": "382b9eb7-b2d9-432f-9e90-af2baac8997a",
+  "group_id": "aa2f1ec4-0e84-59ba-8e30-1b195c955de7",
+  "plan": {
+    "schema": "sg.control-plan.v1",
+    "id": "382b9eb7-b2d9-432f-9e90-af2baac8997a",
+    "group_id": "aa2f1ec4-0e84-59ba-8e30-1b195c955de7",
+    "group": "Debian native local Controller",
+    "created_at": "2026-12-02T17:58:06.213273Z",
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-KPTR",
+      "description": "Restringir exposição de endereços do kernel",
+      "desired": 2,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "kernel.kptr_restrict",
+      "privilege": "root_broker",
+      "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Configuração persistente, com backup e recuperação pelo journal; a restauração após outro boot exige nova reinicialização e conferência.",
+      "requires_backup": true,
+      "resource": "sysctl.kernel.kptr_restrict",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "configuration_hash": "dbcf8d8c35f19aeb943f40ba7fc7741cde416570734251a3784efab56f3c0e55",
+    "approved_checks_hash": "5c47e47ac3484534bf5fa6e1d332e2a3b9d75b32fac950a14328ef49084343ab",
+    "registry_hash": "1584e9f5ae446c18d072a912b897a5b67fd558876f9b23580ba61a110e207491",
+    "pilot": "debian-local",
+    "targets": [
+      {
+        "name": "debian-local",
+        "transaction_id": "578f3776-1f5f-4943-be5f-347d0ff9ae7f",
+        "broker_id": "4eaada90-87d5-4cc5-9607-5c96a28a1882",
+        "initial": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "status",
+            "parameter": "SG-03-KPTR@1.2.0:509d1613dea125a781a81564af17c6cfbd025d44cc452bb8b2a3271e6b8aa228:0000000000000000000000000000000000000000000000000000000000000000:any",
+            "request_id": "639ef1d8-793b-4a2f-80f9-ddf3674c12cc",
+            "execution_id": "578f3776-1f5f-4943-be5f-347d0ff9ae7f",
+            "controller_id": "de204a99-6cd9-41ef-b87c-9ede4bc0bbaa",
+            "server_id": "4eaada90-87d5-4cc5-9607-5c96a28a1882",
+            "nonce": "67abd195e01afc5c8ac785616c2d65d1433c30b56394f539",
+            "issued_at": "2026-12-02T17:58:04.576094Z",
+            "expires_at": "2026-12-02T17:59:34.576094Z",
+            "signature": "y+ZB8ssHMql2RROHo7YuOLElG22kvjpOKKg/ROfQXe5Dyw6okHsv6UcKgEorsAf6kkTOHa6c6dSFjugaL5R3Cw=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-KPTR",
+            "description": "Restringir exposição de endereços do kernel",
+            "desired": 2,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "kernel.kptr_restrict",
+            "privilege": "root_broker",
+            "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Configuração persistente, com backup e recuperação pelo journal; a restauração após outro boot exige nova reinicialização e conferência.",
+            "requires_backup": true,
+            "resource": "sysctl.kernel.kptr_restrict",
+            "reversible": true,
+            "risk": "medium",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 0,
+            "value_after": 0,
+            "backup": null,
+            "phase": "unknown",
+            "boot_id": "f40bd710-a7e6-47e2-accb-7f58856aaab2",
+            "transaction_boot": null,
+            "persistence": {
+              "owner_id": null,
+              "owner_boot": null,
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-KPTR.conf",
+              "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "file_matches": false,
+              "original_sha256": null,
+              "installed_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": false,
+              "configuration_restored": false,
+              "reboot_required": false,
+              "conflicts": [
+                {
+                  "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-KPTR.conf",
+                  "line": 1,
+                  "value": "0",
+                  "blocking": false
+                }
+              ]
+            },
+            "executor_build": "build-35a585e3e227c50295abd3ee70b16e83ad1a7f68b6eaef9d94f940dffe7bba20",
+            "platform": {
+              "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+              "VERSION_ID": "13",
+              "VERSION_CODENAME": "trixie",
+              "ID": "debian"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "hMfgTPyqf8SJd82sl3u3nbj0ne5ssjCrAC/+j2tWWdxZJAMXg/+j7ljVacC6dlQiSbx/mK7MBX0FfbIqMokZCA=="
+        },
+        "edition": "free",
+        "decision": "apply"
+      }
+    ],
+    "plan_hash": "6d8af46316c6417604ea19381667bb12a1b7d2633f4927c1a76b27ad8e766323"
+  },
+  "status": "restored",
+  "actor": "campaign",
+  "time": "2026-12-02T17:58:25.729187Z",
+  "steps": [
+    {
+      "target": "debian-local",
+      "status": "restored",
+      "detail": {
+        "before": [
+          {
+            "name": "DNS local",
+            "passed": true
+          },
+          {
+            "name": "API PostgreSQL pronta",
+            "passed": true
+          },
+          {
+            "name": "Agent autenticado",
+            "passed": true,
+            "signed_response": {
+              "signature": "Q4Pn/pg0RtdPG/Loq37V/mboznQU2nS9IkUcvA0+vjZjdGrou0VkyABA5J27/C3se7UEr8HsKxx/JNmH/kx7Ag==",
+              "protocol_version": "1.0",
+              "response_id": "dabfc79a-9b97-48a4-b531-48786b9d5001",
+              "request_id": "9d241b4b-7d06-4d97-a727-3127e3141733",
+              "server_id": "a848f8dc-82cc-4426-936d-c8029704471b",
+              "agent_version": "0.1.0",
+              "started_at": "2026-12-02T17:58:27.701021Z",
+              "completed_at": "2026-12-02T17:58:27.736953Z",
+              "status": "success",
+              "result": {
+                "evidence_manifest": {
+                  "created_at": "2026-12-02T17:58:27.724201Z",
+                  "inventory_sha256": "e1b633c729423320b1f365c114dba983e0fd5abdc29317d8e60104831f0f3b69",
+                  "previous_hash": "ae753fb3b5de875049a128f0b77a585bc9ffe53a3a2c092080665778d79641ba",
+                  "request_id": "9d241b4b-7d06-4d97-a727-3127e3141733",
+                  "schema_version": 1,
+                  "sequence": 12,
+                  "server_id": "a848f8dc-82cc-4426-936d-c8029704471b",
+                  "signature": "T16eVYrWpC8rH5I20vwSb9Nb65mcgZq/NnWDG3+wLwBiHuNYRZbKcGqoq+9nH1tlF07vEhHJij3cMX2twjo/DQ=="
+                },
+                "inventory": {
+                  "architecture": "x86_64",
+                  "codename": "trixie",
+                  "distribution": "debian",
+                  "hostname": "sg-debian13-cli",
+                  "kernel": "6.12.118+deb13-cloud-amd64",
+                  "security_events": {
+                    "capacity": 64,
+                    "collected_at": 1796234264,
+                    "coverage": {
+                      "administrators": "available",
+                      "files": {
+                        "/etc/group": "available",
+                        "/etc/passwd": "available",
+                        "/etc/ssh/sshd_config": "available",
+                        "/etc/sudoers": "unavailable"
+                      },
+                      "journal": "available",
+                      "listeners": "available"
+                    },
+                    "epoch": "585658ce-ee03-4a5b-b21b-18bef34577ee",
+                    "events": [
+                      {
+                        "at": 1796234137,
+                        "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                        "kind": "sensor_started",
+                        "seq": 1,
+                        "subject": "sensor"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 2,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 3,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 4,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 5,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233689,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 6,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796234191,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 7,
+                        "subject": "127.0.0.1:60057"
+                      },
+                      {
+                        "at": 1796234230,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 8,
+                        "subject": "127.0.0.1:46175"
+                      }
+                    ],
+                    "next_seq": 9,
+                    "schema": 1
+                  },
+                  "version": "13"
+                }
+              },
+              "evidence_manifest_hash": "f6495e593ba51a528a637c7b3357d0b4ba1a3283463ba3ae336ada5fe879cbc9",
+              "error": null
+            },
+            "agent_public": {
+              "id": "a848f8dc-82cc-4426-936d-c8029704471b",
+              "public_key": "sBZzztBUNlV17wIgertS5kOUS1ykawTScDEFeTSGlXo=",
+              "role": "agent"
+            }
+          }
+        ],
+        "preflight": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "status",
+            "parameter": "SG-03-KPTR@1.2.0:509d1613dea125a781a81564af17c6cfbd025d44cc452bb8b2a3271e6b8aa228:6d8af46316c6417604ea19381667bb12a1b7d2633f4927c1a76b27ad8e766323:0",
+            "request_id": "1b58f5ff-88b8-4b9e-9215-0e72588e8b8f",
+            "execution_id": "578f3776-1f5f-4943-be5f-347d0ff9ae7f",
+            "controller_id": "de204a99-6cd9-41ef-b87c-9ede4bc0bbaa",
+            "server_id": "4eaada90-87d5-4cc5-9607-5c96a28a1882",
+            "nonce": "b00fa18b5cb36776fba3f283cbc4b168c44a3f4305652468",
+            "issued_at": "2026-12-02T17:58:27.877228Z",
+            "expires_at": "2026-12-02T17:59:57.877228Z",
+            "signature": "eqTmBWohXdC+Xs326N414HUnvmB1FHrP3ZIT8iu9CF9QgvyIpQEyKkAkONxawhHvigp4p01JZax9ISpGAO/VAA=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-KPTR",
+            "description": "Restringir exposição de endereços do kernel",
+            "desired": 2,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "kernel.kptr_restrict",
+            "privilege": "root_broker",
+            "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Configuração persistente, com backup e recuperação pelo journal; a restauração após outro boot exige nova reinicialização e conferência.",
+            "requires_backup": true,
+            "resource": "sysctl.kernel.kptr_restrict",
+            "reversible": true,
+            "risk": "medium",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 0,
+            "value_after": 0,
+            "backup": null,
+            "phase": "unknown",
+            "boot_id": "f40bd710-a7e6-47e2-accb-7f58856aaab2",
+            "transaction_boot": null,
+            "persistence": {
+              "owner_id": null,
+              "owner_boot": null,
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-KPTR.conf",
+              "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "file_matches": false,
+              "original_sha256": null,
+              "installed_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": false,
+              "configuration_restored": false,
+              "reboot_required": false,
+              "conflicts": [
+                {
+                  "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-KPTR.conf",
+                  "line": 1,
+                  "value": "0",
+                  "blocking": false
+                }
+              ]
+            },
+            "executor_build": "build-35a585e3e227c50295abd3ee70b16e83ad1a7f68b6eaef9d94f940dffe7bba20",
+            "platform": {
+              "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+              "VERSION_ID": "13",
+              "VERSION_CODENAME": "trixie",
+              "ID": "debian"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "P2lltAQFIN5Mkajba6emh//oCDi/LN8W7eA0QAKEo+HzCoCAz+PFCQk4MtETwhYrrTJs4nHxTyHGQeW4BfNFDA=="
+        },
+        "receipt": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "apply",
+            "parameter": "SG-03-KPTR@1.2.0:509d1613dea125a781a81564af17c6cfbd025d44cc452bb8b2a3271e6b8aa228:6d8af46316c6417604ea19381667bb12a1b7d2633f4927c1a76b27ad8e766323:0",
+            "request_id": "9fd3f814-e3e1-4672-affd-3a9980e73636",
+            "execution_id": "578f3776-1f5f-4943-be5f-347d0ff9ae7f",
+            "controller_id": "de204a99-6cd9-41ef-b87c-9ede4bc0bbaa",
+            "server_id": "4eaada90-87d5-4cc5-9607-5c96a28a1882",
+            "nonce": "dc41d2792f314f7eb23d6632f9681c5c93a1c5281c50dda9",
+            "issued_at": "2026-12-02T17:58:29.384799Z",
+            "expires_at": "2026-12-02T17:59:59.384799Z",
+            "signature": "4vsWfPbu3JHYuEM0ay5Lbu2YMoDXPLew1stKu4zPvsGtc/WdaEF5/0l5/EAOs9Rfh3XhsKa2o4iOyZW1w6rFBg=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-KPTR",
+            "description": "Restringir exposição de endereços do kernel",
+            "desired": 2,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "kernel.kptr_restrict",
+            "privilege": "root_broker",
+            "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Configuração persistente, com backup e recuperação pelo journal; a restauração após outro boot exige nova reinicialização e conferência.",
+            "requires_backup": true,
+            "resource": "sysctl.kernel.kptr_restrict",
+            "reversible": true,
+            "risk": "medium",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 0,
+            "value_after": 2,
+            "backup": 0,
+            "phase": "applied",
+            "boot_id": "f40bd710-a7e6-47e2-accb-7f58856aaab2",
+            "transaction_boot": "f40bd710-a7e6-47e2-accb-7f58856aaab2",
+            "persistence": {
+              "owner_id": "578f3776-1f5f-4943-be5f-347d0ff9ae7f",
+              "owner_boot": "f40bd710-a7e6-47e2-accb-7f58856aaab2",
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-KPTR.conf",
+              "current_file_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+              "file_matches": true,
+              "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "installed_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": false,
+              "configuration_restored": false,
+              "reboot_required": false,
+              "conflicts": [
+                {
+                  "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-KPTR.conf",
+                  "line": 1,
+                  "value": "0",
+                  "blocking": false
+                }
+              ]
+            },
+            "executor_build": "build-35a585e3e227c50295abd3ee70b16e83ad1a7f68b6eaef9d94f940dffe7bba20",
+            "platform": {
+              "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+              "VERSION_ID": "13",
+              "VERSION_CODENAME": "trixie",
+              "ID": "debian"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "LlGTu7BQMHG4MSQgQzEhGv2g3s7tUAXyxEtwQ+6ba6ZguOjCzIFtVrIYPwn7WG1l8SzUTelboRnOuEVRGYiKCw=="
+        },
+        "after": [
+          {
+            "name": "DNS local",
+            "passed": true
+          },
+          {
+            "name": "API PostgreSQL pronta",
+            "passed": true
+          },
+          {
+            "name": "Agent autenticado",
+            "passed": true,
+            "signed_response": {
+              "signature": "EHVNdBpQOW0cONykVLQAwooSPAszB5V9WcVyEva1ARw4t2Ea5Quq9H/8mOcMDPwMTbYV3hZVEPwXSUC0ITe6Cg==",
+              "protocol_version": "1.0",
+              "response_id": "0cacbe7f-01b9-406a-bda6-94dcf36aa4c8",
+              "request_id": "a2041cc8-772b-47b2-979c-abfb2f3d6358",
+              "server_id": "a848f8dc-82cc-4426-936d-c8029704471b",
+              "agent_version": "0.1.0",
+              "started_at": "2026-12-02T17:58:33.171543Z",
+              "completed_at": "2026-12-02T17:58:33.212370Z",
+              "status": "success",
+              "result": {
+                "evidence_manifest": {
+                  "created_at": "2026-12-02T17:58:33.199325Z",
+                  "inventory_sha256": "dd6cb1bc08ec06266ac6586704f110e659ab4c6c92cf29f5ae61f547186f750e",
+                  "previous_hash": "f6495e593ba51a528a637c7b3357d0b4ba1a3283463ba3ae336ada5fe879cbc9",
+                  "request_id": "a2041cc8-772b-47b2-979c-abfb2f3d6358",
+                  "schema_version": 1,
+                  "sequence": 13,
+                  "server_id": "a848f8dc-82cc-4426-936d-c8029704471b",
+                  "signature": "dKayZOWyxIJHRNI0Ucrw+gd05OL4kAJQtbN5wP8Ba0uw62McrGx4fDn2clgzM49Ni3NVUaYC6CfndaUZSATNAg=="
+                },
+                "inventory": {
+                  "architecture": "x86_64",
+                  "codename": "trixie",
+                  "distribution": "debian",
+                  "hostname": "sg-debian13-cli",
+                  "kernel": "6.12.118+deb13-cloud-amd64",
+                  "security_events": {
+                    "capacity": 64,
+                    "collected_at": 1796234310,
+                    "coverage": {
+                      "administrators": "available",
+                      "files": {
+                        "/etc/group": "available",
+                        "/etc/passwd": "available",
+                        "/etc/ssh/sshd_config": "available",
+                        "/etc/sudoers": "unavailable"
+                      },
+                      "journal": "partial",
+                      "listeners": "available"
+                    },
+                    "epoch": "585658ce-ee03-4a5b-b21b-18bef34577ee",
+                    "events": [
+                      {
+                        "at": 1796234137,
+                        "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                        "kind": "sensor_started",
+                        "seq": 1,
+                        "subject": "sensor"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 2,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 3,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 4,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 5,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233689,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 6,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796234191,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 7,
+                        "subject": "127.0.0.1:60057"
+                      },
+                      {
+                        "at": 1796234230,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 8,
+                        "subject": "127.0.0.1:46175"
+                      }
+                    ],
+                    "next_seq": 9,
+                    "schema": 1
+                  },
+                  "version": "13"
+                }
+              },
+              "evidence_manifest_hash": "613111a6dc15fa5c4b4927fabc2444e6d71ac34be1ee0155e828f0158b0dae49",
+              "error": null
+            },
+            "agent_public": {
+              "id": "a848f8dc-82cc-4426-936d-c8029704471b",
+              "public_key": "sBZzztBUNlV17wIgertS5kOUS1ykawTScDEFeTSGlXo=",
+              "role": "agent"
+            }
+          }
+        ],
+        "reconciliation": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "status",
+            "parameter": "SG-03-KPTR@1.2.0:509d1613dea125a781a81564af17c6cfbd025d44cc452bb8b2a3271e6b8aa228:6d8af46316c6417604ea19381667bb12a1b7d2633f4927c1a76b27ad8e766323:0",
+            "request_id": "6610a9e2-2007-4b3f-84c1-97855dceebd4",
+            "execution_id": "578f3776-1f5f-4943-be5f-347d0ff9ae7f",
+            "controller_id": "de204a99-6cd9-41ef-b87c-9ede4bc0bbaa",
+            "server_id": "4eaada90-87d5-4cc5-9607-5c96a28a1882",
+            "nonce": "d20d791315c4313bc4f1fe627749c86cbd03679df8b7c4c8",
+            "issued_at": "2026-12-02T18:03:38.883644Z",
+            "expires_at": "2026-12-02T18:05:08.883644Z",
+            "signature": "dTrZWf4WcnDVxWr7oo8VJ/xrA/mYlnf+yXXDsZ38aQZuaTE5dVd/ZUzjShSlkFpXBoRUUQvpXVxBkPxbMBgzBw=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-KPTR",
+            "description": "Restringir exposição de endereços do kernel",
+            "desired": 2,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "kernel.kptr_restrict",
+            "privilege": "root_broker",
+            "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Configuração persistente, com backup e recuperação pelo journal; a restauração após outro boot exige nova reinicialização e conferência.",
+            "requires_backup": true,
+            "resource": "sysctl.kernel.kptr_restrict",
+            "reversible": true,
+            "risk": "medium",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 0,
+            "value_after": 0,
+            "backup": 0,
+            "phase": "restored",
+            "boot_id": "bd9d6bac-c219-4152-a16c-52bf99e5d046",
+            "transaction_boot": "f40bd710-a7e6-47e2-accb-7f58856aaab2",
+            "persistence": {
+              "owner_id": "578f3776-1f5f-4943-be5f-347d0ff9ae7f",
+              "owner_boot": "f40bd710-a7e6-47e2-accb-7f58856aaab2",
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-KPTR.conf",
+              "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "file_matches": false,
+              "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "installed_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": true,
+              "configuration_restored": true,
+              "reboot_required": false,
+              "conflicts": [
+                {
+                  "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-KPTR.conf",
+                  "line": 1,
+                  "value": "0",
+                  "blocking": false
+                }
+              ]
+            },
+            "executor_build": "build-35a585e3e227c50295abd3ee70b16e83ad1a7f68b6eaef9d94f940dffe7bba20",
+            "platform": {
+              "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+              "VERSION_ID": "13",
+              "VERSION_CODENAME": "trixie",
+              "ID": "debian"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "mybYWFPbIZeC/XatOHKsBXZ0vvZA7iBwRkMCSKwPFktfOg0BhvlKxe9ZuZqNKx+YkkElzd/j39LAqvFKgtppCQ=="
+        },
+        "after_reboot": [
+          {
+            "name": "DNS local",
+            "passed": true
+          },
+          {
+            "name": "API PostgreSQL pronta",
+            "passed": true
+          },
+          {
+            "name": "Agent autenticado",
+            "passed": true,
+            "signed_response": {
+              "signature": "CzQE3ND82MTciXgx85OGPM417Masw9WdJixcyhSFUox31Ob8BglH/IB/kqWHlEs1ImFU317Bcl1leZINgBLTDA==",
+              "protocol_version": "1.0",
+              "response_id": "9ab03886-87a1-4775-bee6-db88476b0ade",
+              "request_id": "179cf1e7-a5db-4171-9a1e-f62be9005f58",
+              "server_id": "a848f8dc-82cc-4426-936d-c8029704471b",
+              "agent_version": "0.1.0",
+              "started_at": "2026-12-02T18:00:49.413966Z",
+              "completed_at": "2026-12-02T18:00:49.453989Z",
+              "status": "success",
+              "result": {
+                "evidence_manifest": {
+                  "created_at": "2026-12-02T18:00:49.440814Z",
+                  "inventory_sha256": "2cef170016ff8dd5acb54e447b1f0a59c4e1b926c1be38bc1af73c48f5830107",
+                  "previous_hash": "b009434b1fbc2ee732cffdbcafd291321f32e0e9d4c6e028ae65a04b50b4791f",
+                  "request_id": "179cf1e7-a5db-4171-9a1e-f62be9005f58",
+                  "schema_version": 1,
+                  "sequence": 24,
+                  "server_id": "a848f8dc-82cc-4426-936d-c8029704471b",
+                  "signature": "uS3c/Qe9DO4C+jVnAGa17YGyFum8adfKmp0TawpE26U7F+hHYtBkV0HakOITroqta6Aavk27EAKA68i28mKXDg=="
+                },
+                "inventory": {
+                  "architecture": "x86_64",
+                  "codename": "trixie",
+                  "distribution": "debian",
+                  "hostname": "sg-debian13-cli",
+                  "kernel": "6.12.118+deb13-cloud-amd64",
+                  "security_events": {
+                    "capacity": 64,
+                    "collected_at": 1796234429,
+                    "coverage": {
+                      "administrators": "available",
+                      "files": {
+                        "/etc/group": "available",
+                        "/etc/passwd": "available",
+                        "/etc/ssh/sshd_config": "available",
+                        "/etc/sudoers": "unavailable"
+                      },
+                      "journal": "partial",
+                      "listeners": "available"
+                    },
+                    "epoch": "585658ce-ee03-4a5b-b21b-18bef34577ee",
+                    "events": [
+                      {
+                        "at": 1796234137,
+                        "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                        "kind": "sensor_started",
+                        "seq": 1,
+                        "subject": "sensor"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 2,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 3,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 4,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 5,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233689,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 6,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796234191,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 7,
+                        "subject": "127.0.0.1:60057"
+                      },
+                      {
+                        "at": 1796234230,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 8,
+                        "subject": "127.0.0.1:46175"
+                      }
+                    ],
+                    "next_seq": 9,
+                    "schema": 1
+                  },
+                  "version": "13"
+                }
+              },
+              "evidence_manifest_hash": "4c61760a4a1411fd0955c6ee7320794b46fe1315ffa762920e5962b4453bb181",
+              "error": null
+            },
+            "agent_public": {
+              "id": "a848f8dc-82cc-4426-936d-c8029704471b",
+              "public_key": "sBZzztBUNlV17wIgertS5kOUS1ykawTScDEFeTSGlXo=",
+              "role": "agent"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

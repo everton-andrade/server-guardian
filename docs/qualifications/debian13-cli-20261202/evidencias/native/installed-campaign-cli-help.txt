@@ -1,0 +1,11 @@
+usage: guardian-executar.py [-h] --state STATE
+                            {iniciar,preparar,executar,verificar,relatorio} ...
+
+Durable execution modes over the existing approved per-control engine.
+
+positional arguments:
+  {iniciar,preparar,executar,verificar,relatorio}
+
+options:
+  -h, --help            show this help message and exit
+  --state STATE

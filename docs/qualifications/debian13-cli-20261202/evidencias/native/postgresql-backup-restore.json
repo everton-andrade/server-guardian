@@ -1,0 +1,5 @@
+{
+  "status": "passed",
+  "isolated_restore": true,
+  "result": "Logical backup restored into isolated database; all table contents match\n"
+}

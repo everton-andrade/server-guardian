@@ -17,11 +17,11 @@ O [manifesto da base](../release/base-unificada.json) registra contratos, priori
 | Ordem | Perfil | Validação nativa deste pacote exato |
 | --- | --- | --- |
 | 1 | Debian 13 com GNOME | Concluída no escopo Debian cloud + GNOME emulado: três modos, persistência e rollback, 15 reboots de hardening e um de desativação. Perfil isolado do navegador; estabilidade multitab não homologada. |
-| 2 | Debian 13 CLI | Concluída no escopo documentado: VM reutilizada em modo texto, com pacotes gráficos instalados, sem sessão gráfica nem painel ativo. |
+| 2 | Debian 13 CLI | Concluída em imagem genericcloud limpa, sem ambiente gráfico; CLI instalada, três modos, 19 reboots e rollback. [Evidências e limites](qualifications/debian13-cli-20261202/README.md). |
 | 3 | Ubuntu Server 24.04 LTS | Pendente para o pacote atual. Os cinco controles possuem evidências anteriores. |
 | 4 | Ubuntu Desktop 24.04 LTS | Pendente. Existe preparação do ambiente, sem fechamento do ciclo completo atual. |
 
-Implementação compartilhada não equivale a homologação nativa em todos os perfis. Os testes Python 3.10, 3.12 e 3.13 do pacote selecionado tiveram 1.708 aprovados e três ignorados em cada versão. O ensaio Debian CLI incluiu dois reboots, sete verificações HTTP/PostgreSQL, reversão de código do Controller e 54 respostas do Agent verificadas.
+Implementação compartilhada não equivale a homologação nativa em todos os perfis. Os testes Python 3.10, 3.12 e 3.13 do pacote selecionado tiveram 1.708 aprovados e três ignorados em cada versão. O ensaio CLI anterior de 30/11 permanece no histórico. A rodada limpa de 02/12 concluiu 19 reboots, 273 checks HTTP/PostgreSQL, 32 checks CLI, 123 recibos do broker e 166 respostas Agent verificadas. A instalação por ISO e a frota com VMs distintas permanecem fora deste ensaio.
 
 As evidências históricas continuam ligadas aos seus artefatos originais. Rocky, Mint, Windows e versões anteriores não fazem parte desta fila ativa. Seus arquivos não foram apagados e a compatibilidade já existente não foi removida do código.
 
@@ -65,7 +65,7 @@ A etapa 1 não ativa mudanças de hardening, não converte os experimentos OpenS
 ## Etapas seguintes
 
 2. Atualizar e validar o Debian gráfico com a base comum.
-3. Validar uma instalação Debian CLI mínima nova.
+3. Concluída a rodada Debian CLI genericcloud limpa; instalação pela ISO permanece fora do escopo.
 4. Atualizar e validar Ubuntu Server com os recursos atuais.
 5. Concluir o ciclo completo no Ubuntu Desktop.
 6. Fechar a matriz comum de instalação, atualização, auditoria, alertas, modos de hardening, verificações de aplicação, persistência e rollback.

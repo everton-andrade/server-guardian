@@ -34,8 +34,9 @@
       "current_code_sha256": "2356a9704096d84d2af56b502809cf905b096c73e6482e45fb3410462d331b8d",
       "current_code_asset": "https://github.com/everton-andrade/server-guardian/raw/refs/heads/main/release/artifacts/server-guardian-sg-base-20261201-01.zip",
       "native_validation": "passed_bounded_scope",
-      "configuration_document": "docs/CENTRAL-DE-EVENTOS-CLI.md",
-      "limits": "Reused Debian cloud/GNOME base without a graphical session or active web dashboard; not a fresh minimal ISO or multi-VM qualification"
+      "configuration_document": "docs/DEBIAN-CLI-TESTADO.md",
+      "limits": "Fresh official Debian13 genericcloud image, native installed Controller CLI, five controls in three modes,19 guest reboots. One VM with localhost Agent; not an ISO or multi-VM qualification.",
+      "latest_qualification": "docs/qualifications/debian13-cli-20261202"
     },
     {
       "id": "ubuntu2404-server",

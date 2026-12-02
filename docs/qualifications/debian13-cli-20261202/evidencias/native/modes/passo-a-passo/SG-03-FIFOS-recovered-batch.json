@@ -1,0 +1,1339 @@
+{
+  "id": "cfbe483e-2d3d-4623-9941-3fe7d9655c17",
+  "group_id": "aa2f1ec4-0e84-59ba-8e30-1b195c955de7",
+  "plan": {
+    "schema": "sg.control-plan.v1",
+    "id": "cfbe483e-2d3d-4623-9941-3fe7d9655c17",
+    "group_id": "aa2f1ec4-0e84-59ba-8e30-1b195c955de7",
+    "group": "Debian native local Controller",
+    "created_at": "2026-12-02T18:27:04.639307Z",
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-FIFOS",
+      "description": "Restringir abertura insegura de FIFOs em diretórios compartilhados",
+      "desired": 2,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.protected_fifos",
+      "privilege": "root_broker",
+      "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usuário em diretórios sticky graváveis pelo grupo ou por todos. Pode afetar aplicações que compartilham FIFOs nesses diretórios; revisar IPC antes da aprovação. Configuração persistente de sysctl, com backup e recuperação; serviços e rede não são reconfigurados.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.protected_fifos",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "configuration_hash": "e2892a77ba28e21b4560ec9a5282a548d0a6761b2df9723c2ac1f52d58d008c6",
+    "approved_checks_hash": "5c47e47ac3484534bf5fa6e1d332e2a3b9d75b32fac950a14328ef49084343ab",
+    "registry_hash": "1584e9f5ae446c18d072a912b897a5b67fd558876f9b23580ba61a110e207491",
+    "pilot": "debian-local",
+    "targets": [
+      {
+        "name": "debian-local",
+        "transaction_id": "3672dd80-0bbb-400f-98da-ce6ae05ee817",
+        "broker_id": "4eaada90-87d5-4cc5-9607-5c96a28a1882",
+        "initial": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "status",
+            "parameter": "SG-03-FIFOS@1.2.0:73e42497d98ada399c24ebccff6bb6e3df02edb45911bb7743efb7b12140e716:0000000000000000000000000000000000000000000000000000000000000000:any",
+            "request_id": "a0705815-3398-41bf-8314-1e913c963c36",
+            "execution_id": "3672dd80-0bbb-400f-98da-ce6ae05ee817",
+            "controller_id": "de204a99-6cd9-41ef-b87c-9ede4bc0bbaa",
+            "server_id": "4eaada90-87d5-4cc5-9607-5c96a28a1882",
+            "nonce": "efd4abfe03f5af2e301ad557dc451068a3143d671126297f",
+            "issued_at": "2026-12-02T18:27:03.187468Z",
+            "expires_at": "2026-12-02T18:28:33.187468Z",
+            "signature": "OIS9OV2pl3/1t41sJ1QtLLH/4UfW9YtKYny5VFI8dX7AAmB6RVHS3elfIViE1ssRWLP+UPzQGFTJocMdkP0rAA=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-FIFOS",
+            "description": "Restringir abertura insegura de FIFOs em diretórios compartilhados",
+            "desired": 2,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "fs.protected_fifos",
+            "privilege": "root_broker",
+            "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usuário em diretórios sticky graváveis pelo grupo ou por todos. Pode afetar aplicações que compartilham FIFOs nesses diretórios; revisar IPC antes da aprovação. Configuração persistente de sysctl, com backup e recuperação; serviços e rede não são reconfigurados.",
+            "requires_backup": true,
+            "resource": "sysctl.fs.protected_fifos",
+            "reversible": true,
+            "risk": "medium",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 1,
+            "value_after": 1,
+            "backup": null,
+            "phase": "unknown",
+            "boot_id": "2298cf42-ca2d-44d7-a8a6-9ef13971077f",
+            "transaction_boot": null,
+            "persistence": {
+              "owner_id": null,
+              "owner_boot": null,
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-FIFOS.conf",
+              "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "file_matches": false,
+              "original_sha256": null,
+              "installed_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": false,
+              "configuration_restored": false,
+              "reboot_required": false,
+              "conflicts": [
+                {
+                  "file": "/usr/lib/sysctl.d/50-default.conf",
+                  "line": 56,
+                  "value": "1",
+                  "blocking": false
+                },
+                {
+                  "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-FIFOS.conf",
+                  "line": 1,
+                  "value": "1",
+                  "blocking": false
+                }
+              ]
+            },
+            "executor_build": "build-35a585e3e227c50295abd3ee70b16e83ad1a7f68b6eaef9d94f940dffe7bba20",
+            "platform": {
+              "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+              "VERSION_ID": "13",
+              "VERSION_CODENAME": "trixie",
+              "ID": "debian"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "m0lOG9VFCRfm15/e3dBO8kN/Ys1lvNxPbNAngZi+sfxGGvnmlgvVTW3Yc62nTUUbimr4Gv5Gfl0Wexr9QbCnDg=="
+        },
+        "edition": "free",
+        "decision": "apply"
+      }
+    ],
+    "plan_hash": "922b3ac0f0078bbaa27ed4f552334e79bd59b1b05ee3c2c4871c5a4ddfcb5b5b"
+  },
+  "status": "restored",
+  "actor": "campaign",
+  "time": "2026-12-02T18:27:11.474298Z",
+  "steps": [
+    {
+      "target": "debian-local",
+      "status": "restored",
+      "detail": {
+        "before": [
+          {
+            "name": "DNS local",
+            "passed": true
+          },
+          {
+            "name": "API PostgreSQL pronta",
+            "passed": true
+          },
+          {
+            "name": "Agent autenticado",
+            "passed": true,
+            "signed_response": {
+              "signature": "mIIcMRZt5EXFw276FanOiuX83lhDhRvOMdWBVRCJQj5skkIb6rAzMGkkaQFy4ECzk/bpbDOYorjhP2MIINK5DA==",
+              "protocol_version": "1.0",
+              "response_id": "4958d2da-ad41-4c23-87ab-b9409604431a",
+              "request_id": "0fac061e-51f7-4ce3-9e71-9bc3ee8bb392",
+              "server_id": "a848f8dc-82cc-4426-936d-c8029704471b",
+              "agent_version": "0.1.0",
+              "started_at": "2026-12-02T18:27:13.643116Z",
+              "completed_at": "2026-12-02T18:27:13.676794Z",
+              "status": "success",
+              "result": {
+                "evidence_manifest": {
+                  "created_at": "2026-12-02T18:27:13.665580Z",
+                  "inventory_sha256": "bb7cf90f5e7a21c4e551996562820407c71a426a5bc852bd5a03e44cd8472fc8",
+                  "previous_hash": "0de121706fb2f65f959c6a1388715cceb1b723cb77a20e95cd84d56856b074d3",
+                  "request_id": "0fac061e-51f7-4ce3-9e71-9bc3ee8bb392",
+                  "schema_version": 1,
+                  "sequence": 103,
+                  "server_id": "a848f8dc-82cc-4426-936d-c8029704471b",
+                  "signature": "jW55f7r6RMRqT5/UPtwxVF9mrOcLoBgADy13XYt+g9qyyHOaqiF43aREk+hFfYeyQaY4AgcC3QW9kHE4Q5reBw=="
+                },
+                "inventory": {
+                  "architecture": "x86_64",
+                  "codename": "trixie",
+                  "distribution": "debian",
+                  "hostname": "sg-debian13-cli",
+                  "kernel": "6.12.118+deb13-cloud-amd64",
+                  "security_events": {
+                    "capacity": 64,
+                    "collected_at": 1796236012,
+                    "coverage": {
+                      "administrators": "available",
+                      "files": {
+                        "/etc/group": "available",
+                        "/etc/passwd": "available",
+                        "/etc/ssh/sshd_config": "available",
+                        "/etc/sudoers": "unavailable"
+                      },
+                      "journal": "partial",
+                      "listeners": "available"
+                    },
+                    "epoch": "585658ce-ee03-4a5b-b21b-18bef34577ee",
+                    "events": [
+                      {
+                        "at": 1796234137,
+                        "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                        "kind": "sensor_started",
+                        "seq": 1,
+                        "subject": "sensor"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 2,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 3,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 4,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 5,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233689,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 6,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796234191,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 7,
+                        "subject": "127.0.0.1:60057"
+                      },
+                      {
+                        "at": 1796234230,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 8,
+                        "subject": "127.0.0.1:46175"
+                      },
+                      {
+                        "at": 1796234485,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 9,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796234485,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 10,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796234661,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 11,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796234661,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 12,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796234759,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 13,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796234759,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 14,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796234960,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 15,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796234960,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 16,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796235112,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 17,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796235112,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 18,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796235268,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 19,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796235268,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 20,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796235442,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 21,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796235442,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 22,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796235544,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 23,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796235544,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 24,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796235724,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 25,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796235724,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 26,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796235860,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 27,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796235860,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 28,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796236012,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 29,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796236012,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 30,
+                        "subject": "127.0.0.1:18766"
+                      }
+                    ],
+                    "next_seq": 31,
+                    "schema": 1
+                  },
+                  "version": "13"
+                }
+              },
+              "evidence_manifest_hash": "e2b9954a44093b212ec5942c843080ba6a3430d159876eb0cec1ec703b94e9ce",
+              "error": null
+            },
+            "agent_public": {
+              "id": "a848f8dc-82cc-4426-936d-c8029704471b",
+              "public_key": "sBZzztBUNlV17wIgertS5kOUS1ykawTScDEFeTSGlXo=",
+              "role": "agent"
+            }
+          }
+        ],
+        "preflight": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "status",
+            "parameter": "SG-03-FIFOS@1.2.0:73e42497d98ada399c24ebccff6bb6e3df02edb45911bb7743efb7b12140e716:922b3ac0f0078bbaa27ed4f552334e79bd59b1b05ee3c2c4871c5a4ddfcb5b5b:1",
+            "request_id": "25c8eb69-202f-4769-a921-dc389c8198a8",
+            "execution_id": "3672dd80-0bbb-400f-98da-ce6ae05ee817",
+            "controller_id": "de204a99-6cd9-41ef-b87c-9ede4bc0bbaa",
+            "server_id": "4eaada90-87d5-4cc5-9607-5c96a28a1882",
+            "nonce": "b5021eb84208d814aaef474a7dd442b3cef7f501f6c33822",
+            "issued_at": "2026-12-02T18:27:13.809474Z",
+            "expires_at": "2026-12-02T18:28:43.809474Z",
+            "signature": "Nyt0y474yOQAvHv3f1ICuKDJ8ND6AJ1dfjOceoD9UiGlr+e3eSFx5v6HsJxoexJjdt520USfSK3GnHTcXxEoCw=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-FIFOS",
+            "description": "Restringir abertura insegura de FIFOs em diretórios compartilhados",
+            "desired": 2,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "fs.protected_fifos",
+            "privilege": "root_broker",
+            "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usuário em diretórios sticky graváveis pelo grupo ou por todos. Pode afetar aplicações que compartilham FIFOs nesses diretórios; revisar IPC antes da aprovação. Configuração persistente de sysctl, com backup e recuperação; serviços e rede não são reconfigurados.",
+            "requires_backup": true,
+            "resource": "sysctl.fs.protected_fifos",
+            "reversible": true,
+            "risk": "medium",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 1,
+            "value_after": 1,
+            "backup": null,
+            "phase": "unknown",
+            "boot_id": "2298cf42-ca2d-44d7-a8a6-9ef13971077f",
+            "transaction_boot": null,
+            "persistence": {
+              "owner_id": null,
+              "owner_boot": null,
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-FIFOS.conf",
+              "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "file_matches": false,
+              "original_sha256": null,
+              "installed_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": false,
+              "configuration_restored": false,
+              "reboot_required": false,
+              "conflicts": [
+                {
+                  "file": "/usr/lib/sysctl.d/50-default.conf",
+                  "line": 56,
+                  "value": "1",
+                  "blocking": false
+                },
+                {
+                  "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-FIFOS.conf",
+                  "line": 1,
+                  "value": "1",
+                  "blocking": false
+                }
+              ]
+            },
+            "executor_build": "build-35a585e3e227c50295abd3ee70b16e83ad1a7f68b6eaef9d94f940dffe7bba20",
+            "platform": {
+              "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+              "VERSION_ID": "13",
+              "VERSION_CODENAME": "trixie",
+              "ID": "debian"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "ycDobRbkQTR1vx4+qWxSlQjkgHk0KtjFw+MqAiapPaX4lIghVSDzyCDf0Yxl/CujGRcRRjOLaY+7b9xwaZraAA=="
+        },
+        "receipt": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "apply",
+            "parameter": "SG-03-FIFOS@1.2.0:73e42497d98ada399c24ebccff6bb6e3df02edb45911bb7743efb7b12140e716:922b3ac0f0078bbaa27ed4f552334e79bd59b1b05ee3c2c4871c5a4ddfcb5b5b:1",
+            "request_id": "095f28aa-bda1-4d4c-a362-746c3ddc23ef",
+            "execution_id": "3672dd80-0bbb-400f-98da-ce6ae05ee817",
+            "controller_id": "de204a99-6cd9-41ef-b87c-9ede4bc0bbaa",
+            "server_id": "4eaada90-87d5-4cc5-9607-5c96a28a1882",
+            "nonce": "4c730840305327a966933a24f94cae1b1fae94782f702b26",
+            "issued_at": "2026-12-02T18:27:15.421156Z",
+            "expires_at": "2026-12-02T18:28:45.421156Z",
+            "signature": "NkkteVofKYVn42F+5uUYjdl6+5l1j8GBZCUVxMRKSxVJ2A+vMJZR+n0SohCGpij27XdAAoDTdnxalHtsoyRdDA=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-FIFOS",
+            "description": "Restringir abertura insegura de FIFOs em diretórios compartilhados",
+            "desired": 2,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "fs.protected_fifos",
+            "privilege": "root_broker",
+            "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usuário em diretórios sticky graváveis pelo grupo ou por todos. Pode afetar aplicações que compartilham FIFOs nesses diretórios; revisar IPC antes da aprovação. Configuração persistente de sysctl, com backup e recuperação; serviços e rede não são reconfigurados.",
+            "requires_backup": true,
+            "resource": "sysctl.fs.protected_fifos",
+            "reversible": true,
+            "risk": "medium",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 1,
+            "value_after": 2,
+            "backup": 1,
+            "phase": "applied",
+            "boot_id": "2298cf42-ca2d-44d7-a8a6-9ef13971077f",
+            "transaction_boot": "2298cf42-ca2d-44d7-a8a6-9ef13971077f",
+            "persistence": {
+              "owner_id": "3672dd80-0bbb-400f-98da-ce6ae05ee817",
+              "owner_boot": "2298cf42-ca2d-44d7-a8a6-9ef13971077f",
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-FIFOS.conf",
+              "current_file_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+              "file_matches": true,
+              "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "installed_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": false,
+              "configuration_restored": false,
+              "reboot_required": false,
+              "conflicts": [
+                {
+                  "file": "/usr/lib/sysctl.d/50-default.conf",
+                  "line": 56,
+                  "value": "1",
+                  "blocking": false
+                },
+                {
+                  "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-FIFOS.conf",
+                  "line": 1,
+                  "value": "1",
+                  "blocking": false
+                }
+              ]
+            },
+            "executor_build": "build-35a585e3e227c50295abd3ee70b16e83ad1a7f68b6eaef9d94f940dffe7bba20",
+            "platform": {
+              "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+              "VERSION_ID": "13",
+              "VERSION_CODENAME": "trixie",
+              "ID": "debian"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "kCPhW7xVGpnERR1ZBeAm359qG3mbAvWyPl0jQTWJINydorOxreeb9v05TQOrOfIY4DOTgYpCNlkoM3qWEdm2Dg=="
+        },
+        "after": [
+          {
+            "name": "DNS local",
+            "passed": true
+          },
+          {
+            "name": "API PostgreSQL pronta",
+            "passed": true
+          },
+          {
+            "name": "Agent autenticado",
+            "passed": true,
+            "signed_response": {
+              "signature": "2ahLpduCYH/dISCAyfYAYOTHuj63DesMffbxXFcythY8lNz/By4YZl5WnB8q8bXiLdZmEfxOX8fPcs6qPEY1Aw==",
+              "protocol_version": "1.0",
+              "response_id": "312ca3bc-92df-44b0-aeae-5cdfa46f0a01",
+              "request_id": "82e563f0-350e-46e7-8c30-9dd2058cb0bb",
+              "server_id": "a848f8dc-82cc-4426-936d-c8029704471b",
+              "agent_version": "0.1.0",
+              "started_at": "2026-12-02T18:27:19.196026Z",
+              "completed_at": "2026-12-02T18:27:19.231676Z",
+              "status": "success",
+              "result": {
+                "evidence_manifest": {
+                  "created_at": "2026-12-02T18:27:19.218977Z",
+                  "inventory_sha256": "8f3059060c306c8dce78b5ae6c66e68229435f4d8e5ee5f93e9475c0f6737f97",
+                  "previous_hash": "e2b9954a44093b212ec5942c843080ba6a3430d159876eb0cec1ec703b94e9ce",
+                  "request_id": "82e563f0-350e-46e7-8c30-9dd2058cb0bb",
+                  "schema_version": 1,
+                  "sequence": 104,
+                  "server_id": "a848f8dc-82cc-4426-936d-c8029704471b",
+                  "signature": "6A8kIcN0RMDSUVPGEAM8nrRFgpe4nrJFP+NZ8U6i7mVJ1UaHyTTfIF+pDo6UpCib2CwXGe8vqIN4yRBaraO+AA=="
+                },
+                "inventory": {
+                  "architecture": "x86_64",
+                  "codename": "trixie",
+                  "distribution": "debian",
+                  "hostname": "sg-debian13-cli",
+                  "kernel": "6.12.118+deb13-cloud-amd64",
+                  "security_events": {
+                    "capacity": 64,
+                    "collected_at": 1796236035,
+                    "coverage": {
+                      "administrators": "available",
+                      "files": {
+                        "/etc/group": "available",
+                        "/etc/passwd": "available",
+                        "/etc/ssh/sshd_config": "available",
+                        "/etc/sudoers": "unavailable"
+                      },
+                      "journal": "partial",
+                      "listeners": "available"
+                    },
+                    "epoch": "585658ce-ee03-4a5b-b21b-18bef34577ee",
+                    "events": [
+                      {
+                        "at": 1796234137,
+                        "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                        "kind": "sensor_started",
+                        "seq": 1,
+                        "subject": "sensor"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 2,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 3,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 4,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 5,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233689,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 6,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796234191,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 7,
+                        "subject": "127.0.0.1:60057"
+                      },
+                      {
+                        "at": 1796234230,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 8,
+                        "subject": "127.0.0.1:46175"
+                      },
+                      {
+                        "at": 1796234485,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 9,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796234485,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 10,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796234661,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 11,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796234661,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 12,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796234759,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 13,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796234759,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 14,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796234960,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 15,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796234960,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 16,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796235112,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 17,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796235112,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 18,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796235268,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 19,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796235268,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 20,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796235442,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 21,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796235442,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 22,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796235544,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 23,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796235544,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 24,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796235724,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 25,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796235724,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 26,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796235860,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 27,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796235860,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 28,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796236012,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 29,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796236012,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 30,
+                        "subject": "127.0.0.1:18766"
+                      }
+                    ],
+                    "next_seq": 31,
+                    "schema": 1
+                  },
+                  "version": "13"
+                }
+              },
+              "evidence_manifest_hash": "751d4adc4035dd29da58f112c3af24147f828099344d2bd4dd5eb26db32b83c2",
+              "error": null
+            },
+            "agent_public": {
+              "id": "a848f8dc-82cc-4426-936d-c8029704471b",
+              "public_key": "sBZzztBUNlV17wIgertS5kOUS1ykawTScDEFeTSGlXo=",
+              "role": "agent"
+            }
+          }
+        ],
+        "reconciliation": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "status",
+            "parameter": "SG-03-FIFOS@1.2.0:73e42497d98ada399c24ebccff6bb6e3df02edb45911bb7743efb7b12140e716:922b3ac0f0078bbaa27ed4f552334e79bd59b1b05ee3c2c4871c5a4ddfcb5b5b:1",
+            "request_id": "5866ef54-31a6-42d3-858f-68e274b5fd15",
+            "execution_id": "3672dd80-0bbb-400f-98da-ce6ae05ee817",
+            "controller_id": "de204a99-6cd9-41ef-b87c-9ede4bc0bbaa",
+            "server_id": "4eaada90-87d5-4cc5-9607-5c96a28a1882",
+            "nonce": "a3e33f76d9ac1bd75caee29cfd498b9e545a160b4e444c26",
+            "issued_at": "2026-12-02T18:34:06.227849Z",
+            "expires_at": "2026-12-02T18:35:36.227849Z",
+            "signature": "Y5tZVemjIEPdag5t8WFZJrAu/RxLo/Uzw5Rg+/2kuY/71qelelvZTDeuDRlKLGG4RRWgNicqBJOqMdp4VGFHDQ=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-FIFOS",
+            "description": "Restringir abertura insegura de FIFOs em diretórios compartilhados",
+            "desired": 2,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "fs.protected_fifos",
+            "privilege": "root_broker",
+            "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usuário em diretórios sticky graváveis pelo grupo ou por todos. Pode afetar aplicações que compartilham FIFOs nesses diretórios; revisar IPC antes da aprovação. Configuração persistente de sysctl, com backup e recuperação; serviços e rede não são reconfigurados.",
+            "requires_backup": true,
+            "resource": "sysctl.fs.protected_fifos",
+            "reversible": true,
+            "risk": "medium",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 1,
+            "value_after": 1,
+            "backup": 1,
+            "phase": "restored",
+            "boot_id": "c53c9cce-0ef2-488b-8007-ea08e1a34223",
+            "transaction_boot": "2298cf42-ca2d-44d7-a8a6-9ef13971077f",
+            "persistence": {
+              "owner_id": "3672dd80-0bbb-400f-98da-ce6ae05ee817",
+              "owner_boot": "2298cf42-ca2d-44d7-a8a6-9ef13971077f",
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-FIFOS.conf",
+              "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "file_matches": false,
+              "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "installed_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": true,
+              "configuration_restored": true,
+              "reboot_required": false,
+              "conflicts": [
+                {
+                  "file": "/usr/lib/sysctl.d/50-default.conf",
+                  "line": 56,
+                  "value": "1",
+                  "blocking": false
+                },
+                {
+                  "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-FIFOS.conf",
+                  "line": 1,
+                  "value": "1",
+                  "blocking": false
+                }
+              ]
+            },
+            "executor_build": "build-35a585e3e227c50295abd3ee70b16e83ad1a7f68b6eaef9d94f940dffe7bba20",
+            "platform": {
+              "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+              "VERSION_ID": "13",
+              "VERSION_CODENAME": "trixie",
+              "ID": "debian"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "pBGZMP58hVjslhzDkxi71uCq/THCYsGC0XIMQ2bgk1YJXLt7lBZNlNxTbC5jHhWW8AUayuezpljC4UkSRSIQCw=="
+        },
+        "after_reboot": [
+          {
+            "name": "DNS local",
+            "passed": true
+          },
+          {
+            "name": "API PostgreSQL pronta",
+            "passed": true
+          },
+          {
+            "name": "Agent autenticado",
+            "passed": true,
+            "signed_response": {
+              "signature": "vaW1Eqlpiv7Rq3dVkOPwUTrbshoX4YSY/6sy3kbtcQOifXwUE9H++u1N6VYC61swTpc/DPSjkbrNeIWl+hVuBw==",
+              "protocol_version": "1.0",
+              "response_id": "4934a701-64b1-4e5a-8ef6-50121a76e3c4",
+              "request_id": "460b177e-c185-4e5d-aa4a-712372071e68",
+              "server_id": "a848f8dc-82cc-4426-936d-c8029704471b",
+              "agent_version": "0.1.0",
+              "started_at": "2026-12-02T18:28:47.840262Z",
+              "completed_at": "2026-12-02T18:28:47.887286Z",
+              "status": "success",
+              "result": {
+                "evidence_manifest": {
+                  "created_at": "2026-12-02T18:28:47.871144Z",
+                  "inventory_sha256": "317d92f300848bbcee25490df932e8edd9db91ab9fd1a54fca3b8e3f74a39fb6",
+                  "previous_hash": "a31c006e5d78a7c30063d8df5d67846c8caed910610f04bbfbba407fe4bc3778",
+                  "request_id": "460b177e-c185-4e5d-aa4a-712372071e68",
+                  "schema_version": 1,
+                  "sequence": 108,
+                  "server_id": "a848f8dc-82cc-4426-936d-c8029704471b",
+                  "signature": "jXBVRlQWBarYGX55VAgS5l0fZu3b/HAANk8GAK4nB2Z4M+M5uPIwK2+G0W8glqjI2syZ50CO1lErU5PnRc5jBw=="
+                },
+                "inventory": {
+                  "architecture": "x86_64",
+                  "codename": "trixie",
+                  "distribution": "debian",
+                  "hostname": "sg-debian13-cli",
+                  "kernel": "6.12.118+deb13-cloud-amd64",
+                  "security_events": {
+                    "capacity": 64,
+                    "collected_at": 1796236109,
+                    "coverage": {
+                      "administrators": "available",
+                      "files": {
+                        "/etc/group": "available",
+                        "/etc/passwd": "available",
+                        "/etc/ssh/sshd_config": "available",
+                        "/etc/sudoers": "unavailable"
+                      },
+                      "journal": "partial",
+                      "listeners": "available"
+                    },
+                    "epoch": "585658ce-ee03-4a5b-b21b-18bef34577ee",
+                    "events": [
+                      {
+                        "at": 1796234137,
+                        "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                        "kind": "sensor_started",
+                        "seq": 1,
+                        "subject": "sensor"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 2,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 3,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 4,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 5,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233689,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 6,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796234191,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 7,
+                        "subject": "127.0.0.1:60057"
+                      },
+                      {
+                        "at": 1796234230,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 8,
+                        "subject": "127.0.0.1:46175"
+                      },
+                      {
+                        "at": 1796234485,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 9,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796234485,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 10,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796234661,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 11,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796234661,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 12,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796234759,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 13,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796234759,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 14,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796234960,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 15,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796234960,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 16,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796235112,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 17,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796235112,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 18,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796235268,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 19,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796235268,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 20,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796235442,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 21,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796235442,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 22,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796235544,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 23,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796235544,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 24,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796235724,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 25,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796235724,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 26,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796235860,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 27,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796235860,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 28,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796236012,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 29,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796236012,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 30,
+                        "subject": "127.0.0.1:18766"
+                      }
+                    ],
+                    "next_seq": 31,
+                    "schema": 1
+                  },
+                  "version": "13"
+                }
+              },
+              "evidence_manifest_hash": "3044e2c3bd6949504f48e6022d437701017bb39f1336f8180d25f28d32ac4056",
+              "error": null
+            },
+            "agent_public": {
+              "id": "a848f8dc-82cc-4426-936d-c8029704471b",
+              "public_key": "sBZzztBUNlV17wIgertS5kOUS1ykawTScDEFeTSGlXo=",
+              "role": "agent"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

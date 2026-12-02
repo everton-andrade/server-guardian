@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "source_sha256": "2356a9704096d84d2af56b502809cf905b096c73e6482e45fb3410462d331b8d",
+  "fresh_cli": true,
+  "native_entrypoint": true,
+  "three_modes": true,
+  "rollback_persistence": true,
+  "feature_disable_reboot": true,
+  "private_state_restore": true,
+  "postgresql_restore": true,
+  "scope": "Five maintained sysctl controls; one Debian13 genericcloud VM with native Controller and localhost pinned Agent, not an ISO or multi-VM qualification"
+}

@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "profile": "debian13-cli",
+  "source_sha256": "2356a9704096d84d2af56b502809cf905b096c73e6482e45fb3410462d331b8d",
+  "fresh_official_cloud_overlay": true,
+  "graphical_packages_inherited": false,
+  "entrypoint": "Installed native Controller guardian-executar.py",
+  "scope": "Five maintained controls, one fresh Debian13 genericcloud target and native Controller with localhost Agent; no ISO or multi-VM qualification"
+}

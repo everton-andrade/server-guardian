@@ -1,0 +1,58 @@
+{
+  "status": "passed_bounded_scope",
+  "profile": {
+    "status": "passed",
+    "profile": "debian13-cli",
+    "source_sha256": "2356a9704096d84d2af56b502809cf905b096c73e6482e45fb3410462d331b8d",
+    "fresh_official_cloud_overlay": true,
+    "graphical_packages_inherited": false,
+    "entrypoint": "Installed native Controller guardian-executar.py",
+    "scope": "Five maintained controls, one fresh Debian13 genericcloud target and native Controller with localhost Agent; no ISO or multi-VM qualification"
+  },
+  "verification": {
+    "status": "passed",
+    "files": 260,
+    "source_sha256": "2356a9704096d84d2af56b502809cf905b096c73e6482e45fb3410462d331b8d",
+    "modes": 3,
+    "controls_per_mode": 5,
+    "native_reboots": 19,
+    "api_reports": 39,
+    "api_sql_checks": 273,
+    "native_cli_checks": 32,
+    "broker_receipts_verified": 123,
+    "agent_responses_verified": 166,
+    "scope": "Offline verification of saved real execution, using supplied public pins and original signature verifiers; not a new VM run or independent identity certification"
+  },
+  "tests": {
+    "modes": [
+      "completo",
+      "blocos",
+      "passo-a-passo"
+    ],
+    "native_cli": true,
+    "incorrect_approval_rejected": true,
+    "reader_ack_denied": true,
+    "password_not_echoed": true,
+    "replay_invalid_signature_wrong_server_expired_rejected": true,
+    "restricted_account_broker_transport": true,
+    "postchange_failure_rolls_back_and_stops": true,
+    "precheck_failure_skips_without_mutation": true,
+    "agent_controller_update_rollback": true,
+    "corrupt_update_rejected": true,
+    "installer_idempotence": true,
+    "sqlite_state_restoration": true,
+    "postgresql_isolated_restore": true
+  },
+  "limitations": [
+    "Imagem oficial genericcloud Debian13, não instalação pela ISO; somente kernel e pacotes registrados neste ensaio.",
+    "Uma VM real emulada; Controller e Agent nesta VM, com dois grupos lógicos do mesmo Agent. Não homologa comunicação entre VMs distintas.",
+    "Cinco controles sysctl mantidos, três modos. Não é cobertura completa CIS/USG/OpenSCAP nem novo índice Lynis.",
+    "Compatibilidade de aplicações foi testada na API de referência e PostgreSQL da bancada. Aplicações reais precisam de verificações próprias cadastradas no grupo.",
+    "Fixtures temporárias exercitam mudanças efetivas; a VM é restaurada aos valores nativos entre os modos. Não foi criada uma VM limpa por controle.",
+    "Atualização B adiciona apenas marcador de build. Não prova migração arbitrária de schema.",
+    "Sensores são passivos e a cobertura parcial permanece informada. Não é IDS/IPS completo.",
+    "Cadastro de identidades, SSH e grupos exige configuração explícita. Não existe instalação automática de toda a confiança.",
+    "Backup de estado feito por procedimento de laboratório, restaurado em diretório separado; PostgreSQL em banco separado. Não cria novo comando CLI de backup e não é restauração completa do SO."
+  ],
+  "github_publish_requested": false
+}

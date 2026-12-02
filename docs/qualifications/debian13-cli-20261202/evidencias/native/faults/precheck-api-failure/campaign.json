@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "mode": "completo",
+  "selection": {
+    "schema_version": 1,
+    "blocks": [
+      "kernel-diagnostico"
+    ],
+    "controls": [
+      {
+        "id": "SG-03-DMESG",
+        "declaration": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-DMESG",
+          "description": "Restringir acesso ao log do kernel",
+          "desired": 1,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "kernel.dmesg_restrict",
+          "privilege": "root_broker",
+          "rationale": "Limita leitura do log do kernel por usuários sem privilégios. Configuração persistente de sysctl, com backup e verificação após reinicialização.",
+          "requires_backup": true,
+          "resource": "sysctl.kernel.dmesg_restrict",
+          "reversible": true,
+          "risk": "low",
+          "schema_version": 1,
+          "scope": "persistent",
+          "supported_distributions": [
+            "ubuntu",
+            "debian",
+            "rocky"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "rocky": [
+              "10.3"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.2.0"
+        },
+        "selected_by": [
+          "kernel-diagnostico"
+        ]
+      },
+      {
+        "id": "SG-03-KPTR",
+        "declaration": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-KPTR",
+          "description": "Restringir exposição de endereços do kernel",
+          "desired": 2,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "kernel.kptr_restrict",
+          "privilege": "root_broker",
+          "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Configuração persistente, com backup e recuperação pelo journal; a restauração após outro boot exige nova reinicialização e conferência.",
+          "requires_backup": true,
+          "resource": "sysctl.kernel.kptr_restrict",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "persistent",
+          "supported_distributions": [
+            "ubuntu",
+            "debian",
+            "rocky"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "rocky": [
+              "10.3"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.2.0"
+        },
+        "selected_by": [
+          "kernel-diagnostico"
+        ]
+      }
+    ],
+    "effects": [
+      "diagnostico"
+    ],
+    "blocked": [],
+    "executable": true,
+    "atomic_bundle": false
+  },
+  "units": [
+    {
+      "name": "completo",
+      "controls": [
+        "SG-03-DMESG",
+        "SG-03-KPTR"
+      ]
+    }
+  ],
+  "index": 1,
+  "status": "concluido_parcialmente",
+  "history": [
+    {
+      "unit": "completo",
+      "plans": [
+        {
+          "control": "SG-03-DMESG",
+          "path": "unit-0/SG-03-DMESG.json",
+          "id": "6e201975-8349-4a36-8504-74d89b54ffce",
+          "hash": "c221966ebf59dbe5efdee26f3f9a0ba8e10031db0896d5ab69907cfda38f233a",
+          "status": "ignorado"
+        },
+        {
+          "control": "SG-03-KPTR",
+          "path": "unit-0/SG-03-KPTR.json",
+          "id": "4616af27-a138-4fdd-9db1-dbbd157ebd97",
+          "hash": "49cd0a3b46989dd38ff2ece5b7ab19c3a7a413ee4aae9d801bee5aa7b16d9de0",
+          "status": "ignorado"
+        }
+      ],
+      "configuration_hash": "6580e79f2a6310c4f59ea84f3ff7f520611996aea8ef9d2dd8399dfacca4a203",
+      "approval": "6aab1395b8c77ec15fb56ff8e4ee8596b44458f74bd43467977a4cd903a9a71c"
+    }
+  ],
+  "active": null
+}

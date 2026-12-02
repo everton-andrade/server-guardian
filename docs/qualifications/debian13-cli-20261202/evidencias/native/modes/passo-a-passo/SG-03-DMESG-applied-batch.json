@@ -1,0 +1,851 @@
+{
+  "id": "741e09bb-53e5-4d05-9a0e-cf0564b2cd46",
+  "group_id": "aa2f1ec4-0e84-59ba-8e30-1b195c955de7",
+  "plan": {
+    "schema": "sg.control-plan.v1",
+    "id": "741e09bb-53e5-4d05-9a0e-cf0564b2cd46",
+    "group_id": "aa2f1ec4-0e84-59ba-8e30-1b195c955de7",
+    "group": "Debian native local Controller",
+    "created_at": "2026-12-02T18:19:52.512666Z",
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-DMESG",
+      "description": "Restringir acesso ao log do kernel",
+      "desired": 1,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "kernel.dmesg_restrict",
+      "privilege": "root_broker",
+      "rationale": "Limita leitura do log do kernel por usuários sem privilégios. Configuração persistente de sysctl, com backup e verificação após reinicialização.",
+      "requires_backup": true,
+      "resource": "sysctl.kernel.dmesg_restrict",
+      "reversible": true,
+      "risk": "low",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "configuration_hash": "e2892a77ba28e21b4560ec9a5282a548d0a6761b2df9723c2ac1f52d58d008c6",
+    "approved_checks_hash": "5c47e47ac3484534bf5fa6e1d332e2a3b9d75b32fac950a14328ef49084343ab",
+    "registry_hash": "1584e9f5ae446c18d072a912b897a5b67fd558876f9b23580ba61a110e207491",
+    "pilot": "debian-local",
+    "targets": [
+      {
+        "name": "debian-local",
+        "transaction_id": "b9c24c8a-cac0-424a-b099-2da5a5c4796f",
+        "broker_id": "4eaada90-87d5-4cc5-9607-5c96a28a1882",
+        "initial": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "status",
+            "parameter": "SG-03-DMESG@1.2.0:b8bffc22995465106335f2b64fc96277f2f9ac6666acd67ca1748f70e0cf744c:0000000000000000000000000000000000000000000000000000000000000000:any",
+            "request_id": "9a21596e-af7c-4a5c-9db5-64e5b4388204",
+            "execution_id": "b9c24c8a-cac0-424a-b099-2da5a5c4796f",
+            "controller_id": "de204a99-6cd9-41ef-b87c-9ede4bc0bbaa",
+            "server_id": "4eaada90-87d5-4cc5-9607-5c96a28a1882",
+            "nonce": "bde579e51dbddd47a58dc1ce2c06c74164dfeccac5c6f42c",
+            "issued_at": "2026-12-02T18:19:50.990528Z",
+            "expires_at": "2026-12-02T18:21:20.990528Z",
+            "signature": "vBO9wUm3RG4rumQFkv6D8qpw7wjKBQoBDPntNWXEJ1Z4gTIum4cYaKjAzc46IX5c61x9F7ahLmlmuOC7kaiRBg=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-DMESG",
+            "description": "Restringir acesso ao log do kernel",
+            "desired": 1,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "kernel.dmesg_restrict",
+            "privilege": "root_broker",
+            "rationale": "Limita leitura do log do kernel por usuários sem privilégios. Configuração persistente de sysctl, com backup e verificação após reinicialização.",
+            "requires_backup": true,
+            "resource": "sysctl.kernel.dmesg_restrict",
+            "reversible": true,
+            "risk": "low",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 0,
+            "value_after": 0,
+            "backup": null,
+            "phase": "unknown",
+            "boot_id": "24ba046a-f04f-413e-8ded-bfd345fceeba",
+            "transaction_boot": null,
+            "persistence": {
+              "owner_id": null,
+              "owner_boot": null,
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-DMESG.conf",
+              "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "file_matches": false,
+              "original_sha256": null,
+              "installed_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": false,
+              "configuration_restored": false,
+              "reboot_required": false,
+              "conflicts": [
+                {
+                  "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-DMESG.conf",
+                  "line": 1,
+                  "value": "0",
+                  "blocking": false
+                }
+              ]
+            },
+            "executor_build": "build-35a585e3e227c50295abd3ee70b16e83ad1a7f68b6eaef9d94f940dffe7bba20",
+            "platform": {
+              "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+              "VERSION_ID": "13",
+              "VERSION_CODENAME": "trixie",
+              "ID": "debian"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "NP/PL6XYp310OWLZ0tzlJCRjTOByAeV5ENbApTfI2lxGHRR7FWjvwzEWwLYYvtPbVukwzunrGzzI8BSMpDSNAg=="
+        },
+        "edition": "free",
+        "decision": "apply"
+      }
+    ],
+    "plan_hash": "cc82027c1fda785d94e0245afb24615a067a6a7285c692f7860e162060c03eeb"
+  },
+  "status": "pending_reboot",
+  "actor": "campaign",
+  "time": "2026-12-02T18:19:59.239525Z",
+  "steps": [
+    {
+      "target": "debian-local",
+      "status": "pending_reboot",
+      "detail": {
+        "before": [
+          {
+            "name": "DNS local",
+            "passed": true
+          },
+          {
+            "name": "API PostgreSQL pronta",
+            "passed": true
+          },
+          {
+            "name": "Agent autenticado",
+            "passed": true,
+            "signed_response": {
+              "signature": "GLPMYCcV0pWhzDV0Sdv4L9JlcqryBGKLV5KmRs7FRsOm6Mlu7RooMtRQYxHVgdIh61EkIULV2X/GOiMGI6KtDA==",
+              "protocol_version": "1.0",
+              "response_id": "edfbef5f-b901-46a3-8fa4-32aea29481a4",
+              "request_id": "15e0e5bf-7d73-46b0-b5b6-6cb18fe46e23",
+              "server_id": "a848f8dc-82cc-4426-936d-c8029704471b",
+              "agent_version": "0.1.0",
+              "started_at": "2026-12-02T18:20:01.349602Z",
+              "completed_at": "2026-12-02T18:20:01.387607Z",
+              "status": "success",
+              "result": {
+                "evidence_manifest": {
+                  "created_at": "2026-12-02T18:20:01.375009Z",
+                  "inventory_sha256": "489cbbe83b7a4ddffdacb318fb9bb4ae7230336f63e515623c86195a507d2515",
+                  "previous_hash": "cf0bc3734da37be5c95e61d989c26bede7bf746fb53d18790216fd5ba682f557",
+                  "request_id": "15e0e5bf-7d73-46b0-b5b6-6cb18fe46e23",
+                  "schema_version": 1,
+                  "sequence": 83,
+                  "server_id": "a848f8dc-82cc-4426-936d-c8029704471b",
+                  "signature": "0BBD3sujP3kvOy/PCR7Ahqvk2CJQk8NvmHTgUVpSr9SPOT8q3v5ZFsOz4zhDcCTo07wKuWMAfY1IDCxKfzQIDg=="
+                },
+                "inventory": {
+                  "architecture": "x86_64",
+                  "codename": "trixie",
+                  "distribution": "debian",
+                  "hostname": "sg-debian13-cli",
+                  "kernel": "6.12.118+deb13-cloud-amd64",
+                  "security_events": {
+                    "capacity": 64,
+                    "collected_at": 1796235582,
+                    "coverage": {
+                      "administrators": "available",
+                      "files": {
+                        "/etc/group": "available",
+                        "/etc/passwd": "available",
+                        "/etc/ssh/sshd_config": "available",
+                        "/etc/sudoers": "unavailable"
+                      },
+                      "journal": "partial",
+                      "listeners": "available"
+                    },
+                    "epoch": "585658ce-ee03-4a5b-b21b-18bef34577ee",
+                    "events": [
+                      {
+                        "at": 1796234137,
+                        "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                        "kind": "sensor_started",
+                        "seq": 1,
+                        "subject": "sensor"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 2,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 3,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 4,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 5,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233689,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 6,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796234191,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 7,
+                        "subject": "127.0.0.1:60057"
+                      },
+                      {
+                        "at": 1796234230,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 8,
+                        "subject": "127.0.0.1:46175"
+                      },
+                      {
+                        "at": 1796234485,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 9,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796234485,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 10,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796234661,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 11,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796234661,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 12,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796234759,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 13,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796234759,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 14,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796234960,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 15,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796234960,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 16,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796235112,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 17,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796235112,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 18,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796235268,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 19,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796235268,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 20,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796235442,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 21,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796235442,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 22,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796235544,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 23,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796235544,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 24,
+                        "subject": "127.0.0.1:18766"
+                      }
+                    ],
+                    "next_seq": 25,
+                    "schema": 1
+                  },
+                  "version": "13"
+                }
+              },
+              "evidence_manifest_hash": "44592fb31b3e6347a732e6647ff00fec9268aedd0924a5a2b1839bb143bea88b",
+              "error": null
+            },
+            "agent_public": {
+              "id": "a848f8dc-82cc-4426-936d-c8029704471b",
+              "public_key": "sBZzztBUNlV17wIgertS5kOUS1ykawTScDEFeTSGlXo=",
+              "role": "agent"
+            }
+          }
+        ],
+        "preflight": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "status",
+            "parameter": "SG-03-DMESG@1.2.0:b8bffc22995465106335f2b64fc96277f2f9ac6666acd67ca1748f70e0cf744c:cc82027c1fda785d94e0245afb24615a067a6a7285c692f7860e162060c03eeb:0",
+            "request_id": "5a243287-9366-43ec-a350-971dcef09dfb",
+            "execution_id": "b9c24c8a-cac0-424a-b099-2da5a5c4796f",
+            "controller_id": "de204a99-6cd9-41ef-b87c-9ede4bc0bbaa",
+            "server_id": "4eaada90-87d5-4cc5-9607-5c96a28a1882",
+            "nonce": "6ce96d562de393b885faf3eebe1d5f19fdeac15bac5baeef",
+            "issued_at": "2026-12-02T18:20:01.523309Z",
+            "expires_at": "2026-12-02T18:21:31.523309Z",
+            "signature": "ohRl+ldV71q9MMRY8mC/r9p6wIiuNKRyOC3AwyvFDgKK7KoAF6yVn0+HzENxB8CdZrtqY0/lCCv5gCp4u6pXAA=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-DMESG",
+            "description": "Restringir acesso ao log do kernel",
+            "desired": 1,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "kernel.dmesg_restrict",
+            "privilege": "root_broker",
+            "rationale": "Limita leitura do log do kernel por usuários sem privilégios. Configuração persistente de sysctl, com backup e verificação após reinicialização.",
+            "requires_backup": true,
+            "resource": "sysctl.kernel.dmesg_restrict",
+            "reversible": true,
+            "risk": "low",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 0,
+            "value_after": 0,
+            "backup": null,
+            "phase": "unknown",
+            "boot_id": "24ba046a-f04f-413e-8ded-bfd345fceeba",
+            "transaction_boot": null,
+            "persistence": {
+              "owner_id": null,
+              "owner_boot": null,
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-DMESG.conf",
+              "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "file_matches": false,
+              "original_sha256": null,
+              "installed_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": false,
+              "configuration_restored": false,
+              "reboot_required": false,
+              "conflicts": [
+                {
+                  "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-DMESG.conf",
+                  "line": 1,
+                  "value": "0",
+                  "blocking": false
+                }
+              ]
+            },
+            "executor_build": "build-35a585e3e227c50295abd3ee70b16e83ad1a7f68b6eaef9d94f940dffe7bba20",
+            "platform": {
+              "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+              "VERSION_ID": "13",
+              "VERSION_CODENAME": "trixie",
+              "ID": "debian"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "dX3sPafvnzyNktSxdE6xODbMcQFADlFeeoNTTeUsscpUJhnq34hY6jKTjOLSAnWcF9JGykYl4l1G4htkkfxWCg=="
+        },
+        "receipt": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "apply",
+            "parameter": "SG-03-DMESG@1.2.0:b8bffc22995465106335f2b64fc96277f2f9ac6666acd67ca1748f70e0cf744c:cc82027c1fda785d94e0245afb24615a067a6a7285c692f7860e162060c03eeb:0",
+            "request_id": "140513b2-59c3-4f81-9d98-edb33723d1c4",
+            "execution_id": "b9c24c8a-cac0-424a-b099-2da5a5c4796f",
+            "controller_id": "de204a99-6cd9-41ef-b87c-9ede4bc0bbaa",
+            "server_id": "4eaada90-87d5-4cc5-9607-5c96a28a1882",
+            "nonce": "388a7752412d13cea145e988a7c5f91d983f306031f71241",
+            "issued_at": "2026-12-02T18:20:03.004547Z",
+            "expires_at": "2026-12-02T18:21:33.004547Z",
+            "signature": "9Se/2OWQK8bWXBdIkKZsoX9iKYmwDvCevA1NkWqIsx8ykVi3StXIKDQ9boJZD1ta0neGmg7GT/RoZF9zjJ9hAw=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-DMESG",
+            "description": "Restringir acesso ao log do kernel",
+            "desired": 1,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "kernel.dmesg_restrict",
+            "privilege": "root_broker",
+            "rationale": "Limita leitura do log do kernel por usuários sem privilégios. Configuração persistente de sysctl, com backup e verificação após reinicialização.",
+            "requires_backup": true,
+            "resource": "sysctl.kernel.dmesg_restrict",
+            "reversible": true,
+            "risk": "low",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 0,
+            "value_after": 1,
+            "backup": 0,
+            "phase": "applied",
+            "boot_id": "24ba046a-f04f-413e-8ded-bfd345fceeba",
+            "transaction_boot": "24ba046a-f04f-413e-8ded-bfd345fceeba",
+            "persistence": {
+              "owner_id": "b9c24c8a-cac0-424a-b099-2da5a5c4796f",
+              "owner_boot": "24ba046a-f04f-413e-8ded-bfd345fceeba",
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-DMESG.conf",
+              "current_file_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b",
+              "file_matches": true,
+              "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "installed_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": false,
+              "configuration_restored": false,
+              "reboot_required": false,
+              "conflicts": [
+                {
+                  "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-DMESG.conf",
+                  "line": 1,
+                  "value": "0",
+                  "blocking": false
+                }
+              ]
+            },
+            "executor_build": "build-35a585e3e227c50295abd3ee70b16e83ad1a7f68b6eaef9d94f940dffe7bba20",
+            "platform": {
+              "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+              "VERSION_ID": "13",
+              "VERSION_CODENAME": "trixie",
+              "ID": "debian"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "aPgpDi3AYinN99z/9gur2qj+rhi1OmAJl8oNCnl7aNVILuhbHmFyv2OYZlH9nWZXlAAmh02FiaikYoT9xGl1Bg=="
+        },
+        "after": [
+          {
+            "name": "DNS local",
+            "passed": true
+          },
+          {
+            "name": "API PostgreSQL pronta",
+            "passed": true
+          },
+          {
+            "name": "Agent autenticado",
+            "passed": true,
+            "signed_response": {
+              "signature": "xOSl8smIPkC6nHAVMH4rIYsdRvGh+vqeWihfuFR0d8oPMtufV6zflLKI/myTA5psnOCC3Plj1UpG0D9+8ueLBw==",
+              "protocol_version": "1.0",
+              "response_id": "54984da2-6763-4ff7-b271-0aceba486302",
+              "request_id": "9708b3e4-8d0e-4e93-a6c2-2ca5407b0b45",
+              "server_id": "a848f8dc-82cc-4426-936d-c8029704471b",
+              "agent_version": "0.1.0",
+              "started_at": "2026-12-02T18:20:06.469633Z",
+              "completed_at": "2026-12-02T18:20:06.504492Z",
+              "status": "success",
+              "result": {
+                "evidence_manifest": {
+                  "created_at": "2026-12-02T18:20:06.492672Z",
+                  "inventory_sha256": "489cbbe83b7a4ddffdacb318fb9bb4ae7230336f63e515623c86195a507d2515",
+                  "previous_hash": "44592fb31b3e6347a732e6647ff00fec9268aedd0924a5a2b1839bb143bea88b",
+                  "request_id": "9708b3e4-8d0e-4e93-a6c2-2ca5407b0b45",
+                  "schema_version": 1,
+                  "sequence": 84,
+                  "server_id": "a848f8dc-82cc-4426-936d-c8029704471b",
+                  "signature": "9GpLSu1aXP7kO+WS5hDqaQxheZ9bQ1IoMhnMdDhKXTUOvzdL2cr01nBJUrQUeRDDhqsSyQRien5xMps6fu+JCw=="
+                },
+                "inventory": {
+                  "architecture": "x86_64",
+                  "codename": "trixie",
+                  "distribution": "debian",
+                  "hostname": "sg-debian13-cli",
+                  "kernel": "6.12.118+deb13-cloud-amd64",
+                  "security_events": {
+                    "capacity": 64,
+                    "collected_at": 1796235582,
+                    "coverage": {
+                      "administrators": "available",
+                      "files": {
+                        "/etc/group": "available",
+                        "/etc/passwd": "available",
+                        "/etc/ssh/sshd_config": "available",
+                        "/etc/sudoers": "unavailable"
+                      },
+                      "journal": "partial",
+                      "listeners": "available"
+                    },
+                    "epoch": "585658ce-ee03-4a5b-b21b-18bef34577ee",
+                    "events": [
+                      {
+                        "at": 1796234137,
+                        "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                        "kind": "sensor_started",
+                        "seq": 1,
+                        "subject": "sensor"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 2,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 3,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 4,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 5,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233689,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 6,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796234191,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 7,
+                        "subject": "127.0.0.1:60057"
+                      },
+                      {
+                        "at": 1796234230,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 8,
+                        "subject": "127.0.0.1:46175"
+                      },
+                      {
+                        "at": 1796234485,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 9,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796234485,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 10,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796234661,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 11,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796234661,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 12,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796234759,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 13,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796234759,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 14,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796234960,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 15,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796234960,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 16,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796235112,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 17,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796235112,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 18,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796235268,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 19,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796235268,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 20,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796235442,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 21,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796235442,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 22,
+                        "subject": "127.0.0.1:18766"
+                      },
+                      {
+                        "at": 1796235544,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 23,
+                        "subject": "127.0.0.1:18765"
+                      },
+                      {
+                        "at": 1796235544,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 24,
+                        "subject": "127.0.0.1:18766"
+                      }
+                    ],
+                    "next_seq": 25,
+                    "schema": 1
+                  },
+                  "version": "13"
+                }
+              },
+              "evidence_manifest_hash": "a8b22b488449912069d304c7c228e9c22b71aef344948e38d6075408a02a0e63",
+              "error": null
+            },
+            "agent_public": {
+              "id": "a848f8dc-82cc-4426-936d-c8029704471b",
+              "public_key": "sBZzztBUNlV17wIgertS5kOUS1ykawTScDEFeTSGlXo=",
+              "role": "agent"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

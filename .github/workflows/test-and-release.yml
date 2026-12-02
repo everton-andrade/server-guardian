@@ -69,6 +69,9 @@ jobs:
           echo '2356a9704096d84d2af56b502809cf905b096c73e6482e45fb3410462d331b8d  release/artifacts/server-guardian-sg-base-20261201-01.zip' | sha256sum -c -
           python docs/qualifications/debian13-desktop-20261202/verificar-evidencias.py docs/qualifications/debian13-desktop-20261202/evidencias --project-root . --source release/artifacts/server-guardian-sg-base-20261201-01.zip
           python docs/qualifications/debian13-cli-20261130/verificar-evidencias.py docs/qualifications/debian13-cli-20261130/evidencias --project-root .
+          python docs/qualifications/debian13-cli-20261202/verificar-evidencias.py docs/qualifications/debian13-cli-20261202/evidencias --project-root . --source release/artifacts/server-guardian-sg-base-20261201-01.zip
+          python docs/qualifications/debian13-cli-20261202/testar-adulteracoes.py --project-root . --source release/artifacts/server-guardian-sg-base-20261201-01.zip --output "$RUNNER_TEMP/debian-cli-negative.json"
+          (cd release/downloads && sha256sum --check --quiet SHA256SUMS)
 
   install-and-audit:
     if: github.event_name != 'pull_request'

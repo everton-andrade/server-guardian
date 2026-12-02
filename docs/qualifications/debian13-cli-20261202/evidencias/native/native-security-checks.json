@@ -1,0 +1,118 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "test": "replay_same_signed_request",
+      "status": "passed",
+      "exit_code": 2
+    },
+    {
+      "test": "invalid_signature",
+      "status": "passed",
+      "exit_code": 2
+    },
+    {
+      "test": "wrong_server_signed",
+      "status": "passed",
+      "exit_code": 2
+    },
+    {
+      "test": "expired_signed",
+      "status": "passed",
+      "exit_code": 2
+    }
+  ],
+  "valid_status_receipt": {
+    "schema": "sg.controls.receipt.v1",
+    "request": {
+      "schema": 1,
+      "purpose": "sg.controls.runtime.v1",
+      "operation": "status",
+      "parameter": "SG-03-KPTR@1.2.0:509d1613dea125a781a81564af17c6cfbd025d44cc452bb8b2a3271e6b8aa228:0000000000000000000000000000000000000000000000000000000000000000:any",
+      "request_id": "6d8f1cb2-1dd1-44bb-b6fc-bbfe9114b715",
+      "execution_id": "bc1c89cf-0cc1-4ec9-9546-e700d9e2fcbc",
+      "controller_id": "de204a99-6cd9-41ef-b87c-9ede4bc0bbaa",
+      "server_id": "4eaada90-87d5-4cc5-9607-5c96a28a1882",
+      "nonce": "d555555a37a7bba906a2a762e331aec38cf021128dec3fb3",
+      "issued_at": "2026-12-02T18:46:08.959002Z",
+      "expires_at": "2026-12-02T18:47:38.959002Z",
+      "signature": "t7scdd8k5oGf4zZOwM+zZUARr9JyBg2mteugKr11yCUcCYy4kn7EELglMkqH/J/SIJi/ye1L4j2NKsQdsrP0Bw=="
+    },
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-KPTR",
+      "description": "Restringir exposição de endereços do kernel",
+      "desired": 2,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "kernel.kptr_restrict",
+      "privilege": "root_broker",
+      "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Configuração persistente, com backup e recuperação pelo journal; a restauração após outro boot exige nova reinicialização e conferência.",
+      "requires_backup": true,
+      "resource": "sysctl.kernel.kptr_restrict",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "result": {
+      "value_before": 0,
+      "value_after": 0,
+      "backup": null,
+      "phase": "unknown",
+      "boot_id": "ec160a31-cab0-4923-bd23-e011caee895d",
+      "transaction_boot": null,
+      "persistence": {
+        "owner_id": null,
+        "owner_boot": null,
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-KPTR.conf",
+        "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "file_matches": false,
+        "original_sha256": null,
+        "installed_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+        "verified_after_reboot": false,
+        "restoration_verified_after_reboot": false,
+        "configuration_restored": false,
+        "reboot_required": false,
+        "conflicts": []
+      },
+      "executor_build": "build-35a585e3e227c50295abd3ee70b16e83ad1a7f68b6eaef9d94f940dffe7bba20",
+      "platform": {
+        "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+        "VERSION_ID": "13",
+        "VERSION_CODENAME": "trixie",
+        "ID": "debian"
+      },
+      "applicable": true,
+      "boot_receipts": [],
+      "local_recoveries": []
+    },
+    "signature": "3iLnXTB+s7WGJFJvvKSJfkFT0+XcJ0tFzz96bdkZj5MzKIcB4P4N2Ti/L/PScAH9R2l4D8ZWCmq9FenAP09lDw=="
+  },
+  "native_value_unchanged": true,
+  "scope": "Existing root broker; read-only requests only, no cryptography replacement"
+}

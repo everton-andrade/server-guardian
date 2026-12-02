@@ -6,7 +6,7 @@ O projeto ainda está em fase de implementação e não deve ser utilizado para 
 
 # Server Guardian
 
-**Atualização de 02/12/2026:** Debian 13 com GNOME concluído no escopo testado. Consulte [versões disponíveis por sistema](docs/VERSOES-DISPONIVEIS.md), [como abrir o painel](docs/DEBIAN-GUI-TESTADO.md) e a [pré-release para download](https://github.com/everton-andrade/server-guardian/releases/tag/piloto-20261202-base-unificada). Debian e Ubuntu compartilham o código; a homologação completa desta base no Ubuntu permanece pendente.
+**Atualização de 02/12/2026:** Debian 13 com GNOME e Debian 13 CLI concluídos nos respectivos escopos testados. Consulte [versões disponíveis por sistema](docs/VERSOES-DISPONIVEIS.md), [instalação Debian CLI](docs/DEBIAN-CLI-TESTADO.md), [como abrir o painel](docs/DEBIAN-GUI-TESTADO.md) e a [pré-release para download](https://github.com/everton-andrade/server-guardian/releases/tag/piloto-20261202-base-unificada). Debian e Ubuntu compartilham o código; a homologação completa desta base no Ubuntu permanece pendente.
 
 
 A fila ativa tem quatro perfis, nesta ordem: **Debian 13 com GNOME, Debian 13 CLI, Ubuntu Server 24.04 LTS e Ubuntu Desktop 24.04 LTS**. Todos usarão a [mesma base de código congelada](docs/BASE-UNIFICADA.md); a situação de validação é registrada separadamente por perfil.
