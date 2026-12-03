@@ -1,5 +1,5 @@
 # Downloads do piloto
 
-Os ZIPs são preservados no repositório porque o serviço de anexos da release recusou autenticação neste ambiente. Consulte [versões e limitações](../../docs/VERSOES-DISPONIVEIS.md) e [instruções Debian GUI](../../docs/DEBIAN-GUI-TESTADO.md). O pacote histórico não é a versão mais recente.
+[Escolha seu sistema e consulte os limites](../../docs/VERSOES-DISPONIVEIS.md). Os pacotes Debian e os arquivos históricos permanecem inalterados; as novas rodadas Ubuntu incluem suas evidências e pendências.
 
-Confira a integridade com `sha256sum -c SHA256SUMS` nesta pasta. A base comum congelada fica em `../artifacts/server-guardian-sg-base-20261201-01.zip`.
+Confira `sha256sum -c SHA256SUMS` nesta pasta. A fonte atual congelada fica em `../artifacts/server-guardian-sg-base-20261203-docs1.zip`. Os arquivos de fonte e qualificações anteriores são preservados. Nenhuma imagem de VM ou estado privado faz parte dos downloads.

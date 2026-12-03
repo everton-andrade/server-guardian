@@ -1,0 +1,11 @@
+ubuntu 24.04 | kernel 6.8.0-151-generic
+Diagnóstico local de kernel · somente leitura
+kernel.kptr_restrict: 2 | referência 2 | review_required | risco do ajuste: medium
+kernel.dmesg_restrict: 1 | referência 1 | review_required | risco do ajuste: low
+kernel.yama.ptrace_scope: 1 | referência 1 | review_required | risco do ajuste: medium
+net.ipv4.conf.all.accept_redirects: 1 | referência 0 | review_required | risco do ajuste: medium
+net.ipv4.conf.all.accept_source_route: 0 | referência 0 | review_required | risco do ajuste: medium
+net.ipv4.conf.all.rp_filter: 2 | referência 1 | review_required | risco do ajuste: high
+net.ipv4.ip_forward: 0 | referência 0 | review_required | risco do ajuste: high
+net.ipv6.conf.all.accept_redirects: 1 | referência 0 | review_required | risco do ajuste: medium
+net.ipv6.conf.all.forwarding: 0 | referência 0 | review_required | risco do ajuste: high

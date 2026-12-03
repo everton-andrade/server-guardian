@@ -1,0 +1,37 @@
+{
+  "status": "completed_bounded_scope",
+  "profile": "ubuntu2404-server",
+  "source_sha256": "5988060ae335b2c4543f26082e33a6317bf9087c0009c8ff1bac3af0320f644c",
+  "program_update_and_rollback": true,
+  "native_reboots": 4,
+  "current_controls_recovered_and_reapplied": 2,
+  "remaining_legacy_controls": [
+    {
+      "control": "SG-03-FIFOS",
+      "old_version": "1.1.0",
+      "reason": "Recovery would weaken current values or needs review",
+      "original": 1,
+      "current": 2,
+      "desired": 2
+    },
+    {
+      "control": "SG-03-KPTR",
+      "old_version": "1.1.0",
+      "reason": "Recovery would weaken current values or needs review",
+      "original": 1,
+      "current": 2,
+      "desired": 2
+    },
+    {
+      "control": "SG-03-SUID-DUMPS",
+      "old_version": "1.1.0",
+      "reason": "Recovery would weaken current values or needs review",
+      "original": 2,
+      "current": 0,
+      "desired": 0
+    }
+  ],
+  "new_security_level_increase": false,
+  "github_published": false,
+  "scope": "Advanced owned VM, existing identities and protection retained. Only non-weakening old backups restored; remaining ownership migration not qualified."
+}

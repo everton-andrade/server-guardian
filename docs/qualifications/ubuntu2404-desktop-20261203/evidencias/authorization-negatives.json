@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "receipt": {
+    "schema": "sg.controls.receipt.v1",
+    "request": {
+      "schema": 1,
+      "purpose": "sg.controls.runtime.v1",
+      "operation": "status",
+      "parameter": "SG-03-HARDLINKS@1.2.0:223e5c3fe074a38db87dd5276cfd952b9868369168a0a1f246d39abec4d7e1a4:0000000000000000000000000000000000000000000000000000000000000000:any",
+      "request_id": "2db49d4e-4830-407f-82bc-6b8327d18d6b",
+      "execution_id": "a9f5457b-5dbc-4c75-bed3-b200d55ad32d",
+      "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+      "server_id": "f500f8a9-8d78-4947-981c-fceeaf89c99f",
+      "nonce": "c044a084d6fb7498bacbce027931dc56da35f137917e958e",
+      "issued_at": "2026-12-03T17:55:32.023584Z",
+      "expires_at": "2026-12-03T17:57:02.023584Z",
+      "signature": "YRAS62GovQUs36rKDm4WLokd8BLVzkIeyzzQFFHBaGLoHjwtq4VU21rtZE1XabrPph3mTHYXq+uWIszuzO+MBQ=="
+    },
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-HARDLINKS",
+      "description": "Restringir criação de hardlinks",
+      "desired": 1,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.protected_hardlinks",
+      "privilege": "root_broker",
+      "rationale": "Restringe links para arquivos de outros usuários. Configuração persistente de sysctl, com backup e verificação após reinicialização.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.protected_hardlinks",
+      "reversible": true,
+      "risk": "low",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "result": {
+      "value_before": 1,
+      "value_after": 1,
+      "backup": null,
+      "phase": "unknown",
+      "boot_id": "5b61cef2-edc3-4247-91ee-8025fab47311",
+      "transaction_boot": null,
+      "persistence": {
+        "owner_id": "c2eb56c0-8964-477c-98d0-18a0e50c3e49",
+        "owner_boot": "417e302d-b956-4256-8d8e-f664fc15ecf8",
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-HARDLINKS.conf",
+        "current_file_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22",
+        "file_matches": true,
+        "original_sha256": null,
+        "installed_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22",
+        "verified_after_reboot": true,
+        "restoration_verified_after_reboot": false,
+        "configuration_restored": false,
+        "reboot_required": false,
+        "conflicts": []
+      },
+      "executor_build": "build-35a585e3e227c50295abd3ee70b16e83ad1a7f68b6eaef9d94f940dffe7bba20",
+      "platform": {
+        "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+        "VERSION_ID": "24.04",
+        "VERSION_CODENAME": "noble",
+        "ID": "ubuntu"
+      },
+      "applicable": true,
+      "boot_receipts": [],
+      "local_recoveries": []
+    },
+    "signature": "FLUvX5LO2HhkGBN+FYln4xZDCm4gupR2Ii4m/8cu1iHltU2+8WuxCGhra+gaoYL7lYUVLkzkapaT4vdpSazNDw=="
+  },
+  "checks": [
+    {
+      "test": "pre_update_nonce_refused_after_four_reboots",
+      "exit_code": 2,
+      "status": "passed"
+    },
+    {
+      "test": "replayed_authorization_refused",
+      "exit_code": 2,
+      "status": "passed"
+    },
+    {
+      "test": "unsigned_authorization_refused",
+      "exit_code": 2,
+      "status": "passed"
+    },
+    {
+      "test": "wrong_server_refused",
+      "exit_code": 2,
+      "status": "passed"
+    }
+  ],
+  "scope": "Four bounded read-only authorization negatives in the owned VM; no privileged mutation requested"
+}

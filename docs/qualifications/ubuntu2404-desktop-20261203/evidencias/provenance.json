@@ -1,0 +1,9 @@
+{
+  "profile": "ubuntu2404-desktop",
+  "archive": "/workspace/work/storage-archives-20261202/ubuntu-desktop-r1-final-parts",
+  "archive_sha256": "f2d65b5890fbdefbc75a5e7fda9daf10b72cb424dcd12673dc84289a10342a74",
+  "previous_run": "/workspace/work/ubuntu-desktop-update-20261202",
+  "original_archive_preserved": true,
+  "all_runtime_backings_persistent": true,
+  "runtime_memory_backing": false
+}

@@ -1,0 +1,58 @@
+{
+  "status": "passed",
+  "sample_rate": 44100,
+  "channels": 2,
+  "peak_rms": 7806.26,
+  "tone_1000hz_ratio": 1.0,
+  "phases": [
+    {
+      "phase": "q_resumed",
+      "status": "passed",
+      "peak_rms": 7806.26,
+      "tone_1000hz_ratio": 1.0102,
+      "first_frame": 0,
+      "last_frame": 53237
+    },
+    {
+      "phase": "q_updated",
+      "status": "passed",
+      "peak_rms": 7727.22,
+      "tone_1000hz_ratio": 1.0,
+      "first_frame": 268277,
+      "last_frame": 319477
+    },
+    {
+      "phase": "q_code_rollback",
+      "status": "passed",
+      "peak_rms": 7727.22,
+      "tone_1000hz_ratio": 1.0,
+      "first_frame": 733173,
+      "last_frame": 789493
+    },
+    {
+      "phase": "q_current",
+      "status": "passed",
+      "peak_rms": 7727.22,
+      "tone_1000hz_ratio": 1.0,
+      "first_frame": 1170421,
+      "last_frame": 1232885
+    },
+    {
+      "phase": "q_restored",
+      "status": "passed",
+      "peak_rms": 7727.22,
+      "tone_1000hz_ratio": 1.0,
+      "first_frame": 1620981,
+      "last_frame": 1688565
+    },
+    {
+      "phase": "q_final",
+      "status": "passed",
+      "peak_rms": 7727.22,
+      "tone_1000hz_ratio": 1.0,
+      "first_frame": 1903605,
+      "last_frame": 1960949
+    }
+  ],
+  "scope": "Synthetic playback through emulated output, separately checked before/after apply/reboots/recovery; not physical speaker or microphone certification"
+}

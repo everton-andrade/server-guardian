@@ -1,0 +1,77 @@
+{
+  "status": "passed",
+  "observed": {
+    "values": {
+      "kernel.kptr_restrict": "2",
+      "kernel.dmesg_restrict": "1",
+      "fs.protected_hardlinks": "1",
+      "fs.protected_fifos": "2",
+      "fs.suid_dumpable": "0",
+      "kernel.apparmor_restrict_unprivileged_userns": "1"
+    },
+    "files": {
+      "/etc/sysctl.d/99-sysctl.conf": "97c5b93ecd5329df5318b981bbf78117a8bbc1c3644603dc65d0226fc54a340a",
+      "/etc/sysctl.d/10-magic-sysrq.conf": "f9107778c619246fb2a5a7e2a05c9419951752238ede04c771173832dd296128",
+      "/etc/sysctl.d/10-bufferbloat.conf": "763c2e237645fb7c3fecf16a54479e49c39aab229c2a646a42f16c83b9dd2974",
+      "/etc/sysctl.d/10-ptrace.conf": "4add0d9ecbcc91e4018ed08e8dc66c69d4d9d142f9e31461178dcd7da0fd73c2",
+      "/etc/sysctl.d/10-map-count.conf": "867f4371a9cc5a79cab3b350aee03d067857b69e3cbf556a4a19aed057f9e954",
+      "/etc/sysctl.d/10-network-security.conf": "258805ec72eada3c24a923de1c5bd8ed0fd11fe21f3673628ec78f221c31e934",
+      "/etc/sysctl.d/99-cloudimg-ipv6.conf": "17e0d61c3bef9f130069420e47ae953e12a85a2316e1a420dd630e4095cf925f",
+      "/etc/sysctl.d/10-console-messages.conf": "14524a83a266454d517b7cdbfb2141dbc4b884570543da5f65e3f08da0b814c0",
+      "/etc/sysctl.d/10-ipv6-privacy.conf": "e07c86211944a534c6418fe0eb5896926e09a13b56162d8cb642866f37e83b04",
+      "/etc/sysctl.d/10-kernel-hardening.conf": "2bbc2c5684414517eba9da8d2fbff0a678026d944eb8fcfd6287281e11282e2f",
+      "/etc/sysctl.d/10-zeropage.conf": "5c745f62d086d9b9cf2ec23e4164f510cdba206c7aa6f11d2256f3f9be64c950",
+      "/etc/modprobe.d/amd64-microcode-blacklist.conf": "f17b12aa7a202bb4f0ed09cbb45561417986fded2cfcf861364f84c8f3d42fb8",
+      "/etc/modprobe.d/blacklist-rare-network.conf": "d63190beb14c3ab0ad848d9ad17cf7eafecf3df9814fe390107ce68659d4d73c",
+      "/etc/modprobe.d/disable-algif_aead.conf": "3edb721c3498e104e490b3a96195fe49dc0d88846c50d48605907cbe0b7fbf7a",
+      "/etc/modprobe.d/blacklist-modem.conf": "3830817ba47d81c7f646bc172a8f2d434d226cb1c5909c7f2b23ffaf68af863f",
+      "/etc/modprobe.d/blacklist.conf": "6854dbe3a233ab035ae6593c9bb577d1859d32a934e6fb2d60aaba99a4e45cb8",
+      "/etc/modprobe.d/blacklist-oss.conf": "eae9a7b260d5a361699e8b20d874a29a68a4639b2da7770e7cc432232e34120a",
+      "/etc/modprobe.d/intel-microcode-blacklist.conf": "f17b12aa7a202bb4f0ed09cbb45561417986fded2cfcf861364f84c8f3d42fb8",
+      "/etc/modprobe.d/iwlwifi.conf": "ff7191f16a3d71e46b980fccabae0b20cfefe9254119e84e4fd6b85ebf3e8170",
+      "/etc/modprobe.d/blacklist-ath_pci.conf": "1bca34650bd5b96b3b0a5c880f04e01e8151cae85af7d69c9a00adfaaca6c5bd",
+      "/etc/modprobe.d/alsa-base.conf": "f852fba1cee11675a1ff194ff1ad7983bc2041c2ba448c34d1977ff0ac8c6a5d",
+      "/etc/modprobe.d/blacklist-firewire.conf": "37c8be8a4b292b28bf683edf18ca2ad77467d0384b6c5c030c11f8d1de4e822d",
+      "/etc/modprobe.d/blacklist-framebuffer.conf": "383278f65de289767c8c0564fa31038a3980e76223160c4c3fb70ddc6fcf403a",
+      "/etc/security/limits.d/25-pw-rlimits.conf": "a01440aa759f387a82821ea077f11757f2e8cf0c1165caf652ff4773979f573f"
+    },
+    "apparmor": "Y"
+  },
+  "expected": {
+    "values": {
+      "kernel.kptr_restrict": "2",
+      "kernel.dmesg_restrict": "1",
+      "fs.protected_hardlinks": "1",
+      "fs.protected_fifos": "2",
+      "fs.suid_dumpable": "0",
+      "kernel.apparmor_restrict_unprivileged_userns": "1"
+    },
+    "files": {
+      "/etc/sysctl.d/99-sysctl.conf": "97c5b93ecd5329df5318b981bbf78117a8bbc1c3644603dc65d0226fc54a340a",
+      "/etc/sysctl.d/10-magic-sysrq.conf": "f9107778c619246fb2a5a7e2a05c9419951752238ede04c771173832dd296128",
+      "/etc/sysctl.d/10-bufferbloat.conf": "763c2e237645fb7c3fecf16a54479e49c39aab229c2a646a42f16c83b9dd2974",
+      "/etc/sysctl.d/10-ptrace.conf": "4add0d9ecbcc91e4018ed08e8dc66c69d4d9d142f9e31461178dcd7da0fd73c2",
+      "/etc/sysctl.d/10-map-count.conf": "867f4371a9cc5a79cab3b350aee03d067857b69e3cbf556a4a19aed057f9e954",
+      "/etc/sysctl.d/10-network-security.conf": "258805ec72eada3c24a923de1c5bd8ed0fd11fe21f3673628ec78f221c31e934",
+      "/etc/sysctl.d/99-cloudimg-ipv6.conf": "17e0d61c3bef9f130069420e47ae953e12a85a2316e1a420dd630e4095cf925f",
+      "/etc/sysctl.d/10-console-messages.conf": "14524a83a266454d517b7cdbfb2141dbc4b884570543da5f65e3f08da0b814c0",
+      "/etc/sysctl.d/10-ipv6-privacy.conf": "e07c86211944a534c6418fe0eb5896926e09a13b56162d8cb642866f37e83b04",
+      "/etc/sysctl.d/10-kernel-hardening.conf": "2bbc2c5684414517eba9da8d2fbff0a678026d944eb8fcfd6287281e11282e2f",
+      "/etc/sysctl.d/10-zeropage.conf": "5c745f62d086d9b9cf2ec23e4164f510cdba206c7aa6f11d2256f3f9be64c950",
+      "/etc/modprobe.d/amd64-microcode-blacklist.conf": "f17b12aa7a202bb4f0ed09cbb45561417986fded2cfcf861364f84c8f3d42fb8",
+      "/etc/modprobe.d/blacklist-rare-network.conf": "d63190beb14c3ab0ad848d9ad17cf7eafecf3df9814fe390107ce68659d4d73c",
+      "/etc/modprobe.d/disable-algif_aead.conf": "3edb721c3498e104e490b3a96195fe49dc0d88846c50d48605907cbe0b7fbf7a",
+      "/etc/modprobe.d/blacklist-modem.conf": "3830817ba47d81c7f646bc172a8f2d434d226cb1c5909c7f2b23ffaf68af863f",
+      "/etc/modprobe.d/blacklist.conf": "6854dbe3a233ab035ae6593c9bb577d1859d32a934e6fb2d60aaba99a4e45cb8",
+      "/etc/modprobe.d/blacklist-oss.conf": "eae9a7b260d5a361699e8b20d874a29a68a4639b2da7770e7cc432232e34120a",
+      "/etc/modprobe.d/intel-microcode-blacklist.conf": "f17b12aa7a202bb4f0ed09cbb45561417986fded2cfcf861364f84c8f3d42fb8",
+      "/etc/modprobe.d/iwlwifi.conf": "ff7191f16a3d71e46b980fccabae0b20cfefe9254119e84e4fd6b85ebf3e8170",
+      "/etc/modprobe.d/blacklist-ath_pci.conf": "1bca34650bd5b96b3b0a5c880f04e01e8151cae85af7d69c9a00adfaaca6c5bd",
+      "/etc/modprobe.d/alsa-base.conf": "f852fba1cee11675a1ff194ff1ad7983bc2041c2ba448c34d1977ff0ac8c6a5d",
+      "/etc/modprobe.d/blacklist-firewire.conf": "37c8be8a4b292b28bf683edf18ca2ad77467d0384b6c5c030c11f8d1de4e822d",
+      "/etc/modprobe.d/blacklist-framebuffer.conf": "383278f65de289767c8c0564fa31038a3980e76223160c4c3fb70ddc6fcf403a",
+      "/etc/security/limits.d/25-pw-rlimits.conf": "a01440aa759f387a82821ea077f11757f2e8cf0c1165caf652ff4773979f573f"
+    },
+    "apparmor": "Y"
+  }
+}

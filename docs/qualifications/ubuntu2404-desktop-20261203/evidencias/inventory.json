@@ -1,0 +1,12 @@
+{
+  "status": "inventoried",
+  "safe_controls": [
+    "SG-03-DMESG",
+    "SG-03-FIFOS",
+    "SG-03-HARDLINKS",
+    "SG-03-KPTR",
+    "SG-03-SUID-DUMPS"
+  ],
+  "pending": [],
+  "active_count": 0
+}

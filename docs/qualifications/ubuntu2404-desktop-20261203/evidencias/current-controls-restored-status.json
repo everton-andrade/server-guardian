@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "action": "status",
+  "generated_at": 1796318600,
+  "machines": [
+    {
+      "server": "c70cdc76-07ed-4dce-81c6-0b6b489a6282",
+      "name": "ubuntu-desktop-local",
+      "epoch": "5b6dc8a0-1fbb-493d-95bc-ea5b44cba99e",
+      "seq": 39,
+      "collected": 1796318586,
+      "contact": 1796318598,
+      "status": "received",
+      "coverage": {
+        "administrators": "available",
+        "files": {
+          "/etc/group": "available",
+          "/etc/passwd": "available",
+          "/etc/ssh/sshd_config": "available",
+          "/etc/sudoers": "unavailable"
+        },
+        "journal": "partial",
+        "listeners": "available"
+      },
+      "fresh": true
+    }
+  ],
+  "open_alerts": 37,
+  "attention_required": true,
+  "retention": {
+    "events_days": 7,
+    "events_max": 10000,
+    "alerts_days": 30,
+    "alerts_max": 2000,
+    "agent_events_max": 64
+  }
+}

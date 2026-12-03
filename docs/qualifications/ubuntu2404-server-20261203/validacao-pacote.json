@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "standalone_isolated_interpreter": true,
+  "actual_delivered_source_and_evidence": true,
+  "positive": "passed",
+  "negative_cases": [
+    {
+      "test": "receipt_signature",
+      "status": "rejected",
+      "reason": "Denied"
+    },
+    {
+      "test": "api_failed",
+      "status": "rejected",
+      "reason": "AssertionError"
+    },
+    {
+      "test": "same_boot",
+      "status": "rejected",
+      "reason": "AssertionError"
+    },
+    {
+      "test": "missing_restore",
+      "status": "rejected",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "test": "installed_file_count",
+      "status": "rejected",
+      "reason": "AssertionError"
+    },
+    {
+      "test": "wrong_source",
+      "status": "rejected",
+      "reason": "AssertionError"
+    }
+  ],
+  "negative_checks": 6,
+  "checksums_recalculated_for_modified_evidence": true,
+  "scope": "Offline package/evidence validation; no additional guest run"
+}

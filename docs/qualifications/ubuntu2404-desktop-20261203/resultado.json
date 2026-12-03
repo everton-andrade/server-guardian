@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "profile": "ubuntu2404-desktop",
+  "source_sha256": "5988060ae335b2c4543f26082e33a6317bf9087c0009c8ff1bac3af0320f644c",
+  "evidence_files": 128,
+  "native_reboots": 4,
+  "controls_persistence_and_rollback": 5,
+  "controls": [
+    "SG-03-DMESG",
+    "SG-03-FIFOS",
+    "SG-03-HARDLINKS",
+    "SG-03-KPTR",
+    "SG-03-SUID-DUMPS"
+  ],
+  "pending_legacy_controls": [],
+  "pending_legacy_controls_preserved": true,
+  "broker_receipts": 47,
+  "agent_responses": 1,
+  "authorization_negative_checks": 4,
+  "recorded_api_incidents": 1,
+  "api_incident_cause_confirmed": false,
+  "groups": 2,
+  "agents": 1,
+  "api_reports": 6,
+  "api_sql_checks": 42,
+  "installed_files_per_role": 1323,
+  "desktop_phases": 6,
+  "desktop_editor_phases": 4,
+  "graphical_tests_status": "partial",
+  "pending_graphical_checks": [
+    "editor input after rollback",
+    "final graphical editor and browser not qualified in this round"
+  ],
+  "native_browser_checks": 0,
+  "observed_event_coverage": [
+    {
+      "file": "legacy-restored-program-rollback-status.json",
+      "machine": "ubuntu-desktop-local",
+      "journal": "partial",
+      "files": {
+        "/etc/group": "available",
+        "/etc/passwd": "available",
+        "/etc/ssh/sshd_config": "available",
+        "/etc/sudoers": "unavailable"
+      }
+    },
+    {
+      "file": "updated-status.json",
+      "machine": "ubuntu-desktop-local",
+      "journal": "available",
+      "files": {
+        "/etc/group": "available",
+        "/etc/passwd": "available",
+        "/etc/ssh/sshd_config": "available",
+        "/etc/sudoers": "unavailable"
+      }
+    },
+    {
+      "file": "current-controls-restored-status.json",
+      "machine": "ubuntu-desktop-local",
+      "journal": "partial",
+      "files": {
+        "/etc/group": "available",
+        "/etc/passwd": "available",
+        "/etc/ssh/sshd_config": "available",
+        "/etc/sudoers": "unavailable"
+      }
+    },
+    {
+      "file": "resumed-status.json",
+      "machine": "ubuntu-desktop-local",
+      "journal": "available",
+      "files": {
+        "/etc/group": "available",
+        "/etc/passwd": "available",
+        "/etc/ssh/sshd_config": "available",
+        "/etc/sudoers": "unavailable"
+      }
+    },
+    {
+      "file": "final-current-owners-status.json",
+      "machine": "ubuntu-desktop-local",
+      "journal": "partial",
+      "files": {
+        "/etc/group": "available",
+        "/etc/passwd": "available",
+        "/etc/ssh/sshd_config": "available",
+        "/etc/sudoers": "unavailable"
+      }
+    },
+    {
+      "file": "current-controls-persistent-status.json",
+      "machine": "ubuntu-desktop-local",
+      "journal": "partial",
+      "files": {
+        "/etc/group": "available",
+        "/etc/passwd": "available",
+        "/etc/ssh/sshd_config": "available",
+        "/etc/sudoers": "unavailable"
+      }
+    }
+  ],
+  "new_security_level_increase": true,
+  "qualification_status": "core_passed_gui_partial",
+  "scope": "Saved execution in existing advanced Ubuntu VM, original identity and security baseline retained; old-owner recovery only where it preserves protection, and current controls applied/restored/reapplied against recorded baselines, not clean ISO, physical hardware, score improvement or complete legacy migration"
+}

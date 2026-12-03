@@ -1,0 +1,9 @@
+{
+  "profile": "ubuntu2404-server",
+  "archive": "/workspace/work/storage-archives-20261202/ubuntu-server-r1-final-parts",
+  "archive_sha256": "034f03b2944a16ec9d9cf3cbfbec31574c6118bd8cf2f777a88dee6fb0f13314",
+  "previous_run": "/workspace/work/ubuntu-server-update-20261202",
+  "original_archive_preserved": true,
+  "all_runtime_backings_persistent": true,
+  "runtime_memory_backing": false
+}

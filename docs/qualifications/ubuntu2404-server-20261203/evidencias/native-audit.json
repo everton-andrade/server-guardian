@@ -1,0 +1,4644 @@
+{
+  "schema_version": 1,
+  "report_id": "db8c7c3b-2506-4bb8-8627-9cab76f40feb",
+  "generated_at": "2026-12-03T13:40:51.358350+00:00",
+  "group_id": "aebbb5b4-1581-5114-b416-89d3f86c2cf3",
+  "group": "Ubuntu native local Controller",
+  "machines": [
+    {
+      "name": "ubuntu-local",
+      "server_id": "780fce5b-cbe8-492b-a2e5-c75b7ecdb3cb",
+      "history": [
+        {
+          "time": "2026-12-02T21:18:41.044815Z",
+          "status": "success",
+          "run_id": "c01d4702-8b27-4ef9-863c-8f5ed742dbb5",
+          "changes": null,
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-02T21:34:15.900024Z",
+          "status": "success",
+          "run_id": "5060dc0b-58d4-4307-a60e-35da7393da85",
+          "changes": {
+            "security_events": {
+              "before": null,
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796246465,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "available",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  }
+                ],
+                "next_seq": 2,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-02T21:35:52.156123Z",
+          "status": "success",
+          "run_id": "1f09a376-1a2c-4174-bbc0-317444ffa573",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796246465,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "available",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  }
+                ],
+                "next_seq": 2,
+                "schema": 1
+              },
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796247342,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "available",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  }
+                ],
+                "next_seq": 2,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-02T21:36:05.654254Z",
+          "status": "success",
+          "run_id": "21cec74d-6fd1-42f5-94c8-8699dc4b7b74",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796247342,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "available",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  }
+                ],
+                "next_seq": 2,
+                "schema": 1
+              },
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796247358,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "available",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  }
+                ],
+                "next_seq": 3,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-02T21:36:34.794928Z",
+          "status": "success",
+          "run_id": "395452b6-72bc-41c2-a9da-d7545a3ef281",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796247358,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "available",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  }
+                ],
+                "next_seq": 3,
+                "schema": 1
+              },
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796247380,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "available",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  }
+                ],
+                "next_seq": 3,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-02T21:37:51.828614Z",
+          "status": "success",
+          "run_id": "f6942a8b-1c92-4bd2-8281-2d406291f19e",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796247380,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "available",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  }
+                ],
+                "next_seq": 3,
+                "schema": 1
+              },
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796247448,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "available",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  }
+                ],
+                "next_seq": 3,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-02T21:39:04.392376Z",
+          "status": "success",
+          "run_id": "6fe035d5-f763-45fc-a48d-c5b2ebd7ae8f",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796247448,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "available",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  }
+                ],
+                "next_seq": 3,
+                "schema": 1
+              },
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796247514,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "available",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  }
+                ],
+                "next_seq": 3,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-02T21:40:14.868772Z",
+          "status": "success",
+          "run_id": "a0e03fdb-289c-4fe6-9ad3-c46341172393",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796247514,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "available",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  }
+                ],
+                "next_seq": 3,
+                "schema": 1
+              },
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796247578,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "available",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  }
+                ],
+                "next_seq": 3,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-02T21:41:25.335799Z",
+          "status": "success",
+          "run_id": "aeddf479-14fd-4579-ad80-1d41890ce2d4",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796247578,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "available",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  }
+                ],
+                "next_seq": 3,
+                "schema": 1
+              },
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796247644,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "available",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  }
+                ],
+                "next_seq": 3,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-02T21:42:35.359350Z",
+          "status": "success",
+          "run_id": "a7983abb-0d26-42b4-8fc9-46f1eb9831dc",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796247644,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "available",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  }
+                ],
+                "next_seq": 3,
+                "schema": 1
+              },
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796247708,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "available",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  }
+                ],
+                "next_seq": 3,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-02T21:43:44.200617Z",
+          "status": "success",
+          "run_id": "bdeef766-6415-44be-8a28-e19999217bf3",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796247708,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "available",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  }
+                ],
+                "next_seq": 3,
+                "schema": 1
+              },
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796247772,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "available",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  }
+                ],
+                "next_seq": 3,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-02T21:44:54.380044Z",
+          "status": "success",
+          "run_id": "cca176c0-00f7-4aa7-ad52-7a64c581fb22",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796247772,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "available",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  }
+                ],
+                "next_seq": 3,
+                "schema": 1
+              },
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796247838,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "available",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  }
+                ],
+                "next_seq": 3,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-02T21:46:12.477850Z",
+          "status": "success",
+          "run_id": "9d17004d-4589-4612-bf78-9ca36b441859",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796247838,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "available",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  }
+                ],
+                "next_seq": 3,
+                "schema": 1
+              },
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796247966,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "available",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  }
+                ],
+                "next_seq": 3,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-02T21:47:30.399875Z",
+          "status": "success",
+          "run_id": "1751cc81-1c7a-4641-95d6-2126afc0227a",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796247966,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "available",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  }
+                ],
+                "next_seq": 3,
+                "schema": 1
+              },
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796248029,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  }
+                ],
+                "next_seq": 3,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-02T21:49:58.419608Z",
+          "status": "success",
+          "run_id": "cee30290-3a90-4e37-9c55-df6c87c93a39",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796248029,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  }
+                ],
+                "next_seq": 3,
+                "schema": 1
+              },
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796248187,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  }
+                ],
+                "next_seq": 3,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-02T21:51:51.542448Z",
+          "status": "success",
+          "run_id": "c277b6ec-eb1d-44e6-97dc-d5ae235f7e91",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796248187,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  }
+                ],
+                "next_seq": 3,
+                "schema": 1
+              },
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796248300,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  }
+                ],
+                "next_seq": 3,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-02T21:54:06.962913Z",
+          "status": "success",
+          "run_id": "65c9bf13-2a94-4756-9da8-de2557d11e59",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-02T21:54:35.944246Z",
+          "status": "success",
+          "run_id": "0ae828c8-b5e6-42bb-ad60-d1b3f5fce5fe",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-02T21:55:03.428525Z",
+          "status": "success",
+          "run_id": "3036426f-a662-42da-abb9-a5e9edf4a43d",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796248300,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  }
+                ],
+                "next_seq": 3,
+                "schema": 1
+              },
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796248494,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 5,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-02T21:55:15.120446Z",
+          "status": "success",
+          "run_id": "79bdd997-eb7f-49c0-8340-9250d620e6b4",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796248494,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 5,
+                "schema": 1
+              },
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796248509,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 5,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-02T21:57:00.587499Z",
+          "status": "success",
+          "run_id": "00f4cdf6-180c-4c19-88bb-53745f456950",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796248509,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 5,
+                "schema": 1
+              },
+              "after": null
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-02T21:57:30.929361Z",
+          "status": "success",
+          "run_id": "3df15e0c-b3aa-41ab-a397-d9489a911756",
+          "changes": {
+            "security_events": {
+              "before": null,
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796248644,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 5,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-02T22:03:14.451242Z",
+          "status": "success",
+          "run_id": "3644ab92-9d05-4b58-b278-60a35a881071",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-02T22:03:46.023763Z",
+          "status": "success",
+          "run_id": "6771a639-ab93-40c9-bc7a-b2c67cba649d",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796248644,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 5,
+                "schema": 1
+              },
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796249022,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 5,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-02T22:04:53.261558Z",
+          "status": "success",
+          "run_id": "be849a66-4abd-4cb8-9f11-367bd6ceac68",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796249022,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 5,
+                "schema": 1
+              },
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796249088,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 5,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-02T22:05:59.930386Z",
+          "status": "success",
+          "run_id": "82cbcd57-932f-47ac-887a-a33a0aeb5261",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796249088,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 5,
+                "schema": 1
+              },
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796249154,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 5,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-03T13:23:54.560091Z",
+          "status": "success",
+          "run_id": "d745a60d-01a8-4ef3-bd20-1fffb1d3abbc",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796249154,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 5,
+                "schema": 1
+              },
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796304223,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 5,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-03T13:25:05.547241Z",
+          "status": "success",
+          "run_id": "c46d646c-104d-48e3-b3b9-a108610eaca8",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796304223,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 5,
+                "schema": 1
+              },
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796304289,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 5,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 6,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 7,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-03T13:26:15.484365Z",
+          "status": "success",
+          "run_id": "ad7267cb-e325-4fe4-9f49-80e9f8010850",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796304289,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 5,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 6,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 7,
+                "schema": 1
+              },
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796304355,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 5,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 6,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 7,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-03T13:26:54.403893Z",
+          "status": "success",
+          "run_id": "ff100e0c-8f28-4bde-b584-2aef0aeacd82",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-03T13:27:26.060840Z",
+          "status": "success",
+          "run_id": "0b280527-fe02-4744-ae96-7d395f4585b9",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796304355,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 5,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 6,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 7,
+                "schema": 1
+              },
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796304420,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 5,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 6,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 7,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-03T13:28:35.476503Z",
+          "status": "success",
+          "run_id": "0f8996ad-c669-4ccf-a790-cfcd178ea6f1",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796304420,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 5,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 6,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 7,
+                "schema": 1
+              },
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796304487,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 5,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 6,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 7,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-03T13:29:45.642523Z",
+          "status": "success",
+          "run_id": "fc9f289d-da80-4cf4-a6bb-ddc351ccb24c",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796304487,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 5,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 6,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 7,
+                "schema": 1
+              },
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796304551,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 5,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 6,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 7,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-03T13:30:29.513540Z",
+          "status": "success",
+          "run_id": "7ab95752-20a4-43a5-8560-f562659a78bd",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796304551,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 5,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 6,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 7,
+                "schema": 1
+              },
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796304616,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 5,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 6,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 7,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-03T13:32:21.581176Z",
+          "status": "success",
+          "run_id": "9b002966-5021-4b11-80d0-d5c98cddad87",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796304616,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 5,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 6,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 7,
+                "schema": 1
+              },
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796304730,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 5,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 6,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 7,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-03T13:32:59.417602Z",
+          "status": "success",
+          "run_id": "a9f4b572-067b-460e-9396-187d565391ad",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-03T13:33:32.343952Z",
+          "status": "success",
+          "run_id": "a5c34a99-df87-41c6-996f-fefece18771b",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796304730,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 5,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 6,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 7,
+                "schema": 1
+              },
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796304795,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 5,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 6,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304795,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 7,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304795,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 8,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 9,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-03T13:34:52.645667Z",
+          "status": "success",
+          "run_id": "926c24f2-e6be-4e6f-b157-cdd5b24e6a21",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796304795,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 5,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 6,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304795,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 7,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304795,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 8,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 9,
+                "schema": 1
+              },
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796304881,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial: malformed journal record",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 5,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 6,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304795,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 7,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304795,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 8,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 9,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-03T13:35:29.055173Z",
+          "status": "success",
+          "run_id": "1e2954e9-a42a-4424-a9c7-5171f108fd66",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-03T13:36:59.624326Z",
+          "status": "success",
+          "run_id": "66991f52-9563-41ae-863e-489248572ae2",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796304881,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial: malformed journal record",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 5,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 6,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304795,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 7,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304795,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 8,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 9,
+                "schema": 1
+              },
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796305010,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 5,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 6,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304795,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 7,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304795,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 8,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 9,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-03T13:37:37.670571Z",
+          "status": "success",
+          "run_id": "aae0ccff-52cd-4cf3-81dd-4ed25e40a1e8",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-03T13:39:15.098059Z",
+          "status": "success",
+          "run_id": "5edee7b2-7a6e-41c2-94af-ad6ef9b10905",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796305010,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 5,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 6,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304795,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 7,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304795,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 8,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 9,
+                "schema": 1
+              },
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796305143,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 5,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 6,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304795,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 7,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304795,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 8,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 9,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-03T13:39:54.564455Z",
+          "status": "success",
+          "run_id": "8e45a4bb-f826-4dbc-a2c0-6a6354ec9107",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-03T13:40:24.811899Z",
+          "status": "success",
+          "run_id": "d5602e4c-dadc-4459-b6a2-6411ebbe98d2",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796305143,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 5,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 6,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304795,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 7,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304795,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 8,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 9,
+                "schema": 1
+              },
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796305209,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 5,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 6,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304795,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 7,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304795,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 8,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796305209,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 9,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796305209,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 10,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 11,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-03T13:40:27.843840Z",
+          "status": "success",
+          "run_id": "56f46009-7f89-4ba9-a6e4-25913e871bf0",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-03T13:40:42.751405Z",
+          "status": "success",
+          "run_id": "1743236f-713e-4e87-a1d8-f45685072039",
+          "changes": {
+            "security_events": {
+              "before": {
+                "capacity": 64,
+                "collected_at": 1796305209,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 5,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 6,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304795,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 7,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304795,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 8,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796305209,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 9,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796305209,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 10,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 11,
+                "schema": 1
+              },
+              "after": {
+                "capacity": 64,
+                "collected_at": 1796305235,
+                "coverage": {
+                  "administrators": "available",
+                  "files": {
+                    "/etc/group": "available",
+                    "/etc/passwd": "available",
+                    "/etc/ssh/sshd_config": "unavailable",
+                    "/etc/sudoers": "unavailable"
+                  },
+                  "journal": "partial",
+                  "listeners": "available"
+                },
+                "epoch": "e6e3d8a2-c367-45e1-9744-64666e81d87b",
+                "events": [
+                  {
+                    "at": 1796246456,
+                    "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                    "kind": "sensor_started",
+                    "seq": 1,
+                    "subject": "sensor"
+                  },
+                  {
+                    "at": 1796247358,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 2,
+                    "subject": "127.0.0.1:56971"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 3,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796248494,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 4,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 5,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304289,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 6,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796304795,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 7,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796304795,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 8,
+                    "subject": "127.0.0.1:18766"
+                  },
+                  {
+                    "at": 1796305209,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 9,
+                    "subject": "127.0.0.1:18765"
+                  },
+                  {
+                    "at": 1796305209,
+                    "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                    "kind": "listener_opened",
+                    "seq": 10,
+                    "subject": "127.0.0.1:18766"
+                  }
+                ],
+                "next_seq": 11,
+                "schema": 1
+              }
+            }
+          },
+          "coverage": {}
+        },
+        {
+          "time": "2026-12-03T13:40:51.206601Z",
+          "status": "success",
+          "run_id": "5145ee15-8958-40e0-8e24-72dde96fbc06",
+          "changes": {},
+          "coverage": {}
+        }
+      ],
+      "status": "current",
+      "last_verified_contact": "2026-12-03T13:40:51.206601Z",
+      "last_verified_audit": "2026-12-03T13:40:51.206601Z",
+      "agent_version": "0.1.0"
+    }
+  ],
+  "rounds": [
+    {
+      "run_id": "c01d4702-8b27-4ef9-863c-8f5ed742dbb5",
+      "phase": "before",
+      "time": "2026-12-02T21:18:37.352803Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "5060dc0b-58d4-4307-a60e-35da7393da85",
+      "phase": "routine",
+      "time": "2026-12-02T21:34:11.432139Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "1f09a376-1a2c-4174-bbc0-317444ffa573",
+      "phase": "routine",
+      "time": "2026-12-02T21:35:47.917529Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "21cec74d-6fd1-42f5-94c8-8699dc4b7b74",
+      "phase": "routine",
+      "time": "2026-12-02T21:36:01.371808Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "395452b6-72bc-41c2-a9da-d7545a3ef281",
+      "phase": "routine",
+      "time": "2026-12-02T21:36:27.987300Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "f6942a8b-1c92-4bd2-8281-2d406291f19e",
+      "phase": "routine",
+      "time": "2026-12-02T21:37:43.341746Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "6fe035d5-f763-45fc-a48d-c5b2ebd7ae8f",
+      "phase": "routine",
+      "time": "2026-12-02T21:38:59.839234Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "a0e03fdb-289c-4fe6-9ad3-c46341172393",
+      "phase": "routine",
+      "time": "2026-12-02T21:40:10.114155Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "aeddf479-14fd-4579-ad80-1d41890ce2d4",
+      "phase": "routine",
+      "time": "2026-12-02T21:41:20.245052Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "a7983abb-0d26-42b4-8fc9-46f1eb9831dc",
+      "phase": "routine",
+      "time": "2026-12-02T21:42:30.179145Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "bdeef766-6415-44be-8a28-e19999217bf3",
+      "phase": "routine",
+      "time": "2026-12-02T21:43:39.895142Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "cca176c0-00f7-4aa7-ad52-7a64c581fb22",
+      "phase": "routine",
+      "time": "2026-12-02T21:44:50.020140Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "9d17004d-4589-4612-bf78-9ca36b441859",
+      "phase": "routine",
+      "time": "2026-12-02T21:46:01.653076Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "1751cc81-1c7a-4641-95d6-2126afc0227a",
+      "phase": "routine",
+      "time": "2026-12-02T21:47:22.411060Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "cee30290-3a90-4e37-9c55-df6c87c93a39",
+      "phase": "routine",
+      "time": "2026-12-02T21:49:48.789819Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "c277b6ec-eb1d-44e6-97dc-d5ae235f7e91",
+      "phase": "routine",
+      "time": "2026-12-02T21:51:43.301096Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "65c9bf13-2a94-4756-9da8-de2557d11e59",
+      "phase": "routine",
+      "time": "2026-12-02T21:54:03.310767Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "0ae828c8-b5e6-42bb-ad60-d1b3f5fce5fe",
+      "phase": "routine",
+      "time": "2026-12-02T21:54:32.376428Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "3036426f-a662-42da-abb9-a5e9edf4a43d",
+      "phase": "routine",
+      "time": "2026-12-02T21:54:59.248591Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "79bdd997-eb7f-49c0-8340-9250d620e6b4",
+      "phase": "routine",
+      "time": "2026-12-02T21:55:11.578445Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "00f4cdf6-180c-4c19-88bb-53745f456950",
+      "phase": "routine",
+      "time": "2026-12-02T21:56:56.291415Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "3df15e0c-b3aa-41ab-a397-d9489a911756",
+      "phase": "routine",
+      "time": "2026-12-02T21:57:27.146551Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "3644ab92-9d05-4b58-b278-60a35a881071",
+      "phase": "routine",
+      "time": "2026-12-02T22:03:10.825989Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "6771a639-ab93-40c9-bc7a-b2c67cba649d",
+      "phase": "routine",
+      "time": "2026-12-02T22:03:42.347966Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "be849a66-4abd-4cb8-9f11-367bd6ceac68",
+      "phase": "routine",
+      "time": "2026-12-02T22:04:49.474513Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "82cbcd57-932f-47ac-887a-a33a0aeb5261",
+      "phase": "routine",
+      "time": "2026-12-02T22:05:56.246013Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "d745a60d-01a8-4ef3-bd20-1fffb1d3abbc",
+      "phase": "routine",
+      "time": "2026-12-03T13:23:45.535984Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "c46d646c-104d-48e3-b3b9-a108610eaca8",
+      "phase": "routine",
+      "time": "2026-12-03T13:25:01.737702Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "ad7267cb-e325-4fe4-9f49-80e9f8010850",
+      "phase": "routine",
+      "time": "2026-12-03T13:26:11.604161Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "ff100e0c-8f28-4bde-b584-2aef0aeacd82",
+      "phase": "routine",
+      "time": "2026-12-03T13:26:50.745451Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "0b280527-fe02-4744-ae96-7d395f4585b9",
+      "phase": "routine",
+      "time": "2026-12-03T13:27:21.943118Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "0f8996ad-c669-4ccf-a790-cfcd178ea6f1",
+      "phase": "routine",
+      "time": "2026-12-03T13:28:31.754381Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "fc9f289d-da80-4cf4-a6bb-ddc351ccb24c",
+      "phase": "routine",
+      "time": "2026-12-03T13:29:41.690330Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "7ab95752-20a4-43a5-8560-f562659a78bd",
+      "phase": "routine",
+      "time": "2026-12-03T13:30:25.805737Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "9b002966-5021-4b11-80d0-d5c98cddad87",
+      "phase": "routine",
+      "time": "2026-12-03T13:32:11.633877Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "a9f4b572-067b-460e-9396-187d565391ad",
+      "phase": "routine",
+      "time": "2026-12-03T13:32:55.661448Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "a5c34a99-df87-41c6-996f-fefece18771b",
+      "phase": "routine",
+      "time": "2026-12-03T13:33:26.795476Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "926c24f2-e6be-4e6f-b157-cdd5b24e6a21",
+      "phase": "routine",
+      "time": "2026-12-03T13:34:43.490150Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "1e2954e9-a42a-4424-a9c7-5171f108fd66",
+      "phase": "routine",
+      "time": "2026-12-03T13:35:25.375594Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "66991f52-9563-41ae-863e-489248572ae2",
+      "phase": "routine",
+      "time": "2026-12-03T13:36:51.645926Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "aae0ccff-52cd-4cf3-81dd-4ed25e40a1e8",
+      "phase": "routine",
+      "time": "2026-12-03T13:37:33.929830Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "5edee7b2-7a6e-41c2-94af-ad6ef9b10905",
+      "phase": "routine",
+      "time": "2026-12-03T13:39:04.573442Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "8e45a4bb-f826-4dbc-a2c0-6a6354ec9107",
+      "phase": "routine",
+      "time": "2026-12-03T13:39:50.717424Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "d5602e4c-dadc-4459-b6a2-6411ebbe98d2",
+      "phase": "routine",
+      "time": "2026-12-03T13:40:20.316876Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "56f46009-7f89-4ba9-a6e4-25913e871bf0",
+      "phase": "routine",
+      "time": "2026-12-03T13:40:23.134246Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "1743236f-713e-4e87-a1d8-f45685072039",
+      "phase": "routine",
+      "time": "2026-12-03T13:40:38.768236Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "5145ee15-8958-40e0-8e24-72dde96fbc06",
+      "phase": "before",
+      "time": "2026-12-03T13:40:47.247242Z",
+      "checks": [
+        {
+          "name": "DNS local",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    }
+  ],
+  "recoveries": [],
+  "catalog": [
+    {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-DMESG",
+      "description": "Restringir acesso ao log do kernel",
+      "desired": 1,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "kernel.dmesg_restrict",
+      "privilege": "root_broker",
+      "rationale": "Limita leitura do log do kernel por usuários sem privilégios. Configuração persistente de sysctl, com backup e verificação após reinicialização.",
+      "requires_backup": true,
+      "resource": "sysctl.kernel.dmesg_restrict",
+      "reversible": true,
+      "risk": "low",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-FIFOS",
+      "description": "Restringir abertura insegura de FIFOs em diretórios compartilhados",
+      "desired": 2,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.protected_fifos",
+      "privilege": "root_broker",
+      "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usuário em diretórios sticky graváveis pelo grupo ou por todos. Pode afetar aplicações que compartilham FIFOs nesses diretórios; revisar IPC antes da aprovação. Configuração persistente de sysctl, com backup e recuperação; serviços e rede não são reconfigurados.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.protected_fifos",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-HARDLINKS",
+      "description": "Restringir criação de hardlinks",
+      "desired": 1,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.protected_hardlinks",
+      "privilege": "root_broker",
+      "rationale": "Restringe links para arquivos de outros usuários. Configuração persistente de sysctl, com backup e verificação após reinicialização.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.protected_hardlinks",
+      "reversible": true,
+      "risk": "low",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-KPTR",
+      "description": "Restringir exposição de endereços do kernel",
+      "desired": 2,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "kernel.kptr_restrict",
+      "privilege": "root_broker",
+      "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Configuração persistente, com backup e recuperação pelo journal; a restauração após outro boot exige nova reinicialização e conferência.",
+      "requires_backup": true,
+      "resource": "sysctl.kernel.kptr_restrict",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-SUID-DUMPS",
+      "description": "Restringir dumps de processos privilegiados",
+      "desired": 0,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.suid_dumpable",
+      "privilege": "root_broker",
+      "rationale": "Evita geração de core dumps por executáveis setuid ou setgid após mudança de credenciais. Pode limitar investigação de falhas e pipelines de coleta de dumps; revisar essas dependências com o operador. Configuração persistente de sysctl, com backup e recuperação; serviços, rede e DNSSEC não são reconfigurados.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.suid_dumpable",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    }
+  ],
+  "hardening_runs": []
+}
