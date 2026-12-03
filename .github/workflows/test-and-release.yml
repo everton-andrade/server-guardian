@@ -36,6 +36,8 @@ jobs:
           python tools/controls_cli.py validate
           python tools/validate_homologation.py
           python guardian-dev.py docs --check
+          python guardian-version.py
+          python guardian-acceptance.py release/acceptance-results --allow-pending
           python -m lab.verify_rocky_qualification docs/qualifications/rocky-10.3
           (cd docs/qualifications/catalog-1.2.0 && sha256sum --check --quiet SHA256SUMS)
           python guardian-usg.py preparar
@@ -147,6 +149,10 @@ jobs:
         with:
           name: server-guardian
           path: dist
+      - name: Require native parity of this exact runtime before release
+        env:
+          PYTHONPATH: tools:sg-module00-controller-agent-v0.1
+        run: python guardian-acceptance.py release/acceptance-results
       - name: Sign the approved artifact
         env:
           RELEASE_IDENTITY: ${{ secrets.SG_RELEASE_IDENTITY_JSON }}

@@ -26,6 +26,8 @@ Siga **um** dos caminhos abaixo. Você não precisa concluir os anteriores.
 
 Cada guia indica **onde executar**, **o que deve aparecer** e **quando parar para resolver um erro**. Os arquivos de resultado devem ser conservados para diagnóstico e recuperação.
 
+A próxima versão tem um [diagnóstico de instalação simplificado e uma matriz comum dos quatro sistemas](docs/ALINHAMENTO-QUATRO-SISTEMAS.md). Ela permanece em desenvolvimento até concluir a homologação do mesmo código em todos.
+
 ## Antes de começar
 
 - Extraia o pacote em uma pasta nova. No gerenciador de arquivos, abra essa pasta e escolha **Abrir no terminal**. Você deve encontrar `guardian.py` e a pasta `hardening`.

@@ -5,6 +5,14 @@ umask 022
 src=$(cd "$(dirname "$0")/.." && pwd)
 /usr/bin/python3 -I -c 'import cryptography, sqlite3'
 base=/opt/server-guardian-hardlinks
+# Check the existing service before switching any executable code.
+unit=/etc/systemd/system/server-guardian-persistence.service
+if [[ -d /run/systemd/system ]]; then
+    if [[ -L "$unit" ]]; then echo 'Recusado link no serviço gerenciado.' >&2; exit 2; fi
+    if [[ -e "$unit" ]]; then
+        head -n 1 "$unit" | grep -qx '# Managed by Server Guardian' || { echo 'Serviço existente não pertence ao Server Guardian.' >&2; exit 2; }
+    fi
+fi
 install -d -o root -g root -m 0755 "$base"
 if [[ ! -d /usr/local/bin ]]; then install -d -m 0755 /usr/local/bin; fi
 exec 8<"$base"
@@ -15,7 +23,7 @@ cleanup() {
 }
 trap cleanup EXIT
 chmod 0755 "$release"
-for module in sg_hardlinks p2_signed_policy p2_execution_receipts sg00_sysctl_policy sg00_sysctl_read sg00_hardening_contract sg00_control_registry control_catalog persistent_boot persistent_sysctl sysctl_selinux sysctl_engine control_broker control_entitlement controls_cli control_plans fleet_service application_probe fleet_groups fleet_report orchestrator; do
+for module in sg_hardlinks p2_signed_policy p2_execution_receipts sg00_sysctl_policy sg00_sysctl_read sg00_hardening_contract sg00_control_registry control_catalog control_migration persistent_boot persistent_sysctl sysctl_selinux sysctl_engine control_broker control_entitlement controls_cli control_plans fleet_service application_probe fleet_groups fleet_report orchestrator; do
     install -m 0644 "$src/tools/$module.py" "$release/"
 done
 for package in sg00 server_guardian_core; do
@@ -24,6 +32,9 @@ for package in sg00 server_guardian_core; do
 done
 install -m 0644 "$src/hardening/entry.py" "$release/"
 install -m 0644 "$src/hardening/controls_entry.py" "$release/"
+install -m 0644 "$src/hardening/migration_entry.py" "$release/"
+/usr/bin/python3 "$src/guardian-version.py" > "$release/product-identity.json"
+chmod 0644 "$release/product-identity.json"
 install -m 0644 "$src/hardening/server-guardian-persistence.service" "$release/boot.service"
 install -d -m 0755 "$release/controls"
 install -m 0644 "$src"/controls/SG-*.json "$release/controls/"
@@ -87,3 +98,10 @@ if [[ -d /run/systemd/system ]]; then
     systemctl daemon-reload
     systemctl enable server-guardian-persistence.service >/dev/null
 fi
+
+launcher=$(mktemp "$base/.migration.XXXXXXXX")
+printf '%s\n' '#!/bin/sh' 'exec /usr/bin/python3 -I /opt/server-guardian-hardlinks/current/migration_entry.py "$@"' >"$launcher"
+chmod 0755 "$launcher"
+mv -Tf "$launcher" "$base/sg-migrate"
+ln -sfn "$base/sg-migrate" /usr/local/bin/sg-migrate
+echo 'Instalado: /usr/local/bin/sg-migrate (migração local exige root)'

@@ -54,6 +54,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     sub = p.add_subparsers(dest="action", required=True)
     sub.add_parser("catalog")
+    sub.add_parser("version")
     check = sub.add_parser("validate")
     check.add_argument("directory", type=Path, nargs="?")
     sub.add_parser("broker")
@@ -111,6 +112,13 @@ def main():
                 else Catalog()
             )
             result = [c.declaration for c in cat.controls]
+        elif args.action == "version":
+            metadata = Path(__file__).resolve().parent / "product-identity.json"
+            if metadata.exists():
+                result = json.loads(metadata.read_text())
+            else:
+                from release_identity import identity
+                result = identity()
         elif args.action == "boot":
             from persistent_boot import enforce
             from control_broker import STATE
