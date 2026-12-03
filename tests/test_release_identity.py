@@ -12,6 +12,10 @@ def test_runtime_identity_ignores_documentation_and_detects_code_changes(tmp_pat
     first = identity(tmp_path)
     (tmp_path / 'README.md').write_text('Different documentation')
     assert identity(tmp_path) == first
+    generated = tmp_path / 'tools/build/generated.py'
+    generated.parent.mkdir()
+    generated.write_text('packaging output')
+    assert identity(tmp_path) == first
     p.write_text('x=2\n')
     assert identity(tmp_path)['runtime_sha256'] != first['runtime_sha256']
 

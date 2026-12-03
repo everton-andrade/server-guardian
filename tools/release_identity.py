@@ -15,7 +15,7 @@ def runtime_files(root=ROOT):
     for directory in RUNTIME_DIRECTORIES:
         paths.extend(p for p in (root / directory).rglob("*") if p.is_file())
     return sorted(p for p in paths if not any(
-        part in {"__pycache__", ".pytest_cache", ".git", "tests"} or part.endswith(".egg-info")
+        part in {"__pycache__", ".pytest_cache", ".git", "tests", "build", "dist", "venv", ".venv"} or part.endswith(".egg-info")
         for part in p.relative_to(root).parts
     ) and p.suffix not in {".pyc", ".zip", ".sqlite3"})
 
