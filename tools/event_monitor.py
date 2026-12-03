@@ -48,7 +48,7 @@ def main(argv=None):
     parser.add_argument('--user')
     parser.add_argument('--alert', help='ID completo do alerta a confirmar')
     parser.add_argument('--password-stdin', action='store_true', help='Leia a senha da entrada padrão; padrão: prompt protegido')
-    args = parser.parse_args(argv)
+    args = parser.parse_intermixed_args(argv)
     if not 1 <= args.limit <= 200:
         parser.error('--limit deve estar entre 1 e 200')
     if args.check and args.action != 'status':

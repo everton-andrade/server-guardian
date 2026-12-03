@@ -1,0 +1,370 @@
+[
+  {
+    "signature": "LcpVAiexQkw4nti00RQeZOnJoqg0Xv2Mmjcf7pwdMkYwplQR8DydIxPwPabpNfaaSbDnCBpk5kRO/KRKllhTCg==",
+    "protocol_version": "1.0",
+    "response_id": "c88253d4-e91d-4eb5-ac9a-cb01c5618a74",
+    "request_id": "035f2531-06d2-434c-9f2d-c917a16cc3c4",
+    "server_id": "c70cdc76-07ed-4dce-81c6-0b6b489a6282",
+    "agent_version": "0.1.0",
+    "started_at": "2026-12-03T17:55:19.354745Z",
+    "completed_at": "2026-12-03T17:55:19.421059Z",
+    "status": "success",
+    "result": {
+      "evidence_manifest": {
+        "created_at": "2026-12-03T17:55:19.392205Z",
+        "inventory_sha256": "89fc194b534c4ea51fe05d13ab20757732082b3e956af0de29940b14d92bcaf7",
+        "previous_hash": "dca469ff1706cde00223a00eb58c8ea95d500c6ce5866ab20cdda718daf54d83",
+        "request_id": "035f2531-06d2-434c-9f2d-c917a16cc3c4",
+        "schema_version": 1,
+        "sequence": 260,
+        "server_id": "c70cdc76-07ed-4dce-81c6-0b6b489a6282",
+        "signature": "vj+/jjF0zJ1cSINOzFeJ1oG1nyBQFMwHo5Bvd6NV5PkBs79qaiRbjm74A/j7SS54c5igfDsUAFwQ0wXrLM7yCQ=="
+      },
+      "inventory": {
+        "architecture": "x86_64",
+        "codename": "noble",
+        "distribution": "ubuntu",
+        "hostname": "sg-desktop",
+        "kernel": "6.8.0-151-generic",
+        "security_events": {
+          "capacity": 64,
+          "collected_at": 1796320499,
+          "coverage": {
+            "administrators": "available",
+            "files": {
+              "/etc/group": "available",
+              "/etc/passwd": "available",
+              "/etc/ssh/sshd_config": "available",
+              "/etc/sudoers": "unavailable"
+            },
+            "journal": "partial",
+            "listeners": "available"
+          },
+          "epoch": "5b6dc8a0-1fbb-493d-95bc-ea5b44cba99e",
+          "events": [
+            {
+              "at": 1796253241,
+              "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+              "kind": "sensor_started",
+              "seq": 1,
+              "subject": "sensor"
+            },
+            {
+              "at": 1796295311,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 2,
+              "subject": "127.0.0.1:55801"
+            },
+            {
+              "at": 1796295475,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 3,
+              "subject": "127.0.0.1:8766"
+            },
+            {
+              "at": 1796296111,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 4,
+              "subject": "127.0.0.1:18765"
+            },
+            {
+              "at": 1796296111,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 5,
+              "subject": "127.0.0.1:18766"
+            },
+            {
+              "at": 1796296111,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 6,
+              "subject": "127.0.0.1:5432"
+            },
+            {
+              "at": 1796296111,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 7,
+              "subject": "127.0.0.1:631"
+            },
+            {
+              "at": 1796296111,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 8,
+              "subject": "127.0.0.1:8766"
+            },
+            {
+              "at": 1796296111,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 9,
+              "subject": "[::1]:631"
+            },
+            {
+              "at": 1796296277,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 10,
+              "subject": "127.0.0.1:18765"
+            },
+            {
+              "at": 1796296278,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 11,
+              "subject": "127.0.0.1:18766"
+            },
+            {
+              "at": 1796296278,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 12,
+              "subject": "127.0.0.1:5432"
+            },
+            {
+              "at": 1796296278,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 13,
+              "subject": "127.0.0.1:631"
+            },
+            {
+              "at": 1796296278,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 14,
+              "subject": "127.0.0.1:8766"
+            },
+            {
+              "at": 1796296278,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 15,
+              "subject": "[::1]:631"
+            },
+            {
+              "at": 1796305423,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 16,
+              "subject": "127.0.0.1:18765"
+            },
+            {
+              "at": 1796305423,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 17,
+              "subject": "127.0.0.1:18766"
+            },
+            {
+              "at": 1796305423,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 18,
+              "subject": "127.0.0.1:5432"
+            },
+            {
+              "at": 1796305423,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 19,
+              "subject": "127.0.0.1:631"
+            },
+            {
+              "at": 1796305423,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 20,
+              "subject": "127.0.0.1:8766"
+            },
+            {
+              "at": 1796305423,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 21,
+              "subject": "[::1]:631"
+            },
+            {
+              "at": 1796317077,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 22,
+              "subject": "127.0.0.1:18765"
+            },
+            {
+              "at": 1796317077,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 23,
+              "subject": "127.0.0.1:18766"
+            },
+            {
+              "at": 1796317077,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 24,
+              "subject": "127.0.0.1:5432"
+            },
+            {
+              "at": 1796317077,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 25,
+              "subject": "127.0.0.1:631"
+            },
+            {
+              "at": 1796317077,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 26,
+              "subject": "127.0.0.1:8766"
+            },
+            {
+              "at": 1796317077,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 27,
+              "subject": "[::1]:631"
+            },
+            {
+              "at": 1796318142,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 28,
+              "subject": "127.0.0.1:18765"
+            },
+            {
+              "at": 1796318142,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 29,
+              "subject": "127.0.0.1:18766"
+            },
+            {
+              "at": 1796318142,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 30,
+              "subject": "127.0.0.1:5432"
+            },
+            {
+              "at": 1796318142,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 31,
+              "subject": "127.0.0.1:631"
+            },
+            {
+              "at": 1796318142,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 32,
+              "subject": "127.0.0.1:8766"
+            },
+            {
+              "at": 1796318142,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 33,
+              "subject": "[::1]:631"
+            },
+            {
+              "at": 1796318586,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 34,
+              "subject": "127.0.0.1:18765"
+            },
+            {
+              "at": 1796318586,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 35,
+              "subject": "127.0.0.1:18766"
+            },
+            {
+              "at": 1796318586,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 36,
+              "subject": "127.0.0.1:5432"
+            },
+            {
+              "at": 1796318586,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 37,
+              "subject": "127.0.0.1:631"
+            },
+            {
+              "at": 1796318586,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 38,
+              "subject": "127.0.0.1:8766"
+            },
+            {
+              "at": 1796318586,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 39,
+              "subject": "[::1]:631"
+            },
+            {
+              "at": 1796320287,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 40,
+              "subject": "127.0.0.1:18765"
+            },
+            {
+              "at": 1796320287,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 41,
+              "subject": "127.0.0.1:18766"
+            },
+            {
+              "at": 1796320287,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 42,
+              "subject": "127.0.0.1:5432"
+            },
+            {
+              "at": 1796320287,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 43,
+              "subject": "127.0.0.1:631"
+            },
+            {
+              "at": 1796320287,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 44,
+              "subject": "127.0.0.1:8766"
+            },
+            {
+              "at": 1796320287,
+              "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+              "kind": "listener_opened",
+              "seq": 45,
+              "subject": "[::1]:631"
+            }
+          ],
+          "next_seq": 46,
+          "schema": 1
+        },
+        "version": "24.04"
+      }
+    },
+    "evidence_manifest_hash": "27257d530f18cd765489c6f697b48c864555bed726056d6c782e3957d45a35f7",
+    "error": null
+  }
+]

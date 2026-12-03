@@ -1,0 +1,22 @@
+{
+  "identities": {
+    "/home/tester/controller-local-case/controller/identity.json": "8d2935d5d0b4d65674610210cb7f2317f199a6fe8f8c2aa09b4c5b8483a7b943",
+    "/home/tester/controller-local-case/controller/private.key": "d23b4d848e35846fe5f409a4f092ca6d7c35e8cfe693ff1c61eb198f479b42b2",
+    "/home/tester/controller-local-case/agent/identity.json": "cdbe1d2302e1693cd5af377a53254027d1b08c20daa7ac6ede42d63de1fca8b0",
+    "/home/tester/controller-local-case/agent/private.key": "1cf83e961f873f7932b3345a19932462266fd7f6469f270be0cb4b512b2590e5",
+    "/home/tester/agent-state/identity.json": "afd4b91d510262f48af20ec7697061658c9e35dcec67265c4b47d85ced5e217a",
+    "/home/tester/agent-state/private.key": "8e521ba84bd77edd0f2e62360930356e30fcc0176d9a59857762b8849aa3004c"
+  },
+  "sqlite_integrity_checks": [
+    "/home/tester/controller-local-case/auth.sqlite",
+    "/home/tester/controller-local-case/agent/replay.sqlite3",
+    "/home/tester/controller-local-case/agent/evidence-chain.sqlite3",
+    "/home/tester/controller-local-case/operation/security-events.sqlite",
+    "/home/tester/controller-local-case/operation/journal.sqlite",
+    "/home/tester/controller-local-case/agent/security-events/events.sqlite",
+    "/home/tester/agent-state/replay.sqlite3",
+    "/home/tester/agent-state/evidence-chain.sqlite3",
+    "/var/lib/server-guardian-hardlinks/p2-authorizations.sqlite3",
+    "/var/lib/server-guardian-hardlinks/changes.sqlite3"
+  ]
+}

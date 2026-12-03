@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "roles": [
+    {
+      "prefix": "guardian",
+      "files": 1323
+    },
+    {
+      "prefix": "guardian-controller",
+      "files": 1323
+    }
+  ]
+}

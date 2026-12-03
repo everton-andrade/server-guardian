@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "retained_r1_roles": [
+    {
+      "role": "agent",
+      "files": 1318
+    },
+    {
+      "role": "controller",
+      "files": 1318
+    }
+  ]
+}

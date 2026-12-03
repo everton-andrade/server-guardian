@@ -1,0 +1,18 @@
+{
+  "identities": {
+    "/home/tester/controller-local-case/controller/identity.json": "8d2935d5d0b4d65674610210cb7f2317f199a6fe8f8c2aa09b4c5b8483a7b943",
+    "/home/tester/controller-local-case/controller/private.key": "d23b4d848e35846fe5f409a4f092ca6d7c35e8cfe693ff1c61eb198f479b42b2",
+    "/home/tester/controller-local-case/agent/identity.json": "59073812edfc74f4cbd0f517d67ad2d7488a9315e48db8ab4325a171fef76b78",
+    "/home/tester/controller-local-case/agent/private.key": "0666ba40c53e39955814b1777cf677778d3d47712b011fa551eb48028cc2a4f5"
+  },
+  "sqlite_integrity_checks": [
+    "/home/tester/controller-local-case/auth.sqlite",
+    "/home/tester/controller-local-case/agent/replay.sqlite3",
+    "/home/tester/controller-local-case/agent/evidence-chain.sqlite3",
+    "/home/tester/controller-local-case/operation/security-events.sqlite",
+    "/home/tester/controller-local-case/operation/journal.sqlite",
+    "/home/tester/controller-local-case/agent/security-events/events.sqlite",
+    "/var/lib/server-guardian-hardlinks/p2-authorizations.sqlite3",
+    "/var/lib/server-guardian-hardlinks/changes.sqlite3"
+  ]
+}

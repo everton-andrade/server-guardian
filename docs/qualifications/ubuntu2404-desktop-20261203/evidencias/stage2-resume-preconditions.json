@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "same_recorded_boot": true,
+  "retained_old_role_manifests_match": true,
+  "provider_health": {
+    "status": "ok",
+    "simulation": true
+  },
+  "program_rollback_not_repeated": true,
+  "hardening_not_yet_applied": true,
+  "first_api_failure_preserved": "diagnostics/first-reboot-api-failure.json",
+  "root_cause_confirmed": false
+}

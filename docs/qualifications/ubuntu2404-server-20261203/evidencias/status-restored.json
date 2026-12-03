@@ -1,0 +1,187 @@
+{
+  "status": "passed",
+  "receipts": [
+    {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "status",
+        "parameter": "SG-03-DMESG@1.2.0:b8bffc22995465106335f2b64fc96277f2f9ac6666acd67ca1748f70e0cf744c:5988060ae335b2c4543f26082e33a6317bf9087c0009c8ff1bac3af0320f644c:1",
+        "request_id": "2a913c84-109d-4f28-af52-c53e3e5c4475",
+        "execution_id": "4eeb84be-7de9-4dd9-a272-4cc57a92411b",
+        "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+        "server_id": "b2876de5-7fa4-4388-868e-27a4e1415488",
+        "nonce": "b442428da3bfb45c791354c0300c732458a15318e16fb874",
+        "issued_at": "2026-12-03T13:37:40.655726Z",
+        "expires_at": "2026-12-03T13:39:10.655726Z",
+        "signature": "G9hUKTOIO/gOJmmLmEGRTOPXszHURWrrXMYwWr4vfTfXDmqu4TSmBWcwp18KDUGMvUiax/JhBYxyGwWpr/ujDg=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-DMESG",
+        "description": "Restringir acesso ao log do kernel",
+        "desired": 1,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "kernel.dmesg_restrict",
+        "privilege": "root_broker",
+        "rationale": "Limita leitura do log do kernel por usuários sem privilégios. Configuração persistente de sysctl, com backup e verificação após reinicialização.",
+        "requires_backup": true,
+        "resource": "sysctl.kernel.dmesg_restrict",
+        "reversible": true,
+        "risk": "low",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 1,
+        "value_after": 1,
+        "backup": 1,
+        "phase": "restored",
+        "boot_id": "5e214bd6-9c29-4381-a805-66d10bd849ec",
+        "transaction_boot": "0f268026-d8f6-4520-8aee-c9c9d2384ad0",
+        "persistence": {
+          "owner_id": "4eeb84be-7de9-4dd9-a272-4cc57a92411b",
+          "owner_boot": "0f268026-d8f6-4520-8aee-c9c9d2384ad0",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-DMESG.conf",
+          "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "file_matches": false,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": true,
+          "configuration_restored": true,
+          "reboot_required": false,
+          "conflicts": []
+        },
+        "executor_build": "build-35a585e3e227c50295abd3ee70b16e83ad1a7f68b6eaef9d94f940dffe7bba20",
+        "platform": {
+          "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+          "VERSION_ID": "24.04",
+          "VERSION_CODENAME": "noble",
+          "ID": "ubuntu"
+        },
+        "applicable": true,
+        "boot_receipts": [],
+        "local_recoveries": []
+      },
+      "signature": "hZ3G5hFiU4YPA1Oe/9/1JJVbezIX5aSluLkEIdMsIIrWD+kxxadssV+xtyfMqgJ16PTgq9+yQgSkHwd6mFTADQ=="
+    },
+    {
+      "schema": "sg.controls.receipt.v1",
+      "request": {
+        "schema": 1,
+        "purpose": "sg.controls.runtime.v1",
+        "operation": "status",
+        "parameter": "SG-03-HARDLINKS@1.2.0:223e5c3fe074a38db87dd5276cfd952b9868369168a0a1f246d39abec4d7e1a4:5988060ae335b2c4543f26082e33a6317bf9087c0009c8ff1bac3af0320f644c:1",
+        "request_id": "cacee17a-e697-45c4-a720-21610c0d0740",
+        "execution_id": "e7242590-6980-47f5-86a8-b5efb1f2e493",
+        "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+        "server_id": "b2876de5-7fa4-4388-868e-27a4e1415488",
+        "nonce": "7013eda1c7baacd8bee14360b2185871ab0dec4c120b8210",
+        "issued_at": "2026-12-03T13:37:42.135436Z",
+        "expires_at": "2026-12-03T13:39:12.135436Z",
+        "signature": "5aKMa1djedgm7oXprAQq5Ec3WBJ1aZUCNdCyhGdb9Wx56JF9rbf58QjE1YMQQEPQ+lOso4s41CzM1C82YjLWBg=="
+      },
+      "control": {
+        "conditions": [
+          "integer_parameter"
+        ],
+        "control_id": "SG-03-HARDLINKS",
+        "description": "Restringir criação de hardlinks",
+        "desired": 1,
+        "editions": [
+          "free",
+          "paid"
+        ],
+        "family": "sysctl",
+        "module_id": "03",
+        "parameter": "fs.protected_hardlinks",
+        "privilege": "root_broker",
+        "rationale": "Restringe links para arquivos de outros usuários. Configuração persistente de sysctl, com backup e verificação após reinicialização.",
+        "requires_backup": true,
+        "resource": "sysctl.fs.protected_hardlinks",
+        "reversible": true,
+        "risk": "low",
+        "schema_version": 1,
+        "scope": "persistent",
+        "supported_distributions": [
+          "ubuntu",
+          "debian",
+          "rocky"
+        ],
+        "supported_versions": {
+          "debian": [
+            "13"
+          ],
+          "rocky": [
+            "10.3"
+          ],
+          "ubuntu": [
+            "22.04",
+            "24.04"
+          ]
+        },
+        "version": "1.2.0"
+      },
+      "result": {
+        "value_before": 1,
+        "value_after": 1,
+        "backup": 1,
+        "phase": "restored",
+        "boot_id": "5e214bd6-9c29-4381-a805-66d10bd849ec",
+        "transaction_boot": "0f268026-d8f6-4520-8aee-c9c9d2384ad0",
+        "persistence": {
+          "owner_id": "e7242590-6980-47f5-86a8-b5efb1f2e493",
+          "owner_boot": "0f268026-d8f6-4520-8aee-c9c9d2384ad0",
+          "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-HARDLINKS.conf",
+          "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "file_matches": false,
+          "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "installed_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22",
+          "verified_after_reboot": false,
+          "restoration_verified_after_reboot": true,
+          "configuration_restored": true,
+          "reboot_required": false,
+          "conflicts": []
+        },
+        "executor_build": "build-35a585e3e227c50295abd3ee70b16e83ad1a7f68b6eaef9d94f940dffe7bba20",
+        "platform": {
+          "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+          "VERSION_ID": "24.04",
+          "VERSION_CODENAME": "noble",
+          "ID": "ubuntu"
+        },
+        "applicable": true,
+        "boot_receipts": [],
+        "local_recoveries": []
+      },
+      "signature": "ZTKO+jKkph0TCu+35JFgb8yh1FgNGp2Zdi6lpbPH8jB+PumYpU9YvScjSLyRyFinYxaflGx6tEd5uBwf8LGcDQ=="
+    }
+  ]
+}

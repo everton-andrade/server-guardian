@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "result": {
+    "results": [
+      {
+        "group": "/home/tester/controller-local-case/operation/group.json",
+        "collected": true
+      },
+      {
+        "group": "/home/tester/controller-local-case/cli-group-2.json",
+        "collected": true
+      }
+    ]
+  },
+  "scope": "Two groups and one pinned Agent in this VM, not two distinct managed machines"
+}

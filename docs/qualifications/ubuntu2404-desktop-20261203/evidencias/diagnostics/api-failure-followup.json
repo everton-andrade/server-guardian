@@ -1,0 +1,13 @@
+{
+  "order_id": "26349043-fda5-4ac5-a0fc-d03539023c64",
+  "order_status": "paid",
+  "payments": 1,
+  "payment_statuses": [
+    "approved"
+  ],
+  "services": "ExecMainStatus=0\nActiveState=active\nSubState=running\n\nExecMainStatus=0\nActiveState=active\nSubState=running\n{\"status\":\"ok\",\"simulation\":true}",
+  "expected_provider_timeout_seconds": 1,
+  "first_failure": "POST /v1/orders/26349043-fda5-4ac5-a0fc-d03539023c64/payments: expected 200, got 503",
+  "root_cause_confirmed": false,
+  "observation": "Concurrency acceptance saw one503 after cold reboot. Preserve this failure; do not widen provider timeout or weaken expected HTTP status."
+}

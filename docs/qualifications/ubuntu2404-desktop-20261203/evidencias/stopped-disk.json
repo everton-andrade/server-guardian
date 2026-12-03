@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "profile": "desktop",
+  "vm_running": false,
+  "graceful_shutdown": true,
+  "writable_disk_sha256": "79e388daf7e43a2b55e78fc944ae5e27bf798459a476ac858a37a704d54569a7",
+  "qemu_check": {
+    "image-end-offset": 384892928,
+    "total-clusters": 196608,
+    "check-errors": 0,
+    "allocated-clusters": 5447,
+    "filename": "/workspace/work/ubuntu-qualification-20261203/desktop/disk.qcow2",
+    "format": "qcow2",
+    "fragmented-clusters": 1485
+  },
+  "all_runtime_backings_persistent": true
+}

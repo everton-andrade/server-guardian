@@ -72,6 +72,9 @@ jobs:
           python docs/qualifications/debian13-cli-20261202/verificar-evidencias.py docs/qualifications/debian13-cli-20261202/evidencias --project-root . --source release/artifacts/server-guardian-sg-base-20261201-01.zip
           python docs/qualifications/debian13-cli-20261202/testar-adulteracoes.py --project-root . --source release/artifacts/server-guardian-sg-base-20261201-01.zip --output "$RUNNER_TEMP/debian-cli-negative.json"
           (cd release/downloads && sha256sum --check --quiet SHA256SUMS)
+          (cd release/artifacts && sha256sum --check --quiet SHA256SUMS)
+          python docs/qualifications/ubuntu2404-server-20261203/verificar-evidencias.py docs/qualifications/ubuntu2404-server-20261203/evidencias --source release/artifacts/server-guardian-sg-base-20261203-docs1.zip --project .
+          python docs/qualifications/ubuntu2404-desktop-20261203/verificar-evidencias.py docs/qualifications/ubuntu2404-desktop-20261203/evidencias --source release/artifacts/server-guardian-sg-base-20261203-docs1.zip --project .
 
   install-and-audit:
     if: github.event_name != 'pull_request'
