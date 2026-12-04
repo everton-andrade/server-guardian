@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "native_browser": "Epiphany",
+  "role": "reader",
+  "authenticated_active_dashboard": true,
+  "rendered_header_verified": true,
+  "graphics_adapter": "Software WebKit compositor in emulated VGA; sandbox retained",
+  "assertion": "Active Frota window, rendered header and keyboard login in the observed form",
+  "guest_loopback_only": true
+}

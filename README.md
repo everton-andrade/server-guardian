@@ -4,6 +4,10 @@
 
 **[Baixar o pacote do seu sistema](docs/VERSOES-DISPONIVEIS.md)** · [Resultados atuais e pendências Ubuntu](docs/STATUS-UBUNTU-20261203.md).
 
+## Foco atual: Debian 13
+
+O desenvolvimento está concentrado em **Debian 13 GUI e CLI**. O trabalho Ubuntu está preservado e pausado. [Confira o estado real e os relatórios](release/acceptance-results/relatorio.html): Ubuntu Server passou no escopo testado; Ubuntu Desktop continua parcial.
+
 ## Escolha como você quer testar
 
 Siga **um** dos caminhos abaixo. Você não precisa concluir os anteriores.

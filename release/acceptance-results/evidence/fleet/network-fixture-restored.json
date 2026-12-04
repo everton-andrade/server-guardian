@@ -1,0 +1,6 @@
+{
+  "status": "passed",
+  "exact_firewall_restored": true,
+  "sha256": "f7f9e8cba253dfcd0d89732dac180d8cc4b8136c71719fb71bcfb24e152dc054",
+  "temporary_destination": "10.0.2.2:32371"
+}

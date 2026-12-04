@@ -1,3 +1,11 @@
+# Candidata atual — foco Debian 13
+
+A fonte atual é [0.4.0-dev.1](../release/artifacts/server-guardian-sg-base-20261203-parity1.zip). O mesmo runtime foi testado em Debian 13 GUI/CLI e Ubuntu Server, no escopo dos cinco controles. Ubuntu Desktop permanece parcial e pausado. [Leia o relatório](../release/acceptance-results/relatorio.html) e a [decisão de foco](FOCO-DEBIAN-13.md).
+
+Esse ZIP contém diretamente a pasta de código `server-guardian`. Extraia, abra um terminal nela e execute `python3 guardian-setup.py` para conferir as dependências, sem aplicar hardening. Depois siga o guia de teste em uma máquina. A fonte foi congelada antes dos resultados; o README interno ainda descreve a homologação como pendente. Os resultados posteriores estão no relatório acima.
+
+Os pacotes abaixo são históricos, com suas fontes e limitações originais.
+
 # Pacotes para testar
 
 Escolha seu sistema e baixe o ZIP. Extraia-o, abra o relatório HTML e, para instalar, extraia também o server-guardian.zip interno e siga o README. Não há senha padrão.

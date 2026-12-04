@@ -1,0 +1,5 @@
+{
+  "before": "c8502623-33a0-4b32-8aaa-282fb6a0a6c3",
+  "after": "b50d1c9a-d2d1-401e-a31e-0934736f60b3",
+  "method": "Real guest poweroff, durable cold checkpoint, new QEMU boot"
+}

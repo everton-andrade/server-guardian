@@ -1,0 +1,23 @@
+{
+  "status": "passed_native_control_cycle",
+  "controls": 5,
+  "reboots": 3,
+  "boot_ids": [
+    "fa08268e-22b0-4539-a837-639d018534a3",
+    "5aff32e7-6272-4608-8aab-94a2c4651831",
+    "482470ff-0d6c-4ad6-9c24-d49760765dab",
+    "6c73ea59-ccdd-42c0-aacd-e1a2637aa4a3"
+  ],
+  "api_sql_checks": 28,
+  "runtime": {
+    "schema": "sg.product.v1",
+    "version": "0.4.0-dev.1",
+    "channel": "development",
+    "state_contract": "sg00-state-v1",
+    "authorization_contract": "sg.controls.runtime.v1",
+    "receipt_contract": "sg.controls.receipt.v1",
+    "catalog_version": "1.2.0",
+    "runtime_sha256": "b8dca3227cec1aa9e253297a7449f804fa6cfff72e6773dd04d7328cd9c847d4",
+    "runtime_files": 509
+  }
+}

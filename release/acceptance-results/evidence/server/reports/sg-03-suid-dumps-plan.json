@@ -1,0 +1,67 @@
+{
+  "schema": "sg.controls.migration.v1",
+  "source": "1fdc0cca-e13a-43d9-af20-c85c1cf32b71",
+  "target": "5774a691-ced9-489f-9324-4067152d5315",
+  "boot_id": "6e33832b-c377-48e1-b2b5-ce684f91d6d1",
+  "predecessor": {
+    "id": "1fdc0cca-e13a-43d9-af20-c85c1cf32b71",
+    "parameter": "fs.suid_dumpable",
+    "declaration": "{\"conditions\":[\"integer_parameter\"],\"control_id\":\"SG-03-SUID-DUMPS\",\"description\":\"Restringir dumps de processos privilegiados\",\"desired\":0,\"editions\":[\"free\",\"paid\"],\"family\":\"sysctl\",\"module_id\":\"03\",\"parameter\":\"fs.suid_dumpable\",\"privilege\":\"root_broker\",\"rationale\":\"Evita gera\u00e7\u00e3o de core dumps por execut\u00e1veis setuid ou setgid ap\u00f3s mudan\u00e7a de credenciais. Pode limitar investiga\u00e7\u00e3o de falhas e pipelines de coleta de dumps; revisar essas depend\u00eancias com o operador. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os, rede e DNSSEC n\u00e3o s\u00e3o reconfigurados.\",\"requires_backup\":true,\"resource\":\"sysctl.fs.suid_dumpable\",\"reversible\":true,\"risk\":\"medium\",\"schema_version\":1,\"scope\":\"persistent\",\"supported_distributions\":[\"ubuntu\",\"debian\"],\"supported_versions\":{\"debian\":[\"13\"],\"ubuntu\":[\"22.04\",\"24.04\"]},\"version\":\"1.1.0\"}",
+    "binding": "SG-03-SUID-DUMPS@1.1.0:44e02082a7881d683b933b06b46cf4d158a799e0b916fb02db9fc6ec9b905b83:493a5f7954124a9f9039b1ae5e593ba00d38ba0ffaff205bac7fce61d6fe6816:2",
+    "boot": "94d79d82-f136-479e-92a0-f0967a6906b8",
+    "original": 2,
+    "phase": "applied"
+  },
+  "control": {
+    "conditions": [
+      "integer_parameter"
+    ],
+    "control_id": "SG-03-SUID-DUMPS",
+    "description": "Restringir dumps de processos privilegiados",
+    "desired": 0,
+    "editions": [
+      "free",
+      "paid"
+    ],
+    "family": "sysctl",
+    "module_id": "03",
+    "parameter": "fs.suid_dumpable",
+    "privilege": "root_broker",
+    "rationale": "Evita gera\u00e7\u00e3o de core dumps por execut\u00e1veis setuid ou setgid ap\u00f3s mudan\u00e7a de credenciais. Pode limitar investiga\u00e7\u00e3o de falhas e pipelines de coleta de dumps; revisar essas depend\u00eancias com o operador. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os, rede e DNSSEC n\u00e3o s\u00e3o reconfigurados.",
+    "requires_backup": true,
+    "resource": "sysctl.fs.suid_dumpable",
+    "reversible": true,
+    "risk": "medium",
+    "schema_version": 1,
+    "scope": "persistent",
+    "supported_distributions": [
+      "ubuntu",
+      "debian",
+      "rocky"
+    ],
+    "supported_versions": {
+      "debian": [
+        "13"
+      ],
+      "rocky": [
+        "10.3"
+      ],
+      "ubuntu": [
+        "22.04",
+        "24.04"
+      ]
+    },
+    "version": "1.2.0"
+  },
+  "original_file": null,
+  "installed_file": {
+    "body": "# Managed by Server Guardian\nfs.suid_dumpable = 0\n",
+    "mode": 420
+  },
+  "binding": "SG-03-SUID-DUMPS@1.2.0:48859b9f2f13f97a3f0599407259e985a763c7c63d65fa1b6368c785293bc62c:493a5f7954124a9f9039b1ae5e593ba00d38ba0ffaff205bac7fce61d6fe6816:2",
+  "value_before": 0,
+  "value_after": 0,
+  "backup": 2,
+  "runtime_changed": false,
+  "file_changed": false
+}

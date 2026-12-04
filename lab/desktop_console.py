@@ -38,21 +38,23 @@ class Console:
             if "return" in reply:
                 return reply["return"]
 
-    def keys(self, *keys):
+    def keys(self, *keys, delay=0.15):
+        if not 0.05 <= delay <= 2:
+            raise ValueError("Key delay must be between 0.05 and 2 seconds")
         def events(down):
             ordered = keys if down else reversed(keys)
             return dict(events=[dict(type="key", data=dict(
                 down=down, key=dict(type="qcode", data=key))) for key in ordered])
         self.execute("input-send-event", events(True))
         try:
-            time.sleep(0.15)
+            time.sleep(delay)
         finally:
             # Timed send-key releases use the emulated clock and can merge
             # repeated characters when a TCG guest is busy. Release explicitly.
             self.execute("input-send-event", events(False))
-        time.sleep(0.15)
+        time.sleep(delay)
 
-    def type_text(self, text):
+    def type_text(self, text, delay=0.15):
         plain = {" ": "spc", "-": "minus", ".": "dot", "/": "slash", "=": "equal",
                  ";": "semicolon", "'": "apostrophe", ",": "comma", "_": "minus",
                  ":": "semicolon", "!": "1", "@": "2", "?": "slash"}
@@ -61,7 +63,7 @@ class Console:
             key = plain.get(character, character.lower())
             if not (character.isascii() and (character.isalnum() or character in plain)):
                 raise ValueError("Console input requires a supported ASCII character")
-            self.keys(*(["shift", key] if character.isupper() or character in shifted else [key]))
+            self.keys(*(["shift", key] if character.isupper() or character in shifted else [key]), delay=delay)
 
     def screenshot(self, path):
         path = Path(path).resolve()

@@ -1,0 +1,8 @@
+Instalado: /usr/local/bin/sg-hardlinks
+Instalado: /usr/local/bin/sg-controls
+Instalado: /usr/local/bin/sg-migrate (migração local exige root)
+Server Guardian 0.4.0-dev.1
+Sistema: ubuntu 24.04
+Pronto para instalar.
+A instalação do código não aplica controles nem troca identidades.
+Instalação concluída. Próximo passo: docs/TESTE-UMA-MAQUINA.md (preparar identidade e revisar um controle).

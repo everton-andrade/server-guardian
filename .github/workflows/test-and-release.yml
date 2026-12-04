@@ -77,9 +77,11 @@ jobs:
           (cd release/artifacts && sha256sum --check --quiet SHA256SUMS)
           python docs/qualifications/ubuntu2404-server-20261203/verificar-evidencias.py docs/qualifications/ubuntu2404-server-20261203/evidencias --source release/artifacts/server-guardian-sg-base-20261203-docs1.zip --project .
           python docs/qualifications/ubuntu2404-desktop-20261203/verificar-evidencias.py docs/qualifications/ubuntu2404-desktop-20261203/evidencias --source release/artifacts/server-guardian-sg-base-20261203-docs1.zip --project .
+          python -m lab.verify_parity release/acceptance-results/evidence --source release/artifacts/server-guardian-sg-base-20261203-parity1.zip --allow-pending
+          python guardian-acceptance.py release/acceptance-results --allow-pending
 
   install-and-audit:
-    if: github.event_name != 'pull_request'
+    if: github.event_name == 'workflow_dispatch'
     strategy:
       matrix:
         runner: [ubuntu-22.04, ubuntu-24.04]
@@ -118,6 +120,7 @@ jobs:
 
   package:
     needs: [test, install-and-audit, reference-api, published-evidence]
+    if: ${{ !cancelled() && needs.test.result == 'success' && needs.reference-api.result == 'success' && needs.published-evidence.result == 'success' && (needs.install-and-audit.result == 'success' || needs.install-and-audit.result == 'skipped') }}
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
@@ -152,7 +155,9 @@ jobs:
       - name: Require native parity of this exact runtime before release
         env:
           PYTHONPATH: tools:sg-module00-controller-agent-v0.1
-        run: python guardian-acceptance.py release/acceptance-results
+        run: |
+          python -c 'import json, os; p=json.load(open("release/product.json")); assert os.environ["GITHUB_REF_NAME"] == "v" + p["version"], "Tag differs from product version"'
+          python guardian-acceptance.py release/acceptance-results
       - name: Sign the approved artifact
         env:
           RELEASE_IDENTITY: ${{ secrets.SG_RELEASE_IDENTITY_JSON }}

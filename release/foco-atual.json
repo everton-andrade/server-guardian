@@ -1,0 +1,14 @@
+{
+  "active_profiles": [
+    "debian13-desktop",
+    "debian13-cli"
+  ],
+  "paused_profiles": [
+    "ubuntu2404-server",
+    "ubuntu2404-desktop"
+  ],
+  "ubuntu_desktop_status": "partial",
+  "automatic_vm_tests": false,
+  "report": "release/acceptance-results/relatorio.html",
+  "private_vm_images_in_git": false
+}
