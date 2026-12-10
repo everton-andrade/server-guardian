@@ -2,7 +2,7 @@
   "schema": "sg.dev-state.v1",
   "version": "0.4.0-dev.15",
   "checkout": {
-    "head": "1374d8d5a4bd89414709ef1950a0ac47d6566d37",
+    "head": "cd177f5870b8a15e0ccbd868a2deb7dc731cfaf8",
     "code_fingerprint": "2d5c8a9849ed8d4abf4cd7dd40132b1118ebc257d67456896e8dcc44d749f38b",
     "files": 1152,
     "scope": "Tracked/untracked non-ignored code, tests and configuration; excludes docs, evidence and generated state"
@@ -16,19 +16,9 @@
   "saas": "Systems and SaaS share Platform. Response handles internal incident triage through Platform. Accounts/fleet CLI and local training web UI implemented; approved exercises, private capture and SMTP adapter. Public network deployment, external mail pilot and billing not qualified",
   "tests": [
     {
-      "summary": "docs/qualifications/current-checks/summary.json",
-      "status": "passed",
-      "counts": {
-        "passed": 2084,
-        "failed": 0,
-        "errors": 0,
-        "skipped": 3
-      },
-      "code_matches": false,
-      "selection": [
-        "FULL"
-      ],
-      "scope": "Observed local test artifacts, not native/physical acceptance or independent attestation"
+      "summary": "docs/qualifications/debian13-blocos/regressao-integrada/summary.json",
+      "status": "unavailable_or_changed",
+      "code_matches": false
     }
   ],
   "next_steps": [
