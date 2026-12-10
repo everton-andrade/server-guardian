@@ -1,0 +1,6 @@
+{
+  "status": "passed",
+  "method": "Graceful guest systemctl poweroff",
+  "qemu_stopped": true,
+  "private_disks_preserved": true
+}

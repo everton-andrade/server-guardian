@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "owned_readonly_archive_readers_stopped": [
+    "base",
+    "overlay",
+    "checkpoint-db2449926cec",
+    "checkpoint-6a22bfba1639"
+  ],
+  "images_deleted": 0,
+  "ubuntu_images_created": 0
+}

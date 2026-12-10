@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "storage": "sg.training.sqlite.v1",
+  "report": "sg.training.report.v1",
+  "comparison": "sg.training.comparison.v1",
+  "interface": "existing sg.saas.cli.v1 plus local web forms",
+  "invariants": [
+    "Existing SaaS authentication, account hashing and organization authorization are reused",
+    "No Agent installation, broker operations or credential collection for exercises",
+    "Admin approves the exact audience, schedule, frozen template and delivery mode",
+    "Default capture accepts reserved .test/.invalid recipients and never sends externally",
+    "SMTP requires a private explicitly enabled allowlist configuration and verified TLS certificates; domain/authorization references are declarations, not automatic verification",
+    "Accepted SMTP submission is never reported as confirmed inbox delivery",
+    "Uncertain submissions are not retried; local interrupted capture is idempotent",
+    "GET visits are unclassified and never automatically attributed as human failures",
+    "Public actions require expiring per-message capabilities and single-use form nonces; link possession is not person authentication",
+    "Local UI is loopback-only; a configured HTTPS proxy origin serves only its own tenant exercise routes, never admin routes",
+    "Aggregate reports omit participant addresses and capability tokens; individual reports and local capture viewer require admin role",
+    "Retention/forget remove active records and local payloads, not forensic traces or external backups",
+    "Recovery rehearsal copies SQLite/workspaces/local mail in isolation and never replays deliveries",
+    "Public deployment, real delivery, provider webhooks and native OS dev7 qualification remain separate evidence gates"
+  ],
+  "limits": {"people_per_organization": 1000, "campaigns_per_organization": 200, "people_per_campaign": 500, "jobs_per_organization": 10000, "runs": 12, "accepted_per_organization_day": 100, "minimum_person_interval_days": 7, "retention_days": 90}
+}

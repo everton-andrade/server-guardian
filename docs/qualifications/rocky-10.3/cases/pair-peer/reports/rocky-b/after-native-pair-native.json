@@ -1,0 +1,6 @@
+{
+  "stage": "after-native-pair",
+  "selinux": "Enforcing",
+  "crypto_policy": "DEFAULT",
+  "boot_id": "2ff771a0-ded6-4b1f-86d4-b28b51ce19db"
+}

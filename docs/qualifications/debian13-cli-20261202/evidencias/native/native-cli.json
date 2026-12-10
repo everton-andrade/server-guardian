@@ -1,0 +1,195 @@
+{
+  "status": "passed",
+  "records": [
+    {
+      "test": "no_display_variables",
+      "status": "passed"
+    },
+    {
+      "test": "multi_user_target",
+      "status": "passed"
+    },
+    {
+      "test": "graphical_target_inactive",
+      "status": "passed"
+    },
+    {
+      "test": "gnome_shell_absent",
+      "status": "passed"
+    },
+    {
+      "test": "web_dashboard_absent",
+      "status": "passed"
+    },
+    {
+      "test": "controller-once_exit",
+      "status": "passed",
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "test": "both_groups_collected",
+      "status": "passed"
+    },
+    {
+      "test": "controller-once_exit",
+      "status": "passed",
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "test": "status_exit",
+      "status": "passed",
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "test": "human_status",
+      "status": "passed"
+    },
+    {
+      "test": "status_exit",
+      "status": "passed",
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "test": "pinned_machine_identity",
+      "status": "passed"
+    },
+    {
+      "test": "status_exit",
+      "status": "passed",
+      "expected": 2,
+      "actual": 2
+    },
+    {
+      "test": "status_check_detects_attention",
+      "status": "passed"
+    },
+    {
+      "test": "alerts_exit",
+      "status": "passed",
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "test": "genuine_open_alert",
+      "status": "passed"
+    },
+    {
+      "test": "alerts_exit",
+      "status": "passed",
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "test": "human_alert_id_and_advice",
+      "status": "passed"
+    },
+    {
+      "test": "events_exit",
+      "status": "passed",
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "test": "event_filter",
+      "status": "passed"
+    },
+    {
+      "test": "export_exit",
+      "status": "passed",
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "test": "legacy_export_compatible",
+      "status": "passed"
+    },
+    {
+      "test": "ack_exit",
+      "status": "passed",
+      "expected": 3,
+      "actual": 3
+    },
+    {
+      "test": "reader_cannot_ack",
+      "status": "passed"
+    },
+    {
+      "test": "ack_exit",
+      "status": "passed",
+      "expected": 3,
+      "actual": 3
+    },
+    {
+      "test": "native_protected_prompt",
+      "status": "passed"
+    },
+    {
+      "test": "password_not_echoed",
+      "status": "passed"
+    },
+    {
+      "test": "ack_exit",
+      "status": "passed",
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "test": "idempotent_ack",
+      "status": "passed"
+    },
+    {
+      "test": "attributed_ack",
+      "status": "passed"
+    },
+    {
+      "test": "cli_sessions_closed",
+      "status": "passed"
+    },
+    {
+      "test": "denied_reader_audited",
+      "status": "passed"
+    }
+  ],
+  "status_document": {
+    "schema": 1,
+    "action": "status",
+    "generated_at": 1796234235,
+    "machines": [
+      {
+        "server": "a848f8dc-82cc-4426-936d-c8029704471b",
+        "name": "debian-local",
+        "epoch": "585658ce-ee03-4a5b-b21b-18bef34577ee",
+        "seq": 8,
+        "collected": 1796234230,
+        "contact": 1796234234,
+        "status": "received",
+        "coverage": {
+          "administrators": "available",
+          "files": {
+            "/etc/group": "available",
+            "/etc/passwd": "available",
+            "/etc/ssh/sshd_config": "available",
+            "/etc/sudoers": "unavailable"
+          },
+          "journal": "available",
+          "listeners": "available"
+        },
+        "fresh": true
+      }
+    ],
+    "open_alerts": 2,
+    "attention_required": true,
+    "retention": {
+      "events_days": 7,
+      "events_max": 10000,
+      "alerts_days": 30,
+      "alerts_max": 2000,
+      "agent_events_max": 64
+    }
+  },
+  "scope": "Two groups on one pinned Agent in the fresh headless Debian 13 genericcloud VM; not a minimal ISO installation or multi-VM test"
+}

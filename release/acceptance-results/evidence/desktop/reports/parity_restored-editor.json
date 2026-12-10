@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "normal_user": true,
+  "typing_key_delay_seconds": 0.35,
+  "selection_key_delay_seconds": 0.5,
+  "clipboard_used": false,
+  "exact_saved_bytes": true,
+  "boot_id": "c8502623-33a0-4b32-8aaa-282fb6a0a6c3"
+}

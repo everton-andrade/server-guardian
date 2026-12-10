@@ -1,0 +1,30 @@
+{
+  "status": "resolved",
+  "corrections": [
+    {
+      "status": "corrected",
+      "cause": "Lab tar transfer created parent with default 0755; Auth correctly refused it",
+      "solution": "Set operator directory to 0700; kept authentication permission guard unchanged",
+      "product_code_modified": false
+    },
+    {
+      "status": "corrected",
+      "cause": "Official cloud image initially activated graphical.target without installing graphical packages; set-default changes next boot only",
+      "solution": "Isolated multi-user.target before native CLI checks; actual API remains active",
+      "product_code_modified": false
+    },
+    {
+      "status": "corrected",
+      "cause": "New stage055 was added while worker held an older stage-list snapshot; stage060 dependency guard blocked it before any native security probe",
+      "solution": "After055 passed, queued dependent stages again in sorted order; kept all assertions",
+      "product_code_modified": false
+    },
+    {
+      "status": "corrected",
+      "cause": "The QA probe assumed sysctl was in the unprivileged PATH; Debian places it under sbin. Product broker already worked.",
+      "solution": "Read the same procfs numeric sysctl directly for the read-only before/after probe; kept all broker checks.",
+      "product_code_modified": false
+    }
+  ],
+  "product_code_modified": false
+}

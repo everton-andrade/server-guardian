@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "fresh_connection": true,
+  "signature_and_manifest_verified": true,
+  "administrative_access_verified": false,
+  "fleet_inventory_verified": true,
+  "inventory_sections": [
+    "access_diagnostics",
+    "architecture",
+    "codename",
+    "distribution",
+    "fleet",
+    "hostname",
+    "integrity_diagnostics",
+    "kernel",
+    "listener_diagnostics",
+    "maintenance",
+    "security_configuration",
+    "version"
+  ],
+  "scope": "Installed dev6 Agent through real pinned SSH, fresh connection, verified response and manifest. Agent process remains unprivileged; administrative recovery not claimed.",
+  "fleet_inventory_requested": true,
+  "fixture_configuration": {
+    "before_sha256": "5599b68165a2014313039bc4c045744a0a1954103979db7eecf97a6869ab7322",
+    "after_sha256": "acb6aaecb7842b7c2d63dd9ccdc61e279c8838576ba08551c20b545509e6d0c1",
+    "change": "Static SG_FLEET_INVENTORY=1 on existing owned forced-command launcher; no new commands or trust entries",
+    "private_backup_preserved": true
+  },
+  "prior_fixture_missing_sections": [
+    "fleet",
+    "access_diagnostics",
+    "integrity_diagnostics"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "status": "passed",
+  "mode": "blocos",
+  "controls": [
+    "SG-03-DMESG",
+    "SG-03-FIFOS",
+    "SG-03-HARDLINKS",
+    "SG-03-KPTR",
+    "SG-03-SUID-DUMPS"
+  ],
+  "units": 3,
+  "apply_reboots": [
+    {
+      "before": "71614e3d-3621-4f34-8fab-e1ff3c15246d",
+      "after": "3f5b6f6a-8a09-429d-b6c9-bc5bc1963601",
+      "kernel": "6.12.118+deb13-amd64",
+      "graphical_login": {
+        "status": "passed",
+        "username": "sgdesktop",
+        "via": "Observed GDM password form and QMP keyboard",
+        "password_exported": false
+      }
+    },
+    {
+      "before": "3f5b6f6a-8a09-429d-b6c9-bc5bc1963601",
+      "after": "838c3a9d-d6da-456c-a540-70dcc304c497",
+      "kernel": "6.12.118+deb13-amd64",
+      "graphical_login": {
+        "status": "passed",
+        "username": "sgdesktop",
+        "via": "Observed GDM password form and QMP keyboard",
+        "password_exported": false
+      }
+    },
+    {
+      "before": "838c3a9d-d6da-456c-a540-70dcc304c497",
+      "after": "c3b62bea-64b8-4b46-80c0-8c65e4a98b1a",
+      "kernel": "6.12.118+deb13-amd64",
+      "graphical_login": {
+        "status": "passed",
+        "username": "sgdesktop",
+        "via": "Observed GDM password form and QMP keyboard",
+        "password_exported": false
+      }
+    }
+  ],
+  "recovery_reboot": {
+    "before": "c3b62bea-64b8-4b46-80c0-8c65e4a98b1a",
+    "after": "0ffef158-bb88-4519-bf6d-a81cf09a2503",
+    "kernel": "6.12.118+deb13-amd64",
+    "graphical_login": {
+      "status": "passed",
+      "username": "sgdesktop",
+      "via": "Observed GDM password form and QMP keyboard",
+      "password_exported": false
+    }
+  },
+  "native_before": {
+    "kernel.dmesg_restrict": 1,
+    "fs.protected_fifos": 1,
+    "fs.protected_hardlinks": 1,
+    "kernel.kptr_restrict": 0,
+    "fs.suid_dumpable": 0
+  },
+  "native_after": {
+    "kernel.dmesg_restrict": 1,
+    "fs.protected_fifos": 1,
+    "fs.protected_hardlinks": 1,
+    "kernel.kptr_restrict": 0,
+    "fs.suid_dumpable": 0
+  },
+  "baseline": "Same prepared GNOME VM, verified native values and no installed control policy before each mode; historical lab journals retained",
+  "group_scope": "One native Desktop target; not a multi-VM group qualification"
+}

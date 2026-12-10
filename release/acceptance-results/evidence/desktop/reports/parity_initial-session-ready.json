@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "criterion": "GNOME imported WAYLAND_DISPLAY into actual user service environment",
+  "attempts": [
+    1,
+    0
+  ],
+  "boot_id": "14b1e32a-5b53-4014-89fe-82cae74b62fb"
+}

@@ -1,0 +1,8 @@
+{
+  "status": "passed_core_with_supplemental_gui_failure",
+  "same_recorded_boot": true,
+  "rollback_receipts": 5,
+  "api_checks": 7,
+  "gui_failure": "diagnostics/gui-keyboard-save-mismatch.json",
+  "gui_case_not_claimed_as_passed": true
+}

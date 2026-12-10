@@ -1,0 +1,14 @@
+{
+  "status": "partial_paused_by_user",
+  "native": true,
+  "profile": "ubuntu2404-desktop",
+  "source_sha256": "2059186c6cd8402fa6fd5f66d806b49b701399852405dbb92d0696880a2e4259",
+  "runtime_sha256": "b8dca3227cec1aa9e253297a7449f804fa6cfff72e6773dd04d7328cd9c847d4",
+  "completed_checkpoint_phases": 3,
+  "pending": [
+    "final graphical phase",
+    "final authorization/replay campaign",
+    "consolidated acceptance"
+  ],
+  "note": "Final control and API checks recorded; final campaign not qualified. Raw reports retained for review."
+}

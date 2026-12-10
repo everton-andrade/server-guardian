@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "result": {
+    "status": "previous_code_activated",
+    "state_restored": false
+  },
+  "private_state_preserved_exactly": true
+}

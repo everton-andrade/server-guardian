@@ -1,0 +1,363 @@
+{
+  "schema_version": 1,
+  "report_id": "fbb2d8c7-42b1-4362-abdc-7a23d968a375",
+  "generated_at": "2026-11-29T21:05:03.618999+00:00",
+  "group_id": "eb2f6d78-44a9-5e54-9a66-6bcf0e3afe55",
+  "group": "fresh-debian13-cli",
+  "machines": [
+    {
+      "name": "debian13-cli",
+      "server_id": "531ac1b8-f23b-4284-9d8c-94b8c7c839b4",
+      "history": [
+        {
+          "time": "2026-11-29T20:52:12.049358Z",
+          "status": "success",
+          "run_id": "c7dd8e24-b901-40ba-9bc8-cc29374c7209",
+          "changes": null,
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T20:56:40.017679Z",
+          "status": "success",
+          "run_id": "daa38acb-43eb-4a4a-997e-fe7fabc7f7d9",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T20:57:59.050543Z",
+          "status": "success",
+          "run_id": "0aeb0347-88fd-45b1-b66a-c5bc1dccdeff",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T21:00:14.290134Z",
+          "status": "success",
+          "run_id": "c5a9c447-0082-4fd4-b418-69a8df7894fe",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T21:00:48.481224Z",
+          "status": "success",
+          "run_id": "c4e2237a-8044-40c8-a3c4-14b355b003b2",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T21:02:47.751129Z",
+          "status": "success",
+          "run_id": "967f8a47-3acf-4d93-9dd0-d3500656c048",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T21:05:03.605729Z",
+          "status": "success",
+          "run_id": "94de39f0-0e7b-41ee-b77e-7973d228d64a",
+          "changes": {},
+          "coverage": {}
+        }
+      ],
+      "status": "current",
+      "last_verified_contact": "2026-11-29T21:05:03.605729Z",
+      "last_verified_audit": "2026-11-29T21:05:03.605729Z",
+      "agent_version": "0.1.0"
+    }
+  ],
+  "rounds": [
+    {
+      "run_id": "c7dd8e24-b901-40ba-9bc8-cc29374c7209",
+      "phase": "before",
+      "time": "2026-11-29T20:52:06.788770Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "daa38acb-43eb-4a4a-997e-fe7fabc7f7d9",
+      "phase": "before",
+      "time": "2026-11-29T20:56:37.649340Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "0aeb0347-88fd-45b1-b66a-c5bc1dccdeff",
+      "phase": "before",
+      "time": "2026-11-29T20:57:56.551645Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "c5a9c447-0082-4fd4-b418-69a8df7894fe",
+      "phase": "before",
+      "time": "2026-11-29T21:00:11.139260Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "c4e2237a-8044-40c8-a3c4-14b355b003b2",
+      "phase": "before",
+      "time": "2026-11-29T21:00:46.087452Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "967f8a47-3acf-4d93-9dd0-d3500656c048",
+      "phase": "before",
+      "time": "2026-11-29T21:02:43.704919Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "94de39f0-0e7b-41ee-b77e-7973d228d64a",
+      "phase": "before",
+      "time": "2026-11-29T21:05:00.569421Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    }
+  ],
+  "recoveries": [],
+  "catalog": [
+    {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-DMESG",
+      "description": "Restringir acesso ao log do kernel",
+      "desired": 1,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "kernel.dmesg_restrict",
+      "privilege": "root_broker",
+      "rationale": "Limita leitura do log do kernel por usuários sem privilégios. Configuração persistente de sysctl, com backup e verificação após reinicialização.",
+      "requires_backup": true,
+      "resource": "sysctl.kernel.dmesg_restrict",
+      "reversible": true,
+      "risk": "low",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-FIFOS",
+      "description": "Restringir abertura insegura de FIFOs em diretórios compartilhados",
+      "desired": 2,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.protected_fifos",
+      "privilege": "root_broker",
+      "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usuário em diretórios sticky graváveis pelo grupo ou por todos. Pode afetar aplicações que compartilham FIFOs nesses diretórios; revisar IPC antes da aprovação. Configuração persistente de sysctl, com backup e recuperação; serviços e rede não são reconfigurados.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.protected_fifos",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-HARDLINKS",
+      "description": "Restringir criação de hardlinks",
+      "desired": 1,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.protected_hardlinks",
+      "privilege": "root_broker",
+      "rationale": "Restringe links para arquivos de outros usuários. Configuração persistente de sysctl, com backup e verificação após reinicialização.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.protected_hardlinks",
+      "reversible": true,
+      "risk": "low",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-KPTR",
+      "description": "Restringir exposição de endereços do kernel",
+      "desired": 2,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "kernel.kptr_restrict",
+      "privilege": "root_broker",
+      "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Configuração persistente, com backup e recuperação pelo journal; a restauração após outro boot exige nova reinicialização e conferência.",
+      "requires_backup": true,
+      "resource": "sysctl.kernel.kptr_restrict",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-SUID-DUMPS",
+      "description": "Restringir dumps de processos privilegiados",
+      "desired": 0,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.suid_dumpable",
+      "privilege": "root_broker",
+      "rationale": "Evita geração de core dumps por executáveis setuid ou setgid após mudança de credenciais. Pode limitar investigação de falhas e pipelines de coleta de dumps; revisar essas dependências com o operador. Configuração persistente de sysctl, com backup e recuperação; serviços, rede e DNSSEC não são reconfigurados.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.suid_dumpable",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    }
+  ],
+  "hardening_runs": []
+}

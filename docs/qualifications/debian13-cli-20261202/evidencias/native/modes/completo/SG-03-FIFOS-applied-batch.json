@@ -1,0 +1,645 @@
+{
+  "id": "7352e64a-1ffd-4892-875c-bd68b871074f",
+  "group_id": "aa2f1ec4-0e84-59ba-8e30-1b195c955de7",
+  "plan": {
+    "schema": "sg.control-plan.v1",
+    "id": "7352e64a-1ffd-4892-875c-bd68b871074f",
+    "group_id": "aa2f1ec4-0e84-59ba-8e30-1b195c955de7",
+    "group": "Debian native local Controller",
+    "created_at": "2026-12-02T17:58:09.642119Z",
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-FIFOS",
+      "description": "Restringir abertura insegura de FIFOs em diretórios compartilhados",
+      "desired": 2,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.protected_fifos",
+      "privilege": "root_broker",
+      "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usuário em diretórios sticky graváveis pelo grupo ou por todos. Pode afetar aplicações que compartilham FIFOs nesses diretórios; revisar IPC antes da aprovação. Configuração persistente de sysctl, com backup e recuperação; serviços e rede não são reconfigurados.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.protected_fifos",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "configuration_hash": "dbcf8d8c35f19aeb943f40ba7fc7741cde416570734251a3784efab56f3c0e55",
+    "approved_checks_hash": "5c47e47ac3484534bf5fa6e1d332e2a3b9d75b32fac950a14328ef49084343ab",
+    "registry_hash": "1584e9f5ae446c18d072a912b897a5b67fd558876f9b23580ba61a110e207491",
+    "pilot": "debian-local",
+    "targets": [
+      {
+        "name": "debian-local",
+        "transaction_id": "5cb0aea0-9bea-4de7-ba45-0c901b0b338a",
+        "broker_id": "4eaada90-87d5-4cc5-9607-5c96a28a1882",
+        "initial": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "status",
+            "parameter": "SG-03-FIFOS@1.2.0:73e42497d98ada399c24ebccff6bb6e3df02edb45911bb7743efb7b12140e716:0000000000000000000000000000000000000000000000000000000000000000:any",
+            "request_id": "3f542cb7-cfc6-4950-ab73-4fb698cf85f4",
+            "execution_id": "5cb0aea0-9bea-4de7-ba45-0c901b0b338a",
+            "controller_id": "de204a99-6cd9-41ef-b87c-9ede4bc0bbaa",
+            "server_id": "4eaada90-87d5-4cc5-9607-5c96a28a1882",
+            "nonce": "7e68f4380944bc0a0abbd21314dbfa5f804622eb320c4a18",
+            "issued_at": "2026-12-02T17:58:07.990538Z",
+            "expires_at": "2026-12-02T17:59:37.990538Z",
+            "signature": "HhQmSPhSx+yX/FRI4LJLBvC8ogtbm3cO+zfBf9zcAzWMEeCMm0fEROPCM163jKasDdPpsAFgI6PTz+g7W9+sDQ=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-FIFOS",
+            "description": "Restringir abertura insegura de FIFOs em diretórios compartilhados",
+            "desired": 2,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "fs.protected_fifos",
+            "privilege": "root_broker",
+            "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usuário em diretórios sticky graváveis pelo grupo ou por todos. Pode afetar aplicações que compartilham FIFOs nesses diretórios; revisar IPC antes da aprovação. Configuração persistente de sysctl, com backup e recuperação; serviços e rede não são reconfigurados.",
+            "requires_backup": true,
+            "resource": "sysctl.fs.protected_fifos",
+            "reversible": true,
+            "risk": "medium",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 1,
+            "value_after": 1,
+            "backup": null,
+            "phase": "unknown",
+            "boot_id": "f40bd710-a7e6-47e2-accb-7f58856aaab2",
+            "transaction_boot": null,
+            "persistence": {
+              "owner_id": null,
+              "owner_boot": null,
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-FIFOS.conf",
+              "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "file_matches": false,
+              "original_sha256": null,
+              "installed_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": false,
+              "configuration_restored": false,
+              "reboot_required": false,
+              "conflicts": [
+                {
+                  "file": "/usr/lib/sysctl.d/50-default.conf",
+                  "line": 56,
+                  "value": "1",
+                  "blocking": false
+                },
+                {
+                  "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-FIFOS.conf",
+                  "line": 1,
+                  "value": "1",
+                  "blocking": false
+                }
+              ]
+            },
+            "executor_build": "build-35a585e3e227c50295abd3ee70b16e83ad1a7f68b6eaef9d94f940dffe7bba20",
+            "platform": {
+              "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+              "VERSION_ID": "13",
+              "VERSION_CODENAME": "trixie",
+              "ID": "debian"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "nunrTJoXmiLMzsyYEwLru0PLY2sD5JtCHNMXqqVh0Ei4OUdqAMaeWjF5Uxvtey4Fu+61iYwy6XPjDL1Y5YeQBg=="
+        },
+        "edition": "free",
+        "decision": "apply"
+      }
+    ],
+    "plan_hash": "33d3953ad20482f9d90f13f5d701f4d8031307665d9cdd5b2409e1cee5d84dab"
+  },
+  "status": "pending_reboot",
+  "actor": "campaign",
+  "time": "2026-12-02T17:58:41.718148Z",
+  "steps": [
+    {
+      "target": "debian-local",
+      "status": "pending_reboot",
+      "detail": {
+        "before": [
+          {
+            "name": "DNS local",
+            "passed": true
+          },
+          {
+            "name": "API PostgreSQL pronta",
+            "passed": true
+          },
+          {
+            "name": "Agent autenticado",
+            "passed": true,
+            "signed_response": {
+              "signature": "+1OoHK4DwFIO6InE4ZNqh/mGrWgPkl+2DHlFZHeZk3/ob3Is4MMmEnGZsVM92kWablD5QSuu1SXoVz2GUU4uAw==",
+              "protocol_version": "1.0",
+              "response_id": "780ba7b6-b80c-47ac-a953-0c6648cf02af",
+              "request_id": "82de81e5-7afa-4c6a-a619-1dddf244a596",
+              "server_id": "a848f8dc-82cc-4426-936d-c8029704471b",
+              "agent_version": "0.1.0",
+              "started_at": "2026-12-02T17:58:43.749403Z",
+              "completed_at": "2026-12-02T17:58:43.788318Z",
+              "status": "success",
+              "result": {
+                "evidence_manifest": {
+                  "created_at": "2026-12-02T17:58:43.776107Z",
+                  "inventory_sha256": "dd6cb1bc08ec06266ac6586704f110e659ab4c6c92cf29f5ae61f547186f750e",
+                  "previous_hash": "2e370f703f1d81918bf5a29de23cb16082fd7d6fef89c7dbd570ed44f49cd28f",
+                  "request_id": "82de81e5-7afa-4c6a-a619-1dddf244a596",
+                  "schema_version": 1,
+                  "sequence": 17,
+                  "server_id": "a848f8dc-82cc-4426-936d-c8029704471b",
+                  "signature": "iXKj/sqyO9r2oBXa1OUyLk1yxP07j+eTs39cr7DDVC7yIGFwpeA6QxHOCj+UjhFxoUT9fH7p+cBHqu5JC8hHBw=="
+                },
+                "inventory": {
+                  "architecture": "x86_64",
+                  "codename": "trixie",
+                  "distribution": "debian",
+                  "hostname": "sg-debian13-cli",
+                  "kernel": "6.12.118+deb13-cloud-amd64",
+                  "security_events": {
+                    "capacity": 64,
+                    "collected_at": 1796234310,
+                    "coverage": {
+                      "administrators": "available",
+                      "files": {
+                        "/etc/group": "available",
+                        "/etc/passwd": "available",
+                        "/etc/ssh/sshd_config": "available",
+                        "/etc/sudoers": "unavailable"
+                      },
+                      "journal": "partial",
+                      "listeners": "available"
+                    },
+                    "epoch": "585658ce-ee03-4a5b-b21b-18bef34577ee",
+                    "events": [
+                      {
+                        "at": 1796234137,
+                        "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                        "kind": "sensor_started",
+                        "seq": 1,
+                        "subject": "sensor"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 2,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 3,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 4,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 5,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233689,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 6,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796234191,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 7,
+                        "subject": "127.0.0.1:60057"
+                      },
+                      {
+                        "at": 1796234230,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 8,
+                        "subject": "127.0.0.1:46175"
+                      }
+                    ],
+                    "next_seq": 9,
+                    "schema": 1
+                  },
+                  "version": "13"
+                }
+              },
+              "evidence_manifest_hash": "5a8a71bb4ea3de3ce63e07eddcd8b78b67925989eba5a7165b1159c7ec3f6f7b",
+              "error": null
+            },
+            "agent_public": {
+              "id": "a848f8dc-82cc-4426-936d-c8029704471b",
+              "public_key": "sBZzztBUNlV17wIgertS5kOUS1ykawTScDEFeTSGlXo=",
+              "role": "agent"
+            }
+          }
+        ],
+        "preflight": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "status",
+            "parameter": "SG-03-FIFOS@1.2.0:73e42497d98ada399c24ebccff6bb6e3df02edb45911bb7743efb7b12140e716:33d3953ad20482f9d90f13f5d701f4d8031307665d9cdd5b2409e1cee5d84dab:1",
+            "request_id": "8606ee3c-94b6-411d-a0ba-4be35597ae3f",
+            "execution_id": "5cb0aea0-9bea-4de7-ba45-0c901b0b338a",
+            "controller_id": "de204a99-6cd9-41ef-b87c-9ede4bc0bbaa",
+            "server_id": "4eaada90-87d5-4cc5-9607-5c96a28a1882",
+            "nonce": "dd99995fd0bff98706396f8c2f444d084e5c8b50a359e4f9",
+            "issued_at": "2026-12-02T17:58:43.902111Z",
+            "expires_at": "2026-12-02T18:00:13.902111Z",
+            "signature": "cDDgie1Z2Sqq3S/Cfn8QsIK4B7b9Hu602uUTfWhXdid5QTg/JInFoWXISjr+aZnqoWRZ1aSsppsBcwNcoFPwBg=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-FIFOS",
+            "description": "Restringir abertura insegura de FIFOs em diretórios compartilhados",
+            "desired": 2,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "fs.protected_fifos",
+            "privilege": "root_broker",
+            "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usuário em diretórios sticky graváveis pelo grupo ou por todos. Pode afetar aplicações que compartilham FIFOs nesses diretórios; revisar IPC antes da aprovação. Configuração persistente de sysctl, com backup e recuperação; serviços e rede não são reconfigurados.",
+            "requires_backup": true,
+            "resource": "sysctl.fs.protected_fifos",
+            "reversible": true,
+            "risk": "medium",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 1,
+            "value_after": 1,
+            "backup": null,
+            "phase": "unknown",
+            "boot_id": "f40bd710-a7e6-47e2-accb-7f58856aaab2",
+            "transaction_boot": null,
+            "persistence": {
+              "owner_id": null,
+              "owner_boot": null,
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-FIFOS.conf",
+              "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "file_matches": false,
+              "original_sha256": null,
+              "installed_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": false,
+              "configuration_restored": false,
+              "reboot_required": false,
+              "conflicts": [
+                {
+                  "file": "/usr/lib/sysctl.d/50-default.conf",
+                  "line": 56,
+                  "value": "1",
+                  "blocking": false
+                },
+                {
+                  "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-FIFOS.conf",
+                  "line": 1,
+                  "value": "1",
+                  "blocking": false
+                }
+              ]
+            },
+            "executor_build": "build-35a585e3e227c50295abd3ee70b16e83ad1a7f68b6eaef9d94f940dffe7bba20",
+            "platform": {
+              "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+              "VERSION_ID": "13",
+              "VERSION_CODENAME": "trixie",
+              "ID": "debian"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "qRD9Zv95JYJ5TwE9n1tfpk2nWvvsoaV5nq22mqT650jvxj5pc63ohRCf2gAlU5USVSDCfNUJBU0KrGQc8yYvDQ=="
+        },
+        "receipt": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "apply",
+            "parameter": "SG-03-FIFOS@1.2.0:73e42497d98ada399c24ebccff6bb6e3df02edb45911bb7743efb7b12140e716:33d3953ad20482f9d90f13f5d701f4d8031307665d9cdd5b2409e1cee5d84dab:1",
+            "request_id": "2c9cc9ce-cd15-456d-b995-abd17852dd55",
+            "execution_id": "5cb0aea0-9bea-4de7-ba45-0c901b0b338a",
+            "controller_id": "de204a99-6cd9-41ef-b87c-9ede4bc0bbaa",
+            "server_id": "4eaada90-87d5-4cc5-9607-5c96a28a1882",
+            "nonce": "9f465b83bfae6338cefc7ff603385a789b5809b48b03125b",
+            "issued_at": "2026-12-02T17:58:45.251623Z",
+            "expires_at": "2026-12-02T18:00:15.251623Z",
+            "signature": "v3Kva75mvSJ48Hg+qG7DLH5zu/D/9mshTxIQeP0y5ocSFTVY49XTNqZcdZuBBxkFWddFeivcKwJgFfg0fForCA=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-FIFOS",
+            "description": "Restringir abertura insegura de FIFOs em diretórios compartilhados",
+            "desired": 2,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "fs.protected_fifos",
+            "privilege": "root_broker",
+            "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usuário em diretórios sticky graváveis pelo grupo ou por todos. Pode afetar aplicações que compartilham FIFOs nesses diretórios; revisar IPC antes da aprovação. Configuração persistente de sysctl, com backup e recuperação; serviços e rede não são reconfigurados.",
+            "requires_backup": true,
+            "resource": "sysctl.fs.protected_fifos",
+            "reversible": true,
+            "risk": "medium",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 1,
+            "value_after": 2,
+            "backup": 1,
+            "phase": "applied",
+            "boot_id": "f40bd710-a7e6-47e2-accb-7f58856aaab2",
+            "transaction_boot": "f40bd710-a7e6-47e2-accb-7f58856aaab2",
+            "persistence": {
+              "owner_id": "5cb0aea0-9bea-4de7-ba45-0c901b0b338a",
+              "owner_boot": "f40bd710-a7e6-47e2-accb-7f58856aaab2",
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-FIFOS.conf",
+              "current_file_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+              "file_matches": true,
+              "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "installed_sha256": "ae3031413da2c79ff0d8a7052aa4047170db271e6b668c84d3b56114dff36724",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": false,
+              "configuration_restored": false,
+              "reboot_required": false,
+              "conflicts": [
+                {
+                  "file": "/usr/lib/sysctl.d/50-default.conf",
+                  "line": 56,
+                  "value": "1",
+                  "blocking": false
+                },
+                {
+                  "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-FIFOS.conf",
+                  "line": 1,
+                  "value": "1",
+                  "blocking": false
+                }
+              ]
+            },
+            "executor_build": "build-35a585e3e227c50295abd3ee70b16e83ad1a7f68b6eaef9d94f940dffe7bba20",
+            "platform": {
+              "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+              "VERSION_ID": "13",
+              "VERSION_CODENAME": "trixie",
+              "ID": "debian"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "Z86EYWPQoEuAgR3xqkGEjzGbmAcSiizVLDBXgwOgE7+VBoSpQ2Uqodgrbh3kznfCZmxtg0pi7ZYDhLDucjHFCg=="
+        },
+        "after": [
+          {
+            "name": "DNS local",
+            "passed": true
+          },
+          {
+            "name": "API PostgreSQL pronta",
+            "passed": true
+          },
+          {
+            "name": "Agent autenticado",
+            "passed": true,
+            "signed_response": {
+              "signature": "GlzJlxFY89/7KvQlBt27aqmJB1bk/wGH36V9UYH6GpPQRsh7y5ArLWoen5lfK6Ue0nbPxEssG/zrlk3kl5D7Ag==",
+              "protocol_version": "1.0",
+              "response_id": "d19368da-222d-4133-bdff-bebc53668712",
+              "request_id": "b46b0fd2-4bf6-4563-8aa8-6475bbc2333d",
+              "server_id": "a848f8dc-82cc-4426-936d-c8029704471b",
+              "agent_version": "0.1.0",
+              "started_at": "2026-12-02T17:58:48.769016Z",
+              "completed_at": "2026-12-02T17:58:48.804042Z",
+              "status": "success",
+              "result": {
+                "evidence_manifest": {
+                  "created_at": "2026-12-02T17:58:48.792888Z",
+                  "inventory_sha256": "dd6cb1bc08ec06266ac6586704f110e659ab4c6c92cf29f5ae61f547186f750e",
+                  "previous_hash": "5a8a71bb4ea3de3ce63e07eddcd8b78b67925989eba5a7165b1159c7ec3f6f7b",
+                  "request_id": "b46b0fd2-4bf6-4563-8aa8-6475bbc2333d",
+                  "schema_version": 1,
+                  "sequence": 18,
+                  "server_id": "a848f8dc-82cc-4426-936d-c8029704471b",
+                  "signature": "tMvWcSJlPiO+lxbBy0SXjjMx061cfEGD5RE0Z/l6ZfcXYdztGaE1a03rw2JUUdtempRpbPBSQqpTGx9WiF4cAA=="
+                },
+                "inventory": {
+                  "architecture": "x86_64",
+                  "codename": "trixie",
+                  "distribution": "debian",
+                  "hostname": "sg-debian13-cli",
+                  "kernel": "6.12.118+deb13-cloud-amd64",
+                  "security_events": {
+                    "capacity": 64,
+                    "collected_at": 1796234310,
+                    "coverage": {
+                      "administrators": "available",
+                      "files": {
+                        "/etc/group": "available",
+                        "/etc/passwd": "available",
+                        "/etc/ssh/sshd_config": "available",
+                        "/etc/sudoers": "unavailable"
+                      },
+                      "journal": "partial",
+                      "listeners": "available"
+                    },
+                    "epoch": "585658ce-ee03-4a5b-b21b-18bef34577ee",
+                    "events": [
+                      {
+                        "at": 1796234137,
+                        "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                        "kind": "sensor_started",
+                        "seq": 1,
+                        "subject": "sensor"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 2,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 3,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 4,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 5,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233689,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 6,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796234191,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 7,
+                        "subject": "127.0.0.1:60057"
+                      },
+                      {
+                        "at": 1796234230,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 8,
+                        "subject": "127.0.0.1:46175"
+                      }
+                    ],
+                    "next_seq": 9,
+                    "schema": 1
+                  },
+                  "version": "13"
+                }
+              },
+              "evidence_manifest_hash": "d1d8c0cf47d100cdad5357459c8ea195963a028a14cefe779f2e3b694d40df4f",
+              "error": null
+            },
+            "agent_public": {
+              "id": "a848f8dc-82cc-4426-936d-c8029704471b",
+              "public_key": "sBZzztBUNlV17wIgertS5kOUS1ykawTScDEFeTSGlXo=",
+              "role": "agent"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

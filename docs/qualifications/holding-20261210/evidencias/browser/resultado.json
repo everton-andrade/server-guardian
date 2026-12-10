@@ -1,0 +1,64 @@
+{
+  "schema": "sg.training.browser.acceptance.v1",
+  "status": "passed",
+  "product": {
+    "schema": "sg.product.v1",
+    "version": "0.4.0-dev.8",
+    "channel": "development",
+    "state_contract": "sg00-state-v1",
+    "authorization_contract": "sg.controls.runtime.v1",
+    "receipt_contract": "sg.controls.receipt.v1",
+    "catalog_version": "1.2.0",
+    "runtime_sha256": "be2174e3389f87ad14a929808868af45bd6ac0d3fa6f037036c5368a2e64bc54",
+    "runtime_files": 893
+  },
+  "browser_executable": "/usr/bin/chromium",
+  "browser_sandbox": false,
+  "checks": [
+    {
+      "name": "admin_login_real_forms",
+      "status": "passed"
+    },
+    {
+      "name": "participant_and_campaign_created_in_ui",
+      "status": "passed"
+    },
+    {
+      "name": "audience_template_review_and_approval",
+      "status": "passed"
+    },
+    {
+      "name": "local_delivery_triggered_in_ui",
+      "status": "passed"
+    },
+    {
+      "name": "local_mailbox_link_matches_delivered_message",
+      "status": "passed"
+    },
+    {
+      "name": "prefetch_not_classified_as_click",
+      "status": "passed"
+    },
+    {
+      "name": "separate_participant_browser_context",
+      "status": "passed"
+    },
+    {
+      "name": "explicit_action_debrief_quiz_and_report",
+      "status": "passed"
+    },
+    {
+      "name": "aggregate_results_and_private_export",
+      "status": "passed"
+    },
+    {
+      "name": "operator_acknowledgement_measured",
+      "status": "passed"
+    },
+    {
+      "name": "pause_revokes_link_in_browser",
+      "status": "passed"
+    }
+  ],
+  "scope": "Headless browser in isolated container, owned loopback app and synthetic data. No external mail, public deployment or native Debian GNOME/hardware acceptance. Sandbox flag records the test browser configuration; product and host hardening were not changed."
+}

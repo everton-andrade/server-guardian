@@ -1,0 +1,116 @@
+{
+  "schema": "sg.holding.inventory.v1",
+  "companies": [
+    {
+      "schema": "sg.company.v1",
+      "id": "platform",
+      "name": "Guardian Platform — Systems e SaaS",
+      "version": "0.1.0",
+      "api": "sg.company.platform.v1",
+      "sectors": {
+        "hardening": "implemented",
+        "controller_agent": "implemented",
+        "saas_accounts": "implemented",
+        "people_training": "local_mvp",
+        "interface": "implemented",
+        "delivery": "implemented"
+      },
+      "state_ownership": [
+        "SaaS private SQLite and workspaces",
+        "Broker root state and existing recovery files"
+      ],
+      "shared_contracts": [
+        "holding compatibility/layout v1",
+        "Existing cryptographic/license SDKs where required"
+      ],
+      "deployment": "Modules in one monorepo; separate process only when operationally needed. Not a public microservice deployment.",
+      "documentation": "docs/ARQUITETURA-4-EMPRESAS.md",
+      "test_battery": "platform",
+      "source_files": 957
+    },
+    {
+      "schema": "sg.company.v1",
+      "id": "labs",
+      "name": "Guardian Labs",
+      "version": "0.1.0",
+      "api": "sg.company.labs.v1",
+      "sectors": {
+        "virtualization": "existing_private_lab",
+        "acceptance": "implemented",
+        "customer_replica": "contract_pending_engine"
+      },
+      "state_ownership": [
+        "Private images, overlays, seeds and transport keys outside source"
+      ],
+      "shared_contracts": [
+        "holding compatibility/layout v1",
+        "Existing cryptographic/license SDKs where required"
+      ],
+      "deployment": "Modules in one monorepo; separate process only when operationally needed. Not a public microservice deployment.",
+      "documentation": "docs/ARQUITETURA-4-EMPRESAS.md",
+      "test_battery": "labs",
+      "source_files": 139
+    },
+    {
+      "schema": "sg.company.v1",
+      "id": "audit",
+      "name": "Guardian Audit",
+      "version": "0.1.0",
+      "api": "sg.company.audit.v1",
+      "sectors": {
+        "diagnostics": "implemented",
+        "evidence": "implemented",
+        "assurance": "implemented"
+      },
+      "state_ownership": [
+        "Private reports and evidence exports"
+      ],
+      "shared_contracts": [
+        "holding compatibility/layout v1",
+        "Existing cryptographic/license SDKs where required"
+      ],
+      "deployment": "Modules in one monorepo; separate process only when operationally needed. Not a public microservice deployment.",
+      "documentation": "docs/ARQUITETURA-4-EMPRESAS.md",
+      "test_battery": "audit",
+      "source_files": 1752
+    },
+    {
+      "schema": "sg.company.v1",
+      "id": "commerce",
+      "name": "Guardian Commerce",
+      "version": "0.1.0",
+      "api": "sg.company.commerce.v1",
+      "sectors": {
+        "licensing": "existing_sg08_verification",
+        "billing": "planned",
+        "invoicing": "planned"
+      },
+      "state_ownership": [
+        "Existing SG08 license/activation/revocation documents; no billing database yet"
+      ],
+      "shared_contracts": [
+        "holding compatibility/layout v1",
+        "Existing cryptographic/license SDKs where required"
+      ],
+      "deployment": "Modules in one monorepo; separate process only when operationally needed. Not a public microservice deployment.",
+      "documentation": "docs/ARQUITETURA-4-EMPRESAS.md",
+      "test_battery": "commerce",
+      "source_files": 82
+    }
+  ],
+  "redirected_implementations": 271,
+  "sealed_files": 181,
+  "changed_sealed_files": [],
+  "missing_implementations": [],
+  "unassigned_files": [],
+  "boundaries": {
+    "status": "passed",
+    "declared_ports": 70,
+    "observed_ports": 70,
+    "undeclared_ports": [],
+    "private_cross_company_imports": [],
+    "scope": "Library import contracts, not OS isolation. Existing cryptographic and privileged authorization remains authoritative."
+  },
+  "status": "passed",
+  "scope": "Source organization and compatibility checks; not independent native qualification or proof that planned sectors are implemented."
+}

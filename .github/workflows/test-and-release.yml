@@ -1,0 +1,205 @@
+name: Complete validation and package
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      install_and_audit:
+        description: 'Explicitly run privileged install/rollback on disposable Ubuntu runners'
+        type: boolean
+        default: false
+      package:
+        description: 'Build an artifact after all required checks'
+        type: boolean
+        default: false
+
+concurrency:
+  group: full-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ !startsWith(github.ref, 'refs/tags/') }}
+
+permissions:
+  contents: read
+
+jobs:
+  reference-api:
+    if: github.event.repository.private == false
+    uses: ./.github/workflows/reference-api.yml
+
+  test:
+    if: github.event.repository.private == false
+    timeout-minutes: 10
+    runs-on: ubuntu-24.04
+    strategy:
+      matrix:
+        python: ['3.13']
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install test dependencies
+        run: |
+          python -m pip install './sg-module00-controller-agent-v0.1[test]' rich
+      - name: Run regression suite
+        env:
+          PYTHONPATH: ".:tools:sg-module00-controller-agent-v0.1"
+        run: |
+          python -m pytest -q --import-mode=importlib
+          python guardian.py --json > "$RUNNER_TEMP/inventory-plan.json"
+          bash -n hardening/install.sh
+          python tools/controls_cli.py validate
+          python tools/validate_homologation.py
+          python guardian-dev.py docs --check
+          python guardian-version.py
+          python guardian-acceptance.py release/acceptance-results --allow-pending
+          python -m lab.verify_rocky_qualification docs/qualifications/rocky-10.3
+          (cd docs/qualifications/catalog-1.2.0 && sha256sum --check --quiet SHA256SUMS)
+          python guardian-usg.py preparar
+      - name: Check contributions against the previous catalog
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+          PYTHONPATH: ".:tools:sg-module00-controller-agent-v0.1"
+        run: |
+          if [[ "$BASE_SHA" =~ ^[0-9a-f]{40}$ ]] && git cat-file -e "$BASE_SHA:controls" 2>/dev/null; then
+            reference=$(mktemp -d)
+            git archive "$BASE_SHA" controls | tar -x -C "$reference"
+            for contribution in controls/SG-*.json; do
+              python tools/contribute_control.py check "$contribution" --catalog "$reference/controls"
+            done
+          else
+            echo "No previous catalog on this event; current catalog validation still applies."
+          fi
+
+  published-evidence:
+    if: github.event.repository.private == false
+    timeout-minutes: 10
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install ./sg-module00-controller-agent-v0.1
+      - name: Verify current source and maintained acceptance contract
+        env:
+          PYTHONPATH: ".:tools:sg-module00-controller-agent-v0.1"
+        run: |
+          python guardian-holding.py check
+          python guardian-acceptance.py release/acceptance-results --allow-pending
+
+  install-and-audit:
+    timeout-minutes: 15
+    if: github.event.repository.private == false && github.event_name == 'workflow_dispatch' && inputs.install_and_audit
+    strategy:
+      matrix:
+        runner: [ubuntu-22.04, ubuntu-24.04]
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install on an ephemeral runner and verify signed receipts
+        shell: bash
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y python3-cryptography
+          sudo bash hardening/install.sh
+          cd "$RUNNER_TEMP"
+          sg-hardlinks init controller
+          sudo /opt/server-guardian-hardlinks/sg-hardlinks enroll "$PWD/controller/identity.json" > pin.json
+          tx=$(cat /proc/sys/kernel/random/uuid)
+          args=("$tx" --state controller --pin pin.json)
+          before=$(cat /proc/sys/fs/protected_hardlinks)
+          sg-hardlinks run apply "${args[@]}" --confirm > apply.json
+          sg-hardlinks verify apply.json --pin pin.json --controller controller/identity.json
+          test "$(cat /proc/sys/fs/protected_hardlinks)" = 1
+          sg-hardlinks run rollback "${args[@]}" --confirm > rollback.json
+          sg-hardlinks verify rollback.json --pin pin.json --controller controller/identity.json
+          test "$(cat /proc/sys/fs/protected_hardlinks)" = "$before"
+          sg-controls catalog > catalog.json
+          mapfile -t controls < <(python3 -c 'import json, platform; r=platform.freedesktop_os_release(); print("\n".join(c["control_id"] for c in json.load(open("catalog.json")) if "free" in c["editions"] and r["VERSION_ID"] in c["supported_versions"].get(r["ID"],[])))')
+          for control in "${controls[@]}"; do
+            tx=$(cat /proc/sys/kernel/random/uuid)
+            sg-controls run status "$control" "$tx" --state controller --pin pin.json --plan-hash "$(printf '0%.0s' {1..64})" > status.json
+            expected=$(python3 -c 'import json; print(json.load(open("status.json"))["result"]["value_after"])')
+            sg-controls run apply "$control" "$tx" --state controller --pin pin.json --plan-hash "$(printf 'a%.0s' {1..64})" --expected "$expected" --confirm > generic-apply.json
+            sg-controls verify generic-apply.json --controller controller/identity.json --pin pin.json
+            sg-controls run rollback "$control" "$tx" --state controller --pin pin.json --plan-hash "$(printf 'a%.0s' {1..64})" --expected "$expected" --confirm > generic-rollback.json
+            sg-controls verify generic-rollback.json --controller controller/identity.json --pin pin.json
+          done
+
+  package:
+    timeout-minutes: 10
+    needs: [test, install-and-audit, reference-api, published-evidence]
+    if: ${{ github.event.repository.private == false && (startsWith(github.ref, 'refs/tags/v') || inputs.package) && !cancelled() && needs.test.result == 'success' && needs.reference-api.result == 'success' && needs.published-evidence.result == 'success' && (needs.install-and-audit.result == 'success' || needs.install-and-audit.result == 'skipped') }}
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate maintained acceptance evidence
+        run: |
+          python -m pip install ./sg-module00-controller-agent-v0.1
+          PYTHONPATH=tools:sg-module00-controller-agent-v0.1 python tools/validate_homologation.py
+      - name: Package this revision
+        run: bash hardening/package.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: server-guardian
+          path: dist/
+          if-no-files-found: error
+          retention-days: 1
+
+  release:
+    timeout-minutes: 10
+    if: github.event.repository.private == false && github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')
+    needs: package
+    permissions:
+      contents: write
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install ./sg-module00-controller-agent-v0.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: server-guardian
+          path: dist
+      - name: Require native parity of this exact runtime before release
+        env:
+          PYTHONPATH: tools:sg-module00-controller-agent-v0.1
+        run: |
+          python -c 'import json, os; p=json.load(open("release/product.json")); assert os.environ["GITHUB_REF_NAME"] == "v" + p["version"], "Tag differs from product version"'
+          python guardian-acceptance.py release/acceptance-results
+      - name: Sign the approved artifact
+        env:
+          RELEASE_IDENTITY: ${{ secrets.SG_RELEASE_IDENTITY_JSON }}
+          RELEASE_PRIVATE: ${{ secrets.SG_RELEASE_PRIVATE_KEY_B64 }}
+          PYTHONPATH: tools:sg-module00-controller-agent-v0.1
+        run: |
+          python - <<'PYKEY'
+          import base64, json, os
+          from pathlib import Path
+          root = Path(os.environ["RUNNER_TEMP"]) / "release-key"
+          root.mkdir(mode=0o700)
+          identity = json.loads(os.environ["RELEASE_IDENTITY"])
+          key = base64.b64decode(os.environ["RELEASE_PRIVATE"], validate=True)
+          if len(key) != 32:
+              raise ValueError("Configure a valid release signing identity")
+          for name, data in [("identity.json", json.dumps(identity).encode()), ("private.key", key)]:
+              fd = os.open(root / name, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
+              with os.fdopen(fd, "wb") as stream:
+                  stream.write(data)
+          Path("dist/release-public.json").write_text(json.dumps(identity))
+          PYKEY
+          python tools/artifact_sign.py sign dist/server-guardian.zip --state "$RUNNER_TEMP/release-key" --revision "$GITHUB_SHA" --output dist/server-guardian.signature.json
+          python tools/artifact_sign.py verify dist/server-guardian.zip --signature dist/server-guardian.signature.json --public dist/release-public.json
+      - name: Publish the verified tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          (cd dist && sha256sum -c SHA256SUMS)
+          flags=()
+          if [[ "$GITHUB_REF_NAME" == *-* ]]; then flags+=(--prerelease); fi
+          gh release create "$GITHUB_REF_NAME" dist/server-guardian.zip dist/SHA256SUMS dist/server-guardian.signature.json dist/release-public.json \
+            --repo "$GITHUB_REPOSITORY" --verify-tag --generate-notes "${flags[@]}"

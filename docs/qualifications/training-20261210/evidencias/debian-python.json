@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "python": "Python 3.13.5",
+  "checks": [
+    "one_command_demo_creates_private_random_credentials",
+    "debian_python_http_server_starts",
+    "actual_form_login",
+    "authenticated_dashboard_without_password_echo"
+  ],
+  "private_state_exported": false,
+  "scope": "Debian 13 userland Python, local subprocess HTTP server. No VM boot or physical/native desktop qualification."
+}

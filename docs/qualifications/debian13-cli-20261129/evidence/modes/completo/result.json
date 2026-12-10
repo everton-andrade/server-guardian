@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "mode": "completo",
+  "controls": [
+    "SG-03-DMESG",
+    "SG-03-FIFOS",
+    "SG-03-HARDLINKS",
+    "SG-03-KPTR",
+    "SG-03-SUID-DUMPS"
+  ],
+  "units": 1,
+  "apply_reboots": [
+    {
+      "before": "10465717-4963-4997-98b0-073ecac6eb84",
+      "after": "86a1296a-d710-49aa-a4b3-90ac6bf04b5d",
+      "kernel": "6.12.118+deb13-cloud-amd64"
+    }
+  ],
+  "recovery_reboot": {
+    "before": "86a1296a-d710-49aa-a4b3-90ac6bf04b5d",
+    "after": "57aa6d4a-2208-437d-8af9-61436b7da15f",
+    "kernel": "6.12.118+deb13-cloud-amd64"
+  },
+  "native_before": {
+    "kernel.dmesg_restrict": 1,
+    "fs.protected_fifos": 1,
+    "fs.protected_hardlinks": 1,
+    "kernel.kptr_restrict": 0,
+    "fs.suid_dumpable": 0
+  },
+  "native_after": {
+    "kernel.dmesg_restrict": 1,
+    "fs.protected_fifos": 1,
+    "fs.protected_hardlinks": 1,
+    "kernel.kptr_restrict": 0,
+    "fs.suid_dumpable": 0
+  },
+  "baseline": "Prepared Debian 13 CLI VM; native values and absence of installed control policy checked between modes; historical lab journals retained",
+  "group_scope": "One native Desktop target; not a multi-VM group qualification",
+  "profile": "CLI; GNOME not qualified by this run"
+}

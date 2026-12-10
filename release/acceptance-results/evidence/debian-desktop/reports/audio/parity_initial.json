@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "boot_id": "adc0172f-3360-4d5b-a992-b808e34b0cd1",
+  "capture_session": {
+    "qemu_pid": 88366,
+    "process_start_ticks": "4309391"
+  },
+  "file": "parity_initial.wav.gz",
+  "sha256": "2e1d0b86020cb254d131f56351aaedc2b0479520ddc9f49f626353a86fdb5f9d",
+  "raw_sha256": "971e23f50f4aaf025cd20224e9faeacccf8ed2e2d02896820acb6f9a8a7035ed",
+  "ranges": {
+    "parity_initial": [
+      0,
+      200704
+    ]
+  },
+  "analysis": {
+    "status": "passed",
+    "sample_rate": 44100,
+    "channels": 2,
+    "peak_rms": 7727.21,
+    "tone_1000hz_ratio": 1.0,
+    "phases": [
+      {
+        "phase": "parity_initial",
+        "status": "passed",
+        "peak_rms": 7727.21,
+        "tone_1000hz_ratio": 1.0,
+        "first_frame": 0,
+        "last_frame": 50165
+      }
+    ],
+    "scope": "Synthetic playback through emulated output, separately checked before/after apply/reboots/recovery; not physical speaker or microphone certification"
+  }
+}

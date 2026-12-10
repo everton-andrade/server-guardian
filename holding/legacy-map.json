@@ -1,0 +1,1362 @@
+{
+  "schema": "sg.holding.layout.v1",
+  "redirects": {
+    "tools/acceptance_matrix.py": "companies/labs/sectors/acceptance/tools/acceptance_matrix.py",
+    "tools/artifact_sign.py": "companies/audit/sectors/assurance/tools/artifact_sign.py",
+    "tools/block_catalog.py": "companies/platform/sectors/control_plane/tools/block_catalog.py",
+    "tools/client_views.py": "companies/platform/sectors/control_plane/tools/client_views.py",
+    "tools/collect_homologation.py": "companies/audit/sectors/assurance/tools/collect_homologation.py",
+    "tools/concurrency_security.py": "companies/platform/sectors/control_plane/tools/concurrency_security.py",
+    "tools/context_metrics.py": "companies/platform/sectors/control_plane/tools/context_metrics.py",
+    "tools/contribute_control.py": "companies/platform/sectors/control_plane/tools/contribute_control.py",
+    "tools/controller_auth.py": "companies/platform/sectors/control_plane/tools/controller_auth.py",
+    "tools/dev_state.py": "companies/platform/sectors/control_plane/tools/dev_state.py",
+    "tools/event_cli.py": "companies/platform/sectors/control_plane/tools/event_cli.py",
+    "tools/event_monitor.py": "companies/platform/sectors/control_plane/tools/event_monitor.py",
+    "tools/execution_campaign.py": "companies/platform/sectors/control_plane/tools/execution_campaign.py",
+    "tools/fleet.py": "companies/platform/sectors/control_plane/tools/fleet.py",
+    "tools/fleet_dashboard.py": "companies/platform/sectors/control_plane/tools/fleet_dashboard.py",
+    "tools/fleet_enroll.py": "companies/platform/sectors/control_plane/tools/fleet_enroll.py",
+    "tools/fleet_scheduler.py": "companies/platform/sectors/control_plane/tools/fleet_scheduler.py",
+    "tools/governance_security.py": "companies/platform/sectors/control_plane/tools/governance_security.py",
+    "tools/key_governance.py": "companies/platform/sectors/control_plane/tools/key_governance.py",
+    "tools/lab.py": "companies/labs/sectors/acceptance/tools/lab.py",
+    "tools/manifest_security.py": "companies/audit/sectors/assurance/tools/manifest_security.py",
+    "tools/module_contracts.py": "companies/platform/sectors/control_plane/tools/module_contracts.py",
+    "tools/operator_flow.py": "companies/platform/sectors/control_plane/tools/operator_flow.py",
+    "tools/p1_lab.py": "companies/labs/sectors/acceptance/tools/p1_lab.py",
+    "tools/p2_agent_acceptance.py": "companies/labs/sectors/acceptance/tools/p2_agent_acceptance.py",
+    "tools/p2_agent_entry.py": "companies/platform/sectors/control_plane/tools/p2_agent_entry.py",
+    "tools/p2_attested_gateway.py": "companies/platform/sectors/control_plane/tools/p2_attested_gateway.py",
+    "tools/p2_broker_acceptance.py": "companies/labs/sectors/acceptance/tools/p2_broker_acceptance.py",
+    "tools/p2_contract_gate.py": "companies/platform/sectors/control_plane/tools/p2_contract_gate.py",
+    "tools/p2_crash_acceptance.py": "companies/labs/sectors/acceptance/tools/p2_crash_acceptance.py",
+    "tools/p2_crash_worker.py": "companies/labs/sectors/acceptance/tools/p2_crash_worker.py",
+    "tools/p2_fixture_engine.py": "companies/labs/sectors/acceptance/tools/p2_fixture_engine.py",
+    "tools/p2_privileged_broker.py": "companies/platform/sectors/control_plane/tools/p2_privileged_broker.py",
+    "tools/p2_recovery_acceptance.py": "companies/labs/sectors/acceptance/tools/p2_recovery_acceptance.py",
+    "tools/p2_remote_acceptance.py": "companies/labs/sectors/acceptance/tools/p2_remote_acceptance.py",
+    "tools/p2_signed_acceptance.py": "companies/labs/sectors/acceptance/tools/p2_signed_acceptance.py",
+    "tools/p2_signed_gateway.py": "companies/platform/sectors/control_plane/tools/p2_signed_gateway.py",
+    "tools/p2_socket_acceptance.py": "companies/labs/sectors/acceptance/tools/p2_socket_acceptance.py",
+    "tools/p2_socket_bridge.py": "companies/platform/sectors/control_plane/tools/p2_socket_bridge.py",
+    "tools/p2_socket_client.py": "companies/platform/sectors/control_plane/tools/p2_socket_client.py",
+    "tools/package_release.py": "companies/platform/sectors/control_plane/tools/package_release.py",
+    "tools/pilot_feedback.py": "companies/platform/sectors/control_plane/tools/pilot_feedback.py",
+    "tools/platform_check.py": "companies/platform/sectors/control_plane/tools/platform_check.py",
+    "tools/project_intelligence.py": "companies/platform/sectors/control_plane/tools/project_intelligence.py",
+    "tools/reboot_replay.py": "companies/platform/sectors/control_plane/tools/reboot_replay.py",
+    "tools/release_identity.py": "companies/platform/sectors/control_plane/tools/release_identity.py",
+    "tools/release_install.py": "companies/platform/sectors/control_plane/tools/release_install.py",
+    "tools/remote_security.py": "companies/platform/sectors/control_plane/tools/remote_security.py",
+    "tools/saas/__init__.py": "companies/platform/sectors/saas/tools/saas/_package.py",
+    "tools/saas/access_checks.py": "companies/platform/sectors/saas/tools/saas/access_checks.py",
+    "tools/saas/access_review.py": "companies/platform/sectors/saas/tools/saas/access_review.py",
+    "tools/saas/authentication.py": "companies/platform/sectors/saas/tools/saas/authentication.py",
+    "tools/saas/cli.py": "companies/platform/sectors/saas/tools/saas/cli.py",
+    "tools/saas/cli_operations.py": "companies/platform/sectors/saas/tools/saas/cli_operations.py",
+    "tools/saas/diagnostic_policy.py": "companies/platform/sectors/saas/tools/saas/diagnostic_policy.py",
+    "tools/saas/diagnostic_view.py": "companies/platform/sectors/saas/tools/saas/diagnostic_view.py",
+    "tools/saas/local_diagnostics.py": "companies/platform/sectors/saas/tools/saas/local_diagnostics.py",
+    "tools/saas/machines.py": "companies/platform/sectors/saas/tools/saas/machines.py",
+    "tools/saas/models.py": "companies/platform/sectors/saas/tools/saas/models.py",
+    "tools/saas/monitor.py": "companies/platform/sectors/saas/tools/saas/monitor.py",
+    "tools/saas/operations_schema.py": "companies/platform/sectors/saas/tools/saas/operations_schema.py",
+    "tools/saas/recovery_check.py": "companies/platform/sectors/saas/tools/saas/recovery_check.py",
+    "tools/saas/remote_adapter.py": "companies/platform/sectors/saas/tools/saas/remote_adapter.py",
+    "tools/saas/reports.py": "companies/platform/sectors/saas/tools/saas/reports.py",
+    "tools/saas/rollouts.py": "companies/platform/sectors/saas/tools/saas/rollouts.py",
+    "tools/saas/service.py": "companies/platform/sectors/saas/tools/saas/service.py",
+    "tools/saas/storage.py": "companies/platform/sectors/saas/tools/saas/storage.py",
+    "tools/saas/training/__init__.py": "companies/platform/sectors/people/tools/saas/training/_package.py",
+    "tools/saas/training/cli.py": "companies/platform/sectors/people/tools/saas/training/cli.py",
+    "tools/saas/training/comparison.py": "companies/platform/sectors/people/tools/saas/training/comparison.py",
+    "tools/saas/training/exercises.py": "companies/platform/sectors/people/tools/saas/training/exercises.py",
+    "tools/saas/training/mail.py": "companies/platform/sectors/people/tools/saas/training/mail.py",
+    "tools/saas/training/privacy.py": "companies/platform/sectors/people/tools/saas/training/privacy.py",
+    "tools/saas/training/reports.py": "companies/platform/sectors/people/tools/saas/training/reports.py",
+    "tools/saas/training/schema.py": "companies/platform/sectors/people/tools/saas/training/schema.py",
+    "tools/saas/training/service.py": "companies/platform/sectors/people/tools/saas/training/service.py",
+    "tools/saas/training/validation.py": "companies/platform/sectors/people/tools/saas/training/validation.py",
+    "tools/saas/training/web.py": "companies/platform/sectors/people/tools/saas/training/web.py",
+    "tools/saas/training/web_views.py": "companies/platform/sectors/people/tools/saas/training/web_views.py",
+    "tools/saas/training/worker.py": "companies/platform/sectors/people/tools/saas/training/worker.py",
+    "tools/saas_checks.py": "companies/platform/sectors/control_plane/tools/saas_checks.py",
+    "tools/security_boundaries.py": "companies/platform/sectors/control_plane/tools/security_boundaries.py",
+    "tools/security_events.py": "companies/platform/sectors/control_plane/tools/security_events.py",
+    "tools/setup_flow.py": "companies/platform/sectors/control_plane/tools/setup_flow.py",
+    "tools/sg00_execution_policy.py": "companies/platform/sectors/control_plane/tools/sg00_execution_policy.py",
+    "tools/sg00_hardening_cli.py": "companies/platform/sectors/control_plane/tools/sg00_hardening_cli.py",
+    "tools/sg00_lynis_apt_install.py": "companies/platform/sectors/control_plane/tools/sg00_lynis_apt_install.py",
+    "tools/sg00_lynis_apt_output_validate.py": "companies/audit/sectors/assurance/tools/sg00_lynis_apt_output_validate.py",
+    "tools/sg00_lynis_artifact_chunks.py": "companies/platform/sectors/control_plane/tools/sg00_lynis_artifact_chunks.py",
+    "tools/sg00_lynis_backend.py": "companies/platform/sectors/control_plane/tools/sg00_lynis_backend.py",
+    "tools/sg00_lynis_broker_receipts.py": "companies/platform/sectors/control_plane/tools/sg00_lynis_broker_receipts.py",
+    "tools/sg00_lynis_contract.py": "companies/platform/sectors/control_plane/tools/sg00_lynis_contract.py",
+    "tools/sg00_lynis_envelope.py": "companies/platform/sectors/control_plane/tools/sg00_lynis_envelope.py",
+    "tools/sg00_lynis_executor.py": "companies/platform/sectors/control_plane/tools/sg00_lynis_executor.py",
+    "tools/sg00_lynis_inspection.py": "companies/audit/sectors/assurance/tools/sg00_lynis_inspection.py",
+    "tools/sg00_lynis_install_policy.py": "companies/platform/sectors/control_plane/tools/sg00_lynis_install_policy.py",
+    "tools/sg00_lynis_osrelease_validate.py": "companies/audit/sectors/assurance/tools/sg00_lynis_osrelease_validate.py",
+    "tools/sg00_lynis_p3b_validate.py": "companies/audit/sectors/assurance/tools/sg00_lynis_p3b_validate.py",
+    "tools/sg00_lynis_p3c_validate.py": "companies/audit/sectors/assurance/tools/sg00_lynis_p3c_validate.py",
+    "tools/sg00_lynis_p3d_acceptance.py": "companies/labs/sectors/acceptance/tools/sg00_lynis_p3d_acceptance.py",
+    "tools/sg00_lynis_p3d_validate.py": "companies/audit/sectors/assurance/tools/sg00_lynis_p3d_validate.py",
+    "tools/sg00_lynis_p3ef_validate.py": "companies/audit/sectors/assurance/tools/sg00_lynis_p3ef_validate.py",
+    "tools/sg00_lynis_p3g_acceptance.py": "companies/labs/sectors/acceptance/tools/sg00_lynis_p3g_acceptance.py",
+    "tools/sg00_lynis_p3g_probe.py": "companies/platform/sectors/control_plane/tools/sg00_lynis_p3g_probe.py",
+    "tools/sg00_lynis_p3g_validate.py": "companies/audit/sectors/assurance/tools/sg00_lynis_p3g_validate.py",
+    "tools/sg00_lynis_p3h_acceptance.py": "companies/labs/sectors/acceptance/tools/sg00_lynis_p3h_acceptance.py",
+    "tools/sg00_lynis_p3h_validate.py": "companies/audit/sectors/assurance/tools/sg00_lynis_p3h_validate.py",
+    "tools/sg00_lynis_p3i_validate.py": "companies/audit/sectors/assurance/tools/sg00_lynis_p3i_validate.py",
+    "tools/sg00_lynis_p3j_validate.py": "companies/audit/sectors/assurance/tools/sg00_lynis_p3j_validate.py",
+    "tools/sg00_lynis_provenance.py": "companies/audit/sectors/assurance/tools/sg00_lynis_provenance.py",
+    "tools/sg00_lynis_queue.py": "companies/platform/sectors/control_plane/tools/sg00_lynis_queue.py",
+    "tools/sg00_lynis_runtime.py": "companies/platform/sectors/control_plane/tools/sg00_lynis_runtime.py",
+    "tools/sg00_lynis_signed_policy.py": "companies/platform/sectors/control_plane/tools/sg00_lynis_signed_policy.py",
+    "tools/sg00_lynis_validate.py": "companies/audit/sectors/assurance/tools/sg00_lynis_validate.py",
+    "tools/sg00_p2_receipt_socket_acceptance.py": "companies/labs/sectors/acceptance/tools/sg00_p2_receipt_socket_acceptance.py",
+    "tools/sg00_p2_receipt_socket_unit.py": "companies/platform/sectors/control_plane/tools/sg00_p2_receipt_socket_unit.py",
+    "tools/sg00_p2_receipt_validate.py": "companies/audit/sectors/assurance/tools/sg00_p2_receipt_validate.py",
+    "tools/sg00_sg02_validate.py": "companies/audit/sectors/assurance/tools/sg00_sg02_validate.py",
+    "tools/sg00_sysctl_acceptance.py": "companies/labs/sectors/acceptance/tools/sg00_sysctl_acceptance.py",
+    "tools/sg00_sysctl_envelope.py": "companies/platform/sectors/control_plane/tools/sg00_sysctl_envelope.py",
+    "tools/sg00_sysctl_runtime.py": "companies/platform/sectors/control_plane/tools/sg00_sysctl_runtime.py",
+    "tools/sg00_sysctl_validate.py": "companies/audit/sectors/assurance/tools/sg00_sysctl_validate.py",
+    "tools/sg02_remote.py": "companies/platform/sectors/control_plane/tools/sg02_remote.py",
+    "tools/sg02_remote_acceptance.py": "companies/labs/sectors/acceptance/tools/sg02_remote_acceptance.py",
+    "tools/stage11_12_lab.py": "companies/labs/sectors/acceptance/tools/stage11_12_lab.py",
+    "tools/stage13_14_lab.py": "companies/labs/sectors/acceptance/tools/stage13_14_lab.py",
+    "tools/stage15_acceptance.py": "companies/labs/sectors/acceptance/tools/stage15_acceptance.py",
+    "tools/stage9_10_lab.py": "companies/labs/sectors/acceptance/tools/stage9_10_lab.py",
+    "tools/transaction_lab.py": "companies/labs/sectors/acceptance/tools/transaction_lab.py",
+    "tools/transport_evidence.py": "companies/audit/sectors/assurance/tools/transport_evidence.py",
+    "tools/usg_integration/__init__.py": "companies/platform/sectors/control_plane/tools/usg_integration/_package.py",
+    "tools/usg_integration/adapter.py": "companies/platform/sectors/control_plane/tools/usg_integration/adapter.py",
+    "tools/usg_integration/model.py": "companies/platform/sectors/control_plane/tools/usg_integration/model.py",
+    "tools/usg_integration/parser.py": "companies/platform/sectors/control_plane/tools/usg_integration/parser.py",
+    "tools/usg_integration/planning.py": "companies/platform/sectors/control_plane/tools/usg_integration/planning.py",
+    "tools/usg_integration/report.py": "companies/platform/sectors/control_plane/tools/usg_integration/report.py",
+    "tools/usg_integration/store.py": "companies/platform/sectors/control_plane/tools/usg_integration/store.py",
+    "tools/validate_homologation.py": "companies/audit/sectors/assurance/tools/validate_homologation.py",
+    "modules/module_01/__init__.py": "companies/platform/sectors/interface/modules/module_01/_package.py",
+    "modules/module_01/__main__.py": "companies/platform/sectors/interface/modules/module_01/__main__.py",
+    "modules/module_01/adapters/__init__.py": "companies/platform/sectors/interface/modules/module_01/adapters/_package.py",
+    "modules/module_01/adapters/evidence_status.py": "companies/platform/sectors/interface/modules/module_01/adapters/evidence_status.py",
+    "modules/module_01/adapters/history_json.py": "companies/platform/sectors/interface/modules/module_01/adapters/history_json.py",
+    "modules/module_01/adapters/inventory_json.py": "companies/platform/sectors/interface/modules/module_01/adapters/inventory_json.py",
+    "modules/module_01/adapters/json_fixture.py": "companies/platform/sectors/interface/modules/module_01/adapters/json_fixture.py",
+    "modules/module_01/adapters/license_json.py": "companies/commerce/sectors/license_presentation/modules/module_01/adapters/license_json.py",
+    "modules/module_01/adapters/lynis_json.py": "companies/platform/sectors/interface/modules/module_01/adapters/lynis_json.py",
+    "modules/module_01/adapters/native_sources.py": "companies/platform/sectors/interface/modules/module_01/adapters/native_sources.py",
+    "modules/module_01/adapters/security_json.py": "companies/platform/sectors/interface/modules/module_01/adapters/security_json.py",
+    "modules/module_01/adapters/self_check.py": "companies/platform/sectors/interface/modules/module_01/adapters/self_check.py",
+    "modules/module_01/adapters/sg07_analysis.py": "companies/platform/sectors/interface/modules/module_01/adapters/sg07_analysis.py",
+    "modules/module_01/adapters/source_contract_json.py": "companies/platform/sectors/interface/modules/module_01/adapters/source_contract_json.py",
+    "modules/module_01/adapters/verification_result.py": "companies/platform/sectors/interface/modules/module_01/adapters/verification_result.py",
+    "modules/module_01/cli/__init__.py": "companies/platform/sectors/interface/modules/module_01/cli/_package.py",
+    "modules/module_01/cli/application.py": "companies/platform/sectors/interface/modules/module_01/cli/application.py",
+    "modules/module_01/cli/arguments.py": "companies/platform/sectors/interface/modules/module_01/cli/arguments.py",
+    "modules/module_01/cli/main.py": "companies/platform/sectors/interface/modules/module_01/cli/main.py",
+    "modules/module_01/cli/navigation.py": "companies/platform/sectors/interface/modules/module_01/cli/navigation.py",
+    "modules/module_01/models/__init__.py": "companies/platform/sectors/interface/modules/module_01/models/_package.py",
+    "modules/module_01/models/audit_overview.py": "companies/platform/sectors/interface/modules/module_01/models/audit_overview.py",
+    "modules/module_01/models/audit_session.py": "companies/platform/sectors/interface/modules/module_01/models/audit_session.py",
+    "modules/module_01/models/comparison.py": "companies/platform/sectors/interface/modules/module_01/models/comparison.py",
+    "modules/module_01/models/dashboard.py": "companies/platform/sectors/interface/modules/module_01/models/dashboard.py",
+    "modules/module_01/models/e2e_plan.py": "companies/platform/sectors/interface/modules/module_01/models/e2e_plan.py",
+    "modules/module_01/models/history.py": "companies/platform/sectors/interface/modules/module_01/models/history.py",
+    "modules/module_01/models/integration_check.py": "companies/platform/sectors/interface/modules/module_01/models/integration_check.py",
+    "modules/module_01/models/inventory.py": "companies/platform/sectors/interface/modules/module_01/models/inventory.py",
+    "modules/module_01/models/inventory_assurance.py": "companies/platform/sectors/interface/modules/module_01/models/inventory_assurance.py",
+    "modules/module_01/models/license.py": "companies/commerce/sectors/license_presentation/modules/module_01/models/license.py",
+    "modules/module_01/models/live_readiness.py": "companies/platform/sectors/interface/modules/module_01/models/live_readiness.py",
+    "modules/module_01/models/lynis.py": "companies/platform/sectors/interface/modules/module_01/models/lynis.py",
+    "modules/module_01/models/security.py": "companies/platform/sectors/interface/modules/module_01/models/security.py",
+    "modules/module_01/models/source_contract.py": "companies/platform/sectors/interface/modules/module_01/models/source_contract.py",
+    "modules/module_01/reports/__init__.py": "companies/platform/sectors/interface/modules/module_01/reports/_package.py",
+    "modules/module_01/reports/json_export.py": "companies/platform/sectors/interface/modules/module_01/reports/json_export.py",
+    "modules/module_01/views/__init__.py": "companies/platform/sectors/interface/modules/module_01/views/_package.py",
+    "modules/module_01/views/audit_overview.py": "companies/platform/sectors/interface/modules/module_01/views/audit_overview.py",
+    "modules/module_01/views/audit_session.py": "companies/platform/sectors/interface/modules/module_01/views/audit_session.py",
+    "modules/module_01/views/comparison.py": "companies/platform/sectors/interface/modules/module_01/views/comparison.py",
+    "modules/module_01/views/dashboard.py": "companies/platform/sectors/interface/modules/module_01/views/dashboard.py",
+    "modules/module_01/views/e2e.py": "companies/platform/sectors/interface/modules/module_01/views/e2e.py",
+    "modules/module_01/views/e2e_plan.py": "companies/platform/sectors/interface/modules/module_01/views/e2e_plan.py",
+    "modules/module_01/views/evidence_status.py": "companies/platform/sectors/interface/modules/module_01/views/evidence_status.py",
+    "modules/module_01/views/history.py": "companies/platform/sectors/interface/modules/module_01/views/history.py",
+    "modules/module_01/views/integration_check.py": "companies/platform/sectors/interface/modules/module_01/views/integration_check.py",
+    "modules/module_01/views/inventory.py": "companies/platform/sectors/interface/modules/module_01/views/inventory.py",
+    "modules/module_01/views/inventory_assurance.py": "companies/platform/sectors/interface/modules/module_01/views/inventory_assurance.py",
+    "modules/module_01/views/license.py": "companies/platform/sectors/interface/modules/module_01/views/license.py",
+    "modules/module_01/views/live_readiness.py": "companies/platform/sectors/interface/modules/module_01/views/live_readiness.py",
+    "modules/module_01/views/lynis.py": "companies/platform/sectors/interface/modules/module_01/views/lynis.py",
+    "modules/module_01/views/security.py": "companies/platform/sectors/interface/modules/module_01/views/security.py",
+    "modules/module_01/views/sg07_analysis.py": "companies/platform/sectors/interface/modules/module_01/views/sg07_analysis.py",
+    "modules/module_01/views/source_contract.py": "companies/platform/sectors/interface/modules/module_01/views/source_contract.py",
+    "modules/module_01/views/verification_result.py": "companies/platform/sectors/interface/modules/module_01/views/verification_result.py",
+    "modules/module_02/__init__.py": "companies/audit/sectors/diagnostics/modules/module_02/_package.py",
+    "modules/module_02/__main__.py": "companies/audit/sectors/diagnostics/modules/module_02/__main__.py",
+    "modules/module_02/access_validation.py": "companies/audit/sectors/diagnostics/modules/module_02/access_validation.py",
+    "modules/module_02/adapters/sg00_receipts.py": "companies/audit/sectors/diagnostics/modules/module_02/adapters/sg00_receipts.py",
+    "modules/module_02/adapters/sg00_signing.py": "companies/audit/sectors/diagnostics/modules/module_02/adapters/sg00_signing.py",
+    "modules/module_02/assurance.py": "companies/audit/sectors/diagnostics/modules/module_02/assurance.py",
+    "modules/module_02/change_correlation.py": "companies/audit/sectors/diagnostics/modules/module_02/change_correlation.py",
+    "modules/module_02/client_evidence.py": "companies/audit/sectors/diagnostics/modules/module_02/client_evidence.py",
+    "modules/module_02/client_final.py": "companies/audit/sectors/diagnostics/modules/module_02/client_final.py",
+    "modules/module_02/client_report.py": "companies/audit/sectors/diagnostics/modules/module_02/client_report.py",
+    "modules/module_02/comparison.py": "companies/audit/sectors/diagnostics/modules/module_02/comparison.py",
+    "modules/module_02/compatibility.py": "companies/audit/sectors/diagnostics/modules/module_02/compatibility.py",
+    "modules/module_02/consolidated.py": "companies/audit/sectors/diagnostics/modules/module_02/consolidated.py",
+    "modules/module_02/contracts.py": "companies/audit/sectors/diagnostics/modules/module_02/contracts.py",
+    "modules/module_02/coverage_diagnostics.py": "companies/audit/sectors/diagnostics/modules/module_02/coverage_diagnostics.py",
+    "modules/module_02/dual_validation.py": "companies/audit/sectors/diagnostics/modules/module_02/dual_validation.py",
+    "modules/module_02/environment.py": "companies/audit/sectors/diagnostics/modules/module_02/environment.py",
+    "modules/module_02/evidence/signature_verifier.py": "companies/audit/sectors/diagnostics/modules/module_02/evidence/signature_verifier.py",
+    "modules/module_02/evidence/signed_manifest.py": "companies/audit/sectors/diagnostics/modules/module_02/evidence/signed_manifest.py",
+    "modules/module_02/evidence.py": "companies/audit/sectors/diagnostics/modules/module_02/evidence.py",
+    "modules/module_02/evidence_workflow.py": "companies/audit/sectors/diagnostics/modules/module_02/evidence_workflow.py",
+    "modules/module_02/final_validation.py": "companies/audit/sectors/diagnostics/modules/module_02/final_validation.py",
+    "modules/module_02/homologation.py": "companies/audit/sectors/diagnostics/modules/module_02/homologation.py",
+    "modules/module_02/inventory.py": "companies/audit/sectors/diagnostics/modules/module_02/inventory.py",
+    "modules/module_02/module00_adapter.py": "companies/audit/sectors/diagnostics/modules/module_02/module00_adapter.py",
+    "modules/module_02/network.py": "companies/audit/sectors/diagnostics/modules/module_02/network.py",
+    "modules/module_02/pair_validation.py": "companies/audit/sectors/diagnostics/modules/module_02/pair_validation.py",
+    "modules/module_02/quickcheck.py": "companies/audit/sectors/diagnostics/modules/module_02/quickcheck.py",
+    "modules/module_02/release_validation.py": "companies/audit/sectors/diagnostics/modules/module_02/release_validation.py",
+    "modules/module_02/remote_signature.py": "companies/audit/sectors/diagnostics/modules/module_02/remote_signature.py",
+    "modules/module_02/security.py": "companies/audit/sectors/diagnostics/modules/module_02/security.py",
+    "modules/module_02/services_packages.py": "companies/audit/sectors/diagnostics/modules/module_02/services_packages.py",
+    "modules/module_02/signed_audit_context.py": "companies/audit/sectors/diagnostics/modules/module_02/signed_audit_context.py",
+    "modules/module_02/signed_homologation.py": "companies/audit/sectors/diagnostics/modules/module_02/signed_homologation.py",
+    "modules/module_02/snapshot.py": "companies/audit/sectors/diagnostics/modules/module_02/snapshot.py",
+    "modules/module_02/validation.py": "companies/audit/sectors/diagnostics/modules/module_02/validation.py",
+    "modules/module_03/__init__.py": "companies/platform/sectors/hardening/modules/module_03/_package.py",
+    "modules/module_03/__main__.py": "companies/platform/sectors/hardening/modules/module_03/__main__.py",
+    "modules/module_03/adapters/__init__.py": "companies/platform/sectors/hardening/modules/module_03/adapters/_package.py",
+    "modules/module_03/adapters/inventory.py": "companies/platform/sectors/hardening/modules/module_03/adapters/inventory.py",
+    "modules/module_03/block02/__init__.py": "companies/platform/sectors/hardening/modules/module_03/block02/_package.py",
+    "modules/module_03/block02/contract.py": "companies/platform/sectors/hardening/modules/module_03/block02/contract.py",
+    "modules/module_03/detectors/__init__.py": "companies/platform/sectors/hardening/modules/module_03/detectors/_package.py",
+    "modules/module_03/detectors/sysctl.py": "companies/platform/sectors/hardening/modules/module_03/detectors/sysctl.py",
+    "modules/module_03/evidence/__init__.py": "companies/platform/sectors/hardening/modules/module_03/evidence/_package.py",
+    "modules/module_03/evidence/serialize.py": "companies/platform/sectors/hardening/modules/module_03/evidence/serialize.py",
+    "modules/module_03/kernel_baseline/__init__.py": "companies/platform/sectors/hardening/modules/module_03/kernel_baseline/_package.py",
+    "modules/module_03/kernel_baseline/__main__.py": "companies/platform/sectors/hardening/modules/module_03/kernel_baseline/__main__.py",
+    "modules/module_03/kernel_baseline/reconcile.py": "companies/platform/sectors/hardening/modules/module_03/kernel_baseline/reconcile.py",
+    "modules/module_03/kernel_baseline/service.py": "companies/platform/sectors/hardening/modules/module_03/kernel_baseline/service.py",
+    "modules/module_03/planners/__init__.py": "companies/platform/sectors/hardening/modules/module_03/planners/_package.py",
+    "modules/module_03/planners/plan.py": "companies/platform/sectors/hardening/modules/module_03/planners/plan.py",
+    "modules/module_03/policies/__init__.py": "companies/platform/sectors/hardening/modules/module_03/policies/_package.py",
+    "modules/module_03/policies/catalog.py": "companies/platform/sectors/hardening/modules/module_03/policies/catalog.py",
+    "modules/module_03/privileged_read/__init__.py": "companies/platform/sectors/hardening/modules/module_03/privileged_read/_package.py",
+    "modules/module_03/privileged_read/archive.py": "companies/platform/sectors/hardening/modules/module_03/privileged_read/archive.py",
+    "modules/module_03/privileged_read/assessment.py": "companies/platform/sectors/hardening/modules/module_03/privileged_read/assessment.py",
+    "modules/module_03/privileged_read/audit_cli.py": "companies/platform/sectors/hardening/modules/module_03/privileged_read/audit_cli.py",
+    "modules/module_03/privileged_read/audit_store_cli.py": "companies/platform/sectors/hardening/modules/module_03/privileged_read/audit_store_cli.py",
+    "modules/module_03/privileged_read/contract.py": "companies/platform/sectors/hardening/modules/module_03/privileged_read/contract.py",
+    "modules/module_03/privileged_read/verified.py": "companies/platform/sectors/hardening/modules/module_03/privileged_read/verified.py",
+    "modules/module_03/release_gate.py": "companies/platform/sectors/hardening/modules/module_03/release_gate.py",
+    "modules/module_07/__init__.py": "companies/audit/sectors/evidence/modules/module_07/_package.py",
+    "modules/module_07/__main__.py": "companies/audit/sectors/evidence/modules/module_07/__main__.py",
+    "modules/module_07/audit_quality.py": "companies/audit/sectors/evidence/modules/module_07/audit_quality.py",
+    "modules/module_07/baseline.py": "companies/audit/sectors/evidence/modules/module_07/baseline.py",
+    "modules/module_07/benchmark.py": "companies/audit/sectors/evidence/modules/module_07/benchmark.py",
+    "modules/module_07/evidence_verifier.py": "companies/audit/sectors/evidence/modules/module_07/evidence_verifier.py",
+    "modules/module_07/external_baseline.py": "companies/audit/sectors/evidence/modules/module_07/external_baseline.py",
+    "modules/module_07/history.py": "companies/audit/sectors/evidence/modules/module_07/history.py",
+    "modules/module_07/installation.py": "companies/audit/sectors/evidence/modules/module_07/installation.py",
+    "modules/module_07/lynis_parser.py": "companies/audit/sectors/evidence/modules/module_07/lynis_parser.py",
+    "modules/module_07/operator.py": "companies/audit/sectors/evidence/modules/module_07/operator.py",
+    "modules/module_07/review.py": "companies/audit/sectors/evidence/modules/module_07/review.py",
+    "modules/module_07/review_cli.py": "companies/audit/sectors/evidence/modules/module_07/review_cli.py",
+    "modules/module_07/semantic_audit.py": "companies/audit/sectors/evidence/modules/module_07/semantic_audit.py",
+    "modules/module_07/semantic_cli.py": "companies/audit/sectors/evidence/modules/module_07/semantic_cli.py"
+  },
+  "owners": {
+    "tools/acceptance_matrix.py": {
+      "company": "labs",
+      "sector": "acceptance"
+    },
+    "tools/artifact_sign.py": {
+      "company": "audit",
+      "sector": "assurance"
+    },
+    "tools/block_catalog.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/client_views.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/collect_homologation.py": {
+      "company": "audit",
+      "sector": "assurance"
+    },
+    "tools/concurrency_security.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/context_metrics.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/contribute_control.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/controller_auth.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/dev_state.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/event_cli.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/event_monitor.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/execution_campaign.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/fleet.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/fleet_dashboard.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/fleet_enroll.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/fleet_scheduler.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/governance_security.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/key_governance.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/lab.py": {
+      "company": "labs",
+      "sector": "acceptance"
+    },
+    "tools/manifest_security.py": {
+      "company": "audit",
+      "sector": "assurance"
+    },
+    "tools/module_contracts.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/operator_flow.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/p1_lab.py": {
+      "company": "labs",
+      "sector": "acceptance"
+    },
+    "tools/p2_agent_acceptance.py": {
+      "company": "labs",
+      "sector": "acceptance"
+    },
+    "tools/p2_agent_entry.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/p2_attested_gateway.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/p2_broker_acceptance.py": {
+      "company": "labs",
+      "sector": "acceptance"
+    },
+    "tools/p2_contract_gate.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/p2_crash_acceptance.py": {
+      "company": "labs",
+      "sector": "acceptance"
+    },
+    "tools/p2_crash_worker.py": {
+      "company": "labs",
+      "sector": "acceptance"
+    },
+    "tools/p2_fixture_engine.py": {
+      "company": "labs",
+      "sector": "acceptance"
+    },
+    "tools/p2_privileged_broker.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/p2_recovery_acceptance.py": {
+      "company": "labs",
+      "sector": "acceptance"
+    },
+    "tools/p2_remote_acceptance.py": {
+      "company": "labs",
+      "sector": "acceptance"
+    },
+    "tools/p2_signed_acceptance.py": {
+      "company": "labs",
+      "sector": "acceptance"
+    },
+    "tools/p2_signed_gateway.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/p2_socket_acceptance.py": {
+      "company": "labs",
+      "sector": "acceptance"
+    },
+    "tools/p2_socket_bridge.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/p2_socket_client.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/package_release.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/pilot_feedback.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/platform_check.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/project_intelligence.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/reboot_replay.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/release_identity.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/release_install.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/remote_security.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/saas/__init__.py": {
+      "company": "platform",
+      "sector": "saas"
+    },
+    "tools/saas/access_checks.py": {
+      "company": "platform",
+      "sector": "saas"
+    },
+    "tools/saas/access_review.py": {
+      "company": "platform",
+      "sector": "saas"
+    },
+    "tools/saas/authentication.py": {
+      "company": "platform",
+      "sector": "saas"
+    },
+    "tools/saas/cli.py": {
+      "company": "platform",
+      "sector": "saas"
+    },
+    "tools/saas/cli_operations.py": {
+      "company": "platform",
+      "sector": "saas"
+    },
+    "tools/saas/diagnostic_policy.py": {
+      "company": "platform",
+      "sector": "saas"
+    },
+    "tools/saas/diagnostic_view.py": {
+      "company": "platform",
+      "sector": "saas"
+    },
+    "tools/saas/local_diagnostics.py": {
+      "company": "platform",
+      "sector": "saas"
+    },
+    "tools/saas/machines.py": {
+      "company": "platform",
+      "sector": "saas"
+    },
+    "tools/saas/models.py": {
+      "company": "platform",
+      "sector": "saas"
+    },
+    "tools/saas/monitor.py": {
+      "company": "platform",
+      "sector": "saas"
+    },
+    "tools/saas/operations_schema.py": {
+      "company": "platform",
+      "sector": "saas"
+    },
+    "tools/saas/recovery_check.py": {
+      "company": "platform",
+      "sector": "saas"
+    },
+    "tools/saas/remote_adapter.py": {
+      "company": "platform",
+      "sector": "saas"
+    },
+    "tools/saas/reports.py": {
+      "company": "platform",
+      "sector": "saas"
+    },
+    "tools/saas/rollouts.py": {
+      "company": "platform",
+      "sector": "saas"
+    },
+    "tools/saas/service.py": {
+      "company": "platform",
+      "sector": "saas"
+    },
+    "tools/saas/storage.py": {
+      "company": "platform",
+      "sector": "saas"
+    },
+    "tools/saas/training/__init__.py": {
+      "company": "platform",
+      "sector": "people"
+    },
+    "tools/saas/training/cli.py": {
+      "company": "platform",
+      "sector": "people"
+    },
+    "tools/saas/training/comparison.py": {
+      "company": "platform",
+      "sector": "people"
+    },
+    "tools/saas/training/exercises.py": {
+      "company": "platform",
+      "sector": "people"
+    },
+    "tools/saas/training/mail.py": {
+      "company": "platform",
+      "sector": "people"
+    },
+    "tools/saas/training/privacy.py": {
+      "company": "platform",
+      "sector": "people"
+    },
+    "tools/saas/training/reports.py": {
+      "company": "platform",
+      "sector": "people"
+    },
+    "tools/saas/training/schema.py": {
+      "company": "platform",
+      "sector": "people"
+    },
+    "tools/saas/training/service.py": {
+      "company": "platform",
+      "sector": "people"
+    },
+    "tools/saas/training/validation.py": {
+      "company": "platform",
+      "sector": "people"
+    },
+    "tools/saas/training/web.py": {
+      "company": "platform",
+      "sector": "people"
+    },
+    "tools/saas/training/web_views.py": {
+      "company": "platform",
+      "sector": "people"
+    },
+    "tools/saas/training/worker.py": {
+      "company": "platform",
+      "sector": "people"
+    },
+    "tools/saas_checks.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/security_boundaries.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/security_events.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/setup_flow.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/sg00_execution_policy.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/sg00_hardening_cli.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/sg00_lynis_apt_install.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/sg00_lynis_apt_output_validate.py": {
+      "company": "audit",
+      "sector": "assurance"
+    },
+    "tools/sg00_lynis_artifact_chunks.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/sg00_lynis_backend.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/sg00_lynis_broker_receipts.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/sg00_lynis_contract.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/sg00_lynis_envelope.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/sg00_lynis_executor.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/sg00_lynis_inspection.py": {
+      "company": "audit",
+      "sector": "assurance"
+    },
+    "tools/sg00_lynis_install_policy.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/sg00_lynis_osrelease_validate.py": {
+      "company": "audit",
+      "sector": "assurance"
+    },
+    "tools/sg00_lynis_p3b_validate.py": {
+      "company": "audit",
+      "sector": "assurance"
+    },
+    "tools/sg00_lynis_p3c_validate.py": {
+      "company": "audit",
+      "sector": "assurance"
+    },
+    "tools/sg00_lynis_p3d_acceptance.py": {
+      "company": "labs",
+      "sector": "acceptance"
+    },
+    "tools/sg00_lynis_p3d_validate.py": {
+      "company": "audit",
+      "sector": "assurance"
+    },
+    "tools/sg00_lynis_p3ef_validate.py": {
+      "company": "audit",
+      "sector": "assurance"
+    },
+    "tools/sg00_lynis_p3g_acceptance.py": {
+      "company": "labs",
+      "sector": "acceptance"
+    },
+    "tools/sg00_lynis_p3g_probe.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/sg00_lynis_p3g_validate.py": {
+      "company": "audit",
+      "sector": "assurance"
+    },
+    "tools/sg00_lynis_p3h_acceptance.py": {
+      "company": "labs",
+      "sector": "acceptance"
+    },
+    "tools/sg00_lynis_p3h_validate.py": {
+      "company": "audit",
+      "sector": "assurance"
+    },
+    "tools/sg00_lynis_p3i_validate.py": {
+      "company": "audit",
+      "sector": "assurance"
+    },
+    "tools/sg00_lynis_p3j_validate.py": {
+      "company": "audit",
+      "sector": "assurance"
+    },
+    "tools/sg00_lynis_provenance.py": {
+      "company": "audit",
+      "sector": "assurance"
+    },
+    "tools/sg00_lynis_queue.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/sg00_lynis_runtime.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/sg00_lynis_signed_policy.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/sg00_lynis_validate.py": {
+      "company": "audit",
+      "sector": "assurance"
+    },
+    "tools/sg00_p2_receipt_socket_acceptance.py": {
+      "company": "labs",
+      "sector": "acceptance"
+    },
+    "tools/sg00_p2_receipt_socket_unit.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/sg00_p2_receipt_validate.py": {
+      "company": "audit",
+      "sector": "assurance"
+    },
+    "tools/sg00_sg02_validate.py": {
+      "company": "audit",
+      "sector": "assurance"
+    },
+    "tools/sg00_sysctl_acceptance.py": {
+      "company": "labs",
+      "sector": "acceptance"
+    },
+    "tools/sg00_sysctl_envelope.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/sg00_sysctl_runtime.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/sg00_sysctl_validate.py": {
+      "company": "audit",
+      "sector": "assurance"
+    },
+    "tools/sg02_remote.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/sg02_remote_acceptance.py": {
+      "company": "labs",
+      "sector": "acceptance"
+    },
+    "tools/stage11_12_lab.py": {
+      "company": "labs",
+      "sector": "acceptance"
+    },
+    "tools/stage13_14_lab.py": {
+      "company": "labs",
+      "sector": "acceptance"
+    },
+    "tools/stage15_acceptance.py": {
+      "company": "labs",
+      "sector": "acceptance"
+    },
+    "tools/stage9_10_lab.py": {
+      "company": "labs",
+      "sector": "acceptance"
+    },
+    "tools/transaction_lab.py": {
+      "company": "labs",
+      "sector": "acceptance"
+    },
+    "tools/transport_evidence.py": {
+      "company": "audit",
+      "sector": "assurance"
+    },
+    "tools/usg_integration/__init__.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/usg_integration/adapter.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/usg_integration/model.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/usg_integration/parser.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/usg_integration/planning.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/usg_integration/report.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/usg_integration/store.py": {
+      "company": "platform",
+      "sector": "control_plane"
+    },
+    "tools/validate_homologation.py": {
+      "company": "audit",
+      "sector": "assurance"
+    },
+    "modules/module_01/__init__.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/__main__.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/adapters/__init__.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/adapters/evidence_status.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/adapters/history_json.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/adapters/inventory_json.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/adapters/json_fixture.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/adapters/license_json.py": {
+      "company": "commerce",
+      "sector": "license_presentation"
+    },
+    "modules/module_01/adapters/lynis_json.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/adapters/native_sources.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/adapters/security_json.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/adapters/self_check.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/adapters/sg07_analysis.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/adapters/source_contract_json.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/adapters/verification_result.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/cli/__init__.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/cli/application.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/cli/arguments.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/cli/main.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/cli/navigation.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/models/__init__.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/models/audit_overview.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/models/audit_session.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/models/comparison.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/models/dashboard.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/models/e2e_plan.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/models/history.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/models/integration_check.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/models/inventory.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/models/inventory_assurance.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/models/license.py": {
+      "company": "commerce",
+      "sector": "license_presentation"
+    },
+    "modules/module_01/models/live_readiness.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/models/lynis.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/models/security.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/models/source_contract.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/reports/__init__.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/reports/json_export.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/views/__init__.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/views/audit_overview.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/views/audit_session.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/views/comparison.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/views/dashboard.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/views/e2e.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/views/e2e_plan.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/views/evidence_status.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/views/history.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/views/integration_check.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/views/inventory.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/views/inventory_assurance.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/views/license.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/views/live_readiness.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/views/lynis.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/views/security.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/views/sg07_analysis.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/views/source_contract.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_01/views/verification_result.py": {
+      "company": "platform",
+      "sector": "interface"
+    },
+    "modules/module_02/__init__.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/__main__.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/access_validation.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/adapters/sg00_receipts.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/adapters/sg00_signing.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/assurance.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/change_correlation.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/client_evidence.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/client_final.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/client_report.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/comparison.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/compatibility.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/consolidated.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/contracts.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/coverage_diagnostics.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/dual_validation.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/environment.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/evidence/signature_verifier.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/evidence/signed_manifest.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/evidence.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/evidence_workflow.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/final_validation.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/homologation.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/inventory.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/module00_adapter.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/network.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/pair_validation.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/quickcheck.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/release_validation.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/remote_signature.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/security.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/services_packages.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/signed_audit_context.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/signed_homologation.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/snapshot.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_02/validation.py": {
+      "company": "audit",
+      "sector": "diagnostics"
+    },
+    "modules/module_03/__init__.py": {
+      "company": "platform",
+      "sector": "hardening"
+    },
+    "modules/module_03/__main__.py": {
+      "company": "platform",
+      "sector": "hardening"
+    },
+    "modules/module_03/adapters/__init__.py": {
+      "company": "platform",
+      "sector": "hardening"
+    },
+    "modules/module_03/adapters/inventory.py": {
+      "company": "platform",
+      "sector": "hardening"
+    },
+    "modules/module_03/block02/__init__.py": {
+      "company": "platform",
+      "sector": "hardening"
+    },
+    "modules/module_03/block02/contract.py": {
+      "company": "platform",
+      "sector": "hardening"
+    },
+    "modules/module_03/detectors/__init__.py": {
+      "company": "platform",
+      "sector": "hardening"
+    },
+    "modules/module_03/detectors/sysctl.py": {
+      "company": "platform",
+      "sector": "hardening"
+    },
+    "modules/module_03/evidence/__init__.py": {
+      "company": "platform",
+      "sector": "hardening"
+    },
+    "modules/module_03/evidence/serialize.py": {
+      "company": "platform",
+      "sector": "hardening"
+    },
+    "modules/module_03/kernel_baseline/__init__.py": {
+      "company": "platform",
+      "sector": "hardening"
+    },
+    "modules/module_03/kernel_baseline/__main__.py": {
+      "company": "platform",
+      "sector": "hardening"
+    },
+    "modules/module_03/kernel_baseline/reconcile.py": {
+      "company": "platform",
+      "sector": "hardening"
+    },
+    "modules/module_03/kernel_baseline/service.py": {
+      "company": "platform",
+      "sector": "hardening"
+    },
+    "modules/module_03/planners/__init__.py": {
+      "company": "platform",
+      "sector": "hardening"
+    },
+    "modules/module_03/planners/plan.py": {
+      "company": "platform",
+      "sector": "hardening"
+    },
+    "modules/module_03/policies/__init__.py": {
+      "company": "platform",
+      "sector": "hardening"
+    },
+    "modules/module_03/policies/catalog.py": {
+      "company": "platform",
+      "sector": "hardening"
+    },
+    "modules/module_03/privileged_read/__init__.py": {
+      "company": "platform",
+      "sector": "hardening"
+    },
+    "modules/module_03/privileged_read/archive.py": {
+      "company": "platform",
+      "sector": "hardening"
+    },
+    "modules/module_03/privileged_read/assessment.py": {
+      "company": "platform",
+      "sector": "hardening"
+    },
+    "modules/module_03/privileged_read/audit_cli.py": {
+      "company": "platform",
+      "sector": "hardening"
+    },
+    "modules/module_03/privileged_read/audit_store_cli.py": {
+      "company": "platform",
+      "sector": "hardening"
+    },
+    "modules/module_03/privileged_read/contract.py": {
+      "company": "platform",
+      "sector": "hardening"
+    },
+    "modules/module_03/privileged_read/verified.py": {
+      "company": "platform",
+      "sector": "hardening"
+    },
+    "modules/module_03/release_gate.py": {
+      "company": "platform",
+      "sector": "hardening"
+    },
+    "modules/module_07/__init__.py": {
+      "company": "audit",
+      "sector": "evidence"
+    },
+    "modules/module_07/__main__.py": {
+      "company": "audit",
+      "sector": "evidence"
+    },
+    "modules/module_07/audit_quality.py": {
+      "company": "audit",
+      "sector": "evidence"
+    },
+    "modules/module_07/baseline.py": {
+      "company": "audit",
+      "sector": "evidence"
+    },
+    "modules/module_07/benchmark.py": {
+      "company": "audit",
+      "sector": "evidence"
+    },
+    "modules/module_07/evidence_verifier.py": {
+      "company": "audit",
+      "sector": "evidence"
+    },
+    "modules/module_07/external_baseline.py": {
+      "company": "audit",
+      "sector": "evidence"
+    },
+    "modules/module_07/history.py": {
+      "company": "audit",
+      "sector": "evidence"
+    },
+    "modules/module_07/installation.py": {
+      "company": "audit",
+      "sector": "evidence"
+    },
+    "modules/module_07/lynis_parser.py": {
+      "company": "audit",
+      "sector": "evidence"
+    },
+    "modules/module_07/operator.py": {
+      "company": "audit",
+      "sector": "evidence"
+    },
+    "modules/module_07/review.py": {
+      "company": "audit",
+      "sector": "evidence"
+    },
+    "modules/module_07/review_cli.py": {
+      "company": "audit",
+      "sector": "evidence"
+    },
+    "modules/module_07/semantic_audit.py": {
+      "company": "audit",
+      "sector": "evidence"
+    },
+    "modules/module_07/semantic_cli.py": {
+      "company": "audit",
+      "sector": "evidence"
+    }
+  }
+}

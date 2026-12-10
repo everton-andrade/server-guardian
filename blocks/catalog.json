@@ -1,0 +1,14 @@
+{
+ "schema_version": 1,
+ "blocks": [
+  {"id":"kernel-diagnostico","title":"Restringir informações do kernel","controls":["SG-03-DMESG","SG-03-KPTR"],"requires":[],"impact":"direto_operador","effects":["diagnostico"],"explanation":"Pode limitar logs, profiling e ferramentas de depuração.","status":"catalogado"},
+  {"id":"arquivos-compartilhados","title":"Proteger links e FIFOs","controls":["SG-03-HARDLINKS","SG-03-FIFOS"],"requires":[],"impact":"indireto_aplicacoes","effects":["compartilhamento"],"explanation":"Pode afetar compartilhamento de arquivos e IPC entre usuários.","status":"catalogado"},
+  {"id":"dumps-privilegiados","title":"Restringir dumps privilegiados","controls":["SG-03-SUID-DUMPS"],"requires":[],"impact":"direto_operador","effects":["diagnostico"],"explanation":"Limita a coleta de falhas de executáveis privilegiados.","status":"catalogado"},
+  {"id":"kernel-completo","title":"Controles de kernel já catalogados","controls":[],"requires":["kernel-diagnostico","arquivos-compartilhados","dumps-privilegiados"],"impact":"indireto_aplicacoes","effects":["diagnostico","compartilhamento"],"explanation":"Compõe os blocos existentes, sem criar outro executor.","status":"catalogado"},
+  {"id":"senhas","title":"Política de senhas","controls":[],"requires":[],"impact":"direto_usuario","effects":["senhas","acesso"],"explanation":"Afeta novas criações e trocas de senha, inclusive pelo root. Há ensaio independente no Rocky 10.3/authselect local; execução pelo catálogo de produção permanece bloqueada.","status":"experimental"},
+  {"id":"ssh","title":"Acesso SSH","controls":[],"requires":[],"impact":"direto_operador","effects":["acesso","servicos"],"explanation":"Pode afetar clientes SSH, sessões e recuperação de acesso.","status":"experimental"},
+  {"id":"rede","title":"Firewall e rede","controls":[],"requires":[],"impact":"indireto_aplicacoes","effects":["rede","acesso"],"explanation":"Pode interromper conexões; o experimento atual está vinculado à topologia NAT do laboratório.","status":"experimental"},
+  {"id":"logs","title":"Logs e retenção","controls":[],"requires":[],"impact":"direto_operador","effects":["armazenamento","diagnostico"],"explanation":"Altera acesso e retenção de registros; rotação e eventos novos exigem qualificação própria.","status":"experimental"},
+  {"id":"contas-servico","title":"Contas de serviço","controls":[],"requires":[],"impact":"indireto_aplicacoes","effects":["acesso","servicos"],"explanation":"Pode afetar rotinas administrativas que usam login da conta técnica.","status":"experimental"}
+ ]
+}

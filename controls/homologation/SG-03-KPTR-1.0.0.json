@@ -1,0 +1,652 @@
+{
+  "schema": "sg.control-homologation.v1",
+  "control_id": "SG-03-KPTR",
+  "version": "1.0.0",
+  "control_sha256": "60f377b4753db7178ace2c2b2ff5b8fbc81fcaf0676a4f54fa132fe8964561e6",
+  "controller_public": {
+    "id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+    "public_key": "5Iyb2jA494ggojOiolTipTgrLLwhXUIkzydquT524zc=",
+    "role": "controller"
+  },
+  "machines": [
+    {
+      "name": "ubuntu",
+      "platform": {
+        "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+        "VERSION_ID": "22.04",
+        "VERSION_CODENAME": "jammy",
+        "ID": "ubuntu"
+      },
+      "applied": {
+        "schema": "sg.controls.receipt.v1",
+        "request": {
+          "schema": 1,
+          "purpose": "sg.controls.runtime.v1",
+          "operation": "apply",
+          "parameter": "SG-03-KPTR@1.0.0:60f377b4753db7178ace2c2b2ff5b8fbc81fcaf0676a4f54fa132fe8964561e6:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:0",
+          "request_id": "1b71d6c3-08c6-485b-834e-91f327f975a9",
+          "execution_id": "41fdea5b-c83b-4b71-8290-f2f8385a0d7d",
+          "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+          "server_id": "a6e9ef6a-2459-42f4-96cc-c9fefbf2b928",
+          "nonce": "456525b0999ad3626736978766ea241da64f4d2fb5c47e79",
+          "issued_at": "2026-11-19T23:34:52.219092Z",
+          "expires_at": "2026-11-19T23:36:22.219092Z",
+          "signature": "A4JYzbzTfT8olhBw5oC6P8fSbuzOJ2i8wrUfEkl4dJBzXVq1QzMv+nhoKAUw6GdXfH/Z1HofgmER6uKbtqOICQ=="
+        },
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-KPTR",
+          "description": "Restringir exposição de endereços do kernel",
+          "desired": 2,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "kernel.kptr_restrict",
+          "privilege": "root_broker",
+          "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Ajuste apenas em runtime, revertido pelo journal e pelo reboot.",
+          "requires_backup": true,
+          "resource": "sysctl.kernel.kptr_restrict",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "result": {
+          "value_before": 0,
+          "value_after": 2,
+          "backup": 0,
+          "phase": "applied",
+          "boot_id": "31e5cfa6-6dfc-4674-86d1-b9c1938c06a5",
+          "transaction_boot": "31e5cfa6-6dfc-4674-86d1-b9c1938c06a5",
+          "platform": {
+            "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+            "VERSION_ID": "22.04",
+            "VERSION_CODENAME": "jammy",
+            "ID": "ubuntu"
+          },
+          "applicable": true,
+          "local_recoveries": []
+        },
+        "signature": "80McjwFHaXyZKXt5yHDYGYxMHbQe7x5qeJsb4yEg/k4WjpuQbZXlQchMFlY7V80niA1xOwB6iDw6xwLXG6owAQ=="
+      },
+      "repeated": {
+        "schema": "sg.controls.receipt.v1",
+        "request": {
+          "schema": 1,
+          "purpose": "sg.controls.runtime.v1",
+          "operation": "apply",
+          "parameter": "SG-03-KPTR@1.0.0:60f377b4753db7178ace2c2b2ff5b8fbc81fcaf0676a4f54fa132fe8964561e6:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:0",
+          "request_id": "bb50a6ba-fb12-456b-91eb-12bca0f44a41",
+          "execution_id": "41fdea5b-c83b-4b71-8290-f2f8385a0d7d",
+          "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+          "server_id": "a6e9ef6a-2459-42f4-96cc-c9fefbf2b928",
+          "nonce": "9af63a2972c53a8dfcf3cc348f7f8edb019f46e653419e32",
+          "issued_at": "2026-11-19T23:34:54.132177Z",
+          "expires_at": "2026-11-19T23:36:24.132177Z",
+          "signature": "5OK4SS3UVjyc6eCMMD2MA9gsaW8+hOZtanUTb9T/OBoPaG82D7lRvh9mFoR4YdZZJtI5AzVOkUiyH2XvRtv2Dg=="
+        },
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-KPTR",
+          "description": "Restringir exposição de endereços do kernel",
+          "desired": 2,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "kernel.kptr_restrict",
+          "privilege": "root_broker",
+          "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Ajuste apenas em runtime, revertido pelo journal e pelo reboot.",
+          "requires_backup": true,
+          "resource": "sysctl.kernel.kptr_restrict",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "result": {
+          "value_before": 2,
+          "value_after": 2,
+          "backup": 0,
+          "phase": "applied",
+          "boot_id": "31e5cfa6-6dfc-4674-86d1-b9c1938c06a5",
+          "transaction_boot": "31e5cfa6-6dfc-4674-86d1-b9c1938c06a5",
+          "platform": {
+            "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+            "VERSION_ID": "22.04",
+            "VERSION_CODENAME": "jammy",
+            "ID": "ubuntu"
+          },
+          "applicable": true,
+          "local_recoveries": []
+        },
+        "signature": "9r2A/ALiBPXfb75tVn36mIucv9KQe7ret1hR8/XoioNQWaB6HlamS8najkODoql7+xNdjVe7C87qZ5t/hTUfCw=="
+      },
+      "local_recovery": {
+        "schema": "sg.controls.local-recovery.v1",
+        "server_id": "a6e9ef6a-2459-42f4-96cc-c9fefbf2b928",
+        "transaction_id": "41fdea5b-c83b-4b71-8290-f2f8385a0d7d",
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-KPTR",
+          "description": "Restringir exposição de endereços do kernel",
+          "desired": 2,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "kernel.kptr_restrict",
+          "privilege": "root_broker",
+          "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Ajuste apenas em runtime, revertido pelo journal e pelo reboot.",
+          "requires_backup": true,
+          "resource": "sysctl.kernel.kptr_restrict",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "parameter": "kernel.kptr_restrict",
+        "binding": "SG-03-KPTR@1.0.0:60f377b4753db7178ace2c2b2ff5b8fbc81fcaf0676a4f54fa132fe8964561e6:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:0",
+        "actor_uid": 0,
+        "sudo_uid": "1000",
+        "legacy": false,
+        "time": "2026-11-19T23:35:01.450493+00:00",
+        "result": {
+          "value_before": 2,
+          "value_after": 0,
+          "backup": 0,
+          "phase": "restored",
+          "boot_id": "31e5cfa6-6dfc-4674-86d1-b9c1938c06a5",
+          "transaction_boot": "31e5cfa6-6dfc-4674-86d1-b9c1938c06a5"
+        },
+        "signature": "fmWbBRlrtP4UTEb4KX1Emu6hQBL2/EdQ3wHkTRu/KtdPMcZ9AWpM9pmIdeQnmaeR0z5Aj7DggvgtJsZ02SZZDw=="
+      },
+      "pin": {
+        "public_key": "Jow8arWSua+XgnoCBCJ/A94aOKYHIHL3G3jU+rpti3w=",
+        "schema": "sg00.p2-receipt-public.v1",
+        "server_id": "a6e9ef6a-2459-42f4-96cc-c9fefbf2b928"
+      }
+    },
+    {
+      "name": "noble",
+      "platform": {
+        "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+        "VERSION_ID": "24.04",
+        "VERSION_CODENAME": "noble",
+        "ID": "ubuntu"
+      },
+      "applied": {
+        "schema": "sg.controls.receipt.v1",
+        "request": {
+          "schema": 1,
+          "purpose": "sg.controls.runtime.v1",
+          "operation": "apply",
+          "parameter": "SG-03-KPTR@1.0.0:60f377b4753db7178ace2c2b2ff5b8fbc81fcaf0676a4f54fa132fe8964561e6:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:0",
+          "request_id": "d3aef283-dc40-4044-a34f-42455acfe358",
+          "execution_id": "ead3ae59-3abb-4b5b-8f7c-3bd183ffff62",
+          "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+          "server_id": "b2876de5-7fa4-4388-868e-27a4e1415488",
+          "nonce": "ead298cab0231841495829632946b7698533ddb2929924a6",
+          "issued_at": "2026-11-19T23:35:50.027846Z",
+          "expires_at": "2026-11-19T23:37:20.027846Z",
+          "signature": "4d4slcNGLNtVzvmPj49Inl9cQSUqAgYhevXFFNWw2kj2pOnrVHoLsmuloo1vZuAGOLtWdEF0afbaBJrtaxAsBg=="
+        },
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-KPTR",
+          "description": "Restringir exposição de endereços do kernel",
+          "desired": 2,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "kernel.kptr_restrict",
+          "privilege": "root_broker",
+          "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Ajuste apenas em runtime, revertido pelo journal e pelo reboot.",
+          "requires_backup": true,
+          "resource": "sysctl.kernel.kptr_restrict",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "result": {
+          "value_before": 0,
+          "value_after": 2,
+          "backup": 0,
+          "phase": "applied",
+          "boot_id": "72039c34-edae-4c0b-b662-3d4a271d2c24",
+          "transaction_boot": "72039c34-edae-4c0b-b662-3d4a271d2c24",
+          "platform": {
+            "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+            "VERSION_ID": "24.04",
+            "VERSION_CODENAME": "noble",
+            "ID": "ubuntu"
+          },
+          "applicable": true,
+          "local_recoveries": []
+        },
+        "signature": "l1t/HhsJ5Ce9f5vAMfBbagA4GH4Yocv3bZv0geozQhHzudp8TcvQqpe6My3DCfrGdk7by31RhhKpO6xAougICQ=="
+      },
+      "repeated": {
+        "schema": "sg.controls.receipt.v1",
+        "request": {
+          "schema": 1,
+          "purpose": "sg.controls.runtime.v1",
+          "operation": "apply",
+          "parameter": "SG-03-KPTR@1.0.0:60f377b4753db7178ace2c2b2ff5b8fbc81fcaf0676a4f54fa132fe8964561e6:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:0",
+          "request_id": "a47a3075-85e2-400f-a4d1-00da71534883",
+          "execution_id": "ead3ae59-3abb-4b5b-8f7c-3bd183ffff62",
+          "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+          "server_id": "b2876de5-7fa4-4388-868e-27a4e1415488",
+          "nonce": "01623ca44fe0dafd34eb6fe05d2cd81da828d8e5d38fb354",
+          "issued_at": "2026-11-19T23:35:52.235338Z",
+          "expires_at": "2026-11-19T23:37:22.235338Z",
+          "signature": "J6YIjdbBZ+QHVZwT4TG5tgxffURHrt9ZdQDBcHs1h1VuZ5Yu/+OIPEiPFzObbDST0VPJPEQ+h+vbex46USw8Bg=="
+        },
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-KPTR",
+          "description": "Restringir exposição de endereços do kernel",
+          "desired": 2,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "kernel.kptr_restrict",
+          "privilege": "root_broker",
+          "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Ajuste apenas em runtime, revertido pelo journal e pelo reboot.",
+          "requires_backup": true,
+          "resource": "sysctl.kernel.kptr_restrict",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "result": {
+          "value_before": 2,
+          "value_after": 2,
+          "backup": 0,
+          "phase": "applied",
+          "boot_id": "72039c34-edae-4c0b-b662-3d4a271d2c24",
+          "transaction_boot": "72039c34-edae-4c0b-b662-3d4a271d2c24",
+          "platform": {
+            "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+            "VERSION_ID": "24.04",
+            "VERSION_CODENAME": "noble",
+            "ID": "ubuntu"
+          },
+          "applicable": true,
+          "local_recoveries": []
+        },
+        "signature": "BBCGduOodOh9bEGsDdabS+j03p3mE1KosxfhJV0Mgzf2w4tT/K1AeLBS/9S5tQxHNJ/hXx84JM55FOsZRK32AQ=="
+      },
+      "local_recovery": {
+        "schema": "sg.controls.local-recovery.v1",
+        "server_id": "b2876de5-7fa4-4388-868e-27a4e1415488",
+        "transaction_id": "ead3ae59-3abb-4b5b-8f7c-3bd183ffff62",
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-KPTR",
+          "description": "Restringir exposição de endereços do kernel",
+          "desired": 2,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "kernel.kptr_restrict",
+          "privilege": "root_broker",
+          "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Ajuste apenas em runtime, revertido pelo journal e pelo reboot.",
+          "requires_backup": true,
+          "resource": "sysctl.kernel.kptr_restrict",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "parameter": "kernel.kptr_restrict",
+        "binding": "SG-03-KPTR@1.0.0:60f377b4753db7178ace2c2b2ff5b8fbc81fcaf0676a4f54fa132fe8964561e6:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:0",
+        "actor_uid": 0,
+        "sudo_uid": "1000",
+        "legacy": false,
+        "time": "2026-11-19T23:36:02.497677+00:00",
+        "result": {
+          "value_before": 2,
+          "value_after": 0,
+          "backup": 0,
+          "phase": "restored",
+          "boot_id": "72039c34-edae-4c0b-b662-3d4a271d2c24",
+          "transaction_boot": "72039c34-edae-4c0b-b662-3d4a271d2c24"
+        },
+        "signature": "WRpKpDYleFecdB7PUI/R86ZFSdsRLvv/FrTsbcPB8jzT5+71NkeWX2uTaGNXm8fJp3sS6wmCy8deNQmQK2JGBg=="
+      },
+      "pin": {
+        "public_key": "f+aRW1rOxDLlgdz+nw3qTS1cF4J52bh6pMM5ciEpPWY=",
+        "schema": "sg00.p2-receipt-public.v1",
+        "server_id": "b2876de5-7fa4-4388-868e-27a4e1415488"
+      }
+    },
+    {
+      "name": "debian",
+      "platform": {
+        "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+        "VERSION_ID": "13",
+        "VERSION_CODENAME": "trixie",
+        "ID": "debian"
+      },
+      "applied": {
+        "schema": "sg.controls.receipt.v1",
+        "request": {
+          "schema": 1,
+          "purpose": "sg.controls.runtime.v1",
+          "operation": "apply",
+          "parameter": "SG-03-KPTR@1.0.0:60f377b4753db7178ace2c2b2ff5b8fbc81fcaf0676a4f54fa132fe8964561e6:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:0",
+          "request_id": "c6a4d7e9-ede6-44b4-bbdf-df36d1a6372c",
+          "execution_id": "861dc1cd-a245-4353-9048-4378e631b1cc",
+          "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+          "server_id": "14ffe5e6-6fb3-476f-95d9-a33aec403d20",
+          "nonce": "4f5c0f82a5d857f2ddc4762e813535f544fa0aa24106ecdd",
+          "issued_at": "2026-11-19T23:36:45.523096Z",
+          "expires_at": "2026-11-19T23:38:15.523096Z",
+          "signature": "R1pya3uQYbf3LxChMFbJW7QKJFJRcz9Gun4Oq5d0v0u59nHDY8CK7M654FSIOAn9O7QlmYe0KS3wUv0qXSXkCQ=="
+        },
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-KPTR",
+          "description": "Restringir exposição de endereços do kernel",
+          "desired": 2,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "kernel.kptr_restrict",
+          "privilege": "root_broker",
+          "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Ajuste apenas em runtime, revertido pelo journal e pelo reboot.",
+          "requires_backup": true,
+          "resource": "sysctl.kernel.kptr_restrict",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "result": {
+          "value_before": 0,
+          "value_after": 2,
+          "backup": 0,
+          "phase": "applied",
+          "boot_id": "f8615ea9-4497-42d7-8fe2-75a7d601de8d",
+          "transaction_boot": "f8615ea9-4497-42d7-8fe2-75a7d601de8d",
+          "platform": {
+            "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+            "VERSION_ID": "13",
+            "VERSION_CODENAME": "trixie",
+            "ID": "debian"
+          },
+          "applicable": true,
+          "local_recoveries": []
+        },
+        "signature": "C9sF8p2cA8wcIRvyOyjfF7GH7DFPbA45QrnQrxiqdorBbbzAnUPh6r0h2JUQa68iPyezugzhq/6T7dTXsbHgBw=="
+      },
+      "repeated": {
+        "schema": "sg.controls.receipt.v1",
+        "request": {
+          "schema": 1,
+          "purpose": "sg.controls.runtime.v1",
+          "operation": "apply",
+          "parameter": "SG-03-KPTR@1.0.0:60f377b4753db7178ace2c2b2ff5b8fbc81fcaf0676a4f54fa132fe8964561e6:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:0",
+          "request_id": "b3c52c82-5a9a-4e8a-9ca1-dacba1bd04fb",
+          "execution_id": "861dc1cd-a245-4353-9048-4378e631b1cc",
+          "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+          "server_id": "14ffe5e6-6fb3-476f-95d9-a33aec403d20",
+          "nonce": "8dac11b10574254f09bc968c78f8d16514e216ec22caeaac",
+          "issued_at": "2026-11-19T23:36:47.123499Z",
+          "expires_at": "2026-11-19T23:38:17.123499Z",
+          "signature": "acFIA0v8WCfE9qTlQnvmPgyBjnMGaul4d2nqrH+NnLyMYWJUH0HO79d1npOHogsbaf+ssGaEafzxUWWTrG3XBQ=="
+        },
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-KPTR",
+          "description": "Restringir exposição de endereços do kernel",
+          "desired": 2,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "kernel.kptr_restrict",
+          "privilege": "root_broker",
+          "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Ajuste apenas em runtime, revertido pelo journal e pelo reboot.",
+          "requires_backup": true,
+          "resource": "sysctl.kernel.kptr_restrict",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "result": {
+          "value_before": 2,
+          "value_after": 2,
+          "backup": 0,
+          "phase": "applied",
+          "boot_id": "f8615ea9-4497-42d7-8fe2-75a7d601de8d",
+          "transaction_boot": "f8615ea9-4497-42d7-8fe2-75a7d601de8d",
+          "platform": {
+            "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+            "VERSION_ID": "13",
+            "VERSION_CODENAME": "trixie",
+            "ID": "debian"
+          },
+          "applicable": true,
+          "local_recoveries": []
+        },
+        "signature": "urY0u6Xs6ntt+BSH7hrHWyHTjlXXNNfohIWhxLR0tQNoEPUcoKT7hxW+YhsRZH1CU1ArmjtTh58he0VWzewcDw=="
+      },
+      "local_recovery": {
+        "schema": "sg.controls.local-recovery.v1",
+        "server_id": "14ffe5e6-6fb3-476f-95d9-a33aec403d20",
+        "transaction_id": "861dc1cd-a245-4353-9048-4378e631b1cc",
+        "control": {
+          "conditions": [
+            "integer_parameter"
+          ],
+          "control_id": "SG-03-KPTR",
+          "description": "Restringir exposição de endereços do kernel",
+          "desired": 2,
+          "editions": [
+            "free",
+            "paid"
+          ],
+          "family": "sysctl",
+          "module_id": "03",
+          "parameter": "kernel.kptr_restrict",
+          "privilege": "root_broker",
+          "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Ajuste apenas em runtime, revertido pelo journal e pelo reboot.",
+          "requires_backup": true,
+          "resource": "sysctl.kernel.kptr_restrict",
+          "reversible": true,
+          "risk": "medium",
+          "schema_version": 1,
+          "scope": "runtime",
+          "supported_distributions": [
+            "ubuntu",
+            "debian"
+          ],
+          "supported_versions": {
+            "debian": [
+              "13"
+            ],
+            "ubuntu": [
+              "22.04",
+              "24.04"
+            ]
+          },
+          "version": "1.0.0"
+        },
+        "parameter": "kernel.kptr_restrict",
+        "binding": "SG-03-KPTR@1.0.0:60f377b4753db7178ace2c2b2ff5b8fbc81fcaf0676a4f54fa132fe8964561e6:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:0",
+        "actor_uid": 0,
+        "sudo_uid": "1000",
+        "legacy": false,
+        "time": "2026-11-19T23:36:53.975743+00:00",
+        "result": {
+          "value_before": 2,
+          "value_after": 0,
+          "backup": 0,
+          "phase": "restored",
+          "boot_id": "f8615ea9-4497-42d7-8fe2-75a7d601de8d",
+          "transaction_boot": "f8615ea9-4497-42d7-8fe2-75a7d601de8d"
+        },
+        "signature": "uu4U1thsafwJfNCxNin7wmQXdZXx+ZYo7a7uTALH76Ohpd8oJEnDxCvWyP6WQqcfKB6gxgGkvS756tjezArnBw=="
+      },
+      "pin": {
+        "public_key": "ui8rkkap8TdNhF2f0oCa/n3ELahqSWx7kWlDmbUN5Qc=",
+        "schema": "sg00.p2-receipt-public.v1",
+        "server_id": "14ffe5e6-6fb3-476f-95d9-a33aec403d20"
+      }
+    }
+  ]
+}

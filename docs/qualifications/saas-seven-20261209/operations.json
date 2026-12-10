@@ -1,0 +1,57 @@
+{
+  "schema": "sg.saas.operations.acceptance.v1",
+  "status": "passed",
+  "created": "2026-12-09T22:28:16.360267+00:00",
+  "product": {
+    "schema": "sg.product.v1",
+    "version": "0.4.0-dev.4",
+    "channel": "development",
+    "state_contract": "sg00-state-v1",
+    "authorization_contract": "sg.controls.runtime.v1",
+    "receipt_contract": "sg.controls.receipt.v1",
+    "catalog_version": "1.2.0",
+    "runtime_sha256": "fbe5f5c8a008fb1bb5b45763fe80a52c0f5843d9b9aa3097236f0383713a654f",
+    "runtime_files": 529
+  },
+  "os": {
+    "id": "debian",
+    "version_id": "13"
+  },
+  "python": "3.12.14",
+  "commands_executed": 23,
+  "checks": [
+    {
+      "name": "two_independent_agents_enrolled_with_single_use_private_invites",
+      "status": "passed"
+    },
+    {
+      "name": "persistent_machine_registry",
+      "status": "passed"
+    },
+    {
+      "name": "selected_group_only_contacts_one_agent",
+      "status": "passed"
+    },
+    {
+      "name": "explicit_baseline_and_history",
+      "status": "passed"
+    },
+    {
+      "name": "human_dashboard_and_machine_json",
+      "status": "passed"
+    },
+    {
+      "name": "monthly_html_json",
+      "status": "passed"
+    },
+    {
+      "name": "scheduled_read_only_worker_without_login_session",
+      "status": "passed"
+    },
+    {
+      "name": "foreign_organization_denied",
+      "status": "passed"
+    }
+  ],
+  "scope": "Local CLI calls with real SQLite and two separate one-shot Agent subprocesses; existing request/response/evidence signature verification. SSH transport replaced by a local process bridge. No VM, privileged broker, real hardening, OS reboot, network SaaS deployment or GUI acceptance. Rollout/persistence/recovery integration is separately covered with fixture system I/O."
+}

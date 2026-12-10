@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "checkout": {
+    "head": "5ded55b95731ce0d75884e19ab7dabf5198bfd14",
+    "code_fingerprint": "53e062080314fb24cc5950cb57d1ace76459a80571b3f665b28a42a97c9b356a",
+    "files": 712,
+    "scope": "Tracked/untracked non-ignored code, tests and configuration; excludes docs, evidence and generated state"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "interpreter": "/workspace/work/review-venv/bin/python"
+  },
+  "battery": null,
+  "status": "passed",
+  "scope": "Local pytest only; never replaces release, VM or reboot acceptance",
+  "changed": [
+    "README.md",
+    "docs/generated/PILOTO.md",
+    "docs/saas/ACESSO-INTEGRIDADE.md",
+    "docs/saas/DIAGNOSTICO.md",
+    "intelligence/pilot.json",
+    "intelligence/saas-contract.json",
+    "lab/saas_operations_acceptance.py",
+    "release/product.json",
+    "sg-module00-controller-agent-v0.1/sg00/access_diagnostics.py",
+    "sg-module00-controller-agent-v0.1/sg00/controller.py",
+    "sg-module00-controller-agent-v0.1/sg00/diagnostic_queries.py",
+    "sg-module00-controller-agent-v0.1/sg00/integrity_diagnostics.py",
+    "sg-module00-controller-agent-v0.1/sg00/inventory.py",
+    "tests/saas/test_access_integrity.py",
+    "tests/saas/test_operations.py",
+    "tools/saas/access_checks.py",
+    "tools/saas/access_review.py",
+    "tools/saas/cli_operations.py",
+    "tools/saas/diagnostic_policy.py",
+    "tools/saas/diagnostic_view.py",
+    "tools/saas/local_diagnostics.py",
+    "tools/saas/machines.py",
+    "tools/saas/operations_schema.py",
+    "tools/saas/recovery_check.py",
+    "tools/test_runner.py"
+  ],
+  "selection": [
+    "FULL"
+  ],
+  "reason": "full: explicit, empty selection or unmapped change",
+  "counts": {
+    "passed": 1878,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 3
+  },
+  "exit_code": 0,
+  "duration_seconds": 32.785,
+  "failure_ids": [],
+  "log": "pytest.log",
+  "junit": "junit.xml",
+  "log_utf8_bytes": 2193,
+  "evidence_sha256": {
+    "pytest.log": "956c6d3cb7370d2050401912073509f8f0a7bd2c6df6b3cc631e8cd0ffbed082",
+    "junit.xml": "e0a4c3be7f965a31b543d3cc3a544305b81b99c1a0f689df90430d3fb293dec6"
+  },
+  "source_hashes": {
+    "README.md": "e8d3f7b1772696f8cb2df855d7959f2500b28162a54b6d0df6e8b9d73e5cb804",
+    "docs/generated/PILOTO.md": "c631fd976fb47d7b34d852b835508254171c381a1ce96fb6f46a3b9832bd0c08",
+    "docs/saas/ACESSO-INTEGRIDADE.md": "495b17beb2d433d4f4a29ec9b73d6fe5eb501afc23299882171dc27f1611c45a",
+    "docs/saas/DIAGNOSTICO.md": "bd009cd3fc2e6a556df4f4c6600d0f7353114d99bca1fe89a73c754bb4e19c91",
+    "intelligence/pilot.json": "5ba86ed46a98f7d223d2f567b448bd9175fe6b366e03f217a6278ca37055670f",
+    "intelligence/saas-contract.json": "2e0805fbc9fe849664b91a02010c4f306a0a41f1b6dabfd83f809cc09c2ac2ae",
+    "lab/saas_operations_acceptance.py": "95921d8834834c3795f857c26e209f27c8eeb8f5552034f06cbb259705b36557",
+    "release/product.json": "7c7fd079c1681fbb767300903b68273e3e9606846fdf6f3dd85b6cff3745d284",
+    "sg-module00-controller-agent-v0.1/sg00/access_diagnostics.py": "06f32c2312be9c0bf9e7df0ac502b0919b70e481dd59fa5e27e405b5f8d17561",
+    "sg-module00-controller-agent-v0.1/sg00/controller.py": "9e55b95f4f9445338568a654e8f904fe961e45ec04f3ae53ef4d81afae645a24",
+    "sg-module00-controller-agent-v0.1/sg00/diagnostic_queries.py": "f39c22d78cdcd86cec49a3e3ff7b8f03c2478bec2b18ed1d71fbc09000322bdb",
+    "sg-module00-controller-agent-v0.1/sg00/integrity_diagnostics.py": "c2c5c70af770640f882792611f529c80807c0095598436bb4507df89dde91768",
+    "sg-module00-controller-agent-v0.1/sg00/inventory.py": "e8d27e5eb6a75f2064424d0a2d69d28ef1107b9c1ba9a41f8ad94ad54d1acdd2",
+    "tests/saas/test_access_integrity.py": "cf914919e3bcd001189ff4dc34e17ecc7521f1256146eeaa39eb6d64246ee443",
+    "tests/saas/test_operations.py": "d30a98c833595a0d5a5a04e2ccde8c5e3669abaca7b7330d0c396fb191af2f9a",
+    "tools/saas/access_checks.py": "b95f7763836735b3e9357072b6e9e798c6d2d2f75b9219f2c5938f4ec57dcc77",
+    "tools/saas/access_review.py": "00a0635e2426379153a0b7e72b1c0e0084cfabbeda745256839df49b3427fe75",
+    "tools/saas/cli_operations.py": "34925a2ba7e1973bb4b5178d2919c83d0bf8be121b9937d8046296caf4b47d91",
+    "tools/saas/diagnostic_policy.py": "57e096ae5c8ebcd145aa5b127b5554989fee7f294cb5e747e174620bda89042f",
+    "tools/saas/diagnostic_view.py": "1b051f17cbf5e65805bf408af7aaf38a2f86e6737fa4c3f59a9b4eb6f27f29f5",
+    "tools/saas/local_diagnostics.py": "3b8fa93e74809ca0a9c96fc50f12ce27e9dc9cff15a157e7f33c25d415cd0f82",
+    "tools/saas/machines.py": "08fdc7cc869287c178c0394a64a78f0759810b51c9de9adbc0a0c477b923256c",
+    "tools/saas/operations_schema.py": "a1fa209f5273c64d2216d5baf294be886701c406ba8a9188182401d97bff6fdd",
+    "tools/saas/recovery_check.py": "0570379dea1aa72cf39014af75dd4ab6991716fb6fd86b60485ff1b821c11fa0",
+    "tools/test_runner.py": "726e7d81518395b342e0653aefd821dc9ecc08311502dba98d0630257a885ceb"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "schema": "sg.acceptance.result.v1",
+  "profile": "debian13-cli",
+  "native": true,
+  "status": "passed",
+  "runtime_sha256": "b8dca3227cec1aa9e253297a7449f804fa6cfff72e6773dd04d7328cd9c847d4",
+  "product_version": "0.4.0-dev.1",
+  "os_id": "debian",
+  "version_id": "13",
+  "roles": [
+    "controller",
+    "agent"
+  ],
+  "controls": [
+    "SG-03-DMESG",
+    "SG-03-FIFOS",
+    "SG-03-HARDLINKS",
+    "SG-03-KPTR",
+    "SG-03-SUID-DUMPS"
+  ],
+  "boot_ids": [
+    "e2b5c8c5-289f-4384-973f-331c6d03f322",
+    "82fe1f17-982f-469f-837d-a9aa81140ef9",
+    "37b37bd9-91de-47f9-9109-f47c9ac8e28b",
+    "9f4a7aa0-ea24-492c-bad0-d2f8aca1ffa4"
+  ],
+  "checks": {
+    "install": {
+      "status": "passed",
+      "evidence": "evidence/debian-cli/reports/install-completed.json",
+      "sha256": "246dbb600a74c8fa06c70ceadab4e6193f25f2a26ceadd43f3b8b76f937820e5"
+    },
+    "diagnosis": {
+      "status": "passed",
+      "evidence": "evidence/debian-cli/reports/diagnosis.json",
+      "sha256": "5b6a84e68aff1bca548c852d80a71c087129943ff80eb72a3ec227826fbeef17"
+    },
+    "apply": {
+      "status": "passed",
+      "evidence": "evidence/debian-cli/reports/cycle-apply.json",
+      "sha256": "38270848127a113f90fb4842f2d39f0b6fcc94846f4f38b0922594640f3ccc8a"
+    },
+    "persistence_after_reboot": {
+      "status": "passed",
+      "evidence": "evidence/debian-cli/reports/cycle-final.json",
+      "sha256": "d1531ec7dce9d2d30e16eabd5df82a8d25475aa370e92516bd2550bbe2193b4d"
+    },
+    "rollback": {
+      "status": "passed",
+      "evidence": "evidence/debian-cli/reports/cycle-rollback.json",
+      "sha256": "445b85784cffebadb3e9ffe3d9407b8cfeaee52157d8607138dc610781afa8f4"
+    },
+    "rollback_after_reboot": {
+      "status": "passed",
+      "evidence": "evidence/debian-cli/reports/cycle-restored.json",
+      "sha256": "bb42b8f9506cd7f3e2aeca3b7f99ebecd069cb6029fb74b2135240580e74e707"
+    },
+    "program_update": {
+      "status": "passed",
+      "evidence": "evidence/debian-cli/reports/install-completed.json",
+      "sha256": "246dbb600a74c8fa06c70ceadab4e6193f25f2a26ceadd43f3b8b76f937820e5"
+    },
+    "program_rollback": {
+      "status": "passed",
+      "evidence": "evidence/debian-cli/reports/program-rollback-controller.json",
+      "sha256": "c68e8f0cd4add760b98d032773eac9cedec7e169d70df3b57b29cdbbd8bf1788"
+    },
+    "identity_preserved": {
+      "status": "passed",
+      "evidence": "evidence/debian-cli/reports/identities-preserved.json",
+      "sha256": "3df1fd07998b4f9e9ea56ac315926dd4308039277666fc8bb952afdd64763675"
+    },
+    "replay_rejected": {
+      "status": "passed",
+      "evidence": "evidence/debian-cli/reports/authorization.json",
+      "sha256": "9c83e1b0da1cb8b319617ec5442ce964098f3811df0bde4f2eebb8ce441326a9"
+    },
+    "signed_evidence": {
+      "status": "passed",
+      "evidence": "evidence/debian-cli/reports/authorization.json",
+      "sha256": "9c83e1b0da1cb8b319617ec5442ce964098f3811df0bde4f2eebb8ce441326a9"
+    },
+    "api_postgresql": {
+      "status": "passed",
+      "evidence": "evidence/debian-cli/reports/cycle-completed.json",
+      "sha256": "1e117db1630a6d7783b7220bfe765d99bd115c4da6cffe5c5de7ff3ac5e9f048"
+    }
+  },
+  "verified_broker_receipts": 45,
+  "api_sql_checks": 35,
+  "source_sha256": "2059186c6cd8402fa6fd5f66d806b49b701399852405dbb92d0696880a2e4259",
+  "scope": "Existing emulated cloud VM; bounded five-control and application lifecycle. Not a clean ISO, physical devices, independent attestation or CIS certification."
+}

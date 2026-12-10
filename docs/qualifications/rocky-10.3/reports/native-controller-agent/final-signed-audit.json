@@ -1,0 +1,33 @@
+{
+  "agent_version": "0.1.0",
+  "completed_at": "2026-11-25T18:12:29.513362Z",
+  "error": null,
+  "evidence_manifest_hash": "7927d7950381b46740e26922646786b7d8e66f184f63ab1fabbd99ce65df5686",
+  "protocol_version": "1.0",
+  "request_id": "63a7da9a-cfb6-42b3-bb51-7d870d3cbbc0",
+  "response_id": "49dc5d5a-3518-4be2-9c81-16c33df18521",
+  "result": {
+    "evidence_manifest": {
+      "created_at": "2026-11-25T18:12:29.494945Z",
+      "inventory_sha256": "acff9783732a673bf1adb6b2728bd1502fd74109adfb1c20ef10ab38daaa62be",
+      "previous_hash": "ecc26af6377c095f98c0c52ae795f315f9ae6dfca9f0f996bf6df12b15014d07",
+      "request_id": "63a7da9a-cfb6-42b3-bb51-7d870d3cbbc0",
+      "schema_version": 1,
+      "sequence": 7,
+      "server_id": "7e44c4a9-6fd3-4738-9e0e-e7079e13aadb",
+      "signature": "72BnMNzuTEWTDv0BNZCVx9myytBn5IiBAeOQjwPgfIwIcKK2PnD57zCQucmktBxpvURdlPEs2wLQR2tDbJPcDA=="
+    },
+    "inventory": {
+      "architecture": "x86_64",
+      "codename": "unknown",
+      "distribution": "rocky",
+      "hostname": "sg-rocky-b",
+      "kernel": "6.12.0-264.16.1.el10_3.x86_64",
+      "version": "10.3"
+    }
+  },
+  "server_id": "7e44c4a9-6fd3-4738-9e0e-e7079e13aadb",
+  "signature": "WDWze6AT9XjPpnnGVfz1w2O02its/Cqoq3e05+b2A0rfA7pDY5sMLAO11vTGiPlsKmw+f7dllBDbX+VaaGh6BQ==",
+  "started_at": "2026-11-25T18:12:29.485650Z",
+  "status": "success"
+}

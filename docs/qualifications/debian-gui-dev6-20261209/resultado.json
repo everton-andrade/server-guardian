@@ -1,0 +1,60 @@
+{
+  "schema": "sg.qualification.debian-gui.v1",
+  "status": "passed_with_documented_scope",
+  "started": "2026-12-09",
+  "completed": "2026-12-10T11:23:00.553672+00:00",
+  "product": {
+    "schema": "sg.product.v1",
+    "version": "0.4.0-dev.6",
+    "channel": "development",
+    "state_contract": "sg00-state-v1",
+    "authorization_contract": "sg.controls.runtime.v1",
+    "receipt_contract": "sg.controls.receipt.v1",
+    "catalog_version": "1.2.0",
+    "runtime_sha256": "68e1e42d8a78046d609ff6a795c87c85b2e15e50e28e468636087650cf621bba",
+    "runtime_files": 541
+  },
+  "source_revision": "b3d7b558a8379ed1a47d5978f311fdfc7f8454dc",
+  "platform": {
+    "distribution": "Debian 13",
+    "desktop": "GNOME",
+    "session": "Wayland",
+    "kernel": "6.12.118+deb13-amd64",
+    "emulated": true
+  },
+  "counts": {
+    "native_controls": 5,
+    "real_reboots": 3,
+    "distinct_boot_ids": 4,
+    "api_checks": 28,
+    "verified_control_receipts": 35,
+    "saas_checks": 25,
+    "saas_commands": 66,
+    "gui_rounds": 2
+  },
+  "boot_ids": [
+    "e1cebe14-1012-42b2-9bee-bcdba5311933",
+    "c587afad-20c6-44ce-9168-0cb6490767a3",
+    "c8f2dfaa-b759-44d2-a819-680a5f0bca98",
+    "681bebba-c964-4f25-ba07-cd8f7e628636"
+  ],
+  "regression": {
+    "passed": 1878,
+    "skipped": 3,
+    "reused": true,
+    "reason": "Runtime and code fingerprint unchanged; prior full regression remains bound to the same code",
+    "summary": "../access-integrity-20261209/regression/summary.json"
+  },
+  "private_artifacts_exported": false,
+  "github_pushed": false,
+  "limits": [
+    "Qualification of an upgraded preserved cloud image with GNOME, not a fresh Desktop ISO or physical hardware",
+    "No new Lynis/CIS/USG score was measured",
+    "Five sysctl controls; other hardening controls and all customer applications not qualified by this run",
+    "SaaS CLI group agents use separate local processes; this run is not a network fleet qualification",
+    "Native browser uses an isolated profile and default sandbox; physical audio, microphone, Wi-Fi, Bluetooth, GPU and printer not certified",
+    "Fresh Agent audit verifies pinned SSH, signature and manifest; does not prove administrative recovery or authorize SSH changes",
+    "Previous all-mode qualification remains historical; this run exercises an aggregate upgrade/rollback/reapply cycle, not three mode campaigns from clean baselines",
+    "Ubuntu remains paused; no Ubuntu VM restored"
+  ]
+}

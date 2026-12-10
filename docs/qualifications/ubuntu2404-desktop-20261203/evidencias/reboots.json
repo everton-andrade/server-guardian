@@ -1,0 +1,26 @@
+[
+  {
+    "label": "legacy-restored-program-rollback",
+    "before": "7881f9c2-deff-4712-be3c-35535178ee2f",
+    "after": "1a828300-5781-41b5-a101-6b9782c97eb6",
+    "kernel": "6.8.0-151-generic"
+  },
+  {
+    "label": "current-controls-persistent",
+    "before": "1a828300-5781-41b5-a101-6b9782c97eb6",
+    "after": "d85a91f9-e55c-498f-be69-e922b69c9190",
+    "kernel": "6.8.0-151-generic"
+  },
+  {
+    "label": "current-controls-restored",
+    "before": "d85a91f9-e55c-498f-be69-e922b69c9190",
+    "after": "417e302d-b956-4256-8d8e-f664fc15ecf8",
+    "kernel": "6.8.0-151-generic"
+  },
+  {
+    "label": "final-current-owners",
+    "before": "417e302d-b956-4256-8d8e-f664fc15ecf8",
+    "after": "5b61cef2-edc3-4247-91ee-8025fab47311",
+    "kernel": "6.8.0-151-generic"
+  }
+]

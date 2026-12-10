@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-04T10:43:16.737425+00:00",
+  "boot_id": "b50d1c9a-d2d1-401e-a31e-0934736f60b3",
+  "database": {
+    "version": "16.15 (Ubuntu 16.15-0ubuntu0.24.04.1)",
+    "migrations": [
+      {
+        "name": "001_initial.sql",
+        "sha256": "73dde924be90a7da6473d8b209bb231d3d81b7a199b289cb5108c23f0ce3b0ea"
+      }
+    ],
+    "counts": {
+      "customers": 1,
+      "products": 1,
+      "orders": 166,
+      "payments": 166,
+      "refunds": 33,
+      "webhook_events": 33
+    }
+  },
+  "environment": {
+    "os": "Ubuntu 24.04.5 LTS",
+    "python": "3.12.3",
+    "contract": "v1"
+  },
+  "mode": "verify",
+  "simulation": true,
+  "status": "passed",
+  "checks": [
+    {
+      "name": "API e PostgreSQL dispon\u00edveis",
+      "status": "passed",
+      "duration_ms": 152.62
+    },
+    {
+      "name": "Dados de refer\u00eancia e idempot\u00eancia preservados",
+      "status": "passed",
+      "duration_ms": 3176.26
+    },
+    {
+      "name": "Autentica\u00e7\u00e3o e isolamento entre clientes",
+      "status": "passed",
+      "duration_ms": 260.07
+    },
+    {
+      "name": "Pagamentos concorrentes e conflito de idempot\u00eancia",
+      "status": "passed",
+      "duration_ms": 2547.84
+    },
+    {
+      "name": "Recusa, indisponibilidade, timeout e nova tentativa",
+      "status": "passed",
+      "duration_ms": 5566.64
+    },
+    {
+      "name": "Webhook autenticado, entrega duplicada e estorno",
+      "status": "passed",
+      "duration_ms": 2195.32
+    },
+    {
+      "name": "Constraints SQL, \u00edndices e invariantes de neg\u00f3cio",
+      "status": "passed",
+      "duration_ms": 316.02
+    }
+  ],
+  "latency_ms": {
+    "samples": 32,
+    "median": 351.03,
+    "p95": 1642.61
+  },
+  "latency_scope": "Functional requests, includes expected timeout/error scenarios; not a load benchmark"
+}

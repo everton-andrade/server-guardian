@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "batch": "dc0c1377-f31f-4f94-8451-3bf067efd54c",
+  "status": "restored",
+  "control": "SG-03-HARDLINKS",
+  "machines": [
+    {
+      "name": "rocky-a",
+      "status": "restored"
+    }
+  ],
+  "guidance": "Pending reboot is not completion. Reboot outside the broker, then verify. Use recover --confirm for the owned changes; keep console access.",
+  "batch_status": "restored"
+}

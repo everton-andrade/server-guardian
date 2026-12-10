@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "companies": [
+    "platform",
+    "labs",
+    "audit",
+    "commerce"
+  ],
+  "identity": "Systems and SaaS merged in Platform",
+  "api": "sg.company.v1",
+  "layout": "sg.holding.layout.v1",
+  "invariants": [
+    "No new privileged authorization or cryptography",
+    "Legacy commands and logical module names preserved",
+    "One authoritative source per relocated module",
+    "Shared SDKs are explicit contracts, not a fifth company",
+    "Planned billing/invoicing/replica engine not claimed as implemented",
+    "Working-tree packaging never stages, commits or pushes Git",
+    "New runtime needs its own qualification evidence"
+  ]
+}

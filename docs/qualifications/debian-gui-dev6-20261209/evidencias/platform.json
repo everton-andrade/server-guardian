@@ -1,0 +1,6 @@
+{
+  "debian_version": "13.8",
+  "python": "3.13.5",
+  "default_target": "graphical.target",
+  "gnome_shell": "GNOME Shell 48.7"
+}

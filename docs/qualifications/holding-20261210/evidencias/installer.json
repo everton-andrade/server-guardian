@@ -1,0 +1,34 @@
+{
+  "schema": "sg.holding.installer.acceptance.v1",
+  "status": "passed",
+  "checks": [
+    "controller_old_install",
+    "agent_old_install",
+    "signed_audit_old",
+    "controller_new_install",
+    "agent_new_install",
+    "update_preserves_identity_and_state_exactly",
+    "controller_installed_four_companies",
+    "agent_installed_four_companies",
+    "signed_audit_new",
+    "rollback_preserves_identity_and_state_exactly",
+    "signed_audit_rollback_old",
+    "controller_new_install",
+    "agent_new_install",
+    "signed_audit_reactivated_new"
+  ],
+  "scope": "Actual offline installer, isolated Controller/Agent prefixes, dev7 to dev8 source update and rollback, signed audits. No SSH, root hardening, VM, OS reboot or native desktop certification.",
+  "product": {
+    "schema": "sg.product.v1",
+    "version": "0.4.0-dev.8",
+    "channel": "development",
+    "state_contract": "sg00-state-v1",
+    "authorization_contract": "sg.controls.runtime.v1",
+    "receipt_contract": "sg.controls.receipt.v1",
+    "catalog_version": "1.2.0",
+    "runtime_sha256": "be2174e3389f87ad14a929808868af45bd6ac0d3fa6f037036c5368a2e64bc54",
+    "runtime_files": 893
+  },
+  "tested_archive_sha256": "7a5e0f6789f5e3808a1f17531858b19f8eef7cec60b9b3e23adf42bbaa72df0c",
+  "previous_archive_sha256": "c7b7b8bda467a57018c2d1a63cc866a512b6484c12ef3806d3ce42f7617da687"
+}

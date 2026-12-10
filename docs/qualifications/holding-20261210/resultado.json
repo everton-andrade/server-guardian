@@ -1,0 +1,92 @@
+{
+  "schema": "sg.holding.qualification.v1",
+  "status": "local_validation_passed",
+  "product": {
+    "schema": "sg.product.v1",
+    "version": "0.4.0-dev.8",
+    "channel": "development",
+    "state_contract": "sg00-state-v1",
+    "authorization_contract": "sg.controls.runtime.v1",
+    "receipt_contract": "sg.controls.receipt.v1",
+    "catalog_version": "1.2.0",
+    "runtime_sha256": "be2174e3389f87ad14a929808868af45bd6ac0d3fa6f037036c5368a2e64bc54",
+    "runtime_files": 893
+  },
+  "companies": [
+    "platform",
+    "labs",
+    "audit",
+    "commerce"
+  ],
+  "migration": {
+    "schema": "sg.holding.migration.v1",
+    "redirected": 271,
+    "by_company": {
+      "labs": 23,
+      "audit": 72,
+      "platform": 174,
+      "commerce": 2
+    },
+    "unchanged_bytes": 268,
+    "changed_implementations": [
+      {
+        "compatibility_path": "tools/dev_state.py",
+        "implementation": "companies/platform/sectors/control_plane/tools/dev_state.py",
+        "before": "17c7dc956d410847fd8d4c0f205cb4fe5f8ecd1283d1b2ef8bbe0055ec45bdca",
+        "after": "b5d1d3ff62157881732ae2a0e19742f53d78a97d3d80e288c2cfecbb0b174baa"
+      },
+      {
+        "compatibility_path": "tools/project_intelligence.py",
+        "implementation": "companies/platform/sectors/control_plane/tools/project_intelligence.py",
+        "before": "df5e6f47ea111c754309ff6d3e3fdd6009ed4aff3963e19c76209a9342f7c16e",
+        "after": "fe30c1ca681abce6385485cfb732721ac0ceca99647d47e6916f49dac44c1cf0"
+      },
+      {
+        "compatibility_path": "tools/release_identity.py",
+        "implementation": "companies/platform/sectors/control_plane/tools/release_identity.py",
+        "before": "f26c6580632b1cc9de2d67f92f3b6e7970f806de1b3f18d9a6382cb7d5d78cd0",
+        "after": "f91b21a2b2c8df07b4cdfa1fdceb9db9140e2bdf4347e49fcee72bce35b789a4"
+      }
+    ],
+    "scope": "Implementation bytes compared to pre-refactor snapshot; aliases/resources retain original paths."
+  },
+  "tests": {
+    "regression": {
+      "passed": 1943,
+      "failed": 0,
+      "skipped": 3
+    },
+    "training_cli": {
+      "checks": 13,
+      "commands": 22
+    },
+    "operations": {
+      "checks": 13,
+      "commands": 29
+    },
+    "browser": {
+      "checks": 11,
+      "sandbox": false
+    },
+    "installer": {
+      "checks": 14,
+      "offline": true,
+      "update": "dev7 to dev8",
+      "rollback": "dev8 to dev7 then dev8",
+      "identity_and_state_preserved": true
+    }
+  },
+  "git": {
+    "head": "e02f6499ea3a17d9c18fdc63e93bbd0e8fb4978d",
+    "committed": false,
+    "staged": false,
+    "pushed": false
+  },
+  "limitations": [
+    "No new native Debian CLI/GUI VM qualification or reboot test; historical qualification belongs to its original runtime.",
+    "Headless container browser explicitly ran without browser sandbox; host and product hardening unchanged.",
+    "Four modules/sectors with explicit library contracts, not four independent deployed microservices or standalone pip packages.",
+    "Billing and invoicing planned; customer replica profile is data contract only, not automatic cloning.",
+    "Actual installer tests used isolated local prefixes and signed Agent processes, not root hardening or SSH."
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "schema": "sg.training.qualification.v1",
+  "status": "passed_local_scope",
+  "product": {
+    "schema": "sg.product.v1",
+    "version": "0.4.0-dev.7",
+    "channel": "development",
+    "state_contract": "sg00-state-v1",
+    "authorization_contract": "sg.controls.runtime.v1",
+    "receipt_contract": "sg.controls.receipt.v1",
+    "catalog_version": "1.2.0",
+    "runtime_sha256": "2e18aabed60c48cf23dd718168b28f6f1c945954a02d627b0d15673f3a96cb8a",
+    "runtime_files": 558
+  },
+  "code_fingerprint": "6d65f352bcd0ef48a8681a9904d8726b5fb86b2f67ed4bfc5ffa7b9a90fe120c",
+  "stages": {
+    "1": "implemented_and_locally_validated",
+    "2": "implemented_and_locally_validated",
+    "3": "implemented_and_locally_validated",
+    "4": "implemented_and_locally_validated",
+    "5": "implemented_and_locally_validated",
+    "6": "implemented_and_locally_validated",
+    "7": "implemented_and_locally_validated"
+  },
+  "stage8": {
+    "status": "prepared_waiting_for_customer_inputs",
+    "requires": [
+      "Authorized organization and participants",
+      "Verified sender/provider and domain DNS",
+      "Deployed HTTPS proxy/certificate/availability",
+      "Limited real delivery pilot and privacy rules"
+    ]
+  },
+  "regression": {
+    "passed": 1919,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 3
+  },
+  "training_tests": 40,
+  "checks": {
+    "cli": 13,
+    "browser": 11,
+    "code_update": 6,
+    "debian_python_smoke": 4
+  },
+  "external_emails_sent": 0,
+  "public_service_deployed": false,
+  "smtp_starttls_test": "Local synthetic SMTP fixture; real TLS certificate validation, authentication and submission",
+  "browser_sandbox": false,
+  "vm_started": false,
+  "native_dev7_qualified": false,
+  "github_pushed": false,
+  "billing_changed": false,
+  "skips": [
+    {
+      "test": "::lab.reference_api.tests.test_api",
+      "reason": "collection skipped"
+    },
+    {
+      "test": "::lab.reference_api.tests.test_security_inputs",
+      "reason": "collection skipped"
+    },
+    {
+      "test": "tests.test_sg00_sysctl_read::test_real_procfs_value_is_bounded",
+      "reason": "Real procfs integration requires a root-owned parameter: fs.protected_hardlinks"
+    }
+  ],
+  "limits": [
+    "Container/userland and headless tests; not a new Debian CLI/GUI VM boot or physical-host qualification",
+    "Headless test browser ran without its own sandbox inside the disposable container after sandboxed launches were unavailable; host/product hardening unchanged",
+    "Proxy Host/Origin exercise contract tested locally; external HTTPS and domain ownership not verified",
+    "SMTP acceptance is not inbox delivery; bounce/webhook and Gmail/Outlook reporting integrations not implemented",
+    "Timed schedules are exercised by clock-controlled tests; systemd calendar parsed but units not activated or reboot-qualified",
+    "Restoration is an isolated rehearsal, not an active restore or a full backup service",
+    "Eight-stage training MVP is not automation of all thirteen people/governance layers"
+  ]
+}

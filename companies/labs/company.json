@@ -1,0 +1,22 @@
+{
+  "schema": "sg.company.v1",
+  "id": "labs",
+  "name": "Guardian Labs",
+  "version": "0.1.0",
+  "api": "sg.company.labs.v1",
+  "sectors": {
+    "virtualization": "existing_private_lab",
+    "acceptance": "implemented",
+    "customer_replica": "prepare_implemented_guest_qualification_pending"
+  },
+  "state_ownership": [
+    "Private images, overlays, seeds and transport keys outside source"
+  ],
+  "shared_contracts": [
+    "holding compatibility/layout v1",
+    "Existing cryptographic/license SDKs where required"
+  ],
+  "deployment": "Modules in one monorepo; separate process only when operationally needed. Not a public microservice deployment.",
+  "documentation": "docs/ARQUITETURA-4-EMPRESAS.md",
+  "test_battery": "labs"
+}

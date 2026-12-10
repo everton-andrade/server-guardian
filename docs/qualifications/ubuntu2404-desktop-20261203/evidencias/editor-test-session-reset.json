@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "stopped_test_units": [
+    "guardian-editor-q_resumed-18fa0d.service",
+    "guardian-editor-q_resumed-1c9cc8.service"
+  ],
+  "documents_preserved": 12,
+  "file_hashes_unchanged": true,
+  "scope": "Only transient editor units created by this lab; application tests remain required"
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "checkout": {
+    "head": "471c80d2900123271bb51995584090ea583e49d1",
+    "code_fingerprint": "215dad33a793b1754a3a453e15cf4d7e4a1329eb05a2256a2c8a1b7d1a5a691d",
+    "files": 688,
+    "scope": "Tracked/untracked non-ignored code, tests and configuration; excludes docs, evidence and generated state"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "interpreter": "/workspace/work/review-venv/bin/python"
+  },
+  "battery": "block",
+  "status": "passed",
+  "scope": "Local pytest only; never replaces release, VM or reboot acceptance",
+  "changed": [],
+  "selection": [
+    "tests/saas",
+    "tests/test_p2_execution_receipts.py",
+    "tests/test_p2_signed_policy.py",
+    "tests/test_vm_receipt_isolation.py"
+  ],
+  "reason": "explicit battery plus mandatory security guards",
+  "counts": {
+    "passed": 70,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "exit_code": 0,
+  "duration_seconds": 7.577,
+  "failure_ids": [],
+  "log": "pytest.log",
+  "junit": "junit.xml",
+  "log_utf8_bytes": 99,
+  "evidence_sha256": {
+    "pytest.log": "73b166c71d51efe68b99e5ee641e5b6f44913fcabbf0000b97d6e31105a2928c",
+    "junit.xml": "ec83372187a50c669690f626d9dc03680a5fff6f37517171f14f63764fa69e1c"
+  },
+  "source_hashes": {}
+}

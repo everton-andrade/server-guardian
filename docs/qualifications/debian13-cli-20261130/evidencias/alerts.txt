@@ -1,0 +1,123 @@
+Server Guardian — Central de eventos
+Gerado: 30/11/2026 21:22:45 UTC
+
+Nova porta TCP — prioridade média — aberto
+Máquina: debian-local | 30/11/2026 21:22:07 UTC
+Origem: 127.0.0.1:18766
+ID: f82d5cbf7905943a4c1cef644fc5db3c0a503536a3e2d8fa95df8390fd242fb2
+Confirme endereço, aplicação e necessidade da exposição.
+
+Nova porta TCP — prioridade média — aberto
+Máquina: debian-local | 30/11/2026 21:22:07 UTC
+Origem: 127.0.0.1:18765
+ID: fe0aa1feb9680b3106e3630005f763cb7dfce3ada4076f39fe36c8cc4845742f
+Confirme endereço, aplicação e necessidade da exposição.
+
+Nova porta TCP — prioridade média — aberto
+Máquina: debian-local | 30/11/2026 21:18:30 UTC
+Origem: 127.0.0.1:18766
+ID: a7d5e5cb80f4432946ce9d7e62cab23c6dead9931c2e03c87a07063ec8446504
+Confirme endereço, aplicação e necessidade da exposição.
+
+Nova porta TCP — prioridade média — aberto
+Máquina: debian-local | 30/11/2026 21:18:30 UTC
+Origem: 127.0.0.1:18765
+ID: bb3ebcd0d71b6f3dfecc706a6853c5ac440d57dc2cfd3f111dba70c25bf84624
+Confirme endereço, aplicação e necessidade da exposição.
+
+Nova porta TCP — prioridade média — aberto
+Máquina: debian-local | 30/11/2026 21:18:18 UTC
+Origem: [::1]:631
+ID: de4e97c7e8875c733db2d490787a34082caa788ee056b7cdee1a457c9436963d
+Confirme endereço, aplicação e necessidade da exposição.
+
+Nova porta TCP — prioridade média — aberto
+Máquina: debian-local | 30/11/2026 21:18:18 UTC
+Origem: 127.0.0.1:631
+ID: e4be3f65006e190f80543cd1660e883eaa4dd8d2159b5fcf2cf61dbc2eeaf355
+Confirme endereço, aplicação e necessidade da exposição.
+
+Nova porta TCP — prioridade média — leitura confirmada
+Máquina: debian-local | 30/11/2026 21:14:51 UTC
+Origem: 127.0.0.1:59237
+ID: 6533b3dd4d85fb310bb5fdc79e5eda91a592afc4f71bfee6f6ac33cb7950b509
+Confirme endereço, aplicação e necessidade da exposição.
+Confirmado por cli-operator-5b997a: 30/11/2026 21:15:01 UTC
+
+Nova porta TCP — prioridade média — aberto
+Máquina: debian-local | 30/11/2026 21:12:03 UTC
+Origem: [::1]:631
+ID: 3b31eff076b583f08a627d4d31785b8c1883ecb39698ac4babdae85363547250
+Confirme endereço, aplicação e necessidade da exposição.
+
+Nova porta TCP — prioridade média — aberto
+Máquina: debian-local | 30/11/2026 21:12:03 UTC
+Origem: 127.0.0.1:8766
+ID: 6510e7b572f578934f669aa6b1518a61342a3727fd91a36a6b251dd47a87b4a6
+Confirme endereço, aplicação e necessidade da exposição.
+
+Nova porta TCP — prioridade média — aberto
+Máquina: debian-local | 30/11/2026 21:12:03 UTC
+Origem: 127.0.0.1:18766
+ID: 7ae29456411716f6fe64a586679aee8cf9c9c34a89154e700506f311210c9f30
+Confirme endereço, aplicação e necessidade da exposição.
+
+Nova porta TCP — prioridade média — aberto
+Máquina: debian-local | 30/11/2026 21:12:03 UTC
+Origem: 127.0.0.1:18765
+ID: 8b2dd645633686d47ddaea4bf7a25cd042bca626c38122e08938020f7c4e226b
+Confirme endereço, aplicação e necessidade da exposição.
+
+Nova porta TCP — prioridade média — aberto
+Máquina: debian-local | 30/11/2026 21:12:03 UTC
+Origem: 127.0.0.1:631
+ID: a12ef72f293722a036b30b1e0a00f21fb61a01b4a5bbda052851398c3afe2678
+Confirme endereço, aplicação e necessidade da exposição.
+
+Nova porta TCP — prioridade média — aberto
+Máquina: debian-local | 30/11/2026 21:12:03 UTC
+Origem: 127.0.0.1:5432
+ID: d1fb8fc6e61a86885e3b0970c11c86747b623463fe9f3ff1b61096cbc9387238
+Confirme endereço, aplicação e necessidade da exposição.
+
+Nova porta TCP — prioridade média — aberto
+Máquina: debian-local | 30/11/2026 21:12:03 UTC
+Origem: [::1]:5432
+ID: f5359d59a60764f2b6be885506d6dfa4c0a5f2ab66b44f031f6fa8aa0350a969
+Confirme endereço, aplicação e necessidade da exposição.
+
+Nova porta TCP — prioridade média — aberto
+Máquina: debian-local | 30/11/2026 19:40:38 UTC
+Origem: [::1]:5432
+ID: 29fea6496c4a2597506989d3a1fb11bc58443d0de44f1acd3a2a027534a028d5
+Confirme endereço, aplicação e necessidade da exposição.
+
+Nova porta TCP — prioridade média — aberto
+Máquina: debian-local | 30/11/2026 19:40:38 UTC
+Origem: 127.0.0.1:5432
+ID: 2e630c34bcec1af528533d10f7ab1c277b0a22dd12db406e8ff9dcebb0ec908a
+Confirme endereço, aplicação e necessidade da exposição.
+
+Nova porta TCP — prioridade média — aberto
+Máquina: debian-local | 30/11/2026 19:40:38 UTC
+Origem: 127.0.0.1:18766
+ID: 49feb28a2830c8df6edc733a7b3f6a641c042d8b019968ae3800e702cf5372d5
+Confirme endereço, aplicação e necessidade da exposição.
+
+Nova porta TCP — prioridade média — aberto
+Máquina: debian-local | 30/11/2026 19:40:38 UTC
+Origem: 127.0.0.1:631
+ID: 6dd6b2c6c8b882c07be52dea2a1e1a0cf044e8e749a67df9697c0772d4f77f7c
+Confirme endereço, aplicação e necessidade da exposição.
+
+Nova porta TCP — prioridade média — aberto
+Máquina: debian-local | 30/11/2026 19:40:38 UTC
+Origem: 127.0.0.1:8766
+ID: 7bce054c06e035373f3adce35fd8f29cad096fec8ed9e343c4eb9f46ba5a2d2b
+Confirme endereço, aplicação e necessidade da exposição.
+
+Nova porta TCP — prioridade média — aberto
+Máquina: debian-local | 30/11/2026 19:40:38 UTC
+Origem: 127.0.0.1:18765
+ID: a70d3ccdd9e1e4aa2c948b7566395c3db840330891d1bb6adc8bb51265867e10
+Confirme endereço, aplicação e necessidade da exposição.

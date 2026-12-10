@@ -1,0 +1,25 @@
+[
+  {
+    "stage": "image_verified",
+    "url": "https://cloud-images.ubuntu.com/minimal/releases/jammy/release/ubuntu-22.04-minimal-cloudimg-amd64.img",
+    "algorithm": "sha256",
+    "digest": "8f47444392c8a4f40fdee2902ef8f8345b4534b12d5458caaa631fedf411efb5",
+    "trust": "HTTPS and published checksum; checksum signature not independently verified"
+  },
+  {
+    "stage": "first_ssh",
+    "trust": "Host public key generated into private NoCloud seed before first connection; StrictHostKeyChecking=yes"
+  },
+  {
+    "stage": "system_dependencies_installed",
+    "os": "PRETTY_NAME=\"Ubuntu 22.04.5 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"22.04\"\nVERSION=\"22.04.5 LTS (Jammy Jellyfish)\"\nVERSION_CODENAME=jammy\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=jammy"
+  },
+  {
+    "stage": "fresh_agent_installed"
+  },
+  {
+    "stage": "first_signed_ssh_audit",
+    "agent_id": "2584d5a8-3e90-46ef-8be8-f1b83da72f4b",
+    "broker_id": "c099d09c-85c6-461c-8482-b3abe32fc84f"
+  }
+]

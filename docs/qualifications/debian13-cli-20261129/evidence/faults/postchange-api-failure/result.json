@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "expected_campaign_status": "interrompido",
+  "observed_campaign_status": "interrompido",
+  "real_apply_and_rollback": true,
+  "later_control_not_attempted": true,
+  "recovery_reboot": {
+    "before": "633f30fd-14d9-405e-ac28-08fea17a104c",
+    "after": "df3847ef-ddbb-4a27-8a59-1f657364a892",
+    "kernel": "6.12.118+deb13-cloud-amd64"
+  },
+  "native_values_restored": true,
+  "scope": "Only the owned synthetic API was stopped; no customer service"
+}

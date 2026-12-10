@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "review": "Actual GNOME Epiphany screenshot inspected: Server Guardian heading, diagnostic-only machine, attention reasons and unavailable observations rendered. Not all disclosure widgets exercised.",
+  "uid": 1001,
+  "screenshot": "screenshots/dev6-current-human-report.png",
+  "findings": [
+    {
+      "priority": "P3",
+      "issue": "Missing update counts render as None in HTML",
+      "impact": "Readability; does not turn missing observations into a healthy result"
+    }
+  ]
+}

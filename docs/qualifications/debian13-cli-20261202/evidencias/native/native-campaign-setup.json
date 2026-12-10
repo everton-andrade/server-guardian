@@ -1,0 +1,6 @@
+{
+  "status": "passed",
+  "one_native_controller_identity": true,
+  "transport": "pinned localhost SSH",
+  "privileged_broker": "existing installed broker, unchanged authorization"
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "sg.holding.migration.v1",
+  "redirected": 271,
+  "by_company": {
+    "labs": 23,
+    "audit": 72,
+    "platform": 174,
+    "commerce": 2
+  },
+  "unchanged_bytes": 268,
+  "changed_implementations": [
+    {
+      "compatibility_path": "tools/dev_state.py",
+      "implementation": "companies/platform/sectors/control_plane/tools/dev_state.py",
+      "before": "17c7dc956d410847fd8d4c0f205cb4fe5f8ecd1283d1b2ef8bbe0055ec45bdca",
+      "after": "b5d1d3ff62157881732ae2a0e19742f53d78a97d3d80e288c2cfecbb0b174baa"
+    },
+    {
+      "compatibility_path": "tools/project_intelligence.py",
+      "implementation": "companies/platform/sectors/control_plane/tools/project_intelligence.py",
+      "before": "df5e6f47ea111c754309ff6d3e3fdd6009ed4aff3963e19c76209a9342f7c16e",
+      "after": "fe30c1ca681abce6385485cfb732721ac0ceca99647d47e6916f49dac44c1cf0"
+    },
+    {
+      "compatibility_path": "tools/release_identity.py",
+      "implementation": "companies/platform/sectors/control_plane/tools/release_identity.py",
+      "before": "f26c6580632b1cc9de2d67f92f3b6e7970f806de1b3f18d9a6382cb7d5d78cd0",
+      "after": "f91b21a2b2c8df07b4cdfa1fdceb9db9140e2bdf4347e49fcee72bce35b789a4"
+    }
+  ],
+  "scope": "Implementation bytes compared to pre-refactor snapshot; aliases/resources retain original paths."
+}

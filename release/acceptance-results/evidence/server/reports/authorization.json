@@ -1,0 +1,166 @@
+{
+  "status": "passed_native_authorization",
+  "broker_replay_rejected": true,
+  "broker_resigned_nonce_rejected": true,
+  "tampered_signature_rejected": true,
+  "agent_replay_rejected": true,
+  "broker_pin": {
+    "schema": "sg00.p2-receipt-public.v1",
+    "public_key": "f+aRW1rOxDLlgdz+nw3qTS1cF4J52bh6pMM5ciEpPWY=",
+    "server_id": "b2876de5-7fa4-4388-868e-27a4e1415488"
+  },
+  "controller_public": {
+    "id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+    "public_key": "5Iyb2jA494ggojOiolTipTgrLLwhXUIkzydquT524zc=",
+    "role": "controller"
+  },
+  "broker_receipt": {
+    "schema": "sg.controls.receipt.v1",
+    "request": {
+      "schema": 1,
+      "purpose": "sg.controls.runtime.v1",
+      "operation": "status",
+      "parameter": "SG-03-KPTR@1.2.0:509d1613dea125a781a81564af17c6cfbd025d44cc452bb8b2a3271e6b8aa228:0000000000000000000000000000000000000000000000000000000000000000:any",
+      "request_id": "6f6e41b8-7d95-4e26-94ae-745c63ca8c5f",
+      "execution_id": "534c07da-1dae-49d9-aecc-3e0f0e73bb37",
+      "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+      "server_id": "b2876de5-7fa4-4388-868e-27a4e1415488",
+      "nonce": "78c85ddfaeb2b3a2883db2af1dc8cdc677910bf854e55a7a",
+      "issued_at": "2026-12-03T22:02:10.289146Z",
+      "expires_at": "2026-12-03T22:03:40.289146Z",
+      "signature": "TOIanj/3dsoTyB8D59KfO+Pnf+I222Z+UozFgj0nhByOTbkbBoToYGtq/clhnfsdUiw+V2fpZe7ibOlZ8wX7Ag=="
+    },
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-KPTR",
+      "description": "Restringir exposi\u00e7\u00e3o de endere\u00e7os do kernel",
+      "desired": 2,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "kernel.kptr_restrict",
+      "privilege": "root_broker",
+      "rationale": "Reduz a divulga\u00e7\u00e3o de endere\u00e7os do kernel, inclusive em interfaces privilegiadas. Pode limitar depura\u00e7\u00e3o, profiling e ferramentas que dependem de s\u00edmbolos do kernel; revisar essas aplica\u00e7\u00f5es antes de aprovar. Configura\u00e7\u00e3o persistente, com backup e recupera\u00e7\u00e3o pelo journal; a restaura\u00e7\u00e3o ap\u00f3s outro boot exige nova reinicializa\u00e7\u00e3o e confer\u00eancia.",
+      "requires_backup": true,
+      "resource": "sysctl.kernel.kptr_restrict",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "result": {
+      "value_before": 2,
+      "value_after": 2,
+      "backup": null,
+      "phase": "unknown",
+      "boot_id": "6c73ea59-ccdd-42c0-aacd-e1a2637aa4a3",
+      "transaction_boot": null,
+      "persistence": {
+        "owner_id": "da1bd97f-ce0b-46ee-820d-01b4bfb392fb",
+        "owner_boot": "482470ff-0d6c-4ad6-9c24-d49760765dab",
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-KPTR.conf",
+        "current_file_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+        "file_matches": true,
+        "original_sha256": null,
+        "installed_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+        "verified_after_reboot": true,
+        "restoration_verified_after_reboot": false,
+        "configuration_restored": false,
+        "reboot_required": false,
+        "conflicts": [
+          {
+            "file": "/etc/sysctl.d/10-kernel-hardening.conf",
+            "line": 15,
+            "value": "1",
+            "blocking": false
+          }
+        ]
+      },
+      "executor_build": "build-52c1324a85929bc4dba9ca41f69aa1585ca4a4a8c17610fe7549389b1824205d",
+      "platform": {
+        "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+        "VERSION_ID": "24.04",
+        "VERSION_CODENAME": "noble",
+        "ID": "ubuntu"
+      },
+      "applicable": true,
+      "boot_receipts": [],
+      "local_recoveries": []
+    },
+    "signature": "uzH+KX4/A/i2MVZYULJLj3nvz1GsEdRfl7mSs8r8ItbzWkVwy1k6aCff4jwyk2U8kI4BctuSEbl1rGL4yKtkDg=="
+  },
+  "agent_public": {
+    "id": "54f9d4f6-f3c0-452e-a05d-260816c8d0b2",
+    "public_key": "UZKLrpv2tCLrPVkuITm6qt1fPcWxvDSk88wc3vXWNnY=",
+    "role": "agent"
+  },
+  "agent_request": {
+    "signature": "T740vT+o3DKlpl7ojP0DUjapKf+X1kpxE1/f9Z36zYJv54XxSR69OapMSHhZ3s5EpdP+z/EkePME3aopyISLCA==",
+    "protocol_version": "1.0",
+    "request_id": "672f5244-d89f-42f0-bfb4-cdc2045b2f61",
+    "controller_id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+    "server_id": "54f9d4f6-f3c0-452e-a05d-260816c8d0b2",
+    "operation": "audit",
+    "profile": "general",
+    "parameters": {},
+    "issued_at": "2026-12-03T22:02:15.900059Z",
+    "expires_at": "2026-12-03T22:03:45.900059Z",
+    "nonce": "0f82a3b9da1e6f782674ba9b2cd46ae6d21eb0a202890ace"
+  },
+  "signed_agent_response": {
+    "signature": "yN+ayyEbJGvS8rDHvxmJwUn+RZCXL6ZKgLqmOd8gZ2WFokkCZnOYiAuLAsN5XLiP5OneBAnGoV/eFCdseFHTDg==",
+    "protocol_version": "1.0",
+    "response_id": "ef12440e-2c9c-47b0-809d-7d3d2fe4aff8",
+    "request_id": "672f5244-d89f-42f0-bfb4-cdc2045b2f61",
+    "server_id": "54f9d4f6-f3c0-452e-a05d-260816c8d0b2",
+    "agent_version": "0.1.0",
+    "started_at": "2026-12-03T22:02:18.069181Z",
+    "completed_at": "2026-12-03T22:02:18.089197Z",
+    "status": "success",
+    "result": {
+      "evidence_manifest": {
+        "created_at": "2026-12-03T22:02:18.078719Z",
+        "inventory_sha256": "314656e61d9d098f0a1a3939cf74d2e9a593eca11ff495acbea5f6515d2ce532",
+        "previous_hash": "6b5e30cb10437744d19c869c2d0e23f05723d6e8022af10a90e37e54a6a2b11a",
+        "request_id": "672f5244-d89f-42f0-bfb4-cdc2045b2f61",
+        "schema_version": 1,
+        "sequence": 2,
+        "server_id": "54f9d4f6-f3c0-452e-a05d-260816c8d0b2",
+        "signature": "zS2pOi3fbOQXVGVvozWSjA+dG3vv388LYOujMWJW3z1Gx7C/aYXtyPBW6ccR/xG+cjN+Xma6J/1qlGFQCoe8CA=="
+      },
+      "inventory": {
+        "architecture": "x86_64",
+        "codename": "noble",
+        "distribution": "ubuntu",
+        "hostname": "ubuntu",
+        "kernel": "6.8.0-147-generic",
+        "version": "24.04"
+      }
+    },
+    "evidence_manifest_hash": "b24e123beac8ae159ee50da3ea56028e0813c85be65996e3baba7d43b3d4e6b7",
+    "error": null
+  }
+}

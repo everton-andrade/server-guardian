@@ -1,0 +1,4 @@
+{
+  "status": "passed",
+  "result": "Result=success\nExecMainStatus=0\nId=server-guardian-events-sensor.service\n\nResult=success\nExecMainStatus=0\nId=server-guardian-events-controller.service\n"
+}

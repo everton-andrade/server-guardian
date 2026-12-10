@@ -1,0 +1,16 @@
+Server Guardian — Central de eventos
+Gerado: 30/11/2026 21:22:44 UTC
+Alertas abertos: 27
+
+debian-local — coleta recente
+ID: c5f23b62-f79a-4132-8c48-027417f1af96
+Última coleta: 30/11/2026 21:22:07 UTC
+  Administradores: disponível
+  /etc/group: disponível
+  /etc/passwd: disponível
+  /etc/ssh/sshd_config: disponível
+  /etc/sudoers: indisponível
+  Registros do sistema: parcial
+  Portas TCP: disponível
+
+Uma coleta recente não comprova cobertura completa ou ausência de invasão.

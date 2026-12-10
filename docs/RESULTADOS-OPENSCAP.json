@@ -1,0 +1,827 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-23",
+  "scope": "Isolated Ubuntu 24.04 controller clone; not production qualification",
+  "scanner": "OpenSCAP 1.3.9",
+  "content": "ComplianceAsCode 0.1.82",
+  "benchmark": "CIS Ubuntu 24.04 v1.0.0 (2024-08-26)",
+  "profile": "xccdf_org.ssgproject.content_profile_cis_level1_server",
+  "canonical_usg": false,
+  "certification": false,
+  "tailoring": null,
+  "datastream_sha256": "e311189ac70ff73be54121311fca324d6188f8c12ab53416090f595ff00e070c",
+  "before": {
+    "counts": {
+      "pass": 254,
+      "fail": 92,
+      "notselected": 240,
+      "notapplicable": 61,
+      "error": 1
+    },
+    "scores": [
+      {
+        "value": "70.664711",
+        "system": "urn:xccdf:scoring:default",
+        "maximum": "100.000000"
+      }
+    ],
+    "xml_sha256": "c749c56eff208b46404194f1623374d1890c9d0a2350d42b6190ec73878a63b7"
+  },
+  "after": {
+    "counts": {
+      "pass": 313,
+      "fail": 39,
+      "notselected": 240,
+      "notapplicable": 55,
+      "error": 1
+    },
+    "scores": [
+      {
+        "value": "79.506561",
+        "system": "urn:xccdf:scoring:default",
+        "maximum": "100.000000"
+      }
+    ],
+    "xml_sha256": "44705a51a12b309b9590fcc712b9e9f2f84490edf58d02ab6255cad478475a3d"
+  },
+  "transitions": [
+    {
+      "rule": "sudo_custom_logfile",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "accounts_password_pam_dcredit",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "accounts_password_pam_dictcheck",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "accounts_password_pam_difok",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "accounts_password_pam_enforce_root",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "accounts_password_pam_enforcing",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "accounts_password_pam_lcredit",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "accounts_password_pam_maxrepeat",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "accounts_password_pam_maxsequence",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "accounts_password_pam_minclass",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "accounts_password_pam_minlen",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "accounts_password_pam_ocredit",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "accounts_password_pam_ucredit",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "no_shelllogin_for_systemaccounts",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "accounts_umask_etc_bashrc",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "accounts_umask_etc_profile",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "journald_compress",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "journald_disable_forward_to_syslog",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "journald_storage",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "firewall_single_service_active",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "package_iptables_installed",
+      "before": "pass",
+      "after": "notapplicable"
+    },
+    {
+      "rule": "sysctl_net_ipv6_conf_all_accept_source_route",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "sysctl_net_ipv6_conf_all_forwarding",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "sysctl_net_ipv6_conf_default_accept_source_route",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "sysctl_net_ipv4_conf_all_accept_source_route",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "sysctl_net_ipv4_conf_all_secure_redirects",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "sysctl_net_ipv4_conf_default_secure_redirects",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "sysctl_net_ipv4_icmp_echo_ignore_broadcasts",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "sysctl_net_ipv4_icmp_ignore_bogus_error_responses",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "sysctl_net_ipv4_tcp_syncookies",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "sysctl_net_ipv4_conf_default_send_redirects",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "sysctl_net_ipv4_ip_forward",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "package_nftables_installed",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "service_nftables_enabled",
+      "before": "notapplicable",
+      "after": "pass"
+    },
+    {
+      "rule": "service_nftables_disabled",
+      "before": "notapplicable",
+      "after": "pass"
+    },
+    {
+      "rule": "nftables_ensure_default_deny_policy",
+      "before": "notapplicable",
+      "after": "pass"
+    },
+    {
+      "rule": "nftables_rules_permanent",
+      "before": "notapplicable",
+      "after": "fail"
+    },
+    {
+      "rule": "set_nftables_base_chain",
+      "before": "notapplicable",
+      "after": "pass"
+    },
+    {
+      "rule": "set_nftables_loopback_traffic",
+      "before": "notapplicable",
+      "after": "fail"
+    },
+    {
+      "rule": "set_nftables_table",
+      "before": "notapplicable",
+      "after": "pass"
+    },
+    {
+      "rule": "permissions_local_var_log",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "kernel_module_cramfs_disabled",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "kernel_module_freevxfs_disabled",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "kernel_module_hfs_disabled",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "kernel_module_hfsplus_disabled",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "kernel_module_jffs2_disabled",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "mount_option_dev_shm_nodev",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "mount_option_dev_shm_noexec",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "mount_option_dev_shm_nosuid",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "sysctl_kernel_randomize_va_space",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "file_at_allow_exists",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "file_cron_allow_exists",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "file_permissions_sshd_drop_in_config",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "disable_host_auth",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "sshd_disable_empty_passwords",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "sshd_disable_rhosts",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "sshd_disable_root_login",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "sshd_do_not_permit_user_env",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "sshd_set_login_grace_time",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "sshd_set_maxstartups",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "sshd_use_strong_ciphers",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "sshd_use_strong_kex",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "rule": "sshd_use_strong_macs",
+      "before": "fail",
+      "after": "pass"
+    }
+  ],
+  "pending": [
+    {
+      "rule": "aide_build_database",
+      "title": "Build and Test AIDE Database",
+      "result": "fail",
+      "priority": "P1",
+      "resource": "AIDE/configuração e timer locais",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_aide_build_database",
+      "recommendation": "Reconciliar mudanças autorizadas com baseline preservado e validar leitura/execução; não substituir baseline para obter aprovação."
+    },
+    {
+      "rule": "aide_periodic_checking_systemd_timer",
+      "title": "Configure Systemd Timer Execution of AIDE",
+      "result": "fail",
+      "priority": "P1",
+      "resource": "AIDE/configuração e timer locais",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_aide_periodic_checking_systemd_timer",
+      "recommendation": "Reconciliar mudanças autorizadas com baseline preservado e validar leitura/execução; não substituir baseline para obter aprovação."
+    },
+    {
+      "rule": "partition_for_tmp",
+      "title": "Ensure /tmp Located On Separate Partition",
+      "result": "fail",
+      "priority": "P2",
+      "resource": "/etc/fstab e armazenamento de /tmp",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_partition_for_tmp",
+      "recommendation": "Exige desenho de armazenamento e recuperação; adiado por complexidade e risco de boot."
+    },
+    {
+      "rule": "sudo_require_reauthentication",
+      "title": "Require Re-Authentication When Using the sudo Command",
+      "result": "fail",
+      "priority": "P1",
+      "resource": "/etc/sudoers.d/ do usuário tester",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_sudo_require_reauthentication",
+      "recommendation": "Exceção NOPASSWD do transporte de laboratório. Criar operador separado, provar chave/console e então remover exceção."
+    },
+    {
+      "rule": "accounts_password_pam_pwhistory_enabled",
+      "title": "Verify pam_pwhistory module is activated",
+      "result": "fail",
+      "priority": "P1",
+      "resource": "/etc/pam.d/common-* e /etc/security",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_accounts_password_pam_pwhistory_enabled",
+      "recommendation": "Mudança da cadeia PAM exige console alternativo e ensaios de bloqueio/recuperação. Revisar nullok e su; pwquality aplicado não resolve estas regras."
+    },
+    {
+      "rule": "accounts_password_pam_pwhistory_enforce_root",
+      "title": "Limit Password Reuse",
+      "result": "fail",
+      "priority": "P1",
+      "resource": "/etc/pam.d/common-* e /etc/security",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_accounts_password_pam_pwhistory_enforce_root",
+      "recommendation": "Mudança da cadeia PAM exige console alternativo e ensaios de bloqueio/recuperação. Revisar nullok e su; pwquality aplicado não resolve estas regras."
+    },
+    {
+      "rule": "accounts_password_pam_pwhistory_remember",
+      "title": "Limit Password Reuse",
+      "result": "fail",
+      "priority": "P1",
+      "resource": "/etc/pam.d/common-* e /etc/security",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_accounts_password_pam_pwhistory_remember",
+      "recommendation": "Mudança da cadeia PAM exige console alternativo e ensaios de bloqueio/recuperação. Revisar nullok e su; pwquality aplicado não resolve estas regras."
+    },
+    {
+      "rule": "accounts_password_pam_pwhistory_use_authtok",
+      "title": "Enforce Password History with use_authtok",
+      "result": "fail",
+      "priority": "P1",
+      "resource": "/etc/pam.d/common-* e /etc/security",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_accounts_password_pam_pwhistory_use_authtok",
+      "recommendation": "Mudança da cadeia PAM exige console alternativo e ensaios de bloqueio/recuperação. Revisar nullok e su; pwquality aplicado não resolve estas regras."
+    },
+    {
+      "rule": "accounts_passwords_pam_faillock_deny",
+      "title": "Lock Accounts After Failed Password Attempts",
+      "result": "fail",
+      "priority": "P1",
+      "resource": "/etc/pam.d/common-* e /etc/security",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_accounts_passwords_pam_faillock_deny",
+      "recommendation": "Mudança da cadeia PAM exige console alternativo e ensaios de bloqueio/recuperação. Revisar nullok e su; pwquality aplicado não resolve estas regras."
+    },
+    {
+      "rule": "accounts_passwords_pam_faillock_enabled",
+      "title": "Ensure pam_faillock module is enabled",
+      "result": "fail",
+      "priority": "P1",
+      "resource": "/etc/pam.d/common-* e /etc/security",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_accounts_passwords_pam_faillock_enabled",
+      "recommendation": "Mudança da cadeia PAM exige console alternativo e ensaios de bloqueio/recuperação. Revisar nullok e su; pwquality aplicado não resolve estas regras."
+    },
+    {
+      "rule": "accounts_passwords_pam_faillock_unlock_time",
+      "title": "Set Lockout Time for Failed Password Attempts",
+      "result": "fail",
+      "priority": "P1",
+      "resource": "/etc/pam.d/common-* e /etc/security",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_accounts_passwords_pam_faillock_unlock_time",
+      "recommendation": "Mudança da cadeia PAM exige console alternativo e ensaios de bloqueio/recuperação. Revisar nullok e su; pwquality aplicado não resolve estas regras."
+    },
+    {
+      "rule": "account_disable_post_pw_expiration",
+      "title": "Set Account Expiration Following Inactivity",
+      "result": "fail",
+      "priority": "P2",
+      "resource": "/etc/default/useradd e políticas de contas",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_account_disable_post_pw_expiration",
+      "recommendation": "Definir política e exceções para contas técnicas; não expirar operadores automaticamente no ensaio."
+    },
+    {
+      "rule": "no_empty_passwords_unix",
+      "title": "Prevent Login to Accounts With Empty Password",
+      "result": "fail",
+      "priority": "P1",
+      "resource": "/etc/pam.d/common-* e /etc/security",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_no_empty_passwords_unix",
+      "recommendation": "Mudança da cadeia PAM exige console alternativo e ensaios de bloqueio/recuperação. Revisar nullok e su; pwquality aplicado não resolve estas regras."
+    },
+    {
+      "rule": "ensure_pam_wheel_group_empty",
+      "title": "Ensure the Group Used by pam_wheel.so Module Exists on System and is Empty",
+      "result": "fail",
+      "priority": "P1",
+      "resource": "/etc/pam.d/common-* e /etc/security",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_ensure_pam_wheel_group_empty",
+      "recommendation": "Mudança da cadeia PAM exige console alternativo e ensaios de bloqueio/recuperação. Revisar nullok e su; pwquality aplicado não resolve estas regras."
+    },
+    {
+      "rule": "use_pam_wheel_group_for_su",
+      "title": "Enforce Usage of pam_wheel with Group Parameter for su Authentication",
+      "result": "fail",
+      "priority": "P1",
+      "resource": "/etc/pam.d/common-* e /etc/security",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_use_pam_wheel_group_for_su",
+      "recommendation": "Mudança da cadeia PAM exige console alternativo e ensaios de bloqueio/recuperação. Revisar nullok e su; pwquality aplicado não resolve estas regras."
+    },
+    {
+      "rule": "accounts_tmout",
+      "title": "Set Interactive Session Timeout",
+      "result": "fail",
+      "priority": "P2",
+      "resource": "/etc/profile.d/90-sg-scap.sh e /etc/bash.bashrc",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_accounts_tmout",
+      "recommendation": "Há configuração condicional interativa; verificar leitura efetiva pelo shell e forma esperada pelo conteúdo antes de corrigir ou declarar incompatibilidade."
+    },
+    {
+      "rule": "file_permission_user_init_files",
+      "title": "Ensure All User Initialization Files Have Mode 0740 Or Less Permissive",
+      "result": "fail",
+      "priority": "P2",
+      "resource": "arquivos de inicialização nos diretórios pessoais",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_file_permission_user_init_files",
+      "recommendation": "Inventariar permissões/ACL e dependências de cada usuário; não aplicar chmod recursivo em homes."
+    },
+    {
+      "rule": "root_path_all_dirs",
+      "title": "Ensure that All Entries in The Path of Root Are Directories",
+      "result": "fail",
+      "priority": "P2",
+      "resource": "PATH do root/contexto do scanner",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_root_path_all_dirs",
+      "recommendation": "Identificar entradas inexistentes e sua origem; corrigir na origem sem remover diretórios necessários ao operador."
+    },
+    {
+      "rule": "package_apparmor-utils_installed",
+      "title": "Ensure AppArmor Utils is installed",
+      "result": "fail",
+      "priority": "P1",
+      "resource": "pacotes/perfis AppArmor e /etc/default/grub",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_package_apparmor-utils_installed",
+      "recommendation": "Qualificar perfis e processos da API/banco, instalar ferramentas e provar boot antes de impor todos os perfis ou editar bootloader."
+    },
+    {
+      "rule": "all_apparmor_profiles_in_enforce_complain_mode",
+      "title": "All AppArmor Profiles are in enforce or complain mode",
+      "result": "fail",
+      "priority": "P1",
+      "resource": "pacotes/perfis AppArmor e /etc/default/grub",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_all_apparmor_profiles_in_enforce_complain_mode",
+      "recommendation": "Qualificar perfis e processos da API/banco, instalar ferramentas e provar boot antes de impor todos os perfis ou editar bootloader."
+    },
+    {
+      "rule": "grub2_enable_apparmor",
+      "title": "Ensure AppArmor is enabled in the bootloader configuration",
+      "result": "fail",
+      "priority": "P1",
+      "resource": "pacotes/perfis AppArmor e /etc/default/grub",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_grub2_enable_apparmor",
+      "recommendation": "Qualificar perfis e processos da API/banco, instalar ferramentas e provar boot antes de impor todos os perfis ou editar bootloader."
+    },
+    {
+      "rule": "grub2_password",
+      "title": "Set Boot Loader Password in grub2",
+      "result": "fail",
+      "priority": "P2",
+      "resource": "GRUB BIOS/UEFI",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_grub2_password",
+      "recommendation": "Exige custódia de segredo e recuperação por console; adiado. Não gravar senha fixa no código."
+    },
+    {
+      "rule": "grub2_uefi_password",
+      "title": "Set the UEFI Boot Loader Password",
+      "result": "fail",
+      "priority": "P2",
+      "resource": "GRUB BIOS/UEFI",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_grub2_uefi_password",
+      "recommendation": "Exige custódia de segredo e recuperação por console; adiado. Não gravar senha fixa no código."
+    },
+    {
+      "rule": "package_rsyslog_installed",
+      "title": "Ensure rsyslog is Installed",
+      "result": "fail",
+      "priority": "P2",
+      "resource": "rsyslog versus systemd-journald",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_package_rsyslog_installed",
+      "recommendation": "Journald persistente configurado. Avaliar se o requisito de outro daemon é necessário e testar ausência de duplicação/loop."
+    },
+    {
+      "rule": "package_systemd-journal-remote_installed",
+      "title": "Install systemd-journal-remote Package",
+      "result": "fail",
+      "priority": "P1",
+      "resource": "systemd-journal-upload e coletor remoto",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_package_systemd-journal-remote_installed",
+      "recommendation": "Dependência bloqueante: endereço, certificados e serviço coletor reais. Não inventar URL/certificado ou enviar evidências para terceiros."
+    },
+    {
+      "rule": "systemd_journal_upload_server_tls",
+      "title": "Configure systemd-journal-upload TLS parameters: ServerKeyFile, ServerCertificateFile and TrustedCertificateFile",
+      "result": "fail",
+      "priority": "P1",
+      "resource": "systemd-journal-upload e coletor remoto",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_systemd_journal_upload_server_tls",
+      "recommendation": "Dependência bloqueante: endereço, certificados e serviço coletor reais. Não inventar URL/certificado ou enviar evidências para terceiros."
+    },
+    {
+      "rule": "systemd_journal_upload_url",
+      "title": "Configure systemd-journal-upload URL",
+      "result": "fail",
+      "priority": "P1",
+      "resource": "systemd-journal-upload e coletor remoto",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_systemd_journal_upload_url",
+      "recommendation": "Dependência bloqueante: endereço, certificados e serviço coletor reais. Não inventar URL/certificado ou enviar evidências para terceiros."
+    },
+    {
+      "rule": "sysctl_net_ipv6_conf_all_accept_ra",
+      "title": "Configure Accepting Router Advertisements on All IPv6 Interfaces",
+      "result": "fail",
+      "priority": "P2",
+      "resource": "sysctl IPv6 accept_ra",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_sysctl_net_ipv6_conf_all_accept_ra",
+      "recommendation": "Preservado para não interromper autoconfiguração IPv6; decidir por topologia e testar DNS/rotas após reboot."
+    },
+    {
+      "rule": "sysctl_net_ipv6_conf_default_accept_ra",
+      "title": "Disable Accepting Router Advertisements on all IPv6 Interfaces by Default",
+      "result": "fail",
+      "priority": "P2",
+      "resource": "sysctl IPv6 accept_ra",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_sysctl_net_ipv6_conf_default_accept_ra",
+      "recommendation": "Preservado para não interromper autoconfiguração IPv6; decidir por topologia e testar DNS/rotas após reboot."
+    },
+    {
+      "rule": "sysctl_net_ipv4_conf_all_rp_filter",
+      "title": "Enable Kernel Parameter to Use Reverse Path Filtering on all IPv4 Interfaces",
+      "result": "fail",
+      "priority": "P2",
+      "resource": "sysctl IPv4 rp_filter, arquivos e interfaces",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_conf_all_rp_filter",
+      "recommendation": "Consulta efetiva confirmou all/default/ens3=1 e lo=0; o scanner ainda exige revisão de declarações persistentes. Validar topologia/roteamento assimétrico antes de generalizar strict."
+    },
+    {
+      "rule": "sysctl_net_ipv4_conf_default_rp_filter",
+      "title": "Enable Kernel Parameter to Use Reverse Path Filtering on all IPv4 Interfaces by Default",
+      "result": "fail",
+      "priority": "P2",
+      "resource": "sysctl IPv4 rp_filter, arquivos e interfaces",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_conf_default_rp_filter",
+      "recommendation": "Consulta efetiva confirmou all/default/ens3=1 e lo=0; o scanner ainda exige revisão de declarações persistentes. Validar topologia/roteamento assimétrico antes de generalizar strict."
+    },
+    {
+      "rule": "nftables_rules_permanent",
+      "title": "Ensure nftables Rules are Permanent",
+      "result": "fail",
+      "priority": "P2",
+      "resource": "/etc/nftables.conf e nftables.service",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_nftables_rules_permanent",
+      "recommendation": "Configuração inline e persistência foram testadas por reboot. O OVAL procura include; revisar compatibilidade do check sem converter o resultado original em pass."
+    },
+    {
+      "rule": "set_nftables_loopback_traffic",
+      "title": "Set nftables Configuration for Loopback Traffic",
+      "result": "fail",
+      "priority": "P1",
+      "resource": "nftables input/loopback",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_set_nftables_loopback_traffic",
+      "recommendation": "Verificar sintaxe e ordem anti-spoof contra a definição do scanner e tráfego real; não presumir correção só pelo arquivo."
+    },
+    {
+      "rule": "file_ownerships_var_log",
+      "title": "Verify ownership of log files",
+      "result": "error",
+      "priority": "P1",
+      "resource": "/var/log/postgresql/postgresql-16-main.log / OVAL",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_file_ownerships_var_log",
+      "recommendation": "ERROR preservado. Diagnóstico encontrou item PostgreSQL e lookup syslog ausente. Não é prova de defeito de ownership; não trocar dono que permite escrita do banco. Investigar coletor/definição."
+    },
+    {
+      "rule": "service_apport_disabled",
+      "title": "Disable Apport Service",
+      "result": "fail",
+      "priority": "P2",
+      "resource": "apport.service",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_service_apport_disabled",
+      "recommendation": "Revisar função diagnóstica e condição habilitado/ativo; desabilitar em próximo bloco reversível se dispensável."
+    },
+    {
+      "rule": "service_timesyncd_configured",
+      "title": "Configure Systemd Timesyncd Servers",
+      "result": "fail",
+      "priority": "P1",
+      "resource": "/etc/systemd/timesyncd.conf",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_service_timesyncd_configured",
+      "recommendation": "Definir NTP autorizado e provar sincronização real; relógio incorreto afeta autenticação e evidências."
+    },
+    {
+      "rule": "sshd_set_keepalive",
+      "title": "Set SSH Client Alive Count Max",
+      "result": "fail",
+      "priority": "P2",
+      "resource": "/etc/ssh/sshd_config.d/* e sshd -T",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_sshd_set_keepalive",
+      "recommendation": "Resolver precedência efetiva. CountMax=2/interval=300 e VERBOSE permanecem; allowlist requer nomes/grupos autorizados. Não restringir operador sem alternativa."
+    },
+    {
+      "rule": "sshd_set_idle_timeout",
+      "title": "Set SSH Client Alive Interval",
+      "result": "fail",
+      "priority": "P2",
+      "resource": "/etc/ssh/sshd_config.d/* e sshd -T",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_sshd_set_idle_timeout",
+      "recommendation": "Resolver precedência efetiva. CountMax=2/interval=300 e VERBOSE permanecem; allowlist requer nomes/grupos autorizados. Não restringir operador sem alternativa."
+    },
+    {
+      "rule": "sshd_limit_user_access",
+      "title": "Limit Users' SSH Access",
+      "result": "fail",
+      "priority": "P2",
+      "resource": "/etc/ssh/sshd_config.d/* e sshd -T",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_sshd_limit_user_access",
+      "recommendation": "Resolver precedência efetiva. CountMax=2/interval=300 e VERBOSE permanecem; allowlist requer nomes/grupos autorizados. Não restringir operador sem alternativa."
+    },
+    {
+      "rule": "sshd_set_loglevel_info",
+      "title": "Set LogLevel to INFO",
+      "result": "fail",
+      "priority": "P2",
+      "resource": "/etc/ssh/sshd_config.d/* e sshd -T",
+      "evidence": "reviewed.xml: xccdf_org.ssgproject.content_rule_sshd_set_loglevel_info",
+      "recommendation": "Resolver precedência efetiva. CountMax=2/interval=300 e VERBOSE permanecem; allowlist requer nomes/grupos autorizados. Não restringir operador sem alternativa."
+    }
+  ],
+  "local_tests": {
+    "310": {
+      "passed": 1472,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 2
+    },
+    "312": {
+      "passed": 1472,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 2
+    },
+    "313": {
+      "passed": 1472,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 2
+    }
+  },
+  "whole_vm_recovery": {
+    "scope": "Whole VM snapshot restore in isolated laboratory; not product package rollback",
+    "pre_package_checkpoint_restored": true,
+    "nft_package_absent": true,
+    "advanced_checkpoint_restored": true,
+    "status": "passed"
+  },
+  "sources": {
+    "scap_block_trial.py": "49004294d1218c9646b119a1ae892026331d80ed80750c538174139ac7cf1164",
+    "scap_service_shell_trial.py": "e66f0ef733382d2fcb3ca2400b68865fdc1e79344c5ed729394cac8fb76dc18b",
+    "scap_access_block_trial.py": "fbe28bd29696af4f4f3caa85a3e570a74aeef1b32f87b5241f43681e0a3ef7af",
+    "scap_log_modes_trial.py": "f9cd630c9f9f29ef23d77e809990a663cb5ad2c95ca2b8e2f33c0ac026f93dc7"
+  },
+  "lynis": {
+    "exit_code": 0,
+    "values": {
+      "lynis_version": [
+        "3.1.6"
+      ],
+      "hardening_index": [
+        "87"
+      ]
+    },
+    "limits": [
+      "APT index refresh reported network failure; patch freshness not established",
+      "Same Lynis source/default profile as VM86; score distinct from XCCDF"
+    ],
+    "historical_baseline_index": 86,
+    "historical_baseline_reaudited": false
+  },
+  "final_health": {
+    "base": {
+      "status": "verified",
+      "restored": false,
+      "boot_id": "5e07ff6d-955a-4e3c-bf0b-1b78557731ea",
+      "files": 8,
+      "sysctls": 15
+    },
+    "access": {
+      "status": "verified",
+      "boot_id": "5e07ff6d-955a-4e3c-bf0b-1b78557731ea",
+      "files": 9,
+      "firewall": "input/forward/output default drop; reviewed lab allowlist"
+    },
+    "logs": {
+      "status": "verified",
+      "files": 10,
+      "boot_id": "5e07ff6d-955a-4e3c-bf0b-1b78557731ea",
+      "contents": "never modified"
+    },
+    "service": {
+      "status": "verified",
+      "account": {
+        "name": "postgres",
+        "uid": 104,
+        "gid": 107,
+        "home": "/var/lib/postgresql",
+        "gecos": "PostgreSQL administrator,,,",
+        "shell": "/usr/sbin/nologin"
+      },
+      "boot_id": "5e07ff6d-955a-4e3c-bf0b-1b78557731ea"
+    },
+    "guest_source_sha256": "49004294d1218c9646b119a1ae892026331d80ed80750c538174139ac7cf1164  /root/sg-scap-block.py\nfbe28bd29696af4f4f3caa85a3e570a74aeef1b32f87b5241f43681e0a3ef7af  /root/sg-scap-access.py\nf9cd630c9f9f29ef23d77e809990a663cb5ad2c95ca2b8e2f33c0ac026f93dc7  /root/sg-scap-log-modes.py\ne66f0ef733382d2fcb3ca2400b68865fdc1e79344c5ed729394cac8fb76dc18b  /root/sg-scap-service-shell.py"
+  },
+  "original_vm_sha256": "2889cfa6d5992faad1dee4b128cdf861bc1f7bb9c5aa378b306c3ec6c4eb3899",
+  "original_vm_unchanged": true,
+  "regressions_from_pass_to_fail": [],
+  "newly_applicable_failures": [
+    {
+      "rule": "nftables_rules_permanent",
+      "before": "notapplicable",
+      "after": "fail"
+    },
+    {
+      "rule": "set_nftables_loopback_traffic",
+      "before": "notapplicable",
+      "after": "fail"
+    }
+  ],
+  "content_archive_sha512": "1caea418f0a5aaef7025e1655ca45a80942ea87ee832b943644ba6f9991b14a6ac5b35dddcd04b754e1fc8fbdee7b7f394507d24b123e821cca0354dc4e03cfd",
+  "content_source": "https://github.com/ComplianceAsCode/content/releases/tag/v0.1.82"
+}

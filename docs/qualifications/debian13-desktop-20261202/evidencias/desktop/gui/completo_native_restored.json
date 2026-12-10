@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "phase": "completo_native_restored",
+  "uid": 1001,
+  "editor": {
+    "real_window": true,
+    "changed_through_keyboard": true,
+    "launch": "Installed desktop entry in the normal-user graphical session",
+    "saved_through_ctrl_s": true,
+    "persisted_text_verified": true
+  },
+  "browser": {
+    "authenticated_dashboard": true,
+    "security_page_active": true,
+    "assertion": "Active native window title and rendered Frota heading match the observed successful baseline",
+    "role": "reader",
+    "url": "guest localhost:8766",
+    "external_sites": "not_tested"
+  }
+}

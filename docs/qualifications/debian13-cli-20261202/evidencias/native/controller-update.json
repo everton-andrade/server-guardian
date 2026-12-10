@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "result": {
+    "status": "activated",
+    "release": "87a61081034a9a2f3216a9ed30e383e5fb1d8ae945389c06c77ef202f4b68e53",
+    "state_restored": false
+  },
+  "old_release": "releases/498da32ee3eb87ab6a90f3091186f9da045ebf4c11db706f2a2c36b7e8756dc7",
+  "new_release": "releases/87a61081034a9a2f3216a9ed30e383e5fb1d8ae945389c06c77ef202f4b68e53",
+  "private_state_preserved_exactly": true,
+  "build": "controlled acceptance B"
+}

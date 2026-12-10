@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "checkout": {
+    "head": "7418216446322c397c1b385c51c26b531fbd2546",
+    "code_fingerprint": "9327f3c71105b2fbd43ced5da44f4979c593bcbc480e1d0dc1c6f6d8e2416052",
+    "files": 706,
+    "scope": "Tracked/untracked non-ignored code, tests and configuration; excludes docs, evidence and generated state"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "interpreter": "/workspace/work/review-venv/bin/python"
+  },
+  "battery": null,
+  "status": "passed",
+  "scope": "Local pytest only; never replaces release, VM or reboot acceptance",
+  "changed": [
+    "README.md",
+    "docs/generated/PILOTO.md",
+    "docs/saas/DIAGNOSTICO.md",
+    "docs/saas/OPERACOES.md",
+    "guardian-diagnostics.py",
+    "intelligence/pilot.json",
+    "intelligence/saas-contract.json",
+    "lab/saas_operations_acceptance.py",
+    "release/product.json",
+    "sg-module00-controller-agent-v0.1/sg00/diagnostic_queries.py",
+    "sg-module00-controller-agent-v0.1/sg00/inventory.py",
+    "sg-module00-controller-agent-v0.1/sg00/listener_diagnostics.py",
+    "sg-module00-controller-agent-v0.1/sg00/maintenance.py",
+    "sg-module00-controller-agent-v0.1/sg00/update_diagnostics.py",
+    "tests/saas/test_diagnostics.py",
+    "tests/saas/test_operations.py",
+    "tools/saas/cli_operations.py",
+    "tools/saas/diagnostic_policy.py",
+    "tools/saas/diagnostic_view.py",
+    "tools/saas/local_diagnostics.py",
+    "tools/saas/machines.py",
+    "tools/saas/operations_schema.py",
+    "tools/saas/reports.py",
+    "tools/test_runner.py"
+  ],
+  "selection": [
+    "FULL"
+  ],
+  "reason": "full: explicit, empty selection or unmapped change",
+  "counts": {
+    "passed": 1853,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 3
+  },
+  "exit_code": 0,
+  "duration_seconds": 32.298,
+  "failure_ids": [],
+  "log": "pytest.log",
+  "junit": "junit.xml",
+  "log_utf8_bytes": 2113,
+  "evidence_sha256": {
+    "pytest.log": "812ba4bfdd7aab2ce469167aee090ff5715e2f11e7a343ada2f98b17cde2668d",
+    "junit.xml": "aceb924e816fdbf20b9138ce13c76ec04fc0b500713b2347ce85006d997e0b98"
+  },
+  "source_hashes": {
+    "README.md": "4457914ecaa94117021ebdfa75bb4652f1fdb4393ad09d1e9bd2fedcad4ba508",
+    "docs/generated/PILOTO.md": "7b4a99d6138c7cbe1580328d5fa94ec058edefb801ddf8864b2b24e76a81b1d0",
+    "docs/saas/DIAGNOSTICO.md": "d8ee57e942540dae06277deab3da46aa7dcf2d6d3ea4b528fef5de7227e03504",
+    "docs/saas/OPERACOES.md": "86fff6f3c09518eca89b0e98367eb830f83c5f39305d4a3bf31dd50cd8b854ca",
+    "guardian-diagnostics.py": "5fc5da0ae1a449af4988c637dcb738d0269cd0f22def0b89a2bcd5420e23c2d4",
+    "intelligence/pilot.json": "52bf11034563c8ed5b5abf24e93b23f5e03d263fd9a1569ecaaa4bdfa612dd14",
+    "intelligence/saas-contract.json": "79fbcea0dc0cb6fe55e5b2bb93591fd47809253374260a90bd091d320475debd",
+    "lab/saas_operations_acceptance.py": "8fffcb446a03e2b3bec2e768204e56229f5379f31ccfd4563d9af1ae3e2e0ff7",
+    "release/product.json": "40f00338a9659590b398db31bf3ebb4f5535f17dcd02d41428e63c5c73ea8a78",
+    "sg-module00-controller-agent-v0.1/sg00/diagnostic_queries.py": "e4c4266d7fa6d70817d2ff8719a8ea6ad24535d4d359309d9c54ebd35714387c",
+    "sg-module00-controller-agent-v0.1/sg00/inventory.py": "dede2e0c20feb88d4bdd0092108b0e3941836ac07df6ec805fd22191f73ece81",
+    "sg-module00-controller-agent-v0.1/sg00/listener_diagnostics.py": "d044f6a79781835cf284f9e057d21449415b7f79fb5ef821b3bb1304f96a3909",
+    "sg-module00-controller-agent-v0.1/sg00/maintenance.py": "aa583880f70ce2e06f24ad299a9f1796d84af8125b10befcb37ceb80f12d2943",
+    "sg-module00-controller-agent-v0.1/sg00/update_diagnostics.py": "3961a2fac4e1f8fdb135caec98a4932e0c0dec48692c575c44cc7b0640aaf8da",
+    "tests/saas/test_diagnostics.py": "043bc78b99a36d3233f84d6626901c7c791c8910ccee8b0fcb72fa360b6b6b94",
+    "tests/saas/test_operations.py": "456ea827c6246cf25326bffa9dee0951eb372e3d01a9afbe03a255ed87bccefa",
+    "tools/saas/cli_operations.py": "c5d61e725cc09ec1e84a96457de33e4835c2868ec9bd462d1bfc5266c5d18eba",
+    "tools/saas/diagnostic_policy.py": "4d4bd783a37b3d8b60c4c8011a4c1a769d890cee565f2ff26aae58793afd6e4e",
+    "tools/saas/diagnostic_view.py": "a84d468dab48be894095b32eb07d2650d309770475a5e7f5d27a513704f9612b",
+    "tools/saas/local_diagnostics.py": "4ecadf8fd4deceeaf7f303959d54330471dde3ff14b6144dbf2daba3a4a0426a",
+    "tools/saas/machines.py": "68c7770e68f83edd5af404a567750a49903f2d0186a75ce23940bf94ba382353",
+    "tools/saas/operations_schema.py": "b49d66eed4a710906c38fda04aed1132fc0beeb79f8aa9271dc42f6e68ba9caa",
+    "tools/saas/reports.py": "ad590adadd236ba9eeb4d78b3b01626d1d80e0fe73dd963b3d0bf664787256bb",
+    "tools/test_runner.py": "0a3bcb81e59d704bcefc125089f88e640bd31b81531b3772720ba79c99b7fc19"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schema": "sg.controls.migration.v1",
+  "source": "be479166-39ba-4acc-a4dd-386f14fb5786",
+  "target": "b4c111fc-5f43-4631-a3a5-f9ca93d93f70",
+  "boot_id": "6e33832b-c377-48e1-b2b5-ce684f91d6d1",
+  "predecessor": {
+    "id": "be479166-39ba-4acc-a4dd-386f14fb5786",
+    "parameter": "fs.protected_fifos",
+    "declaration": "{\"conditions\":[\"integer_parameter\"],\"control_id\":\"SG-03-FIFOS\",\"description\":\"Restringir abertura insegura de FIFOs em diret\u00f3rios compartilhados\",\"desired\":2,\"editions\":[\"free\",\"paid\"],\"family\":\"sysctl\",\"module_id\":\"03\",\"parameter\":\"fs.protected_fifos\",\"privilege\":\"root_broker\",\"rationale\":\"Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usu\u00e1rio em diret\u00f3rios sticky grav\u00e1veis pelo grupo ou por todos. Pode afetar aplica\u00e7\u00f5es que compartilham FIFOs nesses diret\u00f3rios; revisar IPC antes da aprova\u00e7\u00e3o. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os e rede n\u00e3o s\u00e3o reconfigurados.\",\"requires_backup\":true,\"resource\":\"sysctl.fs.protected_fifos\",\"reversible\":true,\"risk\":\"medium\",\"schema_version\":1,\"scope\":\"persistent\",\"supported_distributions\":[\"ubuntu\",\"debian\"],\"supported_versions\":{\"debian\":[\"13\"],\"ubuntu\":[\"22.04\",\"24.04\"]},\"version\":\"1.1.0\"}",
+    "binding": "SG-03-FIFOS@1.1.0:e49b770bb393432fd3d2943c116fe4277f016b3f04cdefc38c77cee8644e2b09:493a5f7954124a9f9039b1ae5e593ba00d38ba0ffaff205bac7fce61d6fe6816:1",
+    "boot": "94d79d82-f136-479e-92a0-f0967a6906b8",
+    "original": 1,
+    "phase": "applied"
+  },
+  "control": {
+    "conditions": [
+      "integer_parameter"
+    ],
+    "control_id": "SG-03-FIFOS",
+    "description": "Restringir abertura insegura de FIFOs em diret\u00f3rios compartilhados",
+    "desired": 2,
+    "editions": [
+      "free",
+      "paid"
+    ],
+    "family": "sysctl",
+    "module_id": "03",
+    "parameter": "fs.protected_fifos",
+    "privilege": "root_broker",
+    "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usu\u00e1rio em diret\u00f3rios sticky grav\u00e1veis pelo grupo ou por todos. Pode afetar aplica\u00e7\u00f5es que compartilham FIFOs nesses diret\u00f3rios; revisar IPC antes da aprova\u00e7\u00e3o. Configura\u00e7\u00e3o persistente de sysctl, com backup e recupera\u00e7\u00e3o; servi\u00e7os e rede n\u00e3o s\u00e3o reconfigurados.",
+    "requires_backup": true,
+    "resource": "sysctl.fs.protected_fifos",
+    "reversible": true,
+    "risk": "medium",
+    "schema_version": 1,
+    "scope": "persistent",
+    "supported_distributions": [
+      "ubuntu",
+      "debian",
+      "rocky"
+    ],
+    "supported_versions": {
+      "debian": [
+        "13"
+      ],
+      "rocky": [
+        "10.3"
+      ],
+      "ubuntu": [
+        "22.04",
+        "24.04"
+      ]
+    },
+    "version": "1.2.0"
+  },
+  "original_file": null,
+  "installed_file": {
+    "body": "# Managed by Server Guardian\nfs.protected_fifos = 2\n",
+    "mode": 420
+  },
+  "binding": "SG-03-FIFOS@1.2.0:73e42497d98ada399c24ebccff6bb6e3df02edb45911bb7743efb7b12140e716:493a5f7954124a9f9039b1ae5e593ba00d38ba0ffaff205bac7fce61d6fe6816:1",
+  "value_before": 2,
+  "value_after": 2,
+  "backup": 1,
+  "runtime_changed": false,
+  "file_changed": false
+}

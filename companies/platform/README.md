@@ -1,0 +1,20 @@
+# Sistemas operacionais e SaaS
+
+Hardening, Controller/Agent, SaaS, treinamento, interface e entrega.
+
+SaaS e interfaces em sectors/saas e sectors/people; controles instalados e protocolo continuam nas cápsulas existentes para preservar os caminhos.
+
+API pública:
+
+```python
+from companies.platform import accounts, training, controls
+```
+
+Contrato e dados: `company.json`. Regras locais: `AGENTS.md`.
+
+```bash
+python3 -m companies.platform about
+python3 guardian-holding.py test platform --output DIRETORIO_NOVO
+```
+
+Consulte `docs/ARQUITETURA-4-EMPRESAS.md` para dependências, compatibilidade e limites. Recursos legados são propriedade desta empresa conforme inventário; a estrutura não autoriza ler bancos privados de outra empresa.

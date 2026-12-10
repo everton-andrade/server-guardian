@@ -1,0 +1,6 @@
+{
+  "status": "passed",
+  "enabled": true,
+  "active": true,
+  "result": "enabled\nenabled\nactive\nactive\n"
+}

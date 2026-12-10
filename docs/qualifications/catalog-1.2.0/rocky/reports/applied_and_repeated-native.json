@@ -1,0 +1,6 @@
+{
+  "stage": "applied_and_repeated",
+  "selinux": "Enforcing",
+  "crypto_policy": "DEFAULT",
+  "boot_id": "0bb8f4c0-adf0-41ef-abcb-21079a85b4b2"
+}

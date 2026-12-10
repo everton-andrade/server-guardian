@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "distribution": {
+    "name": "rocky",
+    "platform": "Rocky Linux 10.3 x86_64/x86-64-v3"
+  },
+  "image": {
+    "url": "https://download.rockylinux.org/pub/rocky/10/images/x86_64/Rocky-10-GenericCloud-Base-10.3-20261112.0.x86_64.qcow2",
+    "algorithm": "sha256",
+    "digest": "68eae06d402c8b19e7dca06e85bdc43a3476089afa3ee20d93d0d43cf9871e9e",
+    "trust": "Official HTTPS and published checksum; signature not independently verified"
+  },
+  "artifact_sha256": "764cb7a54f0642fa8b4c4c89f03b59846409087e67bcd054c2d3db27b9fe87a5",
+  "wheel_sha256": {
+    "cryptography-46.0.7-cp38-abi3-manylinux_2_34_x86_64.whl": "35719dc79d4730d30f1c2b6474bd6acda36ae2dfae1e3c16f2051f215df33ce0",
+    "typing_extensions-4.16.0-py3-none-any.whl": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+    "cffi-2.0.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "fc7de24befaeae77ba923797c7c87834c73648a05a4bde34b3b7e5588973a453",
+    "typing_inspection-0.4.5-py3-none-any.whl": "bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39",
+    "wheel-0.45.1-py3-none-any.whl": "708e7481cc80179af0e556bbf0cc00b8444c7321e2700b8d8580231d13017248",
+    "pycparser-2.23-py3-none-any.whl": "e5c6e8d3fbad53479cab09ac03729e0a9faf2bee3db8208a550daf5af81a5934",
+    "psycopg_binary-3.3.9-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "180e4a99904d7a77f826fbb6dd16834bb3313675d8a6f055e39742fda00c33dc",
+    "uvicorn-0.54.0-py3-none-any.whl": "505bdb0f318731d45f1f712071fc781a8981f6847a31c902c9f5e652d4f67faf",
+    "cffi-2.0.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "c8d3b5532fc71b7a77c09192b4a5a200ea992702734a2e9279a37f2478236f26",
+    "pydantic_core-2.50.5-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "cbfde3ad127786f1dea1a6cd89a5eb824a16203f24743ad2b4e07506f43bc844",
+    "pygments-2.21.0-py3-none-any.whl": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9",
+    "starlette-1.10.0-py3-none-any.whl": "478c0ab3b4ced6e82719849c118fa406f0278a3499c1a898cd15cd31bdc38ce4",
+    "httpcore-1.0.9-py3-none-any.whl": "2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55",
+    "tomli-2.5.0-py3-none-any.whl": "32a7b79ac57a2e83670ce329ccf675798bc5a2094783a63676866b70503f2e2b",
+    "opentelemetry_api-1.45.2-py3-none-any.whl": "2cbd737377e710ee740d261c94e93fa0f08e6d037c18f17513cc0a2d94479a34",
+    "httpx-0.28.1-py3-none-any.whl": "d909fcccc110f8c7faf814ca82a9a4d816bc5a6dbfea25d6591d6985b8ba59ad",
+    "fastapi-0.162.5-py3-none-any.whl": "5303c67415fde762889ca337db79d27b755b8bd09cef314fa7a4340bb30bfd2b",
+    "anyio-4.16.0-py3-none-any.whl": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026",
+    "fastapi-0.165.0-py3-none-any.whl": "896f48462042bb4f162147eb8fac7e858753dc1f486765709baf105d70e4fc5b",
+    "annotated_types-0.8.0-py3-none-any.whl": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0",
+    "exceptiongroup-1.3.2-py3-none-any.whl": "41c6a70dfec22050d3d8b43386b059a4dc0bca3f3d40a40971cb206fff1785af",
+    "annotated_doc-0.0.6-py3-none-any.whl": "361ca0950cc7082f53fa69e9328409f40a62c61e57e0a47e1825a08078a58a53",
+    "psycopg-3.3.9-py3-none-any.whl": "d2d7d04a1ce6dab4f5b27316bea3b52585cafa2f2d631e5b09dd69823f5c26f6",
+    "pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "470bbc2495367f60d3ca849a8039e4c164701d10637e7743f4427d92651bdb6d",
+    "psycopg_binary-3.3.9-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "a99f0b9a19ed7a56bf5d6776456b8f15f5364db8853b0f5d184db394a45c391d",
+    "pydantic_core-2.50.5-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "92c0ebab606f982730aaaa741a30cd5e0f68dc7c005a5baa9b332fc182232c61",
+    "pluggy-1.7.0-py3-none-any.whl": "7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec",
+    "setuptools-80.9.0-py3-none-any.whl": "062d34222ad13e0cc312a4c02d73f059e86a4acbfbdea8f8f76b28c99f306922",
+    "pydantic-2.14.4-py3-none-any.whl": "653a2ad9f6d8858529c77c72717d0ea991d6c6837fe683246b2f4b2bbfc3fadc",
+    "pytest-8.4.2-py3-none-any.whl": "872f880de3fc3a5bdc88a11b39c9710c3497a547cfa9320bc3c5e62fbf272e79",
+    "h11-0.16.0-py3-none-any.whl": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+    "annotated_doc-0.0.7-py3-none-any.whl": "6bc31bbbec6dfaaedc1676dbc11dbda96fe22a2b5c400e9ebad113fec44a9dc6",
+    "cffi-2.0.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "3e17ed538242334bf70832644a32a7aae3d83b57567f9fd60a26257e992b79ba",
+    "pycparser-3.12-py3-none-any.whl": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e",
+    "psycopg_binary-3.3.9-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "b36b1f1488843301af90a25b135dd4373a9835c4df185e564f14e6565220c353",
+    "pip-26.3-py3-none-any.whl": "f3b60b20ffaadd4415ed7957212a38ac63fa4c5fa375bd0f4a797777940fad13",
+    "idna-3.20-py3-none-any.whl": "ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c",
+    "packaging-26.3-py3-none-any.whl": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c",
+    "cryptography-46.0.7-cp311-abi3-manylinux_2_34_x86_64.whl": "42a1e5f98abb6391717978baf9f90dc28a743b7d9be7f0751a6f56a75d14065b",
+    "click-8.5.1-py3-none-any.whl": "8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37",
+    "iniconfig-2.3.1-py3-none-any.whl": "9121e2c1fdb355232495be3194c8dfe87ccc2d5dee45947b78e68f499790d7a7",
+    "certifi-2026.10.23-py3-none-any.whl": "e9b54de76e530bb6cf0ccd036787103acb58fd42ba930ea8bf948ddbaa2f61d1",
+    "starlette-1.7.0-py3-none-any.whl": "67f8e99895493dd2911a03f11314af6ceebeae4e704bb9f43dfc6a9db151c93e"
+  },
+  "scenarios": [
+    {
+      "scenario": "fresh_supported_set_combination",
+      "status": "passed",
+      "controls": [
+        "SG-03-DMESG",
+        "SG-03-FIFOS",
+        "SG-03-HARDLINKS",
+        "SG-03-KPTR",
+        "SG-03-SUID-DUMPS"
+      ],
+      "reboots": 2,
+      "limits": "One supported full-set combination; not every subset/permutation."
+    },
+    {
+      "control": "SG-03-DMESG",
+      "status": "passed",
+      "scenario": "clean_prepared_checkpoint_independent",
+      "image_digest": "68eae06d402c8b19e7dca06e85bdc43a3476089afa3ee20d93d0d43cf9871e9e",
+      "image_digest_algorithm": "sha256",
+      "image_sha256": "68eae06d402c8b19e7dca06e85bdc43a3476089afa3ee20d93d0d43cf9871e9e",
+      "native_values": {
+        "kernel.dmesg_restrict": 1,
+        "fs.protected_fifos": 1,
+        "fs.protected_hardlinks": 1,
+        "kernel.kptr_restrict": 1,
+        "fs.suid_dumpable": 2
+      },
+      "fixture": "Explicit adversarial sysctl assignment for this control only; removed before third reboot",
+      "reboots": 3,
+      "other_controls_unchanged": true,
+      "reports": "cases/SG-03-DMESG/reports/rocky-a",
+      "limits": "Same VM restored to a clean prepared disk checkpoint; identities are not regenerated per case"
+    },
+    {
+      "control": "SG-03-FIFOS",
+      "status": "passed",
+      "scenario": "clean_prepared_checkpoint_independent",
+      "image_digest": "68eae06d402c8b19e7dca06e85bdc43a3476089afa3ee20d93d0d43cf9871e9e",
+      "image_digest_algorithm": "sha256",
+      "image_sha256": "68eae06d402c8b19e7dca06e85bdc43a3476089afa3ee20d93d0d43cf9871e9e",
+      "native_values": {
+        "kernel.dmesg_restrict": 1,
+        "fs.protected_fifos": 1,
+        "fs.protected_hardlinks": 1,
+        "kernel.kptr_restrict": 1,
+        "fs.suid_dumpable": 2
+      },
+      "fixture": "Explicit adversarial sysctl assignment for this control only; removed before third reboot",
+      "reboots": 3,
+      "other_controls_unchanged": true,
+      "reports": "cases/SG-03-FIFOS/reports/rocky-a",
+      "limits": "Same VM restored to a clean prepared disk checkpoint; identities are not regenerated per case"
+    },
+    {
+      "control": "SG-03-HARDLINKS",
+      "status": "passed",
+      "scenario": "clean_prepared_checkpoint_independent",
+      "image_digest": "68eae06d402c8b19e7dca06e85bdc43a3476089afa3ee20d93d0d43cf9871e9e",
+      "image_digest_algorithm": "sha256",
+      "image_sha256": "68eae06d402c8b19e7dca06e85bdc43a3476089afa3ee20d93d0d43cf9871e9e",
+      "native_values": {
+        "kernel.dmesg_restrict": 1,
+        "fs.protected_fifos": 1,
+        "fs.protected_hardlinks": 1,
+        "kernel.kptr_restrict": 1,
+        "fs.suid_dumpable": 2
+      },
+      "fixture": "Explicit adversarial sysctl assignment for this control only; removed before third reboot",
+      "reboots": 3,
+      "other_controls_unchanged": true,
+      "reports": "cases/SG-03-HARDLINKS/reports/rocky-a",
+      "limits": "Same VM restored to a clean prepared disk checkpoint; identities are not regenerated per case"
+    },
+    {
+      "control": "SG-03-KPTR",
+      "status": "passed",
+      "scenario": "clean_prepared_checkpoint_independent",
+      "image_digest": "68eae06d402c8b19e7dca06e85bdc43a3476089afa3ee20d93d0d43cf9871e9e",
+      "image_digest_algorithm": "sha256",
+      "image_sha256": "68eae06d402c8b19e7dca06e85bdc43a3476089afa3ee20d93d0d43cf9871e9e",
+      "native_values": {
+        "kernel.dmesg_restrict": 1,
+        "fs.protected_fifos": 1,
+        "fs.protected_hardlinks": 1,
+        "kernel.kptr_restrict": 1,
+        "fs.suid_dumpable": 2
+      },
+      "fixture": "Explicit adversarial sysctl assignment for this control only; removed before third reboot",
+      "reboots": 3,
+      "other_controls_unchanged": true,
+      "reports": "cases/SG-03-KPTR/reports/rocky-a",
+      "limits": "Same VM restored to a clean prepared disk checkpoint; identities are not regenerated per case"
+    },
+    {
+      "control": "SG-03-SUID-DUMPS",
+      "status": "passed",
+      "scenario": "clean_prepared_checkpoint_independent",
+      "image_digest": "68eae06d402c8b19e7dca06e85bdc43a3476089afa3ee20d93d0d43cf9871e9e",
+      "image_digest_algorithm": "sha256",
+      "image_sha256": "68eae06d402c8b19e7dca06e85bdc43a3476089afa3ee20d93d0d43cf9871e9e",
+      "native_values": {
+        "kernel.dmesg_restrict": 1,
+        "fs.protected_fifos": 1,
+        "fs.protected_hardlinks": 1,
+        "kernel.kptr_restrict": 1,
+        "fs.suid_dumpable": 2
+      },
+      "fixture": "Explicit adversarial sysctl assignment for this control only; removed before third reboot",
+      "reboots": 3,
+      "other_controls_unchanged": true,
+      "reports": "cases/SG-03-SUID-DUMPS/reports/rocky-a",
+      "limits": "Same VM restored to a clean prepared disk checkpoint; identities are not regenerated per case"
+    },
+    {
+      "scenario": "fresh_adversarial",
+      "status": "passed",
+      "checks": [
+        "replay refused",
+        "tampered signed request refused",
+        "crash after write",
+        "saved-declaration recovery",
+        "legacy ownership conflict",
+        "cross-boot recovery",
+        "post-approval drift refused",
+        "missing declaration refused",
+        "external managed file edit preserved",
+        "local recovery without Controller key"
+      ],
+      "reports": "cases/faults/reports/rocky-a"
+    },
+    {
+      "scenario": "fresh_group",
+      "status": "passed",
+      "control": "SG-03-KPTR",
+      "shared_controller": true,
+      "distinct_agents": true,
+      "pilot_failure": "pilot restored; peer queued and native value preserved",
+      "apply_order": [
+        "rocky-a",
+        "rocky-b"
+      ],
+      "reboots": 4,
+      "synthetic_gate": "HTTP200 with wrong JSON after apply; actual API stayed healthy"
+    },
+    {
+      "scenario": "native_two_vm_controller_agent",
+      "status": "passed",
+      "control": "SG-03-KPTR",
+      "controller_private_key_generated_in_guest": true,
+      "distinct_machine_ids": true,
+      "signed_audit": true,
+      "signed_privileged_plan_apply": true,
+      "controller_reboot": true,
+      "agent_reboot": true,
+      "signed_cross_boot_rollback": true,
+      "scope": "Two Rocky QEMU guests through NAT/forwarded ports; fresh lab enrollment, not controller rotation"
+    },
+    {
+      "scenario": "native_password_with_application",
+      "status": "passed",
+      "root_and_non_root_password_change": true,
+      "existing_credentials_preserved": true,
+      "reboots": 2,
+      "rollback": true,
+      "account_databases_restored": true,
+      "production_authorized": false
+    }
+  ],
+  "qualified_control_ids": [
+    "SG-03-DMESG",
+    "SG-03-FIFOS",
+    "SG-03-HARDLINKS",
+    "SG-03-KPTR",
+    "SG-03-SUID-DUMPS"
+  ],
+  "scope": "Prepared clean checkpoint per case; private identities reused; not fresh identities per case or independent certification"
+}

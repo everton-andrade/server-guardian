@@ -1,0 +1,118 @@
+{
+  "normal_user": {
+    "access_status": "attention",
+    "access_issues": [
+      "ssh_configuration_unknown",
+      "ssh_match_context_unknown",
+      "ssh_syntax_unknown",
+      "privilege_inventory_partial"
+    ],
+    "ssh": {
+      "status": "unavailable",
+      "values": {},
+      "context": null,
+      "context_source": "default_only",
+      "match_context_verified": false,
+      "syntax_valid": null
+    },
+    "local_account_count": 16,
+    "integrity_status": "attention",
+    "integrity_issues": [
+      "integrity_coverage_partial",
+      "critical_file_metadata_outside_baseline"
+    ],
+    "journal": {
+      "status": "observed",
+      "previous_boot_visible": true,
+      "current_boot_id": "681bebba-c964-4f25-ba07-cd8f7e628636",
+      "configured_storage": null,
+      "meaning": "Visible previous-boot journal is evidence of retained logs, not a new reboot test or proof of completeness",
+      "visible_boots": 23
+    },
+    "file_observations": [
+      {
+        "path": "/etc/sudoers",
+        "status": "partial",
+        "reason": "metadata_or_hash_unavailable"
+      },
+      {
+        "path": "/etc/ssh/sshd_config.d/50-cloud-init.conf",
+        "status": "partial",
+        "reason": "metadata_or_hash_unavailable"
+      },
+      {
+        "path": "/etc/pam.d/gdm-smartcard",
+        "status": "attention",
+        "reason": "symlink_not_followed"
+      }
+    ],
+    "other_diagnostic_keys": [
+      "access",
+      "integrity",
+      "listeners",
+      "policy_revision",
+      "role",
+      "updates"
+    ]
+  },
+  "administrator": {
+    "access_status": "attention",
+    "access_issues": [
+      "ssh_direct_root_permitted",
+      "privilege_inventory_partial",
+      "sudo_nopasswd_observed"
+    ],
+    "ssh": {
+      "status": "available",
+      "values": {
+        "usepam": "yes",
+        "permitrootlogin": "without-password",
+        "pubkeyauthentication": "yes",
+        "passwordauthentication": "no",
+        "kbdinteractiveauthentication": "no",
+        "permitemptypasswords": "no",
+        "authenticationmethods": "any"
+      },
+      "context": {
+        "user": "tester",
+        "host": "10.0.2.2",
+        "addr": "10.0.2.2",
+        "laddr": "10.0.2.15",
+        "lport": 22
+      },
+      "context_source": "explicit_local_context",
+      "match_context_verified": true,
+      "syntax_valid": true
+    },
+    "local_account_count": 16,
+    "integrity_status": "attention",
+    "integrity_issues": [
+      "integrity_coverage_partial",
+      "critical_file_metadata_outside_baseline"
+    ],
+    "journal": {
+      "status": "observed",
+      "previous_boot_visible": true,
+      "current_boot_id": "681bebba-c964-4f25-ba07-cd8f7e628636",
+      "configured_storage": null,
+      "meaning": "Visible previous-boot journal is evidence of retained logs, not a new reboot test or proof of completeness",
+      "visible_boots": 30
+    },
+    "file_observations": [
+      {
+        "path": "/etc/pam.d/gdm-smartcard",
+        "status": "attention",
+        "reason": "symlink_not_followed"
+      }
+    ],
+    "other_diagnostic_keys": [
+      "access",
+      "integrity",
+      "listeners",
+      "policy_revision",
+      "role",
+      "updates"
+    ]
+  },
+  "scope": "Synthetic VM observations; full account lists, file hashes and private state deliberately not exported"
+}

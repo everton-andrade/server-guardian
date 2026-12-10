@@ -1,0 +1,26 @@
+{
+  "schema": "sg.company.v1",
+  "id": "platform",
+  "name": "Guardian Platform — Systems e SaaS",
+  "version": "0.1.0",
+  "api": "sg.company.platform.v1",
+  "sectors": {
+    "hardening": "implemented",
+    "controller_agent": "implemented",
+    "saas_accounts": "implemented",
+    "people_training": "local_mvp",
+    "interface": "implemented",
+    "delivery": "implemented"
+  },
+  "state_ownership": [
+    "SaaS private SQLite and workspaces",
+    "Broker root state and existing recovery files"
+  ],
+  "shared_contracts": [
+    "holding compatibility/layout v1",
+    "Existing cryptographic/license SDKs where required"
+  ],
+  "deployment": "Modules in one monorepo; separate process only when operationally needed. Not a public microservice deployment.",
+  "documentation": "docs/ARQUITETURA-4-EMPRESAS.md",
+  "test_battery": "platform"
+}

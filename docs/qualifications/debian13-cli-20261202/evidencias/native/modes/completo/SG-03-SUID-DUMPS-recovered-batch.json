@@ -1,0 +1,853 @@
+{
+  "id": "a0a538b4-abd0-4bd0-bed3-2b99097edaef",
+  "group_id": "aa2f1ec4-0e84-59ba-8e30-1b195c955de7",
+  "plan": {
+    "schema": "sg.control-plan.v1",
+    "id": "a0a538b4-abd0-4bd0-bed3-2b99097edaef",
+    "group_id": "aa2f1ec4-0e84-59ba-8e30-1b195c955de7",
+    "group": "Debian native local Controller",
+    "created_at": "2026-12-02T17:58:11.158960Z",
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-SUID-DUMPS",
+      "description": "Restringir dumps de processos privilegiados",
+      "desired": 0,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.suid_dumpable",
+      "privilege": "root_broker",
+      "rationale": "Evita geração de core dumps por executáveis setuid ou setgid após mudança de credenciais. Pode limitar investigação de falhas e pipelines de coleta de dumps; revisar essas dependências com o operador. Configuração persistente de sysctl, com backup e recuperação; serviços, rede e DNSSEC não são reconfigurados.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.suid_dumpable",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "configuration_hash": "dbcf8d8c35f19aeb943f40ba7fc7741cde416570734251a3784efab56f3c0e55",
+    "approved_checks_hash": "5c47e47ac3484534bf5fa6e1d332e2a3b9d75b32fac950a14328ef49084343ab",
+    "registry_hash": "1584e9f5ae446c18d072a912b897a5b67fd558876f9b23580ba61a110e207491",
+    "pilot": "debian-local",
+    "targets": [
+      {
+        "name": "debian-local",
+        "transaction_id": "631a69c0-01d0-4803-b605-f9489763550e",
+        "broker_id": "4eaada90-87d5-4cc5-9607-5c96a28a1882",
+        "initial": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "status",
+            "parameter": "SG-03-SUID-DUMPS@1.2.0:48859b9f2f13f97a3f0599407259e985a763c7c63d65fa1b6368c785293bc62c:0000000000000000000000000000000000000000000000000000000000000000:any",
+            "request_id": "53b540e2-ef0c-47ca-a71f-e55f6ac3469a",
+            "execution_id": "631a69c0-01d0-4803-b605-f9489763550e",
+            "controller_id": "de204a99-6cd9-41ef-b87c-9ede4bc0bbaa",
+            "server_id": "4eaada90-87d5-4cc5-9607-5c96a28a1882",
+            "nonce": "31925e5f13736a8e40974e410166a262c9dea10cdc0b898b",
+            "issued_at": "2026-12-02T17:58:09.696637Z",
+            "expires_at": "2026-12-02T17:59:39.696637Z",
+            "signature": "elmPqttNA9g6ivQDixoO8MLiCcuW5p7Keep45X3aH3wGUnWNgErHqvMBS/EbXFSjdobmu3lbd2d7TPlRTscmDw=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-SUID-DUMPS",
+            "description": "Restringir dumps de processos privilegiados",
+            "desired": 0,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "fs.suid_dumpable",
+            "privilege": "root_broker",
+            "rationale": "Evita geração de core dumps por executáveis setuid ou setgid após mudança de credenciais. Pode limitar investigação de falhas e pipelines de coleta de dumps; revisar essas dependências com o operador. Configuração persistente de sysctl, com backup e recuperação; serviços, rede e DNSSEC não são reconfigurados.",
+            "requires_backup": true,
+            "resource": "sysctl.fs.suid_dumpable",
+            "reversible": true,
+            "risk": "medium",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 1,
+            "value_after": 1,
+            "backup": null,
+            "phase": "unknown",
+            "boot_id": "f40bd710-a7e6-47e2-accb-7f58856aaab2",
+            "transaction_boot": null,
+            "persistence": {
+              "owner_id": null,
+              "owner_boot": null,
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-SUID-DUMPS.conf",
+              "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "file_matches": false,
+              "original_sha256": null,
+              "installed_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": false,
+              "configuration_restored": false,
+              "reboot_required": false,
+              "conflicts": [
+                {
+                  "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-SUID-DUMPS.conf",
+                  "line": 1,
+                  "value": "1",
+                  "blocking": false
+                }
+              ]
+            },
+            "executor_build": "build-35a585e3e227c50295abd3ee70b16e83ad1a7f68b6eaef9d94f940dffe7bba20",
+            "platform": {
+              "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+              "VERSION_ID": "13",
+              "VERSION_CODENAME": "trixie",
+              "ID": "debian"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "2a69FZJhFyk+IdofOpKFX5xhQcvQqkIZrPa2A5Fc6z4D5kH4fX4Dcqdj7Wts5woVN1s8+LuGWk/NWjRbAs/0DA=="
+        },
+        "edition": "free",
+        "decision": "apply"
+      }
+    ],
+    "plan_hash": "1dc405062820b70b590a35bb4bc10f004ba9f86871d65b95387b59343a728917"
+  },
+  "status": "restored",
+  "actor": "campaign",
+  "time": "2026-12-02T17:58:49.017190Z",
+  "steps": [
+    {
+      "target": "debian-local",
+      "status": "restored",
+      "detail": {
+        "before": [
+          {
+            "name": "DNS local",
+            "passed": true
+          },
+          {
+            "name": "API PostgreSQL pronta",
+            "passed": true
+          },
+          {
+            "name": "Agent autenticado",
+            "passed": true,
+            "signed_response": {
+              "signature": "spyYhZunzrv+/RrnRPRJEKCU0tILEcdvsz8qOk7/T/MatgJxXk4h/mdHLtnhGNeMuQR44IYLZp0MffHirpY3Cw==",
+              "protocol_version": "1.0",
+              "response_id": "fed03caf-c39a-4fa9-8d12-7553bf4a24bd",
+              "request_id": "e78b8c63-8379-4ad9-8693-4a9652766bb1",
+              "server_id": "a848f8dc-82cc-4426-936d-c8029704471b",
+              "agent_version": "0.1.0",
+              "started_at": "2026-12-02T17:58:51.059192Z",
+              "completed_at": "2026-12-02T17:58:51.097007Z",
+              "status": "success",
+              "result": {
+                "evidence_manifest": {
+                  "created_at": "2026-12-02T17:58:51.085161Z",
+                  "inventory_sha256": "dd6cb1bc08ec06266ac6586704f110e659ab4c6c92cf29f5ae61f547186f750e",
+                  "previous_hash": "d1d8c0cf47d100cdad5357459c8ea195963a028a14cefe779f2e3b694d40df4f",
+                  "request_id": "e78b8c63-8379-4ad9-8693-4a9652766bb1",
+                  "schema_version": 1,
+                  "sequence": 19,
+                  "server_id": "a848f8dc-82cc-4426-936d-c8029704471b",
+                  "signature": "ijzIt21hpqWr/VayXZsvBLBjNQvrQbJzkSjQ08ya5v3BPngiXjtewqSDSSY/rt7Exok2532CKgDBLNUM4cx6Aw=="
+                },
+                "inventory": {
+                  "architecture": "x86_64",
+                  "codename": "trixie",
+                  "distribution": "debian",
+                  "hostname": "sg-debian13-cli",
+                  "kernel": "6.12.118+deb13-cloud-amd64",
+                  "security_events": {
+                    "capacity": 64,
+                    "collected_at": 1796234310,
+                    "coverage": {
+                      "administrators": "available",
+                      "files": {
+                        "/etc/group": "available",
+                        "/etc/passwd": "available",
+                        "/etc/ssh/sshd_config": "available",
+                        "/etc/sudoers": "unavailable"
+                      },
+                      "journal": "partial",
+                      "listeners": "available"
+                    },
+                    "epoch": "585658ce-ee03-4a5b-b21b-18bef34577ee",
+                    "events": [
+                      {
+                        "at": 1796234137,
+                        "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                        "kind": "sensor_started",
+                        "seq": 1,
+                        "subject": "sensor"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 2,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 3,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 4,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 5,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233689,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 6,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796234191,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 7,
+                        "subject": "127.0.0.1:60057"
+                      },
+                      {
+                        "at": 1796234230,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 8,
+                        "subject": "127.0.0.1:46175"
+                      }
+                    ],
+                    "next_seq": 9,
+                    "schema": 1
+                  },
+                  "version": "13"
+                }
+              },
+              "evidence_manifest_hash": "b20e1688236aaf7bfa10e065e01ade96b43547f01c76c213857fb63fa674e020",
+              "error": null
+            },
+            "agent_public": {
+              "id": "a848f8dc-82cc-4426-936d-c8029704471b",
+              "public_key": "sBZzztBUNlV17wIgertS5kOUS1ykawTScDEFeTSGlXo=",
+              "role": "agent"
+            }
+          }
+        ],
+        "preflight": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "status",
+            "parameter": "SG-03-SUID-DUMPS@1.2.0:48859b9f2f13f97a3f0599407259e985a763c7c63d65fa1b6368c785293bc62c:1dc405062820b70b590a35bb4bc10f004ba9f86871d65b95387b59343a728917:1",
+            "request_id": "041fccf0-d9c7-4477-a22e-9c3632f2095e",
+            "execution_id": "631a69c0-01d0-4803-b605-f9489763550e",
+            "controller_id": "de204a99-6cd9-41ef-b87c-9ede4bc0bbaa",
+            "server_id": "4eaada90-87d5-4cc5-9607-5c96a28a1882",
+            "nonce": "034b8e9413b5e84c44090374c28a4c57342a0b10b63bbe7f",
+            "issued_at": "2026-12-02T17:58:51.251403Z",
+            "expires_at": "2026-12-02T18:00:21.251403Z",
+            "signature": "qGerzhS6ok+ttkomEm5ugfQnps7QCjhpdHv6ibSfOGctCdBKREg2WY8xDAvqs3jraCnpES0PPn/lOesk0yXmBA=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-SUID-DUMPS",
+            "description": "Restringir dumps de processos privilegiados",
+            "desired": 0,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "fs.suid_dumpable",
+            "privilege": "root_broker",
+            "rationale": "Evita geração de core dumps por executáveis setuid ou setgid após mudança de credenciais. Pode limitar investigação de falhas e pipelines de coleta de dumps; revisar essas dependências com o operador. Configuração persistente de sysctl, com backup e recuperação; serviços, rede e DNSSEC não são reconfigurados.",
+            "requires_backup": true,
+            "resource": "sysctl.fs.suid_dumpable",
+            "reversible": true,
+            "risk": "medium",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 1,
+            "value_after": 1,
+            "backup": null,
+            "phase": "unknown",
+            "boot_id": "f40bd710-a7e6-47e2-accb-7f58856aaab2",
+            "transaction_boot": null,
+            "persistence": {
+              "owner_id": null,
+              "owner_boot": null,
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-SUID-DUMPS.conf",
+              "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "file_matches": false,
+              "original_sha256": null,
+              "installed_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": false,
+              "configuration_restored": false,
+              "reboot_required": false,
+              "conflicts": [
+                {
+                  "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-SUID-DUMPS.conf",
+                  "line": 1,
+                  "value": "1",
+                  "blocking": false
+                }
+              ]
+            },
+            "executor_build": "build-35a585e3e227c50295abd3ee70b16e83ad1a7f68b6eaef9d94f940dffe7bba20",
+            "platform": {
+              "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+              "VERSION_ID": "13",
+              "VERSION_CODENAME": "trixie",
+              "ID": "debian"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "0g1VQ15X0kmBFLqfMMG1ahe35e3T489SR5FaEd9gA6NistGaWLRD9YP/eDwStNJCml8QK4SYyExhHFSC2A1qCQ=="
+        },
+        "receipt": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "apply",
+            "parameter": "SG-03-SUID-DUMPS@1.2.0:48859b9f2f13f97a3f0599407259e985a763c7c63d65fa1b6368c785293bc62c:1dc405062820b70b590a35bb4bc10f004ba9f86871d65b95387b59343a728917:1",
+            "request_id": "247897a3-3b15-4101-8f37-1393027bdfcb",
+            "execution_id": "631a69c0-01d0-4803-b605-f9489763550e",
+            "controller_id": "de204a99-6cd9-41ef-b87c-9ede4bc0bbaa",
+            "server_id": "4eaada90-87d5-4cc5-9607-5c96a28a1882",
+            "nonce": "a3a89c108f54722f3aac4a570eb76c77a21d489a48c47399",
+            "issued_at": "2026-12-02T17:58:52.704801Z",
+            "expires_at": "2026-12-02T18:00:22.704801Z",
+            "signature": "Nxe767j9zGfJoZN7SNaBmevl8fi6CJHZ5Bwkebdc2KetSroU2dFA27ucAREWC6qj8p9yY6Gc6nLA4d8ELsCjBQ=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-SUID-DUMPS",
+            "description": "Restringir dumps de processos privilegiados",
+            "desired": 0,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "fs.suid_dumpable",
+            "privilege": "root_broker",
+            "rationale": "Evita geração de core dumps por executáveis setuid ou setgid após mudança de credenciais. Pode limitar investigação de falhas e pipelines de coleta de dumps; revisar essas dependências com o operador. Configuração persistente de sysctl, com backup e recuperação; serviços, rede e DNSSEC não são reconfigurados.",
+            "requires_backup": true,
+            "resource": "sysctl.fs.suid_dumpable",
+            "reversible": true,
+            "risk": "medium",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 1,
+            "value_after": 0,
+            "backup": 1,
+            "phase": "applied",
+            "boot_id": "f40bd710-a7e6-47e2-accb-7f58856aaab2",
+            "transaction_boot": "f40bd710-a7e6-47e2-accb-7f58856aaab2",
+            "persistence": {
+              "owner_id": "631a69c0-01d0-4803-b605-f9489763550e",
+              "owner_boot": "f40bd710-a7e6-47e2-accb-7f58856aaab2",
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-SUID-DUMPS.conf",
+              "current_file_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8",
+              "file_matches": true,
+              "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "installed_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": false,
+              "configuration_restored": false,
+              "reboot_required": false,
+              "conflicts": [
+                {
+                  "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-SUID-DUMPS.conf",
+                  "line": 1,
+                  "value": "1",
+                  "blocking": false
+                }
+              ]
+            },
+            "executor_build": "build-35a585e3e227c50295abd3ee70b16e83ad1a7f68b6eaef9d94f940dffe7bba20",
+            "platform": {
+              "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+              "VERSION_ID": "13",
+              "VERSION_CODENAME": "trixie",
+              "ID": "debian"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "SpMLtFl8RHpcB3LXDu47tWroxkWtZooaEcyBHiViccxWHuO4oX4GjrbUxbu7GYPZdbaj7foZnrCdPlAylp7aAg=="
+        },
+        "after": [
+          {
+            "name": "DNS local",
+            "passed": true
+          },
+          {
+            "name": "API PostgreSQL pronta",
+            "passed": true
+          },
+          {
+            "name": "Agent autenticado",
+            "passed": true,
+            "signed_response": {
+              "signature": "syR5hWoY/B6dDTsv5XLrCtQ66fOeG6J/6IRE1FkuWP6q3qibDb+mJwwiHm2YTmO4djlI7ve9xdTadXymeMwdAg==",
+              "protocol_version": "1.0",
+              "response_id": "444dd0ef-a813-45b6-bc45-e95d9084ea23",
+              "request_id": "cb92d8f2-f9f6-43a3-9db5-37299de69d69",
+              "server_id": "a848f8dc-82cc-4426-936d-c8029704471b",
+              "agent_version": "0.1.0",
+              "started_at": "2026-12-02T17:58:56.391488Z",
+              "completed_at": "2026-12-02T17:58:56.427629Z",
+              "status": "success",
+              "result": {
+                "evidence_manifest": {
+                  "created_at": "2026-12-02T17:58:56.414348Z",
+                  "inventory_sha256": "dd6cb1bc08ec06266ac6586704f110e659ab4c6c92cf29f5ae61f547186f750e",
+                  "previous_hash": "b20e1688236aaf7bfa10e065e01ade96b43547f01c76c213857fb63fa674e020",
+                  "request_id": "cb92d8f2-f9f6-43a3-9db5-37299de69d69",
+                  "schema_version": 1,
+                  "sequence": 20,
+                  "server_id": "a848f8dc-82cc-4426-936d-c8029704471b",
+                  "signature": "i8vrWEAdtB4bBpg9wqTqlIYIRiggYru/xBsw9LeES4BmUrn3sGY7uxyYel5OD+umovEHtPEL/pajjjoAYNRBDg=="
+                },
+                "inventory": {
+                  "architecture": "x86_64",
+                  "codename": "trixie",
+                  "distribution": "debian",
+                  "hostname": "sg-debian13-cli",
+                  "kernel": "6.12.118+deb13-cloud-amd64",
+                  "security_events": {
+                    "capacity": 64,
+                    "collected_at": 1796234310,
+                    "coverage": {
+                      "administrators": "available",
+                      "files": {
+                        "/etc/group": "available",
+                        "/etc/passwd": "available",
+                        "/etc/ssh/sshd_config": "available",
+                        "/etc/sudoers": "unavailable"
+                      },
+                      "journal": "partial",
+                      "listeners": "available"
+                    },
+                    "epoch": "585658ce-ee03-4a5b-b21b-18bef34577ee",
+                    "events": [
+                      {
+                        "at": 1796234137,
+                        "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                        "kind": "sensor_started",
+                        "seq": 1,
+                        "subject": "sensor"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 2,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 3,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 4,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 5,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233689,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 6,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796234191,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 7,
+                        "subject": "127.0.0.1:60057"
+                      },
+                      {
+                        "at": 1796234230,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 8,
+                        "subject": "127.0.0.1:46175"
+                      }
+                    ],
+                    "next_seq": 9,
+                    "schema": 1
+                  },
+                  "version": "13"
+                }
+              },
+              "evidence_manifest_hash": "dbe31108481ea368ab331c4b7cc989a29b28e888e090ed9e5088f921060d7477",
+              "error": null
+            },
+            "agent_public": {
+              "id": "a848f8dc-82cc-4426-936d-c8029704471b",
+              "public_key": "sBZzztBUNlV17wIgertS5kOUS1ykawTScDEFeTSGlXo=",
+              "role": "agent"
+            }
+          }
+        ],
+        "reconciliation": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "status",
+            "parameter": "SG-03-SUID-DUMPS@1.2.0:48859b9f2f13f97a3f0599407259e985a763c7c63d65fa1b6368c785293bc62c:1dc405062820b70b590a35bb4bc10f004ba9f86871d65b95387b59343a728917:1",
+            "request_id": "bc2edd3e-8744-4c88-a99a-da55bed2b3e2",
+            "execution_id": "631a69c0-01d0-4803-b605-f9489763550e",
+            "controller_id": "de204a99-6cd9-41ef-b87c-9ede4bc0bbaa",
+            "server_id": "4eaada90-87d5-4cc5-9607-5c96a28a1882",
+            "nonce": "feb67df9520d9205edcd99199455659d630eae3611ecccb9",
+            "issued_at": "2026-12-02T18:03:50.969981Z",
+            "expires_at": "2026-12-02T18:05:20.969981Z",
+            "signature": "9OjdOAbR9+/c/cse1s5Smvibt8ENvu4Ujabc7GLT1X1sYbgOVrhHJNPAlJn7SK6E/aAcJmlTnIopJitP7iJzAg=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-SUID-DUMPS",
+            "description": "Restringir dumps de processos privilegiados",
+            "desired": 0,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "fs.suid_dumpable",
+            "privilege": "root_broker",
+            "rationale": "Evita geração de core dumps por executáveis setuid ou setgid após mudança de credenciais. Pode limitar investigação de falhas e pipelines de coleta de dumps; revisar essas dependências com o operador. Configuração persistente de sysctl, com backup e recuperação; serviços, rede e DNSSEC não são reconfigurados.",
+            "requires_backup": true,
+            "resource": "sysctl.fs.suid_dumpable",
+            "reversible": true,
+            "risk": "medium",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 1,
+            "value_after": 1,
+            "backup": 1,
+            "phase": "restored",
+            "boot_id": "bd9d6bac-c219-4152-a16c-52bf99e5d046",
+            "transaction_boot": "f40bd710-a7e6-47e2-accb-7f58856aaab2",
+            "persistence": {
+              "owner_id": "631a69c0-01d0-4803-b605-f9489763550e",
+              "owner_boot": "f40bd710-a7e6-47e2-accb-7f58856aaab2",
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-SUID-DUMPS.conf",
+              "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "file_matches": false,
+              "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "installed_sha256": "829ea8d18ac8b4e12fbfe9c780fad485a362fed4cd5e5355d03daba2432c45d8",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": true,
+              "configuration_restored": true,
+              "reboot_required": false,
+              "conflicts": [
+                {
+                  "file": "/etc/sysctl.d/zzz-sg-lab-baseline-SG-03-SUID-DUMPS.conf",
+                  "line": 1,
+                  "value": "1",
+                  "blocking": false
+                }
+              ]
+            },
+            "executor_build": "build-35a585e3e227c50295abd3ee70b16e83ad1a7f68b6eaef9d94f940dffe7bba20",
+            "platform": {
+              "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+              "VERSION_ID": "13",
+              "VERSION_CODENAME": "trixie",
+              "ID": "debian"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "qZqaVUWAVrLQm/hy8NFpLWtPBh8x5WMneXJtNLqMXhALMjPZ2V68t+8uaLBM4sxgbOwmkKxWd3p2xLRW+jxpCQ=="
+        },
+        "after_reboot": [
+          {
+            "name": "DNS local",
+            "passed": true
+          },
+          {
+            "name": "API PostgreSQL pronta",
+            "passed": true
+          },
+          {
+            "name": "Agent autenticado",
+            "passed": true,
+            "signed_response": {
+              "signature": "flAVhG7FPnC6cFx1iq2f415W2tAE2+ioNzS/NeCOjuSVOGri17M+0GYdueWYA8zWtduPZE/4WEY75AnaqgKWDA==",
+              "protocol_version": "1.0",
+              "response_id": "be7154a3-95c7-4fad-b0a5-9f89120f7f3d",
+              "request_id": "6130e7a4-dc93-4616-b3e8-a6fbc9c45f82",
+              "server_id": "a848f8dc-82cc-4426-936d-c8029704471b",
+              "agent_version": "0.1.0",
+              "started_at": "2026-12-02T18:01:00.353384Z",
+              "completed_at": "2026-12-02T18:01:00.388010Z",
+              "status": "success",
+              "result": {
+                "evidence_manifest": {
+                  "created_at": "2026-12-02T18:01:00.375764Z",
+                  "inventory_sha256": "2cef170016ff8dd5acb54e447b1f0a59c4e1b926c1be38bc1af73c48f5830107",
+                  "previous_hash": "bfb4454673931e98fdfb6141efd01766d507ff2c32d8767fe62d36c04a7111a4",
+                  "request_id": "6130e7a4-dc93-4616-b3e8-a6fbc9c45f82",
+                  "schema_version": 1,
+                  "sequence": 27,
+                  "server_id": "a848f8dc-82cc-4426-936d-c8029704471b",
+                  "signature": "Edh6XMqDel1dUrw9gfqtctvy+sOSujOTk4QimwQbC0xh8nqWirj6TvOFwDmrIx9O/MqesWzQ7901tL56t0O9AQ=="
+                },
+                "inventory": {
+                  "architecture": "x86_64",
+                  "codename": "trixie",
+                  "distribution": "debian",
+                  "hostname": "sg-debian13-cli",
+                  "kernel": "6.12.118+deb13-cloud-amd64",
+                  "security_events": {
+                    "capacity": 64,
+                    "collected_at": 1796234429,
+                    "coverage": {
+                      "administrators": "available",
+                      "files": {
+                        "/etc/group": "available",
+                        "/etc/passwd": "available",
+                        "/etc/ssh/sshd_config": "available",
+                        "/etc/sudoers": "unavailable"
+                      },
+                      "journal": "partial",
+                      "listeners": "available"
+                    },
+                    "epoch": "585658ce-ee03-4a5b-b21b-18bef34577ee",
+                    "events": [
+                      {
+                        "at": 1796234137,
+                        "info": "Linha de referência criada; alterações anteriores não são inferidas.",
+                        "kind": "sensor_started",
+                        "seq": 1,
+                        "subject": "sensor"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 2,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 3,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 4,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233671,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 5,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796233689,
+                        "info": "Sessão administrativa iniciada; verifique a autorização.",
+                        "kind": "privileged_session",
+                        "seq": 6,
+                        "subject": "sudo"
+                      },
+                      {
+                        "at": 1796234191,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 7,
+                        "subject": "127.0.0.1:60057"
+                      },
+                      {
+                        "at": 1796234230,
+                        "info": "Novo listener TCP observado; confirme exposição e necessidade.",
+                        "kind": "listener_opened",
+                        "seq": 8,
+                        "subject": "127.0.0.1:46175"
+                      }
+                    ],
+                    "next_seq": 9,
+                    "schema": 1
+                  },
+                  "version": "13"
+                }
+              },
+              "evidence_manifest_hash": "388738270f7e2c694c22bd573facec69b43c51da36d73d51f4e9d05b4ca259d3",
+              "error": null
+            },
+            "agent_public": {
+              "id": "a848f8dc-82cc-4426-936d-c8029704471b",
+              "public_key": "sBZzztBUNlV17wIgertS5kOUS1ykawTScDEFeTSGlXo=",
+              "role": "agent"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

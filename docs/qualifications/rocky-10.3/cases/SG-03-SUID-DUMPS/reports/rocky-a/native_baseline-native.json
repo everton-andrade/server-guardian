@@ -1,0 +1,6 @@
+{
+  "stage": "native_baseline",
+  "selinux": "Enforcing",
+  "crypto_policy": "DEFAULT",
+  "boot_id": "8eaf4387-8bf3-4f6d-b8f9-7f4e879ebf99"
+}

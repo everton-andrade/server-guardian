@@ -1,0 +1,819 @@
+{
+  "schema_version": 1,
+  "report_id": "0506fee0-bcab-4f62-b1df-e1e4d92fc801",
+  "generated_at": "2026-11-29T21:31:02.229401+00:00",
+  "group_id": "eb2f6d78-44a9-5e54-9a66-6bcf0e3afe55",
+  "group": "fresh-debian13-cli",
+  "machines": [
+    {
+      "name": "debian13-cli",
+      "server_id": "531ac1b8-f23b-4284-9d8c-94b8c7c839b4",
+      "history": [
+        {
+          "time": "2026-11-29T20:52:12.049358Z",
+          "status": "success",
+          "run_id": "c7dd8e24-b901-40ba-9bc8-cc29374c7209",
+          "changes": null,
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T20:56:40.017679Z",
+          "status": "success",
+          "run_id": "daa38acb-43eb-4a4a-997e-fe7fabc7f7d9",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T20:57:59.050543Z",
+          "status": "success",
+          "run_id": "0aeb0347-88fd-45b1-b66a-c5bc1dccdeff",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T21:00:14.290134Z",
+          "status": "success",
+          "run_id": "c5a9c447-0082-4fd4-b418-69a8df7894fe",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T21:00:48.481224Z",
+          "status": "success",
+          "run_id": "c4e2237a-8044-40c8-a3c4-14b355b003b2",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T21:02:47.751129Z",
+          "status": "success",
+          "run_id": "967f8a47-3acf-4d93-9dd0-d3500656c048",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T21:05:03.605729Z",
+          "status": "success",
+          "run_id": "94de39f0-0e7b-41ee-b77e-7973d228d64a",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T21:05:28.566395Z",
+          "status": "success",
+          "run_id": "240d86cc-7aac-4692-87c1-fdf83ff62427",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T21:06:15.039890Z",
+          "status": "success",
+          "run_id": "139168f7-d69d-46f5-bde9-10966e4ae744",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T21:07:54.319053Z",
+          "status": "success",
+          "run_id": "e5f30354-48f4-424e-9421-2de8bc507733",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T21:08:31.964538Z",
+          "status": "success",
+          "run_id": "36a98c95-0c78-47fa-8aed-900b16735ca3",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T21:10:30.986582Z",
+          "status": "success",
+          "run_id": "17191bc4-1e8a-4854-a704-4171da072154",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T21:10:56.283882Z",
+          "status": "success",
+          "run_id": "9c79b248-3434-4c2a-93b2-8c72fe1a71ea",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T21:12:38.438473Z",
+          "status": "success",
+          "run_id": "f9285be7-87e2-421a-bfff-672934203224",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T21:13:10.255627Z",
+          "status": "success",
+          "run_id": "5478b88f-070d-40fa-b8f8-2e7b548c0cf9",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T21:14:57.622283Z",
+          "status": "success",
+          "run_id": "2be9c5dd-77bb-4a23-8f11-8b604197df18",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T21:17:12.654923Z",
+          "status": "success",
+          "run_id": "236b3c6b-0695-4fb7-8a2a-1fc6c455ed05",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T21:17:34.882655Z",
+          "status": "success",
+          "run_id": "05a604bf-e4a3-4977-a2c2-5a39075e735b",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T21:18:07.966297Z",
+          "status": "success",
+          "run_id": "90ce3b48-7149-4a84-978d-4ba4e860cbbe",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T21:19:30.586374Z",
+          "status": "success",
+          "run_id": "25e9c4da-aab1-423c-b875-633fd9447d1d",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T21:19:58.188181Z",
+          "status": "success",
+          "run_id": "8b04dc04-30c0-4b13-8ca5-083d6f4288cd",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T21:21:41.715842Z",
+          "status": "success",
+          "run_id": "051b67b3-0ad7-4c1c-8d0c-f68587dd9dfb",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T21:22:06.009651Z",
+          "status": "success",
+          "run_id": "d4c806eb-ca5c-4715-b252-08a8ca3b7436",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T21:23:18.647758Z",
+          "status": "success",
+          "run_id": "a82d6e97-e645-4b45-a489-73aa81911f07",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T21:23:42.051047Z",
+          "status": "success",
+          "run_id": "e457fea3-9a0c-452d-ae0a-4e9e888e1812",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T21:25:11.817314Z",
+          "status": "success",
+          "run_id": "58ed7bbd-d949-4595-bf0f-d271029dd6ac",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T21:25:34.962837Z",
+          "status": "success",
+          "run_id": "a3d831a2-e16f-4e40-84a9-ae90341b01a1",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T21:27:00.751330Z",
+          "status": "success",
+          "run_id": "bd6fd3bf-0314-49f7-943e-54f35e045d89",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T21:27:29.862600Z",
+          "status": "success",
+          "run_id": "1be5aec4-ea90-4752-a44e-dde4b8926a8f",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T21:29:09.854279Z",
+          "status": "success",
+          "run_id": "b7ba4e33-847b-46eb-be5e-44a245af6d3d",
+          "changes": {},
+          "coverage": {}
+        },
+        {
+          "time": "2026-11-29T21:31:02.223512Z",
+          "status": "success",
+          "run_id": "09af7a76-1c21-41c3-83b5-d4dd65f52314",
+          "changes": {},
+          "coverage": {}
+        }
+      ],
+      "status": "current",
+      "last_verified_contact": "2026-11-29T21:31:02.223512Z",
+      "last_verified_audit": "2026-11-29T21:31:02.223512Z",
+      "agent_version": "0.1.0"
+    }
+  ],
+  "rounds": [
+    {
+      "run_id": "c7dd8e24-b901-40ba-9bc8-cc29374c7209",
+      "phase": "before",
+      "time": "2026-11-29T20:52:06.788770Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "daa38acb-43eb-4a4a-997e-fe7fabc7f7d9",
+      "phase": "before",
+      "time": "2026-11-29T20:56:37.649340Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "0aeb0347-88fd-45b1-b66a-c5bc1dccdeff",
+      "phase": "before",
+      "time": "2026-11-29T20:57:56.551645Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "c5a9c447-0082-4fd4-b418-69a8df7894fe",
+      "phase": "before",
+      "time": "2026-11-29T21:00:11.139260Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "c4e2237a-8044-40c8-a3c4-14b355b003b2",
+      "phase": "before",
+      "time": "2026-11-29T21:00:46.087452Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "967f8a47-3acf-4d93-9dd0-d3500656c048",
+      "phase": "before",
+      "time": "2026-11-29T21:02:43.704919Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "94de39f0-0e7b-41ee-b77e-7973d228d64a",
+      "phase": "before",
+      "time": "2026-11-29T21:05:00.569421Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "240d86cc-7aac-4692-87c1-fdf83ff62427",
+      "phase": "before",
+      "time": "2026-11-29T21:05:25.933308Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "139168f7-d69d-46f5-bde9-10966e4ae744",
+      "phase": "before",
+      "time": "2026-11-29T21:06:12.728056Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "e5f30354-48f4-424e-9421-2de8bc507733",
+      "phase": "before",
+      "time": "2026-11-29T21:07:51.755020Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "36a98c95-0c78-47fa-8aed-900b16735ca3",
+      "phase": "before",
+      "time": "2026-11-29T21:08:29.419569Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "17191bc4-1e8a-4854-a704-4171da072154",
+      "phase": "before",
+      "time": "2026-11-29T21:10:28.718684Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "9c79b248-3434-4c2a-93b2-8c72fe1a71ea",
+      "phase": "before",
+      "time": "2026-11-29T21:10:53.781453Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "f9285be7-87e2-421a-bfff-672934203224",
+      "phase": "before",
+      "time": "2026-11-29T21:12:35.584349Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "5478b88f-070d-40fa-b8f8-2e7b548c0cf9",
+      "phase": "before",
+      "time": "2026-11-29T21:13:07.650059Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "2be9c5dd-77bb-4a23-8f11-8b604197df18",
+      "phase": "before",
+      "time": "2026-11-29T21:14:49.494923Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "236b3c6b-0695-4fb7-8a2a-1fc6c455ed05",
+      "phase": "before",
+      "time": "2026-11-29T21:17:09.592630Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "05a604bf-e4a3-4977-a2c2-5a39075e735b",
+      "phase": "before",
+      "time": "2026-11-29T21:17:32.452654Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "90ce3b48-7149-4a84-978d-4ba4e860cbbe",
+      "phase": "before",
+      "time": "2026-11-29T21:18:05.710057Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "25e9c4da-aab1-423c-b875-633fd9447d1d",
+      "phase": "before",
+      "time": "2026-11-29T21:19:27.968406Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "8b04dc04-30c0-4b13-8ca5-083d6f4288cd",
+      "phase": "before",
+      "time": "2026-11-29T21:19:55.151856Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "051b67b3-0ad7-4c1c-8d0c-f68587dd9dfb",
+      "phase": "before",
+      "time": "2026-11-29T21:21:39.358584Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "d4c806eb-ca5c-4715-b252-08a8ca3b7436",
+      "phase": "before",
+      "time": "2026-11-29T21:22:03.971341Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "a82d6e97-e645-4b45-a489-73aa81911f07",
+      "phase": "before",
+      "time": "2026-11-29T21:23:16.378727Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "e457fea3-9a0c-452d-ae0a-4e9e888e1812",
+      "phase": "before",
+      "time": "2026-11-29T21:23:39.736246Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "58ed7bbd-d949-4595-bf0f-d271029dd6ac",
+      "phase": "before",
+      "time": "2026-11-29T21:25:09.387076Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "a3d831a2-e16f-4e40-84a9-ae90341b01a1",
+      "phase": "before",
+      "time": "2026-11-29T21:25:32.948144Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "bd6fd3bf-0314-49f7-943e-54f35e045d89",
+      "phase": "before",
+      "time": "2026-11-29T21:26:58.527601Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "1be5aec4-ea90-4752-a44e-dde4b8926a8f",
+      "phase": "before",
+      "time": "2026-11-29T21:27:27.624446Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "b7ba4e33-847b-46eb-be5e-44a245af6d3d",
+      "phase": "before",
+      "time": "2026-11-29T21:29:07.336357Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run_id": "09af7a76-1c21-41c3-83b5-d4dd65f52314",
+      "phase": "before",
+      "time": "2026-11-29T21:30:59.653494Z",
+      "checks": [
+        {
+          "name": "DNS localhost",
+          "passed": true,
+          "status": "passed"
+        }
+      ]
+    }
+  ],
+  "recoveries": [],
+  "catalog": [
+    {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-DMESG",
+      "description": "Restringir acesso ao log do kernel",
+      "desired": 1,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "kernel.dmesg_restrict",
+      "privilege": "root_broker",
+      "rationale": "Limita leitura do log do kernel por usuários sem privilégios. Configuração persistente de sysctl, com backup e verificação após reinicialização.",
+      "requires_backup": true,
+      "resource": "sysctl.kernel.dmesg_restrict",
+      "reversible": true,
+      "risk": "low",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-FIFOS",
+      "description": "Restringir abertura insegura de FIFOs em diretórios compartilhados",
+      "desired": 2,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.protected_fifos",
+      "privilege": "root_broker",
+      "rationale": "Reduz ataques que induzem a abertura de FIFOs pertencentes a outro usuário em diretórios sticky graváveis pelo grupo ou por todos. Pode afetar aplicações que compartilham FIFOs nesses diretórios; revisar IPC antes da aprovação. Configuração persistente de sysctl, com backup e recuperação; serviços e rede não são reconfigurados.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.protected_fifos",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-HARDLINKS",
+      "description": "Restringir criação de hardlinks",
+      "desired": 1,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.protected_hardlinks",
+      "privilege": "root_broker",
+      "rationale": "Restringe links para arquivos de outros usuários. Configuração persistente de sysctl, com backup e verificação após reinicialização.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.protected_hardlinks",
+      "reversible": true,
+      "risk": "low",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-KPTR",
+      "description": "Restringir exposição de endereços do kernel",
+      "desired": 2,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "kernel.kptr_restrict",
+      "privilege": "root_broker",
+      "rationale": "Reduz a divulgação de endereços do kernel, inclusive em interfaces privilegiadas. Pode limitar depuração, profiling e ferramentas que dependem de símbolos do kernel; revisar essas aplicações antes de aprovar. Configuração persistente, com backup e recuperação pelo journal; a restauração após outro boot exige nova reinicialização e conferência.",
+      "requires_backup": true,
+      "resource": "sysctl.kernel.kptr_restrict",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-SUID-DUMPS",
+      "description": "Restringir dumps de processos privilegiados",
+      "desired": 0,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.suid_dumpable",
+      "privilege": "root_broker",
+      "rationale": "Evita geração de core dumps por executáveis setuid ou setgid após mudança de credenciais. Pode limitar investigação de falhas e pipelines de coleta de dumps; revisar essas dependências com o operador. Configuração persistente de sysctl, com backup e recuperação; serviços, rede e DNSSEC não são reconfigurados.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.suid_dumpable",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    }
+  ],
+  "hardening_runs": []
+}

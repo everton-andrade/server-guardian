@@ -1,0 +1,23 @@
+{
+  "status": "passed_native_debian_gui",
+  "product": {
+    "schema": "sg.product.v1",
+    "version": "0.4.0-dev.6",
+    "channel": "development",
+    "state_contract": "sg00-state-v1",
+    "authorization_contract": "sg.controls.runtime.v1",
+    "receipt_contract": "sg.controls.receipt.v1",
+    "catalog_version": "1.2.0",
+    "runtime_sha256": "68e1e42d8a78046d609ff6a795c87c85b2e15e50e28e468636087650cf621bba",
+    "runtime_files": 541
+  },
+  "controls": 5,
+  "reboots": 3,
+  "boot_ids": [
+    "e1cebe14-1012-42b2-9bee-bcdba5311933",
+    "c587afad-20c6-44ce-9168-0cb6490767a3",
+    "c8f2dfaa-b759-44d2-a819-680a5f0bca98",
+    "681bebba-c964-4f25-ba07-cd8f7e628636"
+  ],
+  "scope": "Owned Debian 13 GNOME VM; real signed SSH/broker operations, reboot, persistence and rollback; emulated peripherals, not physical hardware."
+}

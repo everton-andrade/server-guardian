@@ -1,0 +1,27 @@
+{
+  "schema": "sg.training.report.v1",
+  "organization_id": "b676f51d-4a4e-4c4e-a16b-36fd7dd51f7d",
+  "campaign_id": "a8712242-1ceb-4996-84a1-2b886eaf98cd",
+  "name": "Simulação guiada",
+  "status": "approved",
+  "kind": "response",
+  "generated_at": 1796907760.425125,
+  "counts": {
+    "accepted": 1
+  },
+  "events": {
+    "acknowledged": 1,
+    "interaction": 1,
+    "learned": 1,
+    "reported": 1,
+    "visit_unclassified": 1
+  },
+  "accepted_denominator": 1,
+  "report_rate": 1.0,
+  "mean_report_seconds": 1.01,
+  "mean_response_seconds": 0.27,
+  "erased_jobs": 0,
+  "scope": "Filtros de e-mail podem abrir links automaticamente. Ações associadas ao link não comprovam a identidade da pessoa. Mensagem aceita não confirma entrega. Compare campanhas semelhantes; os resultados não são uma nota de segurança ou ranking.",
+  "response_exercise": true,
+  "production_incident": false
+}

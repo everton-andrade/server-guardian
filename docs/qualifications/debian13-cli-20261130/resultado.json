@@ -1,0 +1,203 @@
+{
+  "schema": 1,
+  "status": "passed_bounded_scope",
+  "platform": "Debian 13 emulado, multi-user.target, sem GNOME em execução nem servidor web; base reutilizada com pacotes desktop instalados",
+  "source_archive_sha256": "2356a9704096d84d2af56b502809cf905b096c73e6482e45fb3410462d331b8d",
+  "python": {
+    "310": {
+      "passed": 1708,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 3
+    },
+    "312": {
+      "passed": 1708,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 3
+    },
+    "313": {
+      "passed": 1708,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 3
+    }
+  },
+  "native_checks": [
+    {
+      "test": "no_display_variables",
+      "status": "passed"
+    },
+    {
+      "test": "multi_user_target",
+      "status": "passed"
+    },
+    {
+      "test": "graphical_target_inactive",
+      "status": "passed"
+    },
+    {
+      "test": "gnome_shell_absent",
+      "status": "passed"
+    },
+    {
+      "test": "web_dashboard_absent",
+      "status": "passed"
+    },
+    {
+      "test": "controller-once_exit",
+      "status": "passed",
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "test": "both_groups_collected",
+      "status": "passed"
+    },
+    {
+      "test": "controller-once_exit",
+      "status": "passed",
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "test": "status_exit",
+      "status": "passed",
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "test": "human_status",
+      "status": "passed"
+    },
+    {
+      "test": "status_exit",
+      "status": "passed",
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "test": "pinned_machine_identity",
+      "status": "passed"
+    },
+    {
+      "test": "status_exit",
+      "status": "passed",
+      "expected": 2,
+      "actual": 2
+    },
+    {
+      "test": "status_check_detects_attention",
+      "status": "passed"
+    },
+    {
+      "test": "alerts_exit",
+      "status": "passed",
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "test": "genuine_open_alert",
+      "status": "passed"
+    },
+    {
+      "test": "alerts_exit",
+      "status": "passed",
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "test": "human_alert_id_and_advice",
+      "status": "passed"
+    },
+    {
+      "test": "events_exit",
+      "status": "passed",
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "test": "event_filter",
+      "status": "passed"
+    },
+    {
+      "test": "export_exit",
+      "status": "passed",
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "test": "legacy_export_compatible",
+      "status": "passed"
+    },
+    {
+      "test": "ack_exit",
+      "status": "passed",
+      "expected": 3,
+      "actual": 3
+    },
+    {
+      "test": "reader_cannot_ack",
+      "status": "passed"
+    },
+    {
+      "test": "ack_exit",
+      "status": "passed",
+      "expected": 3,
+      "actual": 3
+    },
+    {
+      "test": "native_protected_prompt",
+      "status": "passed"
+    },
+    {
+      "test": "password_not_echoed",
+      "status": "passed"
+    },
+    {
+      "test": "ack_exit",
+      "status": "passed",
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "test": "idempotent_ack",
+      "status": "passed"
+    },
+    {
+      "test": "attributed_ack",
+      "status": "passed"
+    },
+    {
+      "test": "cli_sessions_closed",
+      "status": "passed"
+    },
+    {
+      "test": "denied_reader_audited",
+      "status": "passed"
+    }
+  ],
+  "actual_reboots": 2,
+  "code_rollback_verified": true,
+  "api_sql_checks": 7,
+  "verified_agent_responses": 54,
+  "protected_agent_broker_control_files_unchanged": 109,
+  "features": [
+    "Consultas status/alerts/events em texto e JSON, filtros e limites",
+    "Confirmação com autenticação e papel operator, auditoria e encerramento da sessão",
+    "Prompt de senha em TTY real sem eco e entrada padrão para automação",
+    "Temporizadores, persistência e desativação com dados preservados"
+  ],
+  "limits": [
+    "Dois grupos consultaram um único Agent na mesma VM por SSH assinado; não é um teste de frota com múltiplas VMs.",
+    "A base mantém pacotes GNOME instalados, mas a execução foi em multi-user.target, sem sessão gráfica ou dashboard ativo; não certifica uma ISO mínima nova.",
+    "O journal de auditoria e o journald têm retenção própria; a leitura de fontes continua dependendo das permissões do Agent e da configuração de logs.",
+    "Esta entrega não acrescenta bloqueio automático nem novos controles de hardening."
+  ],
+  "github_published": false,
+  "next_systems": [
+    "Ubuntu Server CLI",
+    "Ubuntu Desktop 24.04",
+    "Linux Mint 22.x"
+  ]
+}

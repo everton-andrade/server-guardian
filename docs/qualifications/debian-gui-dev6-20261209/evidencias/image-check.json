@@ -1,0 +1,9 @@
+{
+  "image-end-offset": 525205504,
+  "total-clusters": 196608,
+  "check-errors": 0,
+  "allocated-clusters": 7884,
+  "filename": "/workspace/work/debian-gui-dev6-20261209/private/session.qcow2",
+  "format": "qcow2",
+  "fragmented-clusters": 1681
+}

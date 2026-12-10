@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "sample_rate": 44100,
+  "channels": 2,
+  "peak_rms": 7727.21,
+  "tone_1000hz_ratio": 1.0,
+  "phases": [
+    {
+      "phase": "dev6_initial",
+      "status": "passed",
+      "peak_rms": 7727.21,
+      "tone_1000hz_ratio": 1.0,
+      "first_frame": 0,
+      "last_frame": 51189
+    },
+    {
+      "phase": "dev6_final",
+      "status": "passed",
+      "peak_rms": 7727.21,
+      "tone_1000hz_ratio": 1.0,
+      "first_frame": 379893,
+      "last_frame": 432117
+    }
+  ],
+  "scope": "Synthetic playback through emulated output, separately checked before/after apply/reboots/recovery; not physical speaker or microphone certification"
+}

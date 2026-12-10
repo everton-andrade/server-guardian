@@ -1,0 +1,3 @@
+HTTP 200, registro confirmado, SQLite integrity_check ok
+1
+1199

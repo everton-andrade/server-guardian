@@ -1,0 +1,6 @@
+{
+  "stage": "group_apply_reboot",
+  "selinux": "Enforcing",
+  "crypto_policy": "DEFAULT",
+  "boot_id": "df8b3501-6bac-4b56-9738-e0293eea2e3c"
+}

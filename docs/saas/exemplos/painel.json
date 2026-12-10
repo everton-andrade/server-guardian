@@ -1,0 +1,178 @@
+{
+  "schema": "sg.saas.dashboard.v1",
+  "organization_id": "DEMONSTRAÇÃO — dados sintéticos",
+  "generated_at": 1796817600,
+  "counts": {
+    "attention": 1,
+    "stale": 1
+  },
+  "guidance": "Exemplo visual com dados inventados. Não representa auditoria nem máquina real.",
+  "pending_operations": [
+    {
+      "id": "operacao-exemplo",
+      "control": "SG-03-KPTR",
+      "status": "pending_reboot",
+      "machines": [
+        "exemplo-1"
+      ]
+    }
+  ],
+  "machines": [
+    {
+      "id": "exemplo-1",
+      "name": "Servidor de demonstração",
+      "group": "piloto",
+      "agent_id": "sintetico-1",
+      "status": "attention",
+      "last_verified": 1796817600,
+      "issues": [
+        "updates_pending",
+        "reboot_pending"
+      ],
+      "maintenance": {
+        "updates": 4,
+        "security_updates": 2,
+        "reboot_required": true,
+        "catalog_status": "current"
+      },
+      "changes": {
+        "security_configuration": {
+          "before": {
+            "fs.protected_hardlinks": 1
+          },
+          "after": {
+            "fs.protected_hardlinks": 0
+          }
+        }
+      },
+      "diagnostics": {
+        "role": "controller",
+        "policy_revision": null,
+        "updates": {
+          "status": "attention",
+          "issues": [
+            "automatic_updates_partial",
+            "automatic_updates_configuration_unknown",
+            "automatic_updates_timer_boot_unknown",
+            "automatic_updates_timer_not_confirmed",
+            "automatic_updates_last_attempt_unknown",
+            "maintenance_window_missing"
+          ],
+          "approved_window": null,
+          "window_enforcement": "not_verified",
+          "guidance": "Diagnóstico somente leitura. Janela declarada não restringe o timer; revise a configuração antes de ativar atualizações ou reinícios automáticos."
+        },
+        "listeners": {
+          "status": "unknown",
+          "items": [],
+          "internet_exposure": "not_verified"
+        },
+        "access": {
+          "status": "attention",
+          "issues": [
+            "ssh_configuration_unknown",
+            "ssh_match_context_unknown",
+            "ssh_syntax_unknown",
+            "privilege_inventory_partial"
+          ],
+          "ssh": {
+            "values": {}
+          },
+          "accounts": [],
+          "sudo": [],
+          "access_change_ready": false,
+          "requirements": [
+            "Confira console ou acesso alternativo antes de mudar SSH.",
+            "Teste uma segunda sessão administrativa antes e depois da alteração; consulta do Agent não prova sudo/console.",
+            "Aplique apenas por um controle específico com backup/recuperação e validação de sshd -t. Este bloco não implementa aplicação SSH."
+          ]
+        },
+        "integrity": {
+          "status": "attention",
+          "issues": [
+            "integrity_coverage_partial",
+            "journal_previous_boot_unconfirmed"
+          ],
+          "files": [],
+          "journal": {},
+          "restore_test": "not_performed",
+          "guidance": "Permissões e histórico não comprovam recuperação. Use o teste isolado do estado do Controller; valide aplicações/Agents separadamente."
+        }
+      }
+    },
+    {
+      "id": "exemplo-2",
+      "name": "Máquina ainda não verificada",
+      "group": "proxima-etapa",
+      "agent_id": "sintetico-2",
+      "status": "stale",
+      "last_verified": null,
+      "issues": [
+        "stale",
+        "maintenance_unknown",
+        "reboot_unknown"
+      ],
+      "maintenance": {
+        "updates": null,
+        "security_updates": null,
+        "reboot_required": null,
+        "catalog_status": "unknown"
+      },
+      "changes": {},
+      "diagnostics": {
+        "role": "agent",
+        "policy_revision": null,
+        "updates": {
+          "status": "attention",
+          "issues": [
+            "automatic_updates_partial",
+            "automatic_updates_configuration_unknown",
+            "automatic_updates_timer_boot_unknown",
+            "automatic_updates_timer_not_confirmed",
+            "automatic_updates_last_attempt_unknown",
+            "maintenance_window_missing"
+          ],
+          "approved_window": null,
+          "window_enforcement": "not_verified",
+          "guidance": "Diagnóstico somente leitura. Janela declarada não restringe o timer; revise a configuração antes de ativar atualizações ou reinícios automáticos."
+        },
+        "listeners": {
+          "status": "unknown",
+          "items": [],
+          "internet_exposure": "not_verified"
+        },
+        "access": {
+          "status": "attention",
+          "issues": [
+            "ssh_configuration_unknown",
+            "ssh_match_context_unknown",
+            "ssh_syntax_unknown",
+            "privilege_inventory_partial"
+          ],
+          "ssh": {
+            "values": {}
+          },
+          "accounts": [],
+          "sudo": [],
+          "access_change_ready": false,
+          "requirements": [
+            "Confira console ou acesso alternativo antes de mudar SSH.",
+            "Teste uma segunda sessão administrativa antes e depois da alteração; consulta do Agent não prova sudo/console.",
+            "Aplique apenas por um controle específico com backup/recuperação e validação de sshd -t. Este bloco não implementa aplicação SSH."
+          ]
+        },
+        "integrity": {
+          "status": "attention",
+          "issues": [
+            "integrity_coverage_partial",
+            "journal_previous_boot_unconfirmed"
+          ],
+          "files": [],
+          "journal": {},
+          "restore_test": "not_performed",
+          "guidance": "Permissões e histórico não comprovam recuperação. Use o teste isolado do estado do Controller; valide aplicações/Agents separadamente."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "uid": 1001,
+  "real_active_editor": true,
+  "keyboard_edit_and_ctrl_s": true,
+  "keyboard_driver": "Explicit hold/release below repeat threshold for emulation",
+  "test_display_renderer": "Cairo for emulated standard VGA; application scope only",
+  "persisted_text": "Guardian Desktop R1 saved q_current\n",
+  "path": "/home/sgdesktop/guardian-r1-ui/q_current-820a80.txt"
+}

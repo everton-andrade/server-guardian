@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "invariants": [
+    "Autorização Ed25519, identidade, replay e assinaturas continuam no núcleo existente.",
+    "Nunca remover backup, rollback ou verificações para economizar contexto.",
+    "Testes unitários não equivalem a homologação em VM.",
+    "Consultar os arquivos relevantes antes de editar; o catálogo é um índice, não uma especificação completa."
+  ],
+  "components": {
+    "SG-03-KPTR": {
+      "contract": "controls/SG-03-KPTR.json",
+      "purpose": "Restringir exposição de endereços do kernel com recuperação persistente.",
+      "sources": [
+        "tools/persistent_sysctl.py",
+        "tools/sysctl_selinux.py",
+        "tools/sysctl_engine.py",
+        "tools/control_broker.py",
+        "tools/control_plans.py"
+      ],
+      "tests": [
+        "tests/test_persistent_sysctl.py",
+        "tests/test_sysctl_selinux.py",
+        "lab/persistence_acceptance.py",
+        "lab/api_vm_acceptance.py"
+      ],
+      "guides": [
+        "hardening/PERSISTENCIA.md",
+        "controls/CONTRIBUTING.md"
+      ],
+      "depends_on": [
+        "api-check"
+      ],
+      "validation": "Aplicação e recuperação exigem recibos existentes e verificação após reboot; impacto em aplicações exige verificações próprias."
+    },
+    "api-check": {
+      "contract": "lab/reference_api/report.schema.json",
+      "purpose": "Conferir conteúdo JSON da aplicação e registrar aceitação HTTP/SQL.",
+      "sources": [
+        "tools/application_probe.py",
+        "tools/fleet_service.py",
+        "lab/reference_api/acceptance.py"
+      ],
+      "tests": [
+        "tests/test_application_probe.py",
+        "lab/reference_api/tests/test_api.py",
+        "lab/api_vm_acceptance.py"
+      ],
+      "guides": [
+        "lab/reference_api/README.md",
+        "lab/RESULTADOS-API.md"
+      ],
+      "depends_on": [],
+      "validation": "HTTP 200 isolado não prova integridade. Relatórios de aplicação não substituem recibos assinados do broker."
+    },
+    "rocky-password": {
+      "contract": "platforms/rocky-10.json",
+      "purpose": "Planejar e testar uma política de senhas independente, com PAM/authselect nativos preservados.",
+      "sources": [
+        "lab/rocky_password_trial.py",
+        "lab/rocky_password_acceptance.py",
+        "lab/private_journal.py",
+        "tools/sysctl_selinux.py"
+      ],
+      "tests": [
+        "tests/test_rocky_password_trial.py"
+      ],
+      "guides": [
+        "docs/ROCKY-SENHAS.md",
+        "docs/ROCKY.md"
+      ],
+      "depends_on": [],
+      "validation": "Somente VM Rocky 10.3 com perfil local; teste nativo passwd/PAM, reboot e rollback. Não autoriza execução pelo broker."
+    },
+    "saas-storage": {
+      "contract": "intelligence/saas-contract.json",
+      "purpose": "saas-storage — organizações e contas locais isoladas",
+      "guides": [
+        "docs/saas/CLI.md"
+      ],
+      "validation": "CLI Debian 13 userland validado em escopo próprio; não é SaaS online ou homologação física. Não modificar broker/Ed25519.",
+      "sources": [
+        "tools/saas/storage.py",
+        "tools/saas/models.py",
+        "tools/saas/operations_schema.py"
+      ],
+      "tests": [
+        "tests/saas/test_authentication.py",
+        "tests/saas/test_persistence.py"
+      ],
+      "depends_on": []
+    },
+    "saas-auth": {
+      "contract": "intelligence/saas-contract.json",
+      "purpose": "saas-auth — organizações e contas locais isoladas",
+      "guides": [
+        "docs/saas/CLI.md"
+      ],
+      "validation": "CLI Debian 13 userland validado em escopo próprio; não é SaaS online ou homologação física. Não modificar broker/Ed25519.",
+      "sources": [
+        "tools/saas/authentication.py",
+        "tools/controller_auth.py"
+      ],
+      "tests": [
+        "tests/saas/test_authentication.py",
+        "tests/test_controller_auth.py"
+      ],
+      "depends_on": [
+        "saas-storage"
+      ]
+    },
+    "saas-tenants": {
+      "contract": "intelligence/saas-contract.json",
+      "purpose": "saas-tenants — organizações e contas locais isoladas",
+      "guides": [
+        "docs/saas/CLI.md"
+      ],
+      "validation": "CLI Debian 13 userland validado em escopo próprio; não é SaaS online ou homologação física. Não modificar broker/Ed25519.",
+      "sources": [
+        "tools/saas/service.py"
+      ],
+      "tests": [
+        "tests/saas/test_tenants.py",
+        "tests/saas/test_persistence.py"
+      ],
+      "depends_on": [
+        "saas-auth"
+      ]
+    },
+    "saas-cli": {
+      "contract": "intelligence/saas-contract.json",
+      "purpose": "saas-cli — organizações e contas locais isoladas",
+      "guides": [
+        "docs/saas/CLI.md"
+      ],
+      "validation": "CLI Debian 13 userland validado em escopo próprio; não é SaaS online ou homologação física. Não modificar broker/Ed25519.",
+      "sources": [
+        "guardian-saas.py",
+        "tools/saas/cli.py",
+        "tools/saas/__init__.py",
+        "tools/saas/cli_operations.py"
+      ],
+      "tests": [
+        "tests/saas/test_cli.py",
+        "lab/saas_cli_acceptance.py"
+      ],
+      "depends_on": [
+        "saas-tenants",
+        "saas-operations",
+        "saas-training"
+      ]
+    },
+    "dev-tools": {
+      "contract": "intelligence/dev-contract.json",
+      "purpose": "Contexto, testes resumidos, estado e medições de manutenção",
+      "sources": [
+        "guardian-dev.py",
+        "guardian-test.py",
+        "tools/project_intelligence.py",
+        "tools/test_runner.py",
+        "tools/saas_checks.py",
+        "tools/dev_state.py",
+        "tools/context_metrics.py"
+      ],
+      "tests": [
+        "tests/test_dev_optimization.py",
+        "tests/test_test_runner.py",
+        "tests/test_project_intelligence.py"
+      ],
+      "guides": [
+        "docs/OTIMIZACAO-CONTEXTO.md"
+      ],
+      "depends_on": [],
+      "validation": "Saída resumida não substitui logs, testes completos ou homologação; medir artefatos não mede cobrança da conversa."
+    },
+    "saas-operations": {
+      "contract": "intelligence/saas-contract.json",
+      "purpose": "Cadastro, saúde da frota, drift, manutenção, planos por grupos, relatórios e recuperação delegada",
+      "sources": [
+        "tools/saas/machines.py",
+        "tools/saas/remote_adapter.py",
+        "tools/saas/rollouts.py",
+        "tools/saas/reports.py",
+        "tools/saas/monitor.py",
+        "sg-module00-controller-agent-v0.1/sg00/maintenance.py",
+        "tools/saas/diagnostic_policy.py",
+        "tools/saas/diagnostic_view.py",
+        "tools/saas/local_diagnostics.py",
+        "guardian-diagnostics.py",
+        "sg-module00-controller-agent-v0.1/sg00/diagnostic_queries.py",
+        "sg-module00-controller-agent-v0.1/sg00/update_diagnostics.py",
+        "sg-module00-controller-agent-v0.1/sg00/listener_diagnostics.py",
+        "sg-module00-controller-agent-v0.1/sg00/access_diagnostics.py",
+        "sg-module00-controller-agent-v0.1/sg00/integrity_diagnostics.py",
+        "tools/saas/access_review.py",
+        "tools/saas/access_checks.py",
+        "tools/saas/recovery_check.py"
+      ],
+      "tests": [
+        "tests/saas/test_operations.py",
+        "lab/saas_operations_acceptance.py",
+        "tests/test_group_rollback.py",
+        "tests/test_control_plans.py",
+        "tests/test_persistent_sysctl.py",
+        "tests/saas/test_diagnostics.py",
+        "tests/saas/test_access_integrity.py"
+      ],
+      "guides": [
+        "docs/saas/OPERACOES.md",
+        "docs/saas/DIAGNOSTICO.md",
+        "docs/saas/ACESSO-INTEGRIDADE.md"
+      ],
+      "depends_on": [
+        "saas-tenants"
+      ],
+      "validation": "CLI e HTML estático. Coleta usa SSH/Ed25519 existente; aplicação e recuperação delegadas ao Workflow. Fixtures não equivalem a reboot ou broker root real."
+    },
+    "saas-training": {
+      "contract": "intelligence/training-contract.json",
+      "purpose": "Campanhas educativas aprovadas, fila persistente, relatos, reforço, métricas e recuperação isolada",
+      "sources": [
+        "tools/saas/training/__init__.py",
+        "tools/saas/training/schema.py",
+        "tools/saas/training/validation.py",
+        "tools/saas/training/service.py",
+        "tools/saas/training/mail.py",
+        "tools/saas/training/worker.py",
+        "tools/saas/training/exercises.py",
+        "tools/saas/training/reports.py",
+        "tools/saas/training/comparison.py",
+        "tools/saas/training/privacy.py",
+        "tools/saas/training/cli.py"
+      ],
+      "tests": [
+        "tests/saas/training/test_training.py",
+        "tests/saas/training/test_smtp.py",
+        "lab/training_cli_acceptance.py",
+        "lab/training_update_acceptance.py"
+      ],
+      "guides": [
+        "docs/saas/TREINAMENTO.md"
+      ],
+      "depends_on": [
+        "saas-tenants"
+      ],
+      "validation": "CLI local, captura privada e fixture SMTP STARTTLS; resultado incerto não é reenviado. Não comprova entrega real, piloto público ou homologação nativa dev7."
+    },
+    "saas-training-web": {
+      "contract": "intelligence/training-contract.json",
+      "purpose": "Portal de treinamento local, caixa de teste e formulários de participantes",
+      "sources": [
+        "tools/saas/training/web.py",
+        "tools/saas/training/web_views.py",
+        "guardian-training-demo.py"
+      ],
+      "tests": [
+        "tests/saas/training/test_web.py",
+        "tests/saas/training/test_demo.py",
+        "lab/training_browser_acceptance.py"
+      ],
+      "guides": [
+        "docs/saas/TREINAMENTO.md"
+      ],
+      "depends_on": [
+        "saas-training"
+      ],
+      "validation": "HTTP e navegador headless em dados sintéticos. Origem pública de proxy é testada como contrato local; TLS externo e serviço SaaS público não implantados."
+    },
+    "commerce-billing": {
+      "contract": "intelligence/commerce-contract.json",
+      "purpose": "Cobrança e fiscal apenas em simulação autenticada; ativação real bloqueada",
+      "sources": [
+        "companies/commerce/api.py",
+        "companies/commerce/sectors/billing/service.py",
+        "companies/commerce/sectors/billing/store.py",
+        "companies/commerce/sectors/billing/providers.py",
+        "companies/commerce/sectors/billing/cli.py",
+        "companies/commerce/sectors/invoicing/fiscal.py"
+      ],
+      "tests": [
+        "tests/commerce/test_billing.py"
+      ],
+      "guides": [
+        "docs/saas/COBRANCA-E-REPLICAS.md"
+      ],
+      "depends_on": [],
+      "validation": "Local validation only; independent bank/fiscal and guest qualification remain required."
+    },
+    "labs-replicas": {
+      "contract": "intelligence/replica-contract.json",
+      "purpose": "Preparar overlay e cloud-init sem copiar segredos ou iniciar VM",
+      "sources": [
+        "companies/labs/api.py",
+        "companies/labs/profiles.py",
+        "companies/labs/sectors/replicas/builder.py",
+        "companies/labs/sectors/replicas/cli.py"
+      ],
+      "tests": [
+        "tests/test_replicas.py"
+      ],
+      "guides": [
+        "docs/saas/COBRANCA-E-REPLICAS.md"
+      ],
+      "depends_on": [],
+      "validation": "Local validation only; independent bank/fiscal and guest qualification remain required."
+    }
+  }
+}

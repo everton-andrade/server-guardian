@@ -1,0 +1,12 @@
+{
+  "schema": "sg.saas.cli.validation-summary.v1",
+  "version": "0.4.0-dev.2",
+  "new_saas_tests": 36,
+  "full_suite_passed": 1773,
+  "full_suite_skipped": 3,
+  "functional_checks": 12,
+  "functional_cli_processes": 37,
+  "scope": "Debian 13 userland/container, CLI only",
+  "gui_started": false,
+  "network_service_deployed": false
+}

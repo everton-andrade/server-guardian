@@ -1,0 +1,10 @@
+[Unit]
+Description=Server Guardian - verificar fila aprovada a cada 15 minutos
+
+[Timer]
+OnCalendar=*-*-* *:0/15:00
+Persistent=true
+RandomizedDelaySec=60
+
+[Install]
+WantedBy=timers.target

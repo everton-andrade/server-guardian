@@ -1,0 +1,128 @@
+{
+  "schema": "sg.saas.seven-features.v1",
+  "created": "2026-12-09T22:27:32.105618+00:00",
+  "status": "implemented_cli_local_validation_passed_native_pending",
+  "product": {
+    "schema": "sg.product.v1",
+    "version": "0.4.0-dev.4",
+    "channel": "development",
+    "state_contract": "sg00-state-v1",
+    "authorization_contract": "sg.controls.runtime.v1",
+    "receipt_contract": "sg.controls.receipt.v1",
+    "catalog_version": "1.2.0",
+    "runtime_sha256": "fbe5f5c8a008fb1bb5b45763fe80a52c0f5843d9b9aa3097236f0383713a654f",
+    "runtime_files": 529
+  },
+  "checkout": {
+    "head": "2336dc0773c4c3498963ac1ece3b56455c2f3c76",
+    "code_fingerprint": "e4f186098fb0dc4a1c74a8023805c9242c447e99b873259a1f9ee6312a97ba0d",
+    "files": 698,
+    "scope": "Tracked/untracked non-ignored code, tests and configuration; excludes docs, evidence and generated state"
+  },
+  "features": [
+    {
+      "id": 1,
+      "name": "Cadastro com convite temporário",
+      "implementation": [
+        "tools/saas/machines.py:Machines.invite",
+        "tools/saas/machines.py:Machines.enroll"
+      ],
+      "validation": "Uso único, hash, expiração, concorrência, autorização prévia à coleta e auditoria assinada",
+      "limit": "Convite local no Controller; provisionamento e confiança inicial SSH continuam administrativos."
+    },
+    {
+      "id": 2,
+      "name": "Saúde da frota",
+      "implementation": [
+        "tools/saas/reports.py:Reports.dashboard",
+        "tools/saas/monitor.py:tick"
+      ],
+      "validation": "Estado persistente, consulta por grupo/cliente, falha não renova coleta, worker sem sessão e suspensão",
+      "limit": "HTML estático; worker precisa ser agendado pelo operador. Não há portal público nem e-mail."
+    },
+    {
+      "id": 3,
+      "name": "Mudanças inesperadas",
+      "implementation": [
+        "tools/saas/machines.py:Machines.drift",
+        "tools/saas/machines.py:Machines.accept_baseline"
+      ],
+      "validation": "Histórico conservado, revisão do ID mais recente e acesso administrativo",
+      "limit": "Escopo observado: distribuição, versão, kernel, fleet e três parâmetros de segurança; não monitora todos os arquivos."
+    },
+    {
+      "id": 4,
+      "name": "Atualizações e reinício",
+      "implementation": [
+        "sg-module00-controller-agent-v0.1/sg00/maintenance.py:observe"
+      ],
+      "validation": "APT somente leitura, catálogo ausente/antigo, origem security e flag de reinício",
+      "limit": "Não instala pacotes nem atualiza listas. Flag ausente no Debian permanece desconhecida; não é auditoria CVE."
+    },
+    {
+      "id": 5,
+      "name": "Aplicação por grupos",
+      "implementation": [
+        "tools/saas/rollouts.py:Rollouts.plan",
+        "tools/saas/rollouts.py:Rollouts.action"
+      ],
+      "validation": "Seleção explícita, tenant, pin, hash de aprovação, pausa e bloqueio de repetição/aplicação paralela",
+      "limit": "Reutiliza Workflow e broker existentes; teste de sistema/boot/transporte neste bloco usa fixtures."
+    },
+    {
+      "id": 6,
+      "name": "Relatório mensal",
+      "implementation": [
+        "tools/saas/reports.py:Reports.monthly",
+        "tools/saas/reports.py:render"
+      ],
+      "validation": "UTC, isolamento, exportação privada e sem sobrescrita, escape HTML, JSON/HTML",
+      "limit": "Até 1000 registros por seção com aviso de truncamento; situação atual não é reconstrução do fim do mês."
+    },
+    {
+      "id": 7,
+      "name": "Histórico e recuperação guiada",
+      "implementation": [
+        "tools/saas/machines.py:Machines.history",
+        "tools/saas/rollouts.py:Rollouts.action"
+      ],
+      "validation": "Workflow real com persistência/assinaturas reais: alteração só no piloto, recuperação preserva peer na fila e boot simulado é verificado",
+      "limit": "Sem reboot/SSH/broker root reais nesta rodada. Preserve workspace inteiro e backups remotos; não existe novo backup automático de produção."
+    }
+  ],
+  "tests": {
+    "full": {
+      "passed": 1820,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 3
+    },
+    "new_operations_passed": 33,
+    "duration_seconds": 32.059,
+    "accounts_checks": 12,
+    "accounts_commands": 37,
+    "operations_checks": 8,
+    "operations_commands": 23
+  },
+  "skips": [
+    {
+      "test": "::lab.reference_api.tests.test_api",
+      "reason": "('/workspace/work/publish-ubuntu-20261203/lab/reference_api/tests/test_api.py', 17, \"Skipped: could not import 'psycopg': No module named 'psycopg'\")"
+    },
+    {
+      "test": "::lab.reference_api.tests.test_security_inputs",
+      "reason": "('/workspace/work/publish-ubuntu-20261203/lab/reference_api/tests/test_security_inputs.py', 4, \"Skipped: could not import 'fastapi': No module named 'fastapi'\")"
+    },
+    {
+      "test": "tests.test_sg00_sysctl_read::test_real_procfs_value_is_bounded",
+      "reason": "/workspace/work/publish-ubuntu-20261203/tests/test_sg00_sysctl_read.py:125: Real procfs integration requires a root-owned parameter: fs.protected_hardlinks"
+    }
+  ],
+  "limits": [
+    "No VM created or started",
+    "No real privileged hardening or OS reboot",
+    "Local Agent subprocess bridge replaces SSH in functional acceptance",
+    "No interactive GUI, external SaaS deployment or billing",
+    "No GitHub push"
+  ]
+}

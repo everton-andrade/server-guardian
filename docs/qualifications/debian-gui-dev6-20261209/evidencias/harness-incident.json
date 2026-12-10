@@ -1,0 +1,12 @@
+{
+  "status": "recovered",
+  "stage": "Initial GNOME login harness",
+  "cause": "Preserved user session idle-locked; helper expected a GDM login form",
+  "recovery": "Inspected actual lock-screen password form, unlocked with existing disposable lab credential, resumed after already completed installation and SaaS checks",
+  "security": {
+    "lock_enabled_preserved": true,
+    "credentials_exported": false,
+    "keyboard_repeat_restored": true
+  },
+  "original_failure_retained_privately": true
+}

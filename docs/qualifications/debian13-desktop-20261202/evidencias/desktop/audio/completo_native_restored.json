@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "sample_rate": 44100,
+  "channels": 2,
+  "peak_rms": 7727.21,
+  "tone_1000hz_ratio": 1.0,
+  "phases": [
+    {
+      "phase": "completo_native_restored",
+      "status": "passed",
+      "peak_rms": 7727.21,
+      "tone_1000hz_ratio": 1.0,
+      "first_frame": 0,
+      "last_frame": 86016
+    }
+  ],
+  "scope": "Exact PCM copied from the active QEMU output during the recorded guest boot; copy container finalized separately, samples unchanged; no microphone capture",
+  "boot_id": "71614e3d-3621-4f34-8fab-e1ff3c15246d",
+  "source_capture_bytes": [
+    2437120,
+    2781184
+  ],
+  "copied_pcm_sha256": "3eacd2791812c3c154b339dff2422b78cb05eaa211065e6b5992890d22b1758d",
+  "capture_sha256": "30d6cbfb1469e6ef3c16540ba4cbc47a82dc6d879236678644dd6e4da821dc2a",
+  "capture": "completo_native_restored.wav"
+}

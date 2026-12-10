@@ -1,0 +1,25 @@
+[
+  {
+    "stage": "image_verified",
+    "url": "https://cloud-images.ubuntu.com/minimal/releases/noble/release/ubuntu-24.04-minimal-cloudimg-amd64.img",
+    "algorithm": "sha256",
+    "digest": "406630c08b5e545fcc7209854b129d47e3af822db128c9f19336593b5a2d3fe0",
+    "trust": "HTTPS and published checksum; checksum signature not independently verified"
+  },
+  {
+    "stage": "first_ssh",
+    "trust": "Host public key generated into private NoCloud seed before first connection; StrictHostKeyChecking=yes"
+  },
+  {
+    "stage": "system_dependencies_installed",
+    "os": "PRETTY_NAME=\"Ubuntu 24.04.5 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"24.04\"\nVERSION=\"24.04.5 LTS (Noble Numbat)\"\nVERSION_CODENAME=noble\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=noble\nLOGO=ubuntu-logo"
+  },
+  {
+    "stage": "fresh_agent_installed"
+  },
+  {
+    "stage": "first_signed_ssh_audit",
+    "agent_id": "26d4a126-ade6-48b7-a065-ec5b1cd329f4",
+    "broker_id": "a25283f2-c426-4ba1-ae98-563ad508804c"
+  }
+]

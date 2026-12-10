@@ -1,0 +1,255 @@
+{
+  "schema_version": "0.1",
+  "module_id": "03",
+  "phase": "diagnostic_only",
+  "execution_authorized": false,
+  "changes_performed": false,
+  "inventory": {
+    "distribution": "debian",
+    "version": "13",
+    "kernel": "6.12.118+deb13-cloud-amd64",
+    "architecture": "x86_64",
+    "supported_target": false
+  },
+  "controls": [
+    {
+      "control_id": "SG-03-KPTR",
+      "description": "Restringir exposi\u00e7\u00e3o de endere\u00e7os do kernel",
+      "rationale": "Reduz a divulga\u00e7\u00e3o de endere\u00e7os do kernel, inclusive em interfaces privilegiadas. Pode limitar depura\u00e7\u00e3o, profiling e ferramentas que dependem de s\u00edmbolos do kernel; revisar essas aplica\u00e7\u00f5es antes de aprovar. Configura\u00e7\u00e3o persistente, com backup e recupera\u00e7\u00e3o pelo journal; a restaura\u00e7\u00e3o ap\u00f3s outro boot exige nova reinicializa\u00e7\u00e3o e confer\u00eancia.",
+      "key": "kernel.kptr_restrict",
+      "risk": "medium",
+      "requirement": "general",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "observed": {
+        "status": "collected",
+        "value": "2"
+      },
+      "desired": "2",
+      "applicability": "review_required",
+      "verdict": "review_required",
+      "preconditions": [
+        "verified SG02 inventory",
+        "independent applicability review"
+      ],
+      "application": "sg-controls plan/execute",
+      "verification": "read current sysctl after separately authorized operation",
+      "rollback": "sg-controls rollback or local recover using saved original value"
+    },
+    {
+      "control_id": "SG-03-DMESG",
+      "description": "Restringir acesso ao log do kernel",
+      "rationale": "Limita leitura do log do kernel por usu\u00e1rios sem privil\u00e9gios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+      "key": "kernel.dmesg_restrict",
+      "risk": "low",
+      "requirement": "general",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "observed": {
+        "status": "collected",
+        "value": "1"
+      },
+      "desired": "1",
+      "applicability": "review_required",
+      "verdict": "review_required",
+      "preconditions": [
+        "verified SG02 inventory",
+        "independent applicability review"
+      ],
+      "application": "sg-controls plan/execute",
+      "verification": "read current sysctl after separately authorized operation",
+      "rollback": "sg-controls rollback or local recover using saved original value"
+    },
+    {
+      "control_id": "SG-03-PTRACE",
+      "description": "Restrict ptrace attachments",
+      "rationale": "Reduce cross-process inspection",
+      "key": "kernel.yama.ptrace_scope",
+      "risk": "medium",
+      "requirement": "ptrace",
+      "supported_distributions": [
+        "ubuntu",
+        "debian"
+      ],
+      "observed": {
+        "status": "collected",
+        "value": "0"
+      },
+      "desired": "1",
+      "applicability": "review_required",
+      "verdict": "review_required",
+      "preconditions": [
+        "verified SG02 inventory",
+        "independent applicability review"
+      ],
+      "application": "not_implemented",
+      "verification": "read current sysctl after separately authorized operation",
+      "rollback": "restore original value via Module 00 transaction (future block)"
+    },
+    {
+      "control_id": "SG-03-IPV4-REDIRECTS",
+      "description": "Reject IPv4 ICMP redirects",
+      "rationale": "Reduce malicious route manipulation",
+      "key": "net.ipv4.conf.all.accept_redirects",
+      "risk": "medium",
+      "requirement": "routing",
+      "supported_distributions": [
+        "ubuntu",
+        "debian"
+      ],
+      "observed": {
+        "status": "collected",
+        "value": "1"
+      },
+      "desired": "0",
+      "applicability": "review_required",
+      "verdict": "review_required",
+      "preconditions": [
+        "verified SG02 inventory",
+        "independent applicability review"
+      ],
+      "application": "not_implemented",
+      "verification": "read current sysctl after separately authorized operation",
+      "rollback": "restore original value via Module 00 transaction (future block)"
+    },
+    {
+      "control_id": "SG-03-IPV4-SOURCE",
+      "description": "Reject IPv4 source routing",
+      "rationale": "Reduce source-route abuse",
+      "key": "net.ipv4.conf.all.accept_source_route",
+      "risk": "medium",
+      "requirement": "routing",
+      "supported_distributions": [
+        "ubuntu",
+        "debian"
+      ],
+      "observed": {
+        "status": "collected",
+        "value": "0"
+      },
+      "desired": "0",
+      "applicability": "review_required",
+      "verdict": "review_required",
+      "preconditions": [
+        "verified SG02 inventory",
+        "independent applicability review"
+      ],
+      "application": "not_implemented",
+      "verification": "read current sysctl after separately authorized operation",
+      "rollback": "restore original value via Module 00 transaction (future block)"
+    },
+    {
+      "control_id": "SG-03-IPV4-RPFILTER",
+      "description": "Validate IPv4 reverse paths",
+      "rationale": "Reduce spoofing on simple symmetric networks",
+      "key": "net.ipv4.conf.all.rp_filter",
+      "risk": "high",
+      "requirement": "symmetric_routing",
+      "supported_distributions": [
+        "ubuntu",
+        "debian"
+      ],
+      "observed": {
+        "status": "collected",
+        "value": "0"
+      },
+      "desired": "1",
+      "applicability": "review_required",
+      "verdict": "review_required",
+      "preconditions": [
+        "verified SG02 inventory",
+        "independent applicability review"
+      ],
+      "application": "not_implemented",
+      "verification": "read current sysctl after separately authorized operation",
+      "rollback": "restore original value via Module 00 transaction (future block)"
+    },
+    {
+      "control_id": "SG-03-IPV4-FWD",
+      "description": "Restrict IPv4 forwarding",
+      "rationale": "Avoid unintended routing",
+      "key": "net.ipv4.ip_forward",
+      "risk": "high",
+      "requirement": "not_gateway",
+      "supported_distributions": [
+        "ubuntu",
+        "debian"
+      ],
+      "observed": {
+        "status": "collected",
+        "value": "0"
+      },
+      "desired": "0",
+      "applicability": "review_required",
+      "verdict": "review_required",
+      "preconditions": [
+        "verified SG02 inventory",
+        "independent applicability review"
+      ],
+      "application": "not_implemented",
+      "verification": "read current sysctl after separately authorized operation",
+      "rollback": "restore original value via Module 00 transaction (future block)"
+    },
+    {
+      "control_id": "SG-03-IPV6-REDIRECTS",
+      "description": "Reject IPv6 redirects",
+      "rationale": "Reduce malicious route manipulation",
+      "key": "net.ipv6.conf.all.accept_redirects",
+      "risk": "medium",
+      "requirement": "ipv6_routing",
+      "supported_distributions": [
+        "ubuntu",
+        "debian"
+      ],
+      "observed": {
+        "status": "collected",
+        "value": "1"
+      },
+      "desired": "0",
+      "applicability": "review_required",
+      "verdict": "review_required",
+      "preconditions": [
+        "verified SG02 inventory",
+        "independent applicability review"
+      ],
+      "application": "not_implemented",
+      "verification": "read current sysctl after separately authorized operation",
+      "rollback": "restore original value via Module 00 transaction (future block)"
+    },
+    {
+      "control_id": "SG-03-IPV6-FWD",
+      "description": "Restrict IPv6 forwarding",
+      "rationale": "Avoid unintended routing",
+      "key": "net.ipv6.conf.all.forwarding",
+      "risk": "high",
+      "requirement": "not_gateway_ipv6",
+      "supported_distributions": [
+        "ubuntu",
+        "debian"
+      ],
+      "observed": {
+        "status": "collected",
+        "value": "0"
+      },
+      "desired": "0",
+      "applicability": "review_required",
+      "verdict": "review_required",
+      "preconditions": [
+        "verified SG02 inventory",
+        "independent applicability review"
+      ],
+      "application": "not_implemented",
+      "verification": "read current sysctl after separately authorized operation",
+      "rollback": "restore original value via Module 00 transaction (future block)"
+    }
+  ],
+  "summary": {
+    "review_required": 9
+  }
+}

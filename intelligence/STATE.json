@@ -1,0 +1,43 @@
+{
+  "schema": "sg.dev-state.v1",
+  "version": "0.4.0-dev.9",
+  "checkout": {
+    "head": "839ae8cb053e7552dd26cdcac585c3a467cc2f88",
+    "code_fingerprint": "c9a4ccf22745c9023bba57147e5ec6e2156832687bbb5d105b6ff3fa31b8ae95",
+    "files": 1078,
+    "scope": "Tracked/untracked non-ignored code, tests and configuration; excludes docs, evidence and generated state"
+  },
+  "focus": [
+    "debian13-cli",
+    "debian13-desktop"
+  ],
+  "order": "CLI, complete block validation, then GUI",
+  "ubuntu": "VM images deleted at owner request; code and historical reports retained",
+  "saas": "Four-company holding; Systems and SaaS share Platform. Accounts/fleet CLI and local training web UI implemented; approved exercises, private capture and SMTP adapter. Public network deployment, external mail pilot and billing not qualified",
+  "tests": [
+    {
+      "summary": "docs/qualifications/current-checks/summary.json",
+      "status": "passed",
+      "counts": {
+        "passed": 1960,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 3
+      },
+      "code_matches": true,
+      "selection": [
+        "FULL"
+      ],
+      "scope": "Observed local test artifacts, not native/physical acceptance or independent attestation"
+    }
+  ],
+  "next_steps": [
+    "Read component context and actual affected files",
+    "Run curated tests; unknown impact falls back to full suite",
+    "Full regression before packaging; native acceptance only for applicable changes"
+  ],
+  "limitations": [
+    "State is a handoff index, not execution authorization",
+    "Historical qualification remains bound to its original runtime"
+  ]
+}

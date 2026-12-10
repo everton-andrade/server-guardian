@@ -1,0 +1,169 @@
+{
+  "schema": "sg.full-cycle-assessment.v1",
+  "created": "2026-12-09T22:06:46.995441+00:00",
+  "overall_status": "available_tests_passed_end_to_end_pending",
+  "product": {
+    "schema": "sg.product.v1",
+    "version": "0.4.0-dev.3",
+    "channel": "development",
+    "state_contract": "sg00-state-v1",
+    "authorization_contract": "sg.controls.runtime.v1",
+    "receipt_contract": "sg.controls.receipt.v1",
+    "catalog_version": "1.2.0",
+    "runtime_sha256": "2a501518f0364da42feb4183e5906965809c77f700f7d7d5b80ad150c80af89e",
+    "runtime_files": 522
+  },
+  "source": {
+    "head": "8bbfed93c510ca4240506ab6ea1a0b09a5fd492d",
+    "code_fingerprint": "215dad33a793b1754a3a453e15cf4d7e4a1329eb05a2256a2c8a1b7d1a5a691d",
+    "files": 688,
+    "scope": "Tracked/untracked non-ignored code, tests and configuration; excludes docs, evidence and generated state"
+  },
+  "regression": {
+    "passed": 1787,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 3
+  },
+  "duration_seconds": 23.864,
+  "cli": {
+    "os": {
+      "id": "debian",
+      "version_id": "13"
+    },
+    "python": "3.13.5",
+    "checks": 12,
+    "commands_executed": 37,
+    "status": "passed"
+  },
+  "groups": {
+    "tests.saas.": {
+      "total": 36,
+      "passed": 36
+    },
+    "tests.test_group_rollback": {
+      "total": 4,
+      "passed": 4
+    },
+    "tests.test_persistent_sysctl": {
+      "total": 21,
+      "passed": 21
+    },
+    "tests.test_p2_signed_policy": {
+      "total": 15,
+      "passed": 15
+    },
+    "tests.test_p2_execution_receipts": {
+      "total": 12,
+      "passed": 12
+    },
+    "tests.test_execution_campaign": {
+      "total": 19,
+      "passed": 19
+    },
+    "tests.test_control_entitlement": {
+      "total": 1,
+      "passed": 1
+    },
+    "tests.test_control_migration": {
+      "total": 9,
+      "passed": 9
+    }
+  },
+  "skips": [
+    {
+      "test": "::lab.reference_api.tests.test_api",
+      "reason": "('/workspace/work/publish-ubuntu-20261203/lab/reference_api/tests/test_api.py', 17, \"Skipped: could not import 'psycopg': No module named 'psycopg'\")"
+    },
+    {
+      "test": "::lab.reference_api.tests.test_security_inputs",
+      "reason": "('/workspace/work/publish-ubuntu-20261203/lab/reference_api/tests/test_security_inputs.py', 4, \"Skipped: could not import 'fastapi': No module named 'fastapi'\")"
+    },
+    {
+      "test": "tests.test_sg00_sysctl_read::test_real_procfs_value_is_bounded",
+      "reason": "/workspace/work/publish-ubuntu-20261203/tests/test_sg00_sysctl_read.py:125: Real procfs integration requires a root-owned parameter: fs.protected_hardlinks"
+    }
+  ],
+  "matrix": [
+    {
+      "area": "Cadastro de máquinas",
+      "status": "not_integrated",
+      "evidence": [
+        "tools/fleet_enroll.py",
+        "docs/saas/CLI.md"
+      ],
+      "limit": "Cadastro SSH existente exige provisionamento e confiança prévios; convites temporários e vínculo SaaS não implementados."
+    },
+    {
+      "area": "Comunicação autenticada",
+      "status": "components_tested",
+      "evidence": [
+        "tests/test_p2_signed_policy.py",
+        "tests/test_p2_execution_receipts.py"
+      ],
+      "limit": "Testes locais de assinatura e replay; transporte remoto SaaS e presença do Agent não homologados neste bloco."
+    },
+    {
+      "area": "Planos e limites",
+      "status": "not_integrated",
+      "evidence": [
+        "tests/test_control_entitlement.py",
+        "tools/saas/__init__.py"
+      ],
+      "limit": "Gate comercial existente passou em teste isolado; mensalidade, expiração e retorno gratuito não integrados ao SaaS."
+    },
+    {
+      "area": "Execução autorizada",
+      "status": "components_tested",
+      "evidence": [
+        "tests/test_execution_campaign.py",
+        "tests/test_group_rollback.py"
+      ],
+      "limit": "Campanhas, seleção e isolamento de grupos testados com simulações locais; sem execução remota associada à sessão SaaS."
+    },
+    {
+      "area": "Reconexão e duplicidade",
+      "status": "components_tested",
+      "evidence": [
+        "tests/test_group_rollback.py",
+        "tests/test_p2_signed_policy.py"
+      ],
+      "limit": "Timeout, replay e retomada de rollback locais passaram; reconexão de dois Agents por rede ainda não homologada."
+    },
+    {
+      "area": "Relatórios",
+      "status": "components_tested",
+      "evidence": [
+        "tests/test_fleet_report.py"
+      ],
+      "limit": "Exportadores existentes cobertos pela suíte; relatório único do ciclo SaaS remoto ainda depende da integração."
+    },
+    {
+      "area": "Instalação guiada",
+      "status": "not_integrated",
+      "evidence": [
+        "docs/saas/CLI.md",
+        "docs/TESTE-UMA-MAQUINA.md"
+      ],
+      "limit": "Guias existentes; novo fluxo único Controller–Agent com convites e planos ainda não disponível."
+    },
+    {
+      "area": "Persistência e rollback",
+      "status": "local_tests_passed_native_pending",
+      "evidence": [
+        "tests/test_persistent_sysctl.py",
+        "tests/test_group_rollback.py",
+        "tests/test_control_migration.py"
+      ],
+      "limit": "Boot IDs e operações de sistema simulados; nenhum reboot ou alteração de hardening real executado nesta rodada."
+    }
+  ],
+  "limits": [
+    "No VM created or started",
+    "No physical or guest reboot",
+    "No deployed SaaS network acceptance",
+    "Two organizations are not two remote machines",
+    "Collection skips can hide multiple unexecuted tests",
+    "No GitHub push"
+  ]
+}

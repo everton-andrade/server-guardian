@@ -1,0 +1,22 @@
+{
+  "schema": "sg.company.v1",
+  "id": "audit",
+  "name": "Guardian Audit",
+  "version": "0.1.0",
+  "api": "sg.company.audit.v1",
+  "sectors": {
+    "diagnostics": "implemented",
+    "evidence": "implemented",
+    "assurance": "implemented"
+  },
+  "state_ownership": [
+    "Private reports and evidence exports"
+  ],
+  "shared_contracts": [
+    "holding compatibility/layout v1",
+    "Existing cryptographic/license SDKs where required"
+  ],
+  "deployment": "Modules in one monorepo; separate process only when operationally needed. Not a public microservice deployment.",
+  "documentation": "docs/ARQUITETURA-4-EMPRESAS.md",
+  "test_battery": "audit"
+}

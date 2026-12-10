@@ -1,0 +1,44 @@
+{
+  "controller": {
+    "id": "4d0f3b01-09ca-4a74-87da-b4e10ed1a2d4",
+    "public_key": "5Iyb2jA494ggojOiolTipTgrLLwhXUIkzydquT524zc=",
+    "role": "controller"
+  },
+  "brokers": {
+    "ubuntu": {
+      "public_key": "Jow8arWSua+XgnoCBCJ/A94aOKYHIHL3G3jU+rpti3w=",
+      "schema": "sg00.p2-receipt-public.v1",
+      "server_id": "a6e9ef6a-2459-42f4-96cc-c9fefbf2b928"
+    },
+    "noble": {
+      "public_key": "f+aRW1rOxDLlgdz+nw3qTS1cF4J52bh6pMM5ciEpPWY=",
+      "schema": "sg00.p2-receipt-public.v1",
+      "server_id": "b2876de5-7fa4-4388-868e-27a4e1415488"
+    },
+    "debian": {
+      "public_key": "ui8rkkap8TdNhF2f0oCa/n3ELahqSWx7kWlDmbUN5Qc=",
+      "schema": "sg00.p2-receipt-public.v1",
+      "server_id": "14ffe5e6-6fb3-476f-95d9-a33aec403d20"
+    },
+    "qual-noble-20261127": {
+      "schema": "sg00.p2-receipt-public.v1",
+      "public_key": "L5cI4A3fm/jBykifFw//G/+TFf9p2NP29qHN0Tec/GU=",
+      "server_id": "a25283f2-c426-4ba1-ae98-563ad508804c"
+    },
+    "qual-jammy-20261127": {
+      "schema": "sg00.p2-receipt-public.v1",
+      "public_key": "YJzk6KGmhSyIY7rdQR+SG2kbOk8VuOKouRVhlsFs8FY=",
+      "server_id": "c099d09c-85c6-461c-8482-b3abe32fc84f"
+    },
+    "qual-debian-20261127": {
+      "schema": "sg00.p2-receipt-public.v1",
+      "public_key": "g8oEU6b5rxvCrBz6oydnhX28BqrGu1QC9mdkSk7A0io=",
+      "server_id": "de0c03de-c0a4-452d-9a9a-5d906ee5bbe3"
+    },
+    "qual-rocky-20261127": {
+      "schema": "sg00.p2-receipt-public.v1",
+      "public_key": "Ze4FHyers5AS5duIp10IVxwNxByHVA6ERVCP4J4RgWs=",
+      "server_id": "02dad796-7f7b-4997-825b-a9ff884dfc6e"
+    }
+  }
+}

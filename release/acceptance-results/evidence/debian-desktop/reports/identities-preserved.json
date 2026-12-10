@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "identity_file_hashes": {
+    "/home/tester/controller-local-case/controller/private.key": "19b04c9b71876ed40f37200125ecd0314b44099d5b7121f2a61295ff633886c9",
+    "/home/tester/controller-local-case/controller/identity.json": "739e9186eb1a01fdccd00e66676b608195a6df9fe85ff6c6a3b16c9f313d371d",
+    "/home/tester/agent-state/controller.json": "8d2935d5d0b4d65674610210cb7f2317f199a6fe8f8c2aa09b4c5b8483a7b943",
+    "/home/tester/agent-state/private.key": "cbc131efe75d398363df447f41b52ad1ca5da383fddb3d3f7e6285dbc19a2539",
+    "/home/tester/agent-state/identity.json": "3035e0522be0958fe55b1db87346361d568db5460013846642d75926a5f882ef"
+  }
+}

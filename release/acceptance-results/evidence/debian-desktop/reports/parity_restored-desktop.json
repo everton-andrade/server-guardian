@@ -1,0 +1,59 @@
+{
+  "status": "passed_vm_checks",
+  "phase": "parity_restored",
+  "uid": 1001,
+  "session": {
+    "Desktop": "",
+    "Type": "wayland",
+    "Active": "yes"
+  },
+  "boot_id": "2377ca89-2340-4ccc-8d8b-fadc714a585f",
+  "scope": "Normal-user software checks on emulated hardware; not a physical-device certification",
+  "platform": {
+    "ID": "debian",
+    "VERSION_ID": "13",
+    "kernel": "6.12.118+deb13-amd64"
+  },
+  "native_security": {
+    "apparmor_kernel_enabled": "Y",
+    "apparmor_service": "active",
+    "apparmor_userns_restriction": null
+  },
+  "development": {
+    "own_files": true,
+    "own_hardlinks": true,
+    "own_fifos": true,
+    "python_venv": true,
+    "git": true,
+    "c_compiler": true,
+    "userspace_gdb": true
+  },
+  "network": {
+    "network_manager": true,
+    "ethernet_dns": true,
+    "local_api": true,
+    "manager_observation": "ethernet:connected\nloopback:connected (externally)",
+    "wifi": "not_tested",
+    "bluetooth": "not_tested"
+  },
+  "printing": {
+    "cups_job": true,
+    "virtual_pdf": true,
+    "physical_printer": "not_tested"
+  },
+  "audio": {
+    "emulated_output": "alsa_output.pci-0000_00_05.0.analog-stereo",
+    "playback_command": true,
+    "host_capture": "verify_after_guest_shutdown",
+    "physical_speaker": "not_tested",
+    "microphone": "not_tested"
+  },
+  "audio_capture_bytes": [
+    1572864,
+    1781760
+  ],
+  "audio_capture_session": {
+    "qemu_pid": 88366,
+    "process_start_ticks": "4309391"
+  }
+}

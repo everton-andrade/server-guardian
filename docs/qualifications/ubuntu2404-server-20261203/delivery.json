@@ -1,0 +1,130 @@
+{
+  "status": "completed_bounded_scope",
+  "profile": "ubuntu2404-server",
+  "source_sha256": "5988060ae335b2c4543f26082e33a6317bf9087c0009c8ff1bac3af0320f644c",
+  "parent_runtime_source_sha256": "aba234ee70981abd121384d5d3e7ce9f4550e57be56f30bd5904e19af88c8472",
+  "runtime_changed": false,
+  "github_published": false,
+  "metrics": {
+    "status": "passed",
+    "profile": "ubuntu2404-server",
+    "source_sha256": "5988060ae335b2c4543f26082e33a6317bf9087c0009c8ff1bac3af0320f644c",
+    "evidence_files": 69,
+    "native_reboots": 4,
+    "controls_persistence_and_rollback": 2,
+    "controls": [
+      "SG-03-DMESG",
+      "SG-03-HARDLINKS"
+    ],
+    "pending_legacy_controls": [
+      {
+        "control": "SG-03-FIFOS",
+        "old_version": "1.1.0",
+        "reason": "Recovery would weaken current values or needs review",
+        "original": 1,
+        "current": 2,
+        "desired": 2
+      },
+      {
+        "control": "SG-03-KPTR",
+        "old_version": "1.1.0",
+        "reason": "Recovery would weaken current values or needs review",
+        "original": 1,
+        "current": 2,
+        "desired": 2
+      },
+      {
+        "control": "SG-03-SUID-DUMPS",
+        "old_version": "1.1.0",
+        "reason": "Recovery would weaken current values or needs review",
+        "original": 2,
+        "current": 0,
+        "desired": 0
+      }
+    ],
+    "pending_legacy_controls_preserved": true,
+    "broker_receipts": 27,
+    "agent_responses": 1,
+    "authorization_negative_checks": 4,
+    "groups": 2,
+    "agents": 1,
+    "api_reports": 6,
+    "api_sql_checks": 42,
+    "installed_files_per_role": 1323,
+    "desktop_phases": 0,
+    "native_browser_checks": 0,
+    "observed_event_coverage": [
+      {
+        "file": "legacy-restored-program-rollback-status.json",
+        "machine": "ubuntu-local",
+        "journal": "partial",
+        "files": {
+          "/etc/group": "available",
+          "/etc/passwd": "available",
+          "/etc/ssh/sshd_config": "unavailable",
+          "/etc/sudoers": "unavailable"
+        }
+      },
+      {
+        "file": "updated-status.json",
+        "machine": "ubuntu-local",
+        "journal": "partial",
+        "files": {
+          "/etc/group": "available",
+          "/etc/passwd": "available",
+          "/etc/ssh/sshd_config": "unavailable",
+          "/etc/sudoers": "unavailable"
+        }
+      },
+      {
+        "file": "current-controls-restored-status.json",
+        "machine": "ubuntu-local",
+        "journal": "partial",
+        "files": {
+          "/etc/group": "available",
+          "/etc/passwd": "available",
+          "/etc/ssh/sshd_config": "unavailable",
+          "/etc/sudoers": "unavailable"
+        }
+      },
+      {
+        "file": "resumed-status.json",
+        "machine": "ubuntu-local",
+        "journal": "partial",
+        "files": {
+          "/etc/group": "available",
+          "/etc/passwd": "available",
+          "/etc/ssh/sshd_config": "unavailable",
+          "/etc/sudoers": "unavailable"
+        }
+      },
+      {
+        "file": "final-current-owners-status.json",
+        "machine": "ubuntu-local",
+        "journal": "partial",
+        "files": {
+          "/etc/group": "available",
+          "/etc/passwd": "available",
+          "/etc/ssh/sshd_config": "unavailable",
+          "/etc/sudoers": "unavailable"
+        }
+      },
+      {
+        "file": "current-controls-persistent-status.json",
+        "machine": "ubuntu-local",
+        "journal": "partial: malformed journal record",
+        "files": {
+          "/etc/group": "available",
+          "/etc/passwd": "available",
+          "/etc/ssh/sshd_config": "unavailable",
+          "/etc/sudoers": "unavailable"
+        }
+      }
+    ],
+    "new_security_level_increase": false,
+    "scope": "Saved execution in existing advanced Ubuntu VM, original identity and security baseline retained; tests of non-weakening recovery and current control persistence, not clean ISO, physical hardware, score improvement or complete legacy migration"
+  },
+  "report": "relatorio.html",
+  "source": "server-guardian.zip",
+  "evidence": "evidencias.zip"
+}

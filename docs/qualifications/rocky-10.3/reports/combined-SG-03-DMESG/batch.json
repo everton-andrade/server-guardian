@@ -1,0 +1,581 @@
+{
+  "id": "2f1fde33-a4f8-4afb-b29b-d541fe1e27df",
+  "group_id": "74216ef1-d3de-5376-bb40-68eaf008e9ba",
+  "plan": {
+    "schema": "sg.control-plan.v1",
+    "id": "2f1fde33-a4f8-4afb-b29b-d541fe1e27df",
+    "group_id": "74216ef1-d3de-5376-bb40-68eaf008e9ba",
+    "group": "combined-SG-03-DMESG",
+    "created_at": "2026-11-25T16:21:48.794198Z",
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-DMESG",
+      "description": "Restringir acesso ao log do kernel",
+      "desired": 1,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "kernel.dmesg_restrict",
+      "privilege": "root_broker",
+      "rationale": "Limita leitura do log do kernel por usu\u00e1rios sem privil\u00e9gios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+      "requires_backup": true,
+      "resource": "sysctl.kernel.dmesg_restrict",
+      "reversible": true,
+      "risk": "low",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "configuration_hash": "ee628c5ca5b0c2b382d078db439e0b0df5c23fe9ec8cf475be8ba527da180d8b",
+    "approved_checks_hash": "5448e0506cba415c7a759d349c4f4e654eac069e004e0a096f9b90ebf62cc6ff",
+    "registry_hash": "4a5b29a19ce18d17412d5a6bfe13a6dd764e3de491d97dad5575a251d6d76614",
+    "pilot": "rocky-a",
+    "targets": [
+      {
+        "name": "rocky-a",
+        "transaction_id": "b6c8c4c3-016e-4f5b-a8f7-6e63be95f65a",
+        "broker_id": "e3794452-28b7-4cc6-982e-c7d8b397a4a2",
+        "initial": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "status",
+            "parameter": "SG-03-DMESG@1.2.0:b8bffc22995465106335f2b64fc96277f2f9ac6666acd67ca1748f70e0cf744c:0000000000000000000000000000000000000000000000000000000000000000:any",
+            "request_id": "3c173e02-9dc4-4a56-8a49-7080ed6a1b50",
+            "execution_id": "b6c8c4c3-016e-4f5b-a8f7-6e63be95f65a",
+            "controller_id": "e3973ae9-5a9a-41cd-bd86-74d248713ad7",
+            "server_id": "e3794452-28b7-4cc6-982e-c7d8b397a4a2",
+            "nonce": "8ab32f26673648b418ae2701f123312a88b558e131dee1db",
+            "issued_at": "2026-11-25T16:21:46.394683Z",
+            "expires_at": "2026-11-25T16:23:16.394683Z",
+            "signature": "uk2kOmd3uYJJ+p3F7ktfErlr9rwRdxUDzGQfeHO0p4kaof2SnNpQIpzmJ4zowYDrMi65Fo5eGZVW4JwiB8r5Aw=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-DMESG",
+            "description": "Restringir acesso ao log do kernel",
+            "desired": 1,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "kernel.dmesg_restrict",
+            "privilege": "root_broker",
+            "rationale": "Limita leitura do log do kernel por usu\u00e1rios sem privil\u00e9gios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+            "requires_backup": true,
+            "resource": "sysctl.kernel.dmesg_restrict",
+            "reversible": true,
+            "risk": "low",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 1,
+            "value_after": 1,
+            "backup": null,
+            "phase": "unknown",
+            "boot_id": "11270102-54a1-49b6-adfb-078bac6839f5",
+            "transaction_boot": null,
+            "persistence": {
+              "owner_id": null,
+              "owner_boot": null,
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-DMESG.conf",
+              "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "file_matches": false,
+              "original_sha256": null,
+              "installed_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": false,
+              "configuration_restored": false,
+              "reboot_required": false,
+              "conflicts": []
+            },
+            "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+            "platform": {
+              "ID": "rocky",
+              "VERSION_ID": "10.3",
+              "PRETTY_NAME": "Rocky Linux 10.3 (Red Quartz)"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "KU3AGwrJg7ccFk1CXd3Rt2yW9IPwm4PXGq7KiHuqFMnn7bIImet7uSAyiAUz4z126lC0a9L3lGN0KQedit12Bw=="
+        },
+        "edition": "free",
+        "decision": "apply"
+      }
+    ],
+    "plan_hash": "ade8e7747597364b097faa3a598d3908e18b37881d9a7549c8ddc016df1c8edc"
+  },
+  "status": "restored",
+  "actor": "operator-cli",
+  "time": "2026-11-25T16:21:48.802288Z",
+  "steps": [
+    {
+      "target": "rocky-a",
+      "status": "restored",
+      "detail": {
+        "before": [
+          {
+            "name": "API rocky-a",
+            "passed": true
+          },
+          {
+            "name": "Agent autenticado",
+            "passed": true,
+            "signed_response": {
+              "signature": "Sn9bX7FeI7uQEQ5BoqtuuA2gZvclhSgqJXHtBLNZayP4TEWwffofp1kdQ+WlOnT9CYXVd+PYhlYmEyiJREiPCQ==",
+              "protocol_version": "1.0",
+              "response_id": "4f2494d7-e04d-41af-a4df-f7ff5e4b0a6b",
+              "request_id": "1ac08965-21a4-4017-9c9a-839fd4d24fde",
+              "server_id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+              "agent_version": "0.1.0",
+              "started_at": "2026-11-25T16:21:50.934355Z",
+              "completed_at": "2026-11-25T16:21:50.952388Z",
+              "status": "success",
+              "result": {
+                "evidence_manifest": {
+                  "created_at": "2026-11-25T16:21:50.940064Z",
+                  "inventory_sha256": "7f60fe169e22ead56a36fd2f196227332fbe9a9cd7fcc08bb7b19ca573d41e85",
+                  "previous_hash": "4daa5e1d58b414f11db3dfcbc901f3557af542c7e566672e396227fbe3452a6b",
+                  "request_id": "1ac08965-21a4-4017-9c9a-839fd4d24fde",
+                  "schema_version": 1,
+                  "sequence": 4,
+                  "server_id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+                  "signature": "rEbILLstdKfbvTjDRoQQhLlFAR6urJ626Mli6fGyG3RdYcL5rKT0icvDMmAJkCurEtdf5ScmNZHafS9UrSh6Bw=="
+                },
+                "inventory": {
+                  "architecture": "x86_64",
+                  "codename": "unknown",
+                  "distribution": "rocky",
+                  "hostname": "sg-rocky-a",
+                  "kernel": "6.12.0-264.16.1.el10_3.x86_64",
+                  "version": "10.3"
+                }
+              },
+              "evidence_manifest_hash": "831509d5ff7eed95534cef0d09c38b03d93142aae3d30cfdd1553e16dc80dfdc",
+              "error": null
+            },
+            "agent_public": {
+              "id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+              "public_key": "+GWo0V0idyvm+9ib0XnJIMfPOHgNVrIJMRwd9uPoq0U=",
+              "role": "agent"
+            }
+          }
+        ],
+        "preflight": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "status",
+            "parameter": "SG-03-DMESG@1.2.0:b8bffc22995465106335f2b64fc96277f2f9ac6666acd67ca1748f70e0cf744c:ade8e7747597364b097faa3a598d3908e18b37881d9a7549c8ddc016df1c8edc:1",
+            "request_id": "1be2eeef-41d2-46b2-a651-5ed9f458444d",
+            "execution_id": "b6c8c4c3-016e-4f5b-a8f7-6e63be95f65a",
+            "controller_id": "e3973ae9-5a9a-41cd-bd86-74d248713ad7",
+            "server_id": "e3794452-28b7-4cc6-982e-c7d8b397a4a2",
+            "nonce": "8e6ffd2e1dfbdecf0a7f48f9ce27312a463d1bf0ccffb3d9",
+            "issued_at": "2026-11-25T16:21:51.865543Z",
+            "expires_at": "2026-11-25T16:23:21.865543Z",
+            "signature": "fUESenjdTXYDQfBzh6ZQJ+s3Ai6hkC3TeUr9I96FWRM2sThJ8jiiIR5brDXdVEiK3la1r/qd2ahAJ6FdMncAAg=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-DMESG",
+            "description": "Restringir acesso ao log do kernel",
+            "desired": 1,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "kernel.dmesg_restrict",
+            "privilege": "root_broker",
+            "rationale": "Limita leitura do log do kernel por usu\u00e1rios sem privil\u00e9gios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+            "requires_backup": true,
+            "resource": "sysctl.kernel.dmesg_restrict",
+            "reversible": true,
+            "risk": "low",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 1,
+            "value_after": 1,
+            "backup": null,
+            "phase": "unknown",
+            "boot_id": "11270102-54a1-49b6-adfb-078bac6839f5",
+            "transaction_boot": null,
+            "persistence": {
+              "owner_id": null,
+              "owner_boot": null,
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-DMESG.conf",
+              "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "file_matches": false,
+              "original_sha256": null,
+              "installed_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": false,
+              "configuration_restored": false,
+              "reboot_required": false,
+              "conflicts": []
+            },
+            "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+            "platform": {
+              "ID": "rocky",
+              "VERSION_ID": "10.3",
+              "PRETTY_NAME": "Rocky Linux 10.3 (Red Quartz)"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "G5Wx1+ZBAIE+0P/94KgRQcnGamobwL01FP3DuEGMzg8N25/aDho1Vu4uQH2wVzheoXYz2bLpvizcaiWXgmpFCw=="
+        },
+        "receipt": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "apply",
+            "parameter": "SG-03-DMESG@1.2.0:b8bffc22995465106335f2b64fc96277f2f9ac6666acd67ca1748f70e0cf744c:ade8e7747597364b097faa3a598d3908e18b37881d9a7549c8ddc016df1c8edc:1",
+            "request_id": "a7111074-84ec-4b62-9d43-9a8449127dd1",
+            "execution_id": "b6c8c4c3-016e-4f5b-a8f7-6e63be95f65a",
+            "controller_id": "e3973ae9-5a9a-41cd-bd86-74d248713ad7",
+            "server_id": "e3794452-28b7-4cc6-982e-c7d8b397a4a2",
+            "nonce": "be31aaa6173552ff754b38e1b2db5f48a7ddec9c1b25ab31",
+            "issued_at": "2026-11-25T16:21:53.904441Z",
+            "expires_at": "2026-11-25T16:23:23.904441Z",
+            "signature": "ETscWnHisn2wLUuSLgn3BrsHILxhc+WWpdzaUejyiUhEUze5u5ckxUtKLmWYKBdIhwppf3T7xfYbI6KiVMdyDQ=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-DMESG",
+            "description": "Restringir acesso ao log do kernel",
+            "desired": 1,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "kernel.dmesg_restrict",
+            "privilege": "root_broker",
+            "rationale": "Limita leitura do log do kernel por usu\u00e1rios sem privil\u00e9gios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+            "requires_backup": true,
+            "resource": "sysctl.kernel.dmesg_restrict",
+            "reversible": true,
+            "risk": "low",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 1,
+            "value_after": 1,
+            "backup": 1,
+            "phase": "applied",
+            "boot_id": "11270102-54a1-49b6-adfb-078bac6839f5",
+            "transaction_boot": "11270102-54a1-49b6-adfb-078bac6839f5",
+            "persistence": {
+              "owner_id": "b6c8c4c3-016e-4f5b-a8f7-6e63be95f65a",
+              "owner_boot": "11270102-54a1-49b6-adfb-078bac6839f5",
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-DMESG.conf",
+              "current_file_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b",
+              "file_matches": true,
+              "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "installed_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": false,
+              "configuration_restored": false,
+              "reboot_required": false,
+              "conflicts": []
+            },
+            "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+            "platform": {
+              "ID": "rocky",
+              "VERSION_ID": "10.3",
+              "PRETTY_NAME": "Rocky Linux 10.3 (Red Quartz)"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "R67d5QpqX28DkFTwCDCYGs6IG3TeWWMkxgvFhNFO06zHVHkr2o9ZfhNxOQ+K/semMQGGIcPx/aeNHStRJEwKAw=="
+        },
+        "after": [
+          {
+            "name": "API rocky-a",
+            "passed": true
+          },
+          {
+            "name": "Agent autenticado",
+            "passed": true,
+            "signed_response": {
+              "signature": "L9pH9x+yY4AYnf+iAkjbFA7oO2jGZ/dfMQHzFI+UzFk8Z0v9eXRVnla89Xw2bKOrF1gxrkk5wm5gxfSRd923Aw==",
+              "protocol_version": "1.0",
+              "response_id": "626a3a0c-b255-4e4d-80bc-991b49670721",
+              "request_id": "d1e81534-2bbd-4845-8a28-7c7ea03ebcf1",
+              "server_id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+              "agent_version": "0.1.0",
+              "started_at": "2026-11-25T16:21:58.172904Z",
+              "completed_at": "2026-11-25T16:21:58.192395Z",
+              "status": "success",
+              "result": {
+                "evidence_manifest": {
+                  "created_at": "2026-11-25T16:21:58.180990Z",
+                  "inventory_sha256": "7f60fe169e22ead56a36fd2f196227332fbe9a9cd7fcc08bb7b19ca573d41e85",
+                  "previous_hash": "831509d5ff7eed95534cef0d09c38b03d93142aae3d30cfdd1553e16dc80dfdc",
+                  "request_id": "d1e81534-2bbd-4845-8a28-7c7ea03ebcf1",
+                  "schema_version": 1,
+                  "sequence": 5,
+                  "server_id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+                  "signature": "4fpPu/iNgwVZ4omysL6R0rI2scbFKQcVBbQR366B00v8Sx/HpUcfLApTcvObpFBHN50F/qZ33CXSipwptStwDQ=="
+                },
+                "inventory": {
+                  "architecture": "x86_64",
+                  "codename": "unknown",
+                  "distribution": "rocky",
+                  "hostname": "sg-rocky-a",
+                  "kernel": "6.12.0-264.16.1.el10_3.x86_64",
+                  "version": "10.3"
+                }
+              },
+              "evidence_manifest_hash": "37b1a099c3ace6c041e64f3d15fdf0bc28a48a70c4a77cf87f9ec3625402b2a7",
+              "error": null
+            },
+            "agent_public": {
+              "id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+              "public_key": "+GWo0V0idyvm+9ib0XnJIMfPOHgNVrIJMRwd9uPoq0U=",
+              "role": "agent"
+            }
+          }
+        ],
+        "reconciliation": {
+          "schema": "sg.controls.receipt.v1",
+          "request": {
+            "schema": 1,
+            "purpose": "sg.controls.runtime.v1",
+            "operation": "status",
+            "parameter": "SG-03-DMESG@1.2.0:b8bffc22995465106335f2b64fc96277f2f9ac6666acd67ca1748f70e0cf744c:ade8e7747597364b097faa3a598d3908e18b37881d9a7549c8ddc016df1c8edc:1",
+            "request_id": "182ed530-ab99-4e9e-ad0b-706691db5bc5",
+            "execution_id": "b6c8c4c3-016e-4f5b-a8f7-6e63be95f65a",
+            "controller_id": "e3973ae9-5a9a-41cd-bd86-74d248713ad7",
+            "server_id": "e3794452-28b7-4cc6-982e-c7d8b397a4a2",
+            "nonce": "b4829cd71b3aab8bf8875a9c74697e984fd101e89d7c67d0",
+            "issued_at": "2026-11-25T16:28:18.039080Z",
+            "expires_at": "2026-11-25T16:29:48.039080Z",
+            "signature": "c2H4Y3IiiKT8a+7PeCYNUN/VNojUldrB0ilpzHkFLEVpJdQQ2yPqg4ukr3ukd7ZzoB7I5hRK1oxqUkJ8E7a1DQ=="
+          },
+          "control": {
+            "conditions": [
+              "integer_parameter"
+            ],
+            "control_id": "SG-03-DMESG",
+            "description": "Restringir acesso ao log do kernel",
+            "desired": 1,
+            "editions": [
+              "free",
+              "paid"
+            ],
+            "family": "sysctl",
+            "module_id": "03",
+            "parameter": "kernel.dmesg_restrict",
+            "privilege": "root_broker",
+            "rationale": "Limita leitura do log do kernel por usu\u00e1rios sem privil\u00e9gios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+            "requires_backup": true,
+            "resource": "sysctl.kernel.dmesg_restrict",
+            "reversible": true,
+            "risk": "low",
+            "schema_version": 1,
+            "scope": "persistent",
+            "supported_distributions": [
+              "ubuntu",
+              "debian",
+              "rocky"
+            ],
+            "supported_versions": {
+              "debian": [
+                "13"
+              ],
+              "rocky": [
+                "10.3"
+              ],
+              "ubuntu": [
+                "22.04",
+                "24.04"
+              ]
+            },
+            "version": "1.2.0"
+          },
+          "result": {
+            "value_before": 1,
+            "value_after": 1,
+            "backup": 1,
+            "phase": "restored",
+            "boot_id": "aa36f321-15de-41c4-b285-8945505b6a02",
+            "transaction_boot": "11270102-54a1-49b6-adfb-078bac6839f5",
+            "persistence": {
+              "owner_id": "b6c8c4c3-016e-4f5b-a8f7-6e63be95f65a",
+              "owner_boot": "11270102-54a1-49b6-adfb-078bac6839f5",
+              "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-DMESG.conf",
+              "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "file_matches": false,
+              "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+              "installed_sha256": "a807a5824b378870acc4e66671aef21d2c47467537fce0fc9691ff0a91dcb29b",
+              "verified_after_reboot": false,
+              "restoration_verified_after_reboot": true,
+              "configuration_restored": true,
+              "reboot_required": false,
+              "conflicts": []
+            },
+            "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+            "platform": {
+              "ID": "rocky",
+              "VERSION_ID": "10.3",
+              "PRETTY_NAME": "Rocky Linux 10.3 (Red Quartz)"
+            },
+            "applicable": true,
+            "boot_receipts": [],
+            "local_recoveries": []
+          },
+          "signature": "7aaY10WYEgUReTw0j+EVfkN0JgyxmG02zboAen8u58v4CtDBO8UP79Z8nSi5FQ4Dm5x6l1pSpBPwkorkBSFDAg=="
+        },
+        "after_reboot": [
+          {
+            "name": "API rocky-a",
+            "passed": true
+          },
+          {
+            "name": "Agent autenticado",
+            "passed": true,
+            "signed_response": {
+              "signature": "1GNiBwF+5f9l5ONv9JL6BQiUoBuxT/TzYvKllj87TRBRQMAubY5jMhhVNw783N+mrq3mAgUTbGb/o3WdeA3qDw==",
+              "protocol_version": "1.0",
+              "response_id": "50493a52-617a-448a-a900-b269cdc7a1c6",
+              "request_id": "fa5b78df-edf9-470b-b663-34fb2116c78e",
+              "server_id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+              "agent_version": "0.1.0",
+              "started_at": "2026-11-25T16:25:41.289461Z",
+              "completed_at": "2026-11-25T16:25:41.308608Z",
+              "status": "success",
+              "result": {
+                "evidence_manifest": {
+                  "created_at": "2026-11-25T16:25:41.296342Z",
+                  "inventory_sha256": "7f60fe169e22ead56a36fd2f196227332fbe9a9cd7fcc08bb7b19ca573d41e85",
+                  "previous_hash": "de2dad89d401e4b7e3cbabfc376e934b209b66b35400aee09e6d584ca28b3822",
+                  "request_id": "fa5b78df-edf9-470b-b663-34fb2116c78e",
+                  "schema_version": 1,
+                  "sequence": 24,
+                  "server_id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+                  "signature": "9m5AE6Jn3dHvK/2ou2cTGoM3AQBBGLeTVxt5kd0bfxkm5bjbscbSL/xb8AcohyjSu/xR+RlbzaDwmU1mxCtHBw=="
+                },
+                "inventory": {
+                  "architecture": "x86_64",
+                  "codename": "unknown",
+                  "distribution": "rocky",
+                  "hostname": "sg-rocky-a",
+                  "kernel": "6.12.0-264.16.1.el10_3.x86_64",
+                  "version": "10.3"
+                }
+              },
+              "evidence_manifest_hash": "bdbab920c4cfe3c0d33bf0d03332b73eff5eec1fec89e56fe04c23988d0d2c94",
+              "error": null
+            },
+            "agent_public": {
+              "id": "284837f5-4492-4dea-bc5c-1c9755ee48b7",
+              "public_key": "+GWo0V0idyvm+9ib0XnJIMfPOHgNVrIJMRwd9uPoq0U=",
+              "role": "agent"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

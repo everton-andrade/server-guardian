@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "channel": "pilot_prerelease",
+  "shared_code": true,
+  "profiles": [
+    {
+      "id": "debian13-desktop",
+      "os_id": "debian",
+      "version_id": "13",
+      "environment": "GNOME",
+      "current_code_sha256": "2356a9704096d84d2af56b502809cf905b096c73e6482e45fb3410462d331b8d",
+      "current_code_asset": "https://github.com/everton-andrade/server-guardian/raw/refs/heads/main/release/artifacts/server-guardian-sg-base-20261201-01.zip",
+      "native_validation": "passed_bounded_scope",
+      "configuration_document": "docs/DEBIAN-GUI-TESTADO.md",
+      "limits": [
+        "Hardware emulado e base cloud com GNOME; não é uma certificação da ISO Desktop ou de hardware físico.",
+        "Uma VM. Os dois grupos lógicos de eventos apontam para o mesmo Agent com chave fixada; não é uma homologação de frota com várias VMs.",
+        "Cinco controles sysctl mantidos. As demais recomendações CIS/OpenSCAP estão fora deste ensaio; nenhum novo índice Lynis foi medido.",
+        "Os modos GNOME foram executados sequencialmente, restaurando valores nativos e removendo configurações de teste entre modos; não foi criado um sistema limpo por controle.",
+        "A detecção é passiva. Fontes parciais ou sem permissão continuam visíveis; não é uma validação de IDS/IPS completo.",
+        "Esta qualificação Debian usa a fonte original; os resultados Ubuntu mais recentes e a nova fonte compartilhada têm escopos próprios, descritos em docs/STATUS-UBUNTU-20261203.md.",
+        "As campanhas usam o driver do laboratório contra o broker real da VM; o Controller instalado no Debian é conferido separadamente para painel, auditoria, eventos e ciclo de releases.",
+        "Os discos privados da bancada residem em armazenamento persistente e não integram a distribuição. Os WAVs publicados contêm apenas trechos dos ensaios de reprodução sintética, vinculados aos respectivos boots.",
+        "O perfil Epiphany restaurando cinco abas travou nesta VM emulada; o mesmo boot endurecido passou com perfil nativo isolado. Estabilidade multitab permanece sem homologação.",
+        "A versão B do ensaio adiciona apenas ACCEPTANCE_BUILD_MARKER ao código; migrações de esquema ficam para ensaios próprios."
+      ],
+      "latest_shared_source_native_validation": "not_reexecuted",
+      "latest_shared_source_sha256": "5988060ae335b2c4543f26082e33a6317bf9087c0009c8ff1bac3af0320f644c"
+    },
+    {
+      "id": "debian13-cli",
+      "os_id": "debian",
+      "version_id": "13",
+      "environment": "multi-user.target",
+      "current_code_sha256": "2356a9704096d84d2af56b502809cf905b096c73e6482e45fb3410462d331b8d",
+      "current_code_asset": "https://github.com/everton-andrade/server-guardian/raw/refs/heads/main/release/artifacts/server-guardian-sg-base-20261201-01.zip",
+      "native_validation": "passed_bounded_scope",
+      "configuration_document": "docs/DEBIAN-CLI-TESTADO.md",
+      "limits": "Fresh official Debian13 genericcloud image, native installed Controller CLI, five controls in three modes,19 guest reboots. One VM with localhost Agent; not an ISO or multi-VM qualification.",
+      "latest_qualification": "docs/qualifications/debian13-cli-20261202",
+      "latest_shared_source_native_validation": "not_reexecuted",
+      "latest_shared_source_sha256": "5988060ae335b2c4543f26082e33a6317bf9087c0009c8ff1bac3af0320f644c"
+    },
+    {
+      "id": "ubuntu2404-server",
+      "os_id": "ubuntu",
+      "version_id": "24.04",
+      "environment": "server",
+      "current_code_sha256": "5988060ae335b2c4543f26082e33a6317bf9087c0009c8ff1bac3af0320f644c",
+      "current_code_asset": "https://github.com/everton-andrade/server-guardian/raw/refs/heads/main/release/artifacts/server-guardian-sg-base-20261203-docs1.zip",
+      "native_validation": "bounded_two_controls_legacy_pending",
+      "configuration_document": "docs/STATUS-UBUNTU-20261203.md",
+      "limits": "Saved execution in existing advanced Ubuntu VM, original identity and security baseline retained; tests of non-weakening recovery and current control persistence, not clean ISO, physical hardware, score improvement or complete legacy migration",
+      "latest_qualification": "docs/qualifications/ubuntu2404-server-20261203",
+      "pending_legacy_controls": [
+        {
+          "control": "SG-03-FIFOS",
+          "old_version": "1.1.0",
+          "reason": "Recovery would weaken current values or needs review",
+          "original": 1,
+          "current": 2,
+          "desired": 2
+        },
+        {
+          "control": "SG-03-KPTR",
+          "old_version": "1.1.0",
+          "reason": "Recovery would weaken current values or needs review",
+          "original": 1,
+          "current": 2,
+          "desired": 2
+        },
+        {
+          "control": "SG-03-SUID-DUMPS",
+          "old_version": "1.1.0",
+          "reason": "Recovery would weaken current values or needs review",
+          "original": 2,
+          "current": 0,
+          "desired": 0
+        }
+      ]
+    },
+    {
+      "id": "ubuntu2404-desktop",
+      "os_id": "ubuntu",
+      "version_id": "24.04",
+      "environment": "GNOME",
+      "current_code_sha256": "5988060ae335b2c4543f26082e33a6317bf9087c0009c8ff1bac3af0320f644c",
+      "current_code_asset": "https://github.com/everton-andrade/server-guardian/raw/refs/heads/main/release/artifacts/server-guardian-sg-base-20261203-docs1.zip",
+      "native_validation": "core_passed_gui_partial",
+      "configuration_document": "docs/STATUS-UBUNTU-20261203.md",
+      "limits": "Saved execution in existing advanced Ubuntu VM, original identity and security baseline retained; old-owner recovery only where it preserves protection, and current controls applied/restored/reapplied against recorded baselines, not clean ISO, physical hardware, score improvement or complete legacy migration",
+      "latest_qualification": "docs/qualifications/ubuntu2404-desktop-20261203",
+      "pending_legacy_controls": []
+    }
+  ],
+  "historical_catalog_evidence": "docs/qualifications/catalog-1.2.0",
+  "historical_native_execution_source_sha256": "cdc1ce012f4f49003f56ecf6a8a05d78912858bd28004175bf25b818799cc521",
+  "new_ubuntu_native_tests_performed": true,
+  "vm_images_distributed": false,
+  "private_state_distributed": false,
+  "latest_shared_source": {
+    "path": "release/artifacts/server-guardian-sg-base-20261203-docs1.zip",
+    "sha256": "5988060ae335b2c4543f26082e33a6317bf9087c0009c8ff1bac3af0320f644c"
+  },
+  "latest_shared_source_id": "sg-base-20261203-docs1",
+  "historical_tag": "piloto-20261202-base-unificada",
+  "publication_id": "ubuntu-20261203"
+}

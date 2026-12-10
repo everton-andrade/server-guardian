@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "corrupt_source_rejected": true,
+  "current_link_preserved": true,
+  "active_metadata_preserved": true,
+  "no_pending_update": true,
+  "private_state_preserved_exactly": true,
+  "exit_code": 2,
+  "scope": "Real installer refused a file changed without manifest update; unsigned manifest does not authenticate an author"
+}

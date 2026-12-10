@@ -1,0 +1,43 @@
+{
+  "native": true,
+  "status": "passed",
+  "runtime_sha256": "b8dca3227cec1aa9e253297a7449f804fa6cfff72e6773dd04d7328cd9c847d4",
+  "machine_ids": [
+    "6ec71bdd46e949ea993345d478e2bf54",
+    "375d348f287142209e6fe273f73b5990"
+  ],
+  "checks": {
+    "separate_machines": {
+      "status": "passed",
+      "evidence": "evidence/fleet/result.json",
+      "sha256": "c2ef541f753fee622aa4b151f294e76d57cb5834732811f72b7877620ebfd795"
+    },
+    "agent_identity_pinned": {
+      "status": "passed",
+      "evidence": "evidence/fleet/result.json",
+      "sha256": "c2ef541f753fee622aa4b151f294e76d57cb5834732811f72b7877620ebfd795"
+    },
+    "groups_isolated": {
+      "status": "passed",
+      "evidence": "evidence/fleet/result.json",
+      "sha256": "c2ef541f753fee622aa4b151f294e76d57cb5834732811f72b7877620ebfd795"
+    },
+    "offline_agent": {
+      "status": "passed",
+      "evidence": "evidence/fleet/result.json",
+      "sha256": "c2ef541f753fee622aa4b151f294e76d57cb5834732811f72b7877620ebfd795"
+    },
+    "replay_rejected": {
+      "status": "passed",
+      "evidence": "evidence/fleet/result.json",
+      "sha256": "c2ef541f753fee622aa4b151f294e76d57cb5834732811f72b7877620ebfd795"
+    },
+    "signed_collection": {
+      "status": "passed",
+      "evidence": "evidence/fleet/result.json",
+      "sha256": "c2ef541f753fee622aa4b151f294e76d57cb5834732811f72b7877620ebfd795"
+    }
+  },
+  "scope": "Two real VMs via localhost-bound QEMU host forwarding; a test-only exact egress ACL for the nonstandard lab port is removed and baseline verified after testing",
+  "firewall_restoration_sha256": "2a984d61e2db534ae7102cbfdce3bdbad3d2245eb5ad305f670a9006ae74f08d"
+}

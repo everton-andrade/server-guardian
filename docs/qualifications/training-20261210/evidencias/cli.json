@@ -1,0 +1,72 @@
+{
+  "schema": "sg.training.cli.acceptance.v1",
+  "status": "passed",
+  "product": {
+    "schema": "sg.product.v1",
+    "version": "0.4.0-dev.7",
+    "channel": "development",
+    "state_contract": "sg00-state-v1",
+    "authorization_contract": "sg.controls.runtime.v1",
+    "receipt_contract": "sg.controls.receipt.v1",
+    "catalog_version": "1.2.0",
+    "runtime_sha256": "2e18aabed60c48cf23dd718168b28f6f1c945954a02d627b0d15673f3a96cb8a",
+    "runtime_files": 558
+  },
+  "python": "3.13.5",
+  "commands_executed": 22,
+  "checks": [
+    {
+      "name": "unapproved_campaign_cannot_dispatch",
+      "status": "passed"
+    },
+    {
+      "name": "reader_cannot_approve_or_read_individuals",
+      "status": "passed"
+    },
+    {
+      "name": "selected_group_only",
+      "status": "passed"
+    },
+    {
+      "name": "worker_restart_does_not_duplicate",
+      "status": "passed"
+    },
+    {
+      "name": "recurrence_future_run_waits",
+      "status": "passed"
+    },
+    {
+      "name": "scanner_not_counted_as_interaction",
+      "status": "passed"
+    },
+    {
+      "name": "report_and_learning_recorded",
+      "status": "passed"
+    },
+    {
+      "name": "operator_response_recorded",
+      "status": "passed"
+    },
+    {
+      "name": "html_json_without_capability_leak",
+      "status": "passed"
+    },
+    {
+      "name": "exercise_separate_from_incident",
+      "status": "passed"
+    },
+    {
+      "name": "real_isolated_database_and_mail_restore",
+      "status": "passed"
+    },
+    {
+      "name": "pause_revokes_exercise_link",
+      "status": "passed"
+    },
+    {
+      "name": "forget_removes_local_payload_and_capability",
+      "status": "passed"
+    }
+  ],
+  "scope": "Real CLI processes and SQLite, local .eml capture and isolated recovery. Exercise service invoked directly; HTTP/browser acceptance separate. No external mail or physical-host certification."
+}

@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "product": {
+    "schema": "sg.product.v1",
+    "version": "0.4.0-dev.6",
+    "channel": "development",
+    "state_contract": "sg00-state-v1",
+    "authorization_contract": "sg.controls.runtime.v1",
+    "receipt_contract": "sg.controls.receipt.v1",
+    "catalog_version": "1.2.0",
+    "runtime_sha256": "68e1e42d8a78046d609ff6a795c87c85b2e15e50e28e468636087650cf621bba",
+    "runtime_files": 541
+  },
+  "roles": 2,
+  "identity_files_preserved": 5,
+  "archive_sha256": "b3a6c6d0841a23fe287aa484db64d60c52e837f9bd094a48bb39ad8edeb5df4e"
+}

@@ -1,0 +1,14 @@
+{
+  "status": "completed_core_gui_partial",
+  "core_tests_status": "passed",
+  "graphical_tests_status": "partial",
+  "profile": "ubuntu2404-desktop",
+  "source_sha256": "5988060ae335b2c4543f26082e33a6317bf9087c0009c8ff1bac3af0320f644c",
+  "program_update_and_rollback": true,
+  "native_reboots": 4,
+  "current_controls_recovered_and_reapplied": 5,
+  "remaining_legacy_controls": [],
+  "new_security_level_increase": true,
+  "github_published": false,
+  "scope": "Advanced Ubuntu cloud+GNOME VM. Current control apply/persistence/rollback/final reapply and program update/rollback verified. Supplemental graphical editor input has preserved failures; not full graphical qualification, stock ISO, physical hardware or load certification."
+}

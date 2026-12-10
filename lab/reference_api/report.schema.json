@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Server Guardian Reference API Acceptance v1",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "boot_id", "environment", "database", "mode", "simulation", "status", "checks", "latency_ms", "latency_scope"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"const": 1},
+    "generated_at": {"type": "string", "format": "date-time"},
+    "boot_id": {"type": "string", "format": "uuid"},
+    "environment": {"type": "object", "required": ["os", "python", "contract"], "properties": {"os": {"type": "string"}, "python": {"type": "string"}, "contract": {"const": "v1"}}},
+    "database": {"type": "object"},
+    "mode": {"enum": ["baseline", "verify"]},
+    "simulation": {"const": true},
+    "status": {"enum": ["passed", "failed"]},
+    "checks": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["name", "status"], "properties": {"name": {"type": "string"}, "status": {"enum": ["passed", "failed", "inconclusive"]}, "duration_ms": {"type": "number", "minimum": 0}, "error": {"type": "string"}, "reason": {"type": "string"}}}},
+    "latency_ms": {"type": "object", "required": ["samples", "median", "p95"], "properties": {"samples": {"type": "integer", "minimum": 0}, "median": {"type": ["number", "null"]}, "p95": {"type": ["number", "null"]}}},
+    "latency_scope": {"type": "string"}
+  }
+}

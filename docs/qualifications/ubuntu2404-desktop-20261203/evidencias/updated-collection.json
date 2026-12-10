@@ -1,0 +1,12 @@
+{
+  "results": [
+    {
+      "group": "/home/tester/controller-local-case/operation/group.json",
+      "collected": true
+    },
+    {
+      "group": "/home/tester/controller-local-case/cli-group-2.json",
+      "collected": true
+    }
+  ]
+}

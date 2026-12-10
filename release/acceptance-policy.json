@@ -1,0 +1,14 @@
+{
+  "schema": "sg.acceptance.policy.v1",
+  "profiles": {
+    "debian13-desktop": {"os_id": "debian", "version_id": "13", "gui": true},
+    "debian13-cli": {"os_id": "debian", "version_id": "13", "gui": false},
+    "ubuntu2404-server": {"os_id": "ubuntu", "version_id": "24.04", "gui": false},
+    "ubuntu2404-desktop": {"os_id": "ubuntu", "version_id": "24.04", "gui": true}
+  },
+  "roles": ["controller", "agent"],
+  "controls": ["SG-03-DMESG", "SG-03-FIFOS", "SG-03-HARDLINKS", "SG-03-KPTR", "SG-03-SUID-DUMPS"],
+  "common_checks": ["install", "diagnosis", "apply", "persistence_after_reboot", "rollback", "rollback_after_reboot", "program_update", "program_rollback", "identity_preserved", "replay_rejected", "signed_evidence", "api_postgresql"],
+  "desktop_checks": ["login", "editor_save", "browser", "network", "printing", "audio_playback"],
+  "fleet_checks": ["separate_machines", "agent_identity_pinned", "groups_isolated", "offline_agent", "replay_rejected", "signed_collection"]
+}

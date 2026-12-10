@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "source_checkpoint_sha256": "bdb06cca3d7de8322500f066f25d0b706cdf48dfd9376033e231813929c4c393",
+  "guest_running": false,
+  "guest_booted_for_recovery": false,
+  "guest_filesystem_read_only": true,
+  "filesystem_clean": true,
+  "sqlite_integrity": "ok",
+  "root_partition_offset": 1074790400,
+  "private_database_hashes": {
+    "journal.sqlite": "98bf67b2566b17aeb06d055f5acd5650d656b90debf6a51ffb73e6e607296fe6"
+  },
+  "exact_native_audit_run": "5145ee15-8958-40e0-8e24-72dde96fbc06",
+  "signed_response_sha256": "53e009475a08d5b03813cd788f2bf568128c3e821876e949e65243f258ff0284",
+  "qemu_read_only_block_view": true,
+  "read_parser_independent_byte_fixture_checks": 4,
+  "no_runtime_vm_memory_backing": true,
+  "libraries": {
+    "dissect_extfs": "3.15",
+    "dissect_cstruct": "4.7",
+    "dissect_util": "3.24"
+  }
+}

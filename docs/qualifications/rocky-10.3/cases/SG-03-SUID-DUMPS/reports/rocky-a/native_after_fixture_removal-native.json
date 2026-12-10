@@ -1,0 +1,6 @@
+{
+  "stage": "native_after_fixture_removal",
+  "selinux": "Enforcing",
+  "crypto_policy": "DEFAULT",
+  "boot_id": "43998681-6f78-4752-a63b-b48c38607c57"
+}

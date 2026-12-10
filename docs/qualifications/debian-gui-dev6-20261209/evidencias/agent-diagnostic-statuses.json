@@ -1,0 +1,37 @@
+{
+  "access_diagnostics": {
+    "status": "partial",
+    "truncated": true,
+    "notes": [
+      "Grupo sudo/wheel não equivale ao conjunto completo de privilégios efetivos.",
+      "sshd -T sem -C não comprova todas as regras Match; uma configuração observada não comprova login real.",
+      "Não houve mudança de SSH, sudoers ou concessão de privilégios."
+    ]
+  },
+  "integrity_diagnostics": {
+    "status": "partial",
+    "truncated": true,
+    "notes": [
+      "Baseline Debian de dono/modo; ACLs, capacidades, permissões efetivas de diretórios ancestrais e todos os arquivos do sistema não foram auditados.",
+      "Hash identifica mudança; não comprova que o conteúdo é legítimo. Conteúdo de shadow/gshadow nunca é lido ou exportado."
+    ]
+  },
+  "listener_diagnostics": {
+    "status": "available",
+    "truncated": false,
+    "notes": [
+      "PID/serviço podem estar ocultos para a conta do Agent; ausência de associação não prova ausência de processo.",
+      "Listener local não comprova exposição pela Internet, firewall ou alcance de rede."
+    ]
+  },
+  "maintenance": {
+    "status": "unavailable",
+    "truncated": null,
+    "notes": []
+  },
+  "security_configuration": {
+    "status": null,
+    "truncated": null,
+    "notes": []
+  }
+}

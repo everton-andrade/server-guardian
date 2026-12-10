@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "checkout": {
+    "head": "471c80d2900123271bb51995584090ea583e49d1",
+    "code_fingerprint": "215dad33a793b1754a3a453e15cf4d7e4a1329eb05a2256a2c8a1b7d1a5a691d",
+    "files": 688,
+    "scope": "Tracked/untracked non-ignored code, tests and configuration; excludes docs, evidence and generated state"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "interpreter": "/workspace/work/review-venv/bin/python"
+  },
+  "battery": null,
+  "status": "passed",
+  "scope": "Local pytest only; never replaces release, VM or reboot acceptance",
+  "changed": [
+    "AGENTS.md",
+    "docs/OTIMIZACAO-CONTEXTO.md",
+    "docs/generated/PILOTO.md",
+    "docs/saas/CLI.md",
+    "intelligence/STATE.json",
+    "intelligence/dev-contract.json",
+    "intelligence/pilot.json",
+    "intelligence/saas-contract.json",
+    "release/product.json",
+    "tests/test_dev_optimization.py",
+    "tools/context_metrics.py",
+    "tools/dev_state.py",
+    "tools/project_intelligence.py",
+    "tools/saas_checks.py",
+    "tools/test_runner.py"
+  ],
+  "selection": [
+    "FULL"
+  ],
+  "reason": "full: explicit, empty selection or unmapped change",
+  "counts": {
+    "passed": 1787,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 3
+  },
+  "exit_code": 0,
+  "duration_seconds": 23.225,
+  "failure_ids": [],
+  "log": "pytest.log",
+  "junit": "junit.xml",
+  "log_utf8_bytes": 2033,
+  "evidence_sha256": {
+    "pytest.log": "8c9bc59881a083e58db3c1f4846e20fabdbfd1181263de8276b457712fda6183",
+    "junit.xml": "789742ba23f73d71c985b1f20948b8b8f38cd6b483a41f773850e1cbba085279"
+  },
+  "source_hashes": {
+    "AGENTS.md": "26d58cc27f90f011d1ba0658e3cbbb0fcb0e9bd895075ec3e1a658cade28afe4",
+    "docs/OTIMIZACAO-CONTEXTO.md": "c29bdb23855ccf74e22c5711a17f1ef2e7f5808b0356f4f2145508f6356ac43f",
+    "docs/generated/PILOTO.md": "14d418861cad27316e1083a726736ce8e025d5a8486e146d887f494eb6281f41",
+    "docs/saas/CLI.md": "727469a4b846d723ee10d7881c0c6f04c49f345c1006739e01a499d190872632",
+    "intelligence/STATE.json": "7760fd442e5f6934da938788f31bd2ae9a68e3e9f9f9553ac16a6c12c33f655f",
+    "intelligence/dev-contract.json": "5da841823e6cf447f825a6be60c3c0e4770d3d424a1e77cfa511bce6bd17a7eb",
+    "intelligence/pilot.json": "cdc7b7d33c849722636670deae5e1310d88ee12b00312aed14968797d6a16f9e",
+    "intelligence/saas-contract.json": "d670f5a10090673966ae4e7a949d8af2c2c65ebf008c64a2af786816f88bfc74",
+    "release/product.json": "ab09a174a31365e6ef31918005490fcd9cacbcf26425292c248650a35331a4e1",
+    "tests/test_dev_optimization.py": "9ecaffaf2a934c558fcffbc383a05a45fc236d507ffd0885f67cfb53f9bb87e7",
+    "tools/context_metrics.py": "e9a8eed6f6936c55b21b268dddc655768cdb3c1da6cc62baf9c3ff539c317f97",
+    "tools/dev_state.py": "1b85b438ae06aab2c769266c575d1c9864de47faddf0bcfdbe9e1687d815e67f",
+    "tools/project_intelligence.py": "df5e6f47ea111c754309ff6d3e3fdd6009ed4aff3963e19c76209a9342f7c16e",
+    "tools/saas_checks.py": "ce6acc3b7c37f45392f203660cda9cd8ef31caf11c790ec8ae2e16df2c819b14",
+    "tools/test_runner.py": "e76ebedf513528a1615bb414a4d4fa0585e8a0e9b462ff1253f5d4bea10f4c6a"
+  }
+}

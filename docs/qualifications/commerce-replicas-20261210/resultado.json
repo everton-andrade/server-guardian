@@ -1,0 +1,63 @@
+{
+  "schema": "sg.commerce.replica.qualification.v1",
+  "status": "local_simulation_and_disk_preparation_passed",
+  "product": {
+    "schema": "sg.product.v1",
+    "version": "0.4.0-dev.9",
+    "channel": "development",
+    "state_contract": "sg00-state-v1",
+    "authorization_contract": "sg.controls.runtime.v1",
+    "receipt_contract": "sg.controls.receipt.v1",
+    "catalog_version": "1.2.0",
+    "runtime_sha256": "6af28d7989b9a43d7d634128efed0f020cf8ab92206ddaf252ce1cb168dc27c2",
+    "runtime_files": 902
+  },
+  "regression": {
+    "passed": 1959,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 3
+  },
+  "increments": {
+    "commerce": 332,
+    "labs": 82
+  },
+  "demo": {
+    "checks": 7,
+    "python": [
+      "3.12",
+      "3.13"
+    ],
+    "money_moved": false,
+    "fiscal_validity": false
+  },
+  "replicas": {
+    "checks": 6,
+    "real_tools": true,
+    "os_fixture": false,
+    "booted": false,
+    "base_unchanged": true
+  },
+  "git": {
+    "head": "e02f6499ea3a17d9c18fdc63e93bbd0e8fb4978d",
+    "committed": false,
+    "staged": false,
+    "pushed": false
+  },
+  "production": {
+    "payments": "blocked_no_provider",
+    "nfse": "blocked_issuer_eligibility_and_provider_not_configured",
+    "machine_quotas": "commercial_simulated_view_not_enforced",
+    "replica_boot": "not_exercised",
+    "native_qualification": "not_exercised"
+  },
+  "limits": [
+    "No money, live gateway, banking sandbox, webhook or debit authorization.",
+    "Simulated documents have no fiscal validity; no municipal service code/tax rule assumed.",
+    "CPF acceptance and fiscal eligibility in Santo André/SP require independent verification.",
+    "Separate private Commerce SQLite; production backup/reconciliation/recovery remain part of deployment qualification.",
+    "Cloud-init ISO and qcow2 overlay tested with empty format fixture only, not Debian or customer applications.",
+    "Replica preparation is not exact cloning, backup or native reboot/rollback qualification.",
+    "Existing sealed cryptographic, broker and recovery capsules unchanged."
+  ]
+}

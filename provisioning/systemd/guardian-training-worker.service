@@ -1,0 +1,12 @@
+[Unit]
+Description=Server Guardian - campanhas de treinamento aprovadas
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/share/sg-controller/current/venv/bin/python %h/.local/share/sg-controller/current/src/guardian-saas.py --state %h/.local/state/server-guardian-saas training-worker --limit 20
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=%h/.local/state/server-guardian-saas

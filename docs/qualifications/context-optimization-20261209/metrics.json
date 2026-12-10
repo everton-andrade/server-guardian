@@ -1,0 +1,78 @@
+{
+  "schema": "sg.context-metrics.v1",
+  "encoding": null,
+  "tokenizer_unavailable_reason": "Validated tokenizer vocabulary is not cached; no automatic network access",
+  "context": {
+    "all_tracked_python_reference": {
+      "utf8_bytes": 2414043,
+      "tokens": null
+    },
+    "selected_component_with_source": {
+      "utf8_bytes": 85020,
+      "tokens": null
+    },
+    "component_index_only": {
+      "utf8_bytes": 5560,
+      "tokens": null
+    }
+  },
+  "test_runs": [
+    {
+      "summary": "/workspace/work/context-opt-20261209/selected/summary.json",
+      "selection": [
+        "tests/saas",
+        "tests/test_p2_execution_receipts.py",
+        "tests/test_p2_signed_policy.py",
+        "tests/test_vm_receipt_isolation.py"
+      ],
+      "counts": {
+        "passed": 70,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "status": "passed",
+      "full_log": {
+        "utf8_bytes": 99,
+        "tokens": null
+      },
+      "console_summary": {
+        "utf8_bytes": 186,
+        "tokens": null
+      },
+      "detailed_summary_file": {
+        "utf8_bytes": 1257,
+        "tokens": null
+      }
+    },
+    {
+      "summary": "/workspace/work/context-opt-20261209/full/summary.json",
+      "selection": [
+        "FULL"
+      ],
+      "counts": {
+        "passed": 1787,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 3
+      },
+      "status": "passed",
+      "full_log": {
+        "utf8_bytes": 2033,
+        "tokens": null
+      },
+      "console_summary": {
+        "utf8_bytes": 185,
+        "tokens": null
+      },
+      "detailed_summary_file": {
+        "utf8_bytes": 3085,
+        "tokens": null
+      }
+    }
+  ],
+  "comparable_test_checkout": true,
+  "billing_usage_measured": false,
+  "quality_limit": "Passing selected and full tests does not prove equivalent coverage for arbitrary defects",
+  "scope": "Artifact size comparison only; index is not source and Python baseline includes unrelated files. Does not measure conversation, hidden context, retries or end-to-end task cost."
+}

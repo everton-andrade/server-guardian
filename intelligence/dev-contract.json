@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "unknown_impact": "full_suite",
+  "mandatory_guards": [
+    "signed_policy",
+    "execution_receipts",
+    "receipt_isolation"
+  ],
+  "test_cache": false,
+  "state_freshness": "code fingerprint and verified log/JUnit hashes",
+  "metrics": "artifact bytes and optional o200k_base tokens; no API billing claims"
+}

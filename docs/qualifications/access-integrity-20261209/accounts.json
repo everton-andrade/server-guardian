@@ -1,0 +1,73 @@
+{
+  "schema": "sg.saas.cli.acceptance.v1",
+  "status": "passed",
+  "created": "2026-12-09T23:11:48.960110+00:00",
+  "product": {
+    "schema": "sg.product.v1",
+    "version": "0.4.0-dev.6",
+    "channel": "development",
+    "state_contract": "sg00-state-v1",
+    "authorization_contract": "sg.controls.runtime.v1",
+    "receipt_contract": "sg.controls.receipt.v1",
+    "catalog_version": "1.2.0",
+    "runtime_sha256": "68e1e42d8a78046d609ff6a795c87c85b2e15e50e28e468636087650cf621bba",
+    "runtime_files": 541
+  },
+  "os": {
+    "id": "debian",
+    "version_id": "13"
+  },
+  "python": "3.13.5",
+  "commands_executed": 37,
+  "checks": [
+    {
+      "name": "bootstrap_once",
+      "status": "passed"
+    },
+    {
+      "name": "private_state_and_session",
+      "status": "passed"
+    },
+    {
+      "name": "organizations_persist_across_processes",
+      "status": "passed"
+    },
+    {
+      "name": "cross_organization_denied",
+      "status": "passed"
+    },
+    {
+      "name": "reader_cannot_escalate",
+      "status": "passed"
+    },
+    {
+      "name": "role_change_revokes_sessions",
+      "status": "passed"
+    },
+    {
+      "name": "last_administrator_preserved",
+      "status": "passed"
+    },
+    {
+      "name": "suspension_revokes_without_reviving_sessions",
+      "status": "passed"
+    },
+    {
+      "name": "login_throttling",
+      "status": "passed"
+    },
+    {
+      "name": "local_recovery_revokes_all_sessions",
+      "status": "passed"
+    },
+    {
+      "name": "administrative_audit",
+      "status": "passed"
+    },
+    {
+      "name": "consistent_snapshot_restore_with_session_revocation",
+      "status": "passed"
+    }
+  ],
+  "scope": "CLI account/organization block in Debian 13 container/userland; real subprocesses and private SQLite persistence; synthetic disposable data. Not physical-host, OS reboot, SaaS network deployment, GUI, MFA or hardening homologation."
+}

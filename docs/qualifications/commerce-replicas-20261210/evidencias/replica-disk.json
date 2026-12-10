@@ -1,0 +1,13 @@
+{
+  "schema": "sg.lab.replica.disk.acceptance.v1",
+  "status": "passed",
+  "checks": [
+    "real_qcow2_overlay",
+    "real_iso9660_cloudinit_seed",
+    "qemu_image_check",
+    "base_byte_preservation",
+    "fresh_instance_id",
+    "no_vm_boot"
+  ],
+  "scope": "Real qemu-img and genisoimage using an empty 32 MiB format fixture. No OS, cloud-init execution, package installation, networking, application compatibility, reboot or client clone qualification."
+}

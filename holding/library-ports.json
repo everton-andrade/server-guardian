@@ -1,0 +1,432 @@
+{
+  "schema": "sg.holding.library-ports.v1",
+  "ports": [
+    {
+      "consumer": "audit",
+      "provider": "platform",
+      "module": "control_broker",
+      "symbol": "verify_receipt"
+    },
+    {
+      "consumer": "audit",
+      "provider": "platform",
+      "module": "control_catalog",
+      "symbol": "Catalog"
+    },
+    {
+      "consumer": "audit",
+      "provider": "platform",
+      "module": "holding.cli",
+      "symbol": "company_main"
+    },
+    {
+      "consumer": "audit",
+      "provider": "platform",
+      "module": "p2_signed_policy",
+      "symbol": "canonical"
+    },
+    {
+      "consumer": "audit",
+      "provider": "platform",
+      "module": "remote_security",
+      "symbol": "PUBLIC"
+    },
+    {
+      "consumer": "audit",
+      "provider": "platform",
+      "module": "remote_security",
+      "symbol": "STATE"
+    },
+    {
+      "consumer": "audit",
+      "provider": "platform",
+      "module": "remote_security",
+      "symbol": "_remote"
+    },
+    {
+      "consumer": "audit",
+      "provider": "platform",
+      "module": "remote_security",
+      "symbol": "_ssh_args"
+    },
+    {
+      "consumer": "audit",
+      "provider": "platform",
+      "module": "server_guardian_core.canonical",
+      "symbol": "canonical_json"
+    },
+    {
+      "consumer": "audit",
+      "provider": "platform",
+      "module": "server_guardian_core.models",
+      "symbol": "RequestEnvelope"
+    },
+    {
+      "consumer": "audit",
+      "provider": "platform",
+      "module": "sg00.controller",
+      "symbol": "exchange"
+    },
+    {
+      "consumer": "audit",
+      "provider": "platform",
+      "module": "sg00.evidence_chain",
+      "symbol": "GENESIS"
+    },
+    {
+      "consumer": "audit",
+      "provider": "platform",
+      "module": "sg00.evidence_chain",
+      "symbol": "ManifestError"
+    },
+    {
+      "consumer": "audit",
+      "provider": "platform",
+      "module": "sg00.evidence_chain",
+      "symbol": "check"
+    },
+    {
+      "consumer": "audit",
+      "provider": "platform",
+      "module": "sg00.evidence_chain",
+      "symbol": "digest"
+    },
+    {
+      "consumer": "audit",
+      "provider": "platform",
+      "module": "sg00.identity",
+      "symbol": "identity_create"
+    },
+    {
+      "consumer": "audit",
+      "provider": "platform",
+      "module": "sg00.identity",
+      "symbol": "read_public"
+    },
+    {
+      "consumer": "audit",
+      "provider": "platform",
+      "module": "sg00.identity",
+      "symbol": "sign"
+    },
+    {
+      "consumer": "audit",
+      "provider": "platform",
+      "module": "sg00.identity",
+      "symbol": "verify"
+    },
+    {
+      "consumer": "audit",
+      "provider": "platform",
+      "module": "sg00.identity",
+      "symbol": "write_new"
+    },
+    {
+      "consumer": "audit",
+      "provider": "platform",
+      "module": "sg00.security",
+      "symbol": "RejectedRequest"
+    },
+    {
+      "consumer": "audit",
+      "provider": "platform",
+      "module": "sg00.security",
+      "symbol": "request_new"
+    },
+    {
+      "consumer": "audit",
+      "provider": "platform",
+      "module": "sg00.security",
+      "symbol": "verify_response"
+    },
+    {
+      "consumer": "commerce",
+      "provider": "platform",
+      "module": "holding.cli",
+      "symbol": "company_main"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "holding.cli",
+      "symbol": "company_main"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "holding.layout",
+      "symbol": "ROOT"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "module_contracts",
+      "symbol": "MODULE_OWNERSHIP"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "module_contracts",
+      "symbol": "check_adapter"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "module_contracts",
+      "symbol": "verify_core_protocols"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "orchestrator",
+      "symbol": "Journal"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "orchestrator",
+      "symbol": "run"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "p2_execution_receipts",
+      "symbol": "verify_receipt"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "p2_signed_policy",
+      "symbol": "canonical"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "release_identity",
+      "symbol": "ROOT"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "release_identity",
+      "symbol": "identity"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "security_boundaries",
+      "symbol": "Principal"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "security_boundaries",
+      "symbol": "authorize"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "security_boundaries",
+      "symbol": "check_agent_unprivileged"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "server_guardian_core.canonical",
+      "symbol": "canonical_json"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "sg00.identity",
+      "symbol": "read_public"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "sg00.identity",
+      "symbol": "sign"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "sg00.identity",
+      "symbol": "verify"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "sg00.security",
+      "symbol": "request_new"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "sg00.security",
+      "symbol": "verify_response"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "sg00.sg02_bridge",
+      "symbol": "canonical"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "sg00.sg02_bridge",
+      "symbol": "make_request"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "sg00.sg02_bridge",
+      "symbol": "verify_evidence"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "sg00_lynis_artifact_chunks",
+      "symbol": "verify_assembled"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "sg00_lynis_broker_receipts",
+      "symbol": "verify"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "sg00_lynis_signed_policy",
+      "symbol": "DOMAIN"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "sg00_lynis_signed_policy",
+      "symbol": "PURPOSE"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "sg00_sysctl_policy",
+      "symbol": "DOMAIN"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "sg00_sysctl_policy",
+      "symbol": "OPERATION"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "sg00_sysctl_policy",
+      "symbol": "PURPOSE"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "sg02_remote",
+      "symbol": "remote_request"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "sg02_remote",
+      "symbol": "sign_remote"
+    },
+    {
+      "consumer": "platform",
+      "provider": "audit",
+      "module": "sg00_lynis_inspection",
+      "symbol": "inspect_lynis"
+    },
+    {
+      "consumer": "platform",
+      "provider": "audit",
+      "module": "sg00_lynis_inspection",
+      "symbol": "os_release"
+    },
+    {
+      "consumer": "platform",
+      "provider": "audit",
+      "module": "sg00_lynis_provenance",
+      "symbol": "ProvenanceDenied"
+    },
+    {
+      "consumer": "platform",
+      "provider": "audit",
+      "module": "sg00_lynis_provenance",
+      "symbol": "verify_candidate"
+    },
+    {
+      "consumer": "platform",
+      "provider": "commerce",
+      "module": "modules.module_01.adapters.license_json",
+      "symbol": "load_license"
+    },
+    {
+      "consumer": "platform",
+      "provider": "commerce",
+      "module": "modules.module_01.models.license",
+      "symbol": "LicenseDataError"
+    },
+    {
+      "consumer": "platform",
+      "provider": "commerce",
+      "module": "modules.module_01.models.license",
+      "symbol": "LicenseSummary"
+    },
+    {
+      "consumer": "platform",
+      "provider": "labs",
+      "module": "p1_lab",
+      "symbol": "AGENT_DOC"
+    },
+    {
+      "consumer": "platform",
+      "provider": "labs",
+      "module": "p1_lab",
+      "symbol": "CONTROLLER_STATE"
+    },
+    {
+      "consumer": "platform",
+      "provider": "labs",
+      "module": "p1_lab",
+      "symbol": "KNOWN_HOSTS"
+    },
+    {
+      "consumer": "platform",
+      "provider": "labs",
+      "module": "p1_lab",
+      "symbol": "SSH_KEY"
+    },
+    {
+      "consumer": "platform",
+      "provider": "labs",
+      "module": "p1_lab",
+      "symbol": "VAGRANT_CONFIG"
+    },
+    {
+      "consumer": "platform",
+      "provider": "labs",
+      "module": "transaction_lab",
+      "symbol": "LabTransactions"
+    },
+    {
+      "consumer": "platform",
+      "provider": "labs",
+      "module": "transaction_lab",
+      "symbol": "digest"
+    },
+    {
+      "consumer": "commerce",
+      "provider": "platform",
+      "module": "companies.platform",
+      "symbol": "accounts"
+    }
+  ],
+  "rule": "Review new cross-company imports; preserve existing SDK/compatibility contracts. Does not grant execution privileges."
+}

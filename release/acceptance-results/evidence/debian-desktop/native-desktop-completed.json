@@ -1,0 +1,4 @@
+{
+  "status": "passed_native_desktop",
+  "scope": "Existing cloud-based GNOME VM, bounded functional checks, not physical devices or Desktop ISO"
+}

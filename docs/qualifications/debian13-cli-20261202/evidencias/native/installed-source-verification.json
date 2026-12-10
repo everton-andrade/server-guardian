@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "source_sha256": "2356a9704096d84d2af56b502809cf905b096c73e6482e45fb3410462d331b8d",
+  "installed_roles": [
+    {
+      "role": "agent",
+      "verified_source_files": 1317
+    },
+    {
+      "role": "controller",
+      "verified_source_files": 1317
+    }
+  ],
+  "no_graphical_packages": true,
+  "default_target": "multi-user.target",
+  "package_count": 347,
+  "boot_id": "0bd77300-8763-494d-ab11-93ac63271f46"
+}

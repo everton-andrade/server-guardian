@@ -1,0 +1,13 @@
+{
+  "status": "active_window_captured_pending_visual_review",
+  "uid": 1001,
+  "active_frames": [
+    {
+      "role": "frame",
+      "name": "Server Guardian \u2014 sa\u00fade das m\u00e1quinas",
+      "active": true
+    }
+  ],
+  "source": "Current dev6 normal-user diagnostic HTML; local file in GNOME Epiphany",
+  "screenshot": "screenshots/dev6-current-human-report.png"
+}

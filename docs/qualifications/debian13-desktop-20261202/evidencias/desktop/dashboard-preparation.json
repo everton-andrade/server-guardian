@@ -1,0 +1,7 @@
+{
+  "status": "prepared",
+  "bind": "guest loopback only",
+  "role": "reader",
+  "service_user": "tester",
+  "scope": "Existing web dashboard; new campaign modes remain CLI-only; no privileged browser operation"
+}

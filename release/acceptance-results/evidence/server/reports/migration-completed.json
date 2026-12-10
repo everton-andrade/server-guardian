@@ -1,0 +1,12 @@
+{
+  "status": "passed_native_migration_and_persistence",
+  "migrated_controls": 3,
+  "all_current_controls": 5,
+  "signatures_verified": true,
+  "real_reboot": {
+    "before": "6e33832b-c377-48e1-b2b5-ce684f91d6d1",
+    "after": "fa08268e-22b0-4539-a837-639d018534a3",
+    "kernel": "6.8.0-147-generic"
+  },
+  "scope": "Existing advanced VM clone; native rollback campaign is separate"
+}

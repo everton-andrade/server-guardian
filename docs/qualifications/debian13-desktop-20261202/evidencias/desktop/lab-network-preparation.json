@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "scope": "Converted cloud-to-GNOME lab fixture only; product source unchanged",
+  "network_manager": "100 (connected)\nnetplan-ens3",
+  "networkd_wait_before": "enabled",
+  "networkd_wait_after": "disabled",
+  "network_manager_wait": "enabled",
+  "reason": "Wait for the active NetworkManager renderer; avoid waiting for the obsolete cloud renderer on every reboot"
+}

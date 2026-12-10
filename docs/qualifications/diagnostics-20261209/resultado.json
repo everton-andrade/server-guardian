@@ -1,0 +1,80 @@
+{
+  "schema": "sg.readonly-diagnostics.acceptance.v1",
+  "status": "implemented_local_validation_passed_native_systemd_pending",
+  "created": "2026-12-09T22:51:33.392569+00:00",
+  "product": {
+    "schema": "sg.product.v1",
+    "version": "0.4.0-dev.5",
+    "channel": "development",
+    "state_contract": "sg00-state-v1",
+    "authorization_contract": "sg.controls.runtime.v1",
+    "receipt_contract": "sg.controls.receipt.v1",
+    "catalog_version": "1.2.0",
+    "runtime_sha256": "29af648fd62a2297da2b745b81ed1ea1eb67951eb15a76fdff756d08a48e25cf",
+    "runtime_files": 536
+  },
+  "checkout": {
+    "head": "7418216446322c397c1b385c51c26b531fbd2546",
+    "code_fingerprint": "9327f3c71105b2fbd43ced5da44f4979c593bcbc480e1d0dc1c6f6d8e2416052",
+    "files": 706,
+    "scope": "Tracked/untracked non-ignored code, tests and configuration; excludes docs, evidence and generated state"
+  },
+  "tests": {
+    "full": {
+      "passed": 1853,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 3
+    },
+    "duration_seconds": 32.298,
+    "new_cases": 33,
+    "accounts_commands": 37,
+    "operations_commands": 26,
+    "operations_checks": 10
+  },
+  "local_observation": {
+    "os": "Debian 13 userland",
+    "python": "3.13.5",
+    "unattended_package_installed": false,
+    "automatic_diagnostics_status": "partial",
+    "timer_status": "unavailable",
+    "listener_assessment": "policy_required",
+    "reboot_required": null,
+    "scope": "Actual unprivileged local read-only CLI execution; sensitive host addresses/process data not copied into public report"
+  },
+  "implementations": [
+    {
+      "area": "Automatic updates",
+      "files": [
+        "sg00/update_diagnostics.py",
+        "sg00/diagnostic_queries.py"
+      ],
+      "behavior": "Effective allowlisted APT configuration, package, timer, service attempt, stamp and unknown coverage"
+    },
+    {
+      "area": "Role and listener policy",
+      "files": [
+        "sg00/listener_diagnostics.py",
+        "tools/saas/diagnostic_policy.py"
+      ],
+      "behavior": "Explicit controller/agent/workstation roles; IPv4/IPv6 bind, interface, PID/cgroup association; partial never treated as complete"
+    },
+    {
+      "area": "Customer flow",
+      "files": [
+        "guardian-diagnostics.py",
+        "tools/saas/diagnostic_view.py"
+      ],
+      "behavior": "No SaaS registration for local diagnosis; private HTML/JSON plus scoped machine-policy CLI"
+    }
+  ],
+  "limits": [
+    "No automatic updates enabled",
+    "No APT lists refreshed or packages installed",
+    "No firewall, SSH or privileged authorization changed",
+    "No VM created or started; no real OS reboot",
+    "Approved maintenance window does not enforce system scheduling",
+    "Local listener is not proof of Internet reachability",
+    "No GitHub push in this implementation block"
+  ]
+}

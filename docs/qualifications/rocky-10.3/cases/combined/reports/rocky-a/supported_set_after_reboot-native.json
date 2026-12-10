@@ -1,0 +1,6 @@
+{
+  "stage": "supported_set_after_reboot",
+  "selinux": "Enforcing",
+  "crypto_policy": "DEFAULT",
+  "boot_id": "ced9bae4-c866-453e-b55e-53d86ffb19e7"
+}

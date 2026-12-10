@@ -1,0 +1,12 @@
+{
+  "schema": "sg.holding.public-evidence.v1",
+  "reason": "Existing committed synthetic audio captures; no microphone recording. Only these exact historical bytes bypass the generic .wav exclusion.",
+  "files": {
+    "docs/qualifications/debian13-desktop-20261202/evidencias/desktop/audio/blocos_native_restored.wav": "69e764d8d8d3b6c8158507d6ae8eef51b2a909c4028aa566657e9597364a7a74",
+    "docs/qualifications/debian13-desktop-20261202/evidencias/desktop/audio/blocos_unit3_verified.wav": "05b297cc2b6399623af02da243be6947a128badd6245433b752e371490916c87",
+    "docs/qualifications/debian13-desktop-20261202/evidencias/desktop/audio/completo_native_restored.wav": "30d6cbfb1469e6ef3c16540ba4cbc47a82dc6d879236678644dd6e4da821dc2a",
+    "docs/qualifications/debian13-desktop-20261202/evidencias/desktop/audio/completo_unit1_verified.wav": "f32110c510b966ec6f86e6170e6541f3028f6c14d49f04749f62cf8f37df09d3",
+    "docs/qualifications/debian13-desktop-20261202/evidencias/desktop/audio/passo-a-passo_native_restored.wav": "ba00e482d679f6a7ba51572e8b27186f3f59614a69d95b6da832c91bdafc0725",
+    "docs/qualifications/debian13-desktop-20261202/evidencias/desktop/audio/passo-a-passo_unit5_verified.wav": "2b98ae1b71c0c3bc96de71ae92391e29b5ed277738b73540b0933c793cb00f4c"
+  }
+}

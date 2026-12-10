@@ -1,0 +1,9 @@
+annotated-types==0.8.0
+cffi==2.0.0
+cryptography==46.0.7
+pycparser==3.12
+pydantic==2.14.4
+pydantic_core==2.50.5
+server-guardian-module00-lab @ file:///home/tester/guardian/releases/a11aa078f43b50dd8ff3676e5cdea52c755ec9cd9e39b8b8620d237b75a4af46/src/sg-module00-controller-agent-v0.1
+typing-inspection==0.4.5
+typing_extensions==4.16.0

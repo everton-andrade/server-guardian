@@ -1,0 +1,16 @@
+{
+  "status": "passed_native_install_update_rollback",
+  "roles": 2,
+  "broker_version": {
+    "schema": "sg.product.v1",
+    "version": "0.4.0-dev.1",
+    "channel": "development",
+    "state_contract": "sg00-state-v1",
+    "authorization_contract": "sg.controls.runtime.v1",
+    "receipt_contract": "sg.controls.receipt.v1",
+    "catalog_version": "1.2.0",
+    "runtime_sha256": "b8dca3227cec1aa9e253297a7449f804fa6cfff72e6773dd04d7328cd9c847d4",
+    "runtime_files": 509
+  },
+  "package_sha256": "2059186c6cd8402fa6fd5f66d806b49b701399852405dbb92d0696880a2e4259"
+}

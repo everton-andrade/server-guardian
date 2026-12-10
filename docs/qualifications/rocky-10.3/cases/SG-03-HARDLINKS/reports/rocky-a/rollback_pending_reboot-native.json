@@ -1,0 +1,6 @@
+{
+  "stage": "rollback_pending_reboot",
+  "selinux": "Enforcing",
+  "crypto_policy": "DEFAULT",
+  "boot_id": "4a824662-2ca9-4f2e-932a-998219c1cf9b"
+}

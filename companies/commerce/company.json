@@ -1,0 +1,22 @@
+{
+  "schema": "sg.company.v1",
+  "id": "commerce",
+  "name": "Guardian Commerce",
+  "version": "0.1.0",
+  "api": "sg.company.commerce.v1",
+  "sectors": {
+    "licensing": "existing_sg08_verification",
+    "billing": "simulation_implemented_live_blocked",
+    "invoicing": "simulation_and_configuration_blocker"
+  },
+  "state_ownership": [
+    "Existing SG08 license/activation/revocation documents; no billing database yet"
+  ],
+  "shared_contracts": [
+    "holding compatibility/layout v1",
+    "Existing cryptographic/license SDKs where required"
+  ],
+  "deployment": "Modules in one monorepo; separate process only when operationally needed. Not a public microservice deployment.",
+  "documentation": "docs/ARQUITETURA-4-EMPRESAS.md",
+  "test_battery": "commerce"
+}

@@ -1,0 +1,7 @@
+controller_old_install
+agent_old_install
+controller_new_install
+agent_new_install
+controller_new_install
+agent_new_install
+{"status": "passed", "checks": 14}

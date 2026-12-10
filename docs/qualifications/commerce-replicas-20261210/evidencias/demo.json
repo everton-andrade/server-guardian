@@ -1,0 +1,17 @@
+{
+  "schema": "sg.commerce.demo.v1",
+  "status": "passed",
+  "mode": "simulation",
+  "checks": [
+    "unpaid_does_not_grant_paid_plan",
+    "month_end_calendar",
+    "payment_reconciled",
+    "repeated_worker_idempotent",
+    "document_explicitly_without_fiscal_validity",
+    "cancellation_stops_renewal",
+    "expiration_returns_free_without_os_changes"
+  ],
+  "money_moved": false,
+  "fiscal_validity": false,
+  "scope": "CLI, private SQLite, existing account authentication and deterministic provider simulation. Not real collection, banking sandbox, fiscal issuance, VM or SaaS deployment."
+}

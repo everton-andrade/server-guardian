@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "headless": true,
+  "disabled_after_reboot": true,
+  "data_preserved": true,
+  "signed_base_audit_works": true
+}

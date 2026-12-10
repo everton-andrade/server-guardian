@@ -1,0 +1,5 @@
+{
+  "status": "prepared",
+  "profile": "multi-user.target\ninactive\ninactive\nNO_DISPLAY\n",
+  "source": "Reused official Debian 13 + GNOME bench; graphical target disabled, not a fresh minimal Server ISO"
+}

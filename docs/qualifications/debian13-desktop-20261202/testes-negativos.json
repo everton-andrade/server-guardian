@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "verified_extracted_zip": true,
+  "positive": {
+    "status": "passed",
+    "files": 223,
+    "source_sha256": "2356a9704096d84d2af56b502809cf905b096c73e6482e45fb3410462d331b8d",
+    "modes": 3,
+    "controls_per_mode": 5,
+    "hardening_reboots": 15,
+    "feature_rollback_reboots": 1,
+    "api_reports": 33,
+    "api_sql_checks": 231,
+    "broker_receipts": 128,
+    "agent_responses": 139,
+    "scope": "Offline verification of recorded native execution using supplied public pins; not a new VM test or independent identity certification"
+  },
+  "negative_tests": [
+    {
+      "test": "file_integrity",
+      "rejected": "Evidence changed: desktop/screenshots/blocos_unit3_verified-security.png"
+    },
+    {
+      "test": "broker_signature_with_recomputed_file_checksum",
+      "rejected": "Invalid broker receipt signature"
+    },
+    {
+      "test": "agent_signature_with_recomputed_file_checksum",
+      "rejected": "Agent signature failed"
+    },
+    {
+      "test": "frozen_source",
+      "rejected": "Wrong frozen source package"
+    }
+  ],
+  "scope": "Independent ZIP extraction, original production cryptographic verifiers, and intentional alterations in temporary copies only"
+}

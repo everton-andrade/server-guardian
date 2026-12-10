@@ -1,0 +1,382 @@
+[
+  {
+    "schema": "sg.controls.receipt.v1",
+    "request": {
+      "schema": 1,
+      "purpose": "sg.controls.runtime.v1",
+      "operation": "status",
+      "parameter": "SG-03-KPTR@1.2.0:509d1613dea125a781a81564af17c6cfbd025d44cc452bb8b2a3271e6b8aa228:ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff:0",
+      "request_id": "dfe980a6-7b9c-4fe6-9afe-218c85338c0d",
+      "execution_id": "129e0724-660f-46a2-8db7-e36cc9736c6a",
+      "controller_id": "e3973ae9-5a9a-41cd-bd86-74d248713ad7",
+      "server_id": "e3794452-28b7-4cc6-982e-c7d8b397a4a2",
+      "nonce": "366eec5e714b7b5f92f8def081cc8e2495112d7e769593ac",
+      "issued_at": "2026-11-25T17:31:48.377698Z",
+      "expires_at": "2026-11-25T17:33:18.377698Z",
+      "signature": "3JzuahNFnqHHJZyoDlqG9dP50RiVbPuuYDE1ltxwwlJuaAugAsjm11qGy20rTJsjR9LPSEj9GANhfhfkjApXBA=="
+    },
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-KPTR",
+      "description": "Restringir exposi\u00e7\u00e3o de endere\u00e7os do kernel",
+      "desired": 2,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "kernel.kptr_restrict",
+      "privilege": "root_broker",
+      "rationale": "Reduz a divulga\u00e7\u00e3o de endere\u00e7os do kernel, inclusive em interfaces privilegiadas. Pode limitar depura\u00e7\u00e3o, profiling e ferramentas que dependem de s\u00edmbolos do kernel; revisar essas aplica\u00e7\u00f5es antes de aprovar. Configura\u00e7\u00e3o persistente, com backup e recupera\u00e7\u00e3o pelo journal; a restaura\u00e7\u00e3o ap\u00f3s outro boot exige nova reinicializa\u00e7\u00e3o e confer\u00eancia.",
+      "requires_backup": true,
+      "resource": "sysctl.kernel.kptr_restrict",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "result": {
+      "value_before": 2,
+      "value_after": 2,
+      "backup": 0,
+      "phase": "preparing",
+      "boot_id": "90eecd85-15ab-4ad8-9e09-00af07918223",
+      "transaction_boot": "90eecd85-15ab-4ad8-9e09-00af07918223",
+      "persistence": {
+        "owner_id": "129e0724-660f-46a2-8db7-e36cc9736c6a",
+        "owner_boot": "90eecd85-15ab-4ad8-9e09-00af07918223",
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-KPTR.conf",
+        "current_file_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+        "file_matches": true,
+        "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "installed_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+        "verified_after_reboot": false,
+        "restoration_verified_after_reboot": false,
+        "configuration_restored": false,
+        "reboot_required": false,
+        "conflicts": [
+          {
+            "file": "/usr/lib/sysctl.d/50-redhat.conf",
+            "line": 2,
+            "value": "1",
+            "blocking": false
+          }
+        ]
+      },
+      "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+      "platform": {
+        "ID": "rocky",
+        "VERSION_ID": "10.3",
+        "PRETTY_NAME": "Rocky Linux 10.3 (Red Quartz)"
+      },
+      "applicable": true,
+      "boot_receipts": [],
+      "local_recoveries": []
+    },
+    "signature": "sY8MZzOIzkrj0blec2c4FntGHJhG2jNj3a1A8ov+gpHuEo/g56nqRmFSlYE0x+HKNiT7XCqYo5+3zu8CUQzGAQ=="
+  },
+  {
+    "schema": "sg.controls.local-recovery.v1",
+    "server_id": "e3794452-28b7-4cc6-982e-c7d8b397a4a2",
+    "transaction_id": "129e0724-660f-46a2-8db7-e36cc9736c6a",
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-KPTR",
+      "description": "Restringir exposi\u00e7\u00e3o de endere\u00e7os do kernel",
+      "desired": 2,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "kernel.kptr_restrict",
+      "privilege": "root_broker",
+      "rationale": "Reduz a divulga\u00e7\u00e3o de endere\u00e7os do kernel, inclusive em interfaces privilegiadas. Pode limitar depura\u00e7\u00e3o, profiling e ferramentas que dependem de s\u00edmbolos do kernel; revisar essas aplica\u00e7\u00f5es antes de aprovar. Configura\u00e7\u00e3o persistente, com backup e recupera\u00e7\u00e3o pelo journal; a restaura\u00e7\u00e3o ap\u00f3s outro boot exige nova reinicializa\u00e7\u00e3o e confer\u00eancia.",
+      "requires_backup": true,
+      "resource": "sysctl.kernel.kptr_restrict",
+      "reversible": true,
+      "risk": "medium",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "parameter": "kernel.kptr_restrict",
+    "binding": "SG-03-KPTR@1.2.0:509d1613dea125a781a81564af17c6cfbd025d44cc452bb8b2a3271e6b8aa228:ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff:0",
+    "actor_uid": 0,
+    "sudo_uid": "1000",
+    "legacy": false,
+    "time": "2026-11-25T17:31:53.134114+00:00",
+    "result": {
+      "value_before": 2,
+      "value_after": 0,
+      "backup": 0,
+      "phase": "restored",
+      "boot_id": "90eecd85-15ab-4ad8-9e09-00af07918223",
+      "transaction_boot": "90eecd85-15ab-4ad8-9e09-00af07918223",
+      "persistence": {
+        "owner_id": "129e0724-660f-46a2-8db7-e36cc9736c6a",
+        "owner_boot": "90eecd85-15ab-4ad8-9e09-00af07918223",
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-KPTR.conf",
+        "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "file_matches": false,
+        "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "installed_sha256": "4bca2e673e3cad65d0adbad62bb9cb1c272ac521382f916574df9595e800dd1f",
+        "verified_after_reboot": false,
+        "restoration_verified_after_reboot": false,
+        "configuration_restored": true,
+        "reboot_required": false,
+        "conflicts": [
+          {
+            "file": "/usr/lib/sysctl.d/50-redhat.conf",
+            "line": 2,
+            "value": "1",
+            "blocking": false
+          }
+        ]
+      }
+    },
+    "signature": "Vcsw5WTVnerzy/YnDgic6qTaM4ePgT+u8L7EYKEcGCIY77xtTD9DKgROkl750RP7wDbnbLQ2sSEDlEkrM7/SAQ=="
+  },
+  {
+    "schema": "sg.controls.receipt.v1",
+    "request": {
+      "schema": 1,
+      "purpose": "sg.controls.runtime.v1",
+      "operation": "apply",
+      "parameter": "SG-03-HARDLINKS@1.2.0:223e5c3fe074a38db87dd5276cfd952b9868369168a0a1f246d39abec4d7e1a4:dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd:0",
+      "request_id": "1d1f9df5-e1e8-4b3f-b154-81e9533a7e51",
+      "execution_id": "0d5dbc8d-b4de-4dc8-8ec0-42f71cd219e7",
+      "controller_id": "e3973ae9-5a9a-41cd-bd86-74d248713ad7",
+      "server_id": "e3794452-28b7-4cc6-982e-c7d8b397a4a2",
+      "nonce": "33f353cc203749c96c01fd840356de6689db93370fd3b7cb",
+      "issued_at": "2026-11-25T17:31:55.849991Z",
+      "expires_at": "2026-11-25T17:33:25.849991Z",
+      "signature": "cvS0l2pYSVD2hQuKi5T51NaB90eb6Qe8paZ4ynlFqziFuEUsjjM6ISbume0MunYXq+PSQ/g4C3OXyJBsnG7LDw=="
+    },
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-HARDLINKS",
+      "description": "Restringir cria\u00e7\u00e3o de hardlinks",
+      "desired": 1,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.protected_hardlinks",
+      "privilege": "root_broker",
+      "rationale": "Restringe links para arquivos de outros usu\u00e1rios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.protected_hardlinks",
+      "reversible": true,
+      "risk": "low",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "result": {
+      "value_before": 0,
+      "value_after": 1,
+      "backup": 0,
+      "phase": "applied",
+      "boot_id": "90eecd85-15ab-4ad8-9e09-00af07918223",
+      "transaction_boot": "90eecd85-15ab-4ad8-9e09-00af07918223",
+      "persistence": {
+        "owner_id": "0d5dbc8d-b4de-4dc8-8ec0-42f71cd219e7",
+        "owner_boot": "90eecd85-15ab-4ad8-9e09-00af07918223",
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-HARDLINKS.conf",
+        "current_file_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22",
+        "file_matches": true,
+        "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "installed_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22",
+        "verified_after_reboot": false,
+        "restoration_verified_after_reboot": false,
+        "configuration_restored": false,
+        "reboot_required": false,
+        "conflicts": []
+      },
+      "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+      "platform": {
+        "ID": "rocky",
+        "VERSION_ID": "10.3",
+        "PRETTY_NAME": "Rocky Linux 10.3 (Red Quartz)"
+      },
+      "applicable": true,
+      "boot_receipts": [],
+      "local_recoveries": []
+    },
+    "signature": "db4dZ19h74B6R4xWuV1yNlkFuKtem0cGNgj6kAHqlnZjuDHdGzLAJ0/TNxOkPbl70CWe1htoNbaxe0/tskLQCA=="
+  },
+  {
+    "schema": "sg.controls.receipt.v1",
+    "request": {
+      "schema": 1,
+      "purpose": "sg.controls.runtime.v1",
+      "operation": "rollback",
+      "parameter": "SG-03-HARDLINKS@1.2.0:223e5c3fe074a38db87dd5276cfd952b9868369168a0a1f246d39abec4d7e1a4:dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd:0",
+      "request_id": "dd763646-2214-4dff-9ba0-2d8f3f7d1edf",
+      "execution_id": "0d5dbc8d-b4de-4dc8-8ec0-42f71cd219e7",
+      "controller_id": "e3973ae9-5a9a-41cd-bd86-74d248713ad7",
+      "server_id": "e3794452-28b7-4cc6-982e-c7d8b397a4a2",
+      "nonce": "0524ec576b1e8afaf22f24904344f1f9aa43c4bcc86dca53",
+      "issued_at": "2026-11-25T17:31:59.978913Z",
+      "expires_at": "2026-11-25T17:33:29.978913Z",
+      "signature": "AEGCq/ai7qJUv28IxEfqhmNHP16EwtXz/OpG2QQNg/bj/S5ZY5OFq44t1qFcqukWln7XxXb/e2/t1ctUcQ5TDg=="
+    },
+    "control": {
+      "conditions": [
+        "integer_parameter"
+      ],
+      "control_id": "SG-03-HARDLINKS",
+      "description": "Restringir cria\u00e7\u00e3o de hardlinks",
+      "desired": 1,
+      "editions": [
+        "free",
+        "paid"
+      ],
+      "family": "sysctl",
+      "module_id": "03",
+      "parameter": "fs.protected_hardlinks",
+      "privilege": "root_broker",
+      "rationale": "Restringe links para arquivos de outros usu\u00e1rios. Configura\u00e7\u00e3o persistente de sysctl, com backup e verifica\u00e7\u00e3o ap\u00f3s reinicializa\u00e7\u00e3o.",
+      "requires_backup": true,
+      "resource": "sysctl.fs.protected_hardlinks",
+      "reversible": true,
+      "risk": "low",
+      "schema_version": 1,
+      "scope": "persistent",
+      "supported_distributions": [
+        "ubuntu",
+        "debian",
+        "rocky"
+      ],
+      "supported_versions": {
+        "debian": [
+          "13"
+        ],
+        "rocky": [
+          "10.3"
+        ],
+        "ubuntu": [
+          "22.04",
+          "24.04"
+        ]
+      },
+      "version": "1.2.0"
+    },
+    "result": {
+      "value_before": 1,
+      "value_after": 0,
+      "backup": 0,
+      "phase": "restored",
+      "boot_id": "90eecd85-15ab-4ad8-9e09-00af07918223",
+      "transaction_boot": "90eecd85-15ab-4ad8-9e09-00af07918223",
+      "persistence": {
+        "owner_id": "0d5dbc8d-b4de-4dc8-8ec0-42f71cd219e7",
+        "owner_boot": "90eecd85-15ab-4ad8-9e09-00af07918223",
+        "file": "/etc/sysctl.d/zzzz-server-guardian-SG-03-HARDLINKS.conf",
+        "current_file_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "file_matches": false,
+        "original_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "installed_sha256": "658cf66227f2a8ec1684aab2f8d9d311b5cd8a8891e2f97ce4f94790135a5e22",
+        "verified_after_reboot": false,
+        "restoration_verified_after_reboot": false,
+        "configuration_restored": true,
+        "reboot_required": false,
+        "conflicts": []
+      },
+      "executor_build": "build-0b1611ea86a1dfd30b1907c255d07ea8e6d59ac6bd0848c4c5e54c56d87fe318",
+      "platform": {
+        "ID": "rocky",
+        "VERSION_ID": "10.3",
+        "PRETTY_NAME": "Rocky Linux 10.3 (Red Quartz)"
+      },
+      "applicable": true,
+      "boot_receipts": [],
+      "local_recoveries": []
+    },
+    "signature": "H+613kSkdG6IHhHTavFMjpS4Z27VKEeMnajD+U+aeakCMJil6ip6VdM2dGKj5oZ0s7XzskkXxnlElk6JdOYNAQ=="
+  },
+  {
+    "schema": "sg.controls.local-recovery.v1",
+    "server_id": "e3794452-28b7-4cc6-982e-c7d8b397a4a2",
+    "transaction_id": "3b919dfd-c57d-4591-bba6-49c30a00255e",
+    "control": null,
+    "parameter": "fs.protected_hardlinks",
+    "binding": null,
+    "actor_uid": 0,
+    "sudo_uid": "1000",
+    "legacy": true,
+    "time": "2026-11-25T17:32:07.883953+00:00",
+    "result": {
+      "value_before": 1,
+      "value_after": 0,
+      "phase": "restored",
+      "boot_id": "90eecd85-15ab-4ad8-9e09-00af07918223",
+      "transaction_boot": "90eecd85-15ab-4ad8-9e09-00af07918223",
+      "backup": 0
+    },
+    "signature": "l4jd06DQxBoo5LeDBGx9kO6XEAlZObLTkvfKirMjUH1nF0Exu475OfbulPSOzClcVWR+nL52KkViNEoQqP7iBw=="
+  }
+]

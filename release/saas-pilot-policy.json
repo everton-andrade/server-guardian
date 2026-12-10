@@ -1,0 +1,185 @@
+{
+  "schema": "sg.saas.pilot-policy.v1",
+  "implementation_status": "partial_local_cli",
+  "focus_profiles": [
+    "debian13-desktop",
+    "debian13-cli"
+  ],
+  "ubuntu_status": "paused_preserved",
+  "billing_model": "monthly_per_organization_with_machine_limit",
+  "trial_days": 14,
+  "payment_method": "manual_pix",
+  "grace_days": 7,
+  "report_retention_days": 30,
+  "free_local_installations": "unlimited",
+  "changes_must_not_undo_existing_protection": true,
+  "local_recovery_available_without_paid_subscription": true,
+  "offline_entitlement_update": "on_next_connection",
+  "rules": [
+    {
+      "id": "01",
+      "key": "limite",
+      "selected": "A",
+      "decision": "Bloquear novos cadastros pagos ao atingir o limite; oferecer mudança de plano."
+    },
+    {
+      "id": "02",
+      "key": "teste",
+      "selected": "A",
+      "decision": "14 dias sem cartão; retorno ao gratuito quando terminar."
+    },
+    {
+      "id": "03",
+      "key": "pagamento",
+      "selected": "A",
+      "decision": "Pix com confirmação manual pelo responsável do serviço."
+    },
+    {
+      "id": "04",
+      "key": "autorizacao",
+      "selected": "A",
+      "decision": "Autorizações de controles por grupo de máquinas."
+    },
+    {
+      "id": "05",
+      "key": "mudancas",
+      "selected": "A",
+      "decision": "Controle novo ou impacto alterado exige nova autorização."
+    },
+    {
+      "id": "06",
+      "key": "janela",
+      "selected": "A",
+      "decision": "Executar na janela definida pelo cliente."
+    },
+    {
+      "id": "07",
+      "key": "offline",
+      "selected": "A",
+      "decision": "Continuar rotinas locais previamente autorizadas e sincronizar depois."
+    },
+    {
+      "id": "08",
+      "key": "falha",
+      "selected": "A",
+      "decision": "Tentar rollback previsto, pausar o bloco afetado e avisar; tornar falha do rollback explícita."
+    },
+    {
+      "id": "09",
+      "key": "lotes",
+      "selected": "A",
+      "decision": "Começar por uma máquina de teste e avançar em pequenos lotes."
+    },
+    {
+      "id": "10",
+      "key": "atraso",
+      "selected": "A",
+      "decision": "Avisar durante sete dias de tolerância; depois retornar ao gratuito."
+    },
+    {
+      "id": "11",
+      "key": "contagem",
+      "selected": "A",
+      "decision": "Máquina cadastrada ocupa vaga mesmo desligada."
+    },
+    {
+      "id": "12",
+      "key": "substituicao",
+      "selected": "A",
+      "decision": "Transferir vaga revogando o vínculo antigo; manter históricos separados."
+    },
+    {
+      "id": "13",
+      "key": "clones",
+      "selected": "A",
+      "decision": "Clones precisam de identidade própria e outra vaga se ambos forem usados."
+    },
+    {
+      "id": "14",
+      "key": "reboot",
+      "selected": "A",
+      "decision": "Exigir autorização específica para reinício e janela própria."
+    },
+    {
+      "id": "15",
+      "key": "retencao",
+      "selected": "A",
+      "decision": "Guardar relatórios detalhados por 30 dias, com exportação."
+    },
+    {
+      "id": "16",
+      "key": "dados",
+      "selected": "A",
+      "decision": "Enviar inventário necessário, resultados, estados e evidências selecionadas; logs completos locais por padrão."
+    },
+    {
+      "id": "17",
+      "key": "plano_offline",
+      "selected": "A",
+      "decision": "Comunicar retorno ao gratuito na próxima conexão, sem desligar máquinas nem desfazer proteção."
+    },
+    {
+      "id": "18",
+      "key": "planos",
+      "selected": "A",
+      "decision": "Um plano pago no piloto, com limite combinado por cliente."
+    },
+    {
+      "id": "19",
+      "key": "canario",
+      "selected": "A",
+      "decision": "Cliente indica a máquina de teste de cada grupo."
+    },
+    {
+      "id": "20",
+      "key": "promocao",
+      "selected": "A",
+      "decision": "Avançar após verificações de saúde e período de observação configurado pelo cliente."
+    },
+    {
+      "id": "21",
+      "key": "fila",
+      "selected": "A",
+      "decision": "Solicitações têm prazo de validade; revalidar autorização, estado, plano e janela ao reconectar."
+    },
+    {
+      "id": "22",
+      "key": "updates",
+      "selected": "A",
+      "decision": "Correções compatíveis automáticas na janela autorizada; mudanças maiores exigem aprovação, com verificação e recuperação."
+    },
+    {
+      "id": "23",
+      "key": "usuarios",
+      "selected": "A",
+      "decision": "Administrador, operador e leitor."
+    },
+    {
+      "id": "24",
+      "key": "avisos",
+      "selected": "A",
+      "decision": "Painel e e-mail para falhas, indisponibilidade e cobrança."
+    }
+  ],
+  "required_configuration": [
+    "price_and_currency_per_customer",
+    "paid_machine_limit_per_customer",
+    "maintenance_timezone_and_windows",
+    "reboot_authorization_and_window",
+    "canary_machine_per_group",
+    "batch_size",
+    "health_checks_and_observation_period",
+    "operation_expiry",
+    "notification_contacts",
+    "email_provider_credentials"
+  ],
+  "deployment_status": "not_deployed",
+  "capacity_status": "not_measured",
+  "implementation_progress": {
+    "block_1_cli": "implemented_and_locally_validated_debian13_userland",
+    "gui": "not_started",
+    "network_saas": "not_deployed",
+    "billing": "not_implemented",
+    "physical_host_validation": "pending"
+  }
+}

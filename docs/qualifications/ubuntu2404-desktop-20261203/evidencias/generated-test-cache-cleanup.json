@@ -1,0 +1,9 @@
+{
+  "status": "removed_generated_failed_test_venv",
+  "logical_bytes": 13268628,
+  "files": 1010,
+  "inventory_sha256": "01b0e64564dab3ab235e125b88180f7ed6d62b122592cda30a3f2c2dabf6d71b",
+  "source_and_reports_preserved": true,
+  "scope": "Only the incomplete disposable Python environment from the recorded60s timeout; no installed Controller/Agent release or backup removed",
+  "trim": "/: 248.1 MiB (260202496 bytes) trimmed\n"
+}

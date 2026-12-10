@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "state_contract": "sg.saas.sqlite.v1",
+  "interface": "sg.saas.cli.v1",
+  "roles": [
+    "platform_admin",
+    "admin",
+    "operator",
+    "reader"
+  ],
+  "invariants": [
+    "Organization scope comes from authenticated database principal",
+    "No cross-organization access or self escalation",
+    "Password hashing reuses existing Controller KDF",
+    "Sessions revoked on role, password, active-state changes and local recovery",
+    "OS state owner is trusted; training UI binds loopback; no qualified public network deployment",
+    "Machine identities globally unique across organizations; single-use expiring invitation hashes",
+    "Monitoring only reads; approved schedules run as trusted OS state owner without customer session",
+    "No automatic retry of uncertain privileged application",
+    "All control planning, signatures, receipts and recovery delegated to existing Workflow",
+    "HTML and JSON exports are private static snapshots; no public network SaaS deployment",
+    "Diagnostic maintenance windows do not configure or prove enforcement of system timers",
+    "Listener policies require explicit administrator approval; unknown process/service coverage never proves conformity",
+    "Local diagnosis never elevates privileges, installs updates or changes network access",
+    "Fresh Agent SSH session is never proof of administrative or alternate console access",
+    "SSH context diagnostics do not modify daemon configuration or authorize SSH changes",
+    "Controller restore rehearsal never overwrites active state or claims recovery of external applications"
+  ],
+  "operations_contract": "sg.saas.operations.sqlite.v1",
+  "diagnostic_policy_contract": "sg.machine-diagnostic-policy.v1",
+  "training_contract": "sg.training.sqlite.v1"
+}

@@ -1,0 +1,44 @@
+{
+  "schema": "sg.training.update.acceptance.v1",
+  "status": "passed",
+  "baseline_revision": "4265a868fcd4e7a1ed5ec8a78ee4af7f5ffac958",
+  "product": {
+    "schema": "sg.product.v1",
+    "version": "0.4.0-dev.7",
+    "channel": "development",
+    "state_contract": "sg00-state-v1",
+    "authorization_contract": "sg.controls.runtime.v1",
+    "receipt_contract": "sg.controls.receipt.v1",
+    "catalog_version": "1.2.0",
+    "runtime_sha256": "2e18aabed60c48cf23dd718168b28f6f1c945954a02d627b0d15673f3a96cb8a",
+    "runtime_files": 558
+  },
+  "commands_executed": 11,
+  "checks": [
+    {
+      "name": "dev6_account_state_read_by_dev7",
+      "status": "passed"
+    },
+    {
+      "name": "additive_training_extension",
+      "status": "passed"
+    },
+    {
+      "name": "dev6_code_reads_original_accounts_after_extension",
+      "status": "passed"
+    },
+    {
+      "name": "dev7_resumes_without_duplicate",
+      "status": "passed"
+    },
+    {
+      "name": "private_message_preserved",
+      "status": "passed"
+    },
+    {
+      "name": "future_approved_run_preserved",
+      "status": "passed"
+    }
+  ],
+  "scope": "Real old/new CLI code in separate local processes against the same SQLite. No OS package installation, VM, root broker or active-state overwrite. Future work still needs native dev7 qualification."
+}

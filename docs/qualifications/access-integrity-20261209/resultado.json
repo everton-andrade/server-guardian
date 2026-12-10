@@ -1,0 +1,51 @@
+{
+  "schema": "sg.access-integrity.acceptance.v1",
+  "status": "implemented_local_validation_passed_native_access_reboot_pending",
+  "created": "2026-12-09T23:13:17.003620+00:00",
+  "product": {
+    "schema": "sg.product.v1",
+    "version": "0.4.0-dev.6",
+    "channel": "development",
+    "state_contract": "sg00-state-v1",
+    "authorization_contract": "sg.controls.runtime.v1",
+    "receipt_contract": "sg.controls.receipt.v1",
+    "catalog_version": "1.2.0",
+    "runtime_sha256": "68e1e42d8a78046d609ff6a795c87c85b2e15e50e28e468636087650cf621bba",
+    "runtime_files": 541
+  },
+  "checkout": {
+    "head": "5ded55b95731ce0d75884e19ab7dabf5198bfd14",
+    "code_fingerprint": "53e062080314fb24cc5950cb57d1ace76459a80571b3f665b28a42a97c9b356a",
+    "files": 712,
+    "scope": "Tracked/untracked non-ignored code, tests and configuration; excludes docs, evidence and generated state"
+  },
+  "tests": {
+    "full": {
+      "passed": 1878,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 3
+    },
+    "duration_seconds": 32.785,
+    "new_cases": 25,
+    "accounts_commands": 37,
+    "operations_commands": 29,
+    "operations_checks": 13
+  },
+  "local_observation": {
+    "os": "Debian 13 userland",
+    "ssh_status": "unavailable",
+    "access_status": "attention",
+    "integrity_status": "attention",
+    "journal_previous_boot_visible": null,
+    "scope": "Actual unprivileged local diagnostic; raw accounts, hosts and system file hashes excluded from public summary"
+  },
+  "limits": [
+    "No SSH or sudoers changes applied",
+    "Fresh Agent session does not prove administrative/console access",
+    "Restore rehearsal only covers local SaaS SQLite and operations workspaces",
+    "No OS reboot or external application restore",
+    "No VM created or started",
+    "No GitHub push in this implementation block"
+  ]
+}

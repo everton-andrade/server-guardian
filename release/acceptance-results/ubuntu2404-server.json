@@ -1,0 +1,93 @@
+{
+  "schema": "sg.acceptance.result.v1",
+  "profile": "ubuntu2404-server",
+  "native": true,
+  "status": "passed",
+  "runtime_sha256": "b8dca3227cec1aa9e253297a7449f804fa6cfff72e6773dd04d7328cd9c847d4",
+  "product_version": "0.4.0-dev.1",
+  "os_id": "ubuntu",
+  "version_id": "24.04",
+  "roles": [
+    "controller",
+    "agent"
+  ],
+  "controls": [
+    "SG-03-DMESG",
+    "SG-03-FIFOS",
+    "SG-03-HARDLINKS",
+    "SG-03-KPTR",
+    "SG-03-SUID-DUMPS"
+  ],
+  "boot_ids": [
+    "fa08268e-22b0-4539-a837-639d018534a3",
+    "5aff32e7-6272-4608-8aab-94a2c4651831",
+    "482470ff-0d6c-4ad6-9c24-d49760765dab",
+    "6c73ea59-ccdd-42c0-aacd-e1a2637aa4a3"
+  ],
+  "checks": {
+    "install": {
+      "status": "passed",
+      "evidence": "evidence/server/reports/install-completed.json",
+      "sha256": "246dbb600a74c8fa06c70ceadab4e6193f25f2a26ceadd43f3b8b76f937820e5"
+    },
+    "diagnosis": {
+      "status": "passed",
+      "evidence": "evidence/server/reports/diagnosis.json",
+      "sha256": "09a448e949d9b4652a3a16ec6bddfdd4fa951ee70bf60a2a52a9dde4e5c5ca59"
+    },
+    "apply": {
+      "status": "passed",
+      "evidence": "evidence/server/reports/cycle-apply.json",
+      "sha256": "81d27fa3ba943b4e4308eea5584e4e0b1baf2f9c050d2ad84762617aae4d85e7"
+    },
+    "persistence_after_reboot": {
+      "status": "passed",
+      "evidence": "evidence/server/reports/cycle-final.json",
+      "sha256": "b1f7be8854b6df98b0145bdb37801506b8e8494e47ad51fea8e667388afb95ee"
+    },
+    "rollback": {
+      "status": "passed",
+      "evidence": "evidence/server/reports/cycle-rollback.json",
+      "sha256": "6f400ffd11dde3d23f5294ae035df9b6fedc7e28c5352cee756bb9d8b11f8138"
+    },
+    "rollback_after_reboot": {
+      "status": "passed",
+      "evidence": "evidence/server/reports/cycle-restored.json",
+      "sha256": "482ffb7e80a2a9db12f24a3f5894a4f6f15801404a3969d6e36170a10c42dcae"
+    },
+    "program_update": {
+      "status": "passed",
+      "evidence": "evidence/server/reports/install-completed.json",
+      "sha256": "246dbb600a74c8fa06c70ceadab4e6193f25f2a26ceadd43f3b8b76f937820e5"
+    },
+    "program_rollback": {
+      "status": "passed",
+      "evidence": "evidence/server/reports/program-rollback-controller.json",
+      "sha256": "c68e8f0cd4add760b98d032773eac9cedec7e169d70df3b57b29cdbbd8bf1788"
+    },
+    "identity_preserved": {
+      "status": "passed",
+      "evidence": "evidence/server/reports/identities-preserved.json",
+      "sha256": "a0183890cb2600885c8cfc0a8ed017b62d47cc5afdec8a33e21df81941a9a912"
+    },
+    "replay_rejected": {
+      "status": "passed",
+      "evidence": "evidence/server/reports/authorization.json",
+      "sha256": "cde1fc6e45cc6ae0017403c2ee4b3a7be250969356501b4fcbe307dc2b54e9c6"
+    },
+    "signed_evidence": {
+      "status": "passed",
+      "evidence": "evidence/server/reports/authorization.json",
+      "sha256": "cde1fc6e45cc6ae0017403c2ee4b3a7be250969356501b4fcbe307dc2b54e9c6"
+    },
+    "api_postgresql": {
+      "status": "passed",
+      "evidence": "evidence/server/reports/cycle-completed.json",
+      "sha256": "07fa599cceac84b117994cd0b1c987696e34b1c49f32706e55e14828fd1179db"
+    }
+  },
+  "verified_broker_receipts": 35,
+  "api_sql_checks": 28,
+  "source_sha256": "2059186c6cd8402fa6fd5f66d806b49b701399852405dbb92d0696880a2e4259",
+  "scope": "Existing emulated cloud VM; bounded five-control and application lifecycle. Not a clean ISO, physical devices, independent attestation or CIS certification."
+}
