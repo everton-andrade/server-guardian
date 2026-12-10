@@ -59,7 +59,7 @@ def refresh(summaries=(),output=STATE):
     data=dict(schema='sg.dev-state.v1',version=product['version'],checkout=current,
               focus=['debian13-cli','debian13-desktop'],order='CLI, complete block validation, then GUI',
               ubuntu='VM images deleted at owner request; code and historical reports retained',
-              saas='Four-company holding; Systems and SaaS share Platform. Accounts/fleet CLI and local training web UI implemented; approved exercises, private capture and SMTP adapter. Public network deployment, external mail pilot and billing not qualified',
+              saas='Systems and SaaS share Platform. Response handles internal incident triage through Platform. Accounts/fleet CLI and local training web UI implemented; approved exercises, private capture and SMTP adapter. Public network deployment, external mail pilot and billing not qualified',
               tests=records,
               next_steps=['Read component context and actual affected files','Run curated tests; unknown impact falls back to full suite','Full regression before packaging; native acceptance only for applicable changes'],
               limitations=['State is a handoff index, not execution authorization','Historical qualification remains bound to its original runtime'])

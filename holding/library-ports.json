@@ -2,6 +2,30 @@
   "schema": "sg.holding.library-ports.v1",
   "ports": [
     {
+      "consumer": "response",
+      "provider": "platform",
+      "module": "companies.platform.api",
+      "symbol": "IncidentFleet"
+    },
+    {
+      "consumer": "response",
+      "provider": "platform",
+      "module": "companies.platform.api",
+      "symbol": "accounts"
+    },
+    {
+      "consumer": "response",
+      "provider": "platform",
+      "module": "companies.platform.api",
+      "symbol": "incident_session"
+    },
+    {
+      "consumer": "response",
+      "provider": "platform",
+      "module": "holding.cli",
+      "symbol": "company_main"
+    },
+    {
       "consumer": "audit",
       "provider": "platform",
       "module": "control_broker",

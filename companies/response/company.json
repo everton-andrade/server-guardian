@@ -1,0 +1,13 @@
+{
+  "schema": "sg.company.v1",
+  "id": "response",
+  "name": "Guardian Response",
+  "version": "0.1.0",
+  "api": "sg.company.response.v1",
+  "sectors": {"incidents": "implemented", "alerts": "implemented"},
+  "state_ownership": ["Private incident cases and operation history"],
+  "shared_contracts": ["Platform accounts and signed fleet diagnostics"],
+  "deployment": "Internal operator CLI on the Controller",
+  "documentation": "companies/response/README.md",
+  "test_battery": "response"
+}

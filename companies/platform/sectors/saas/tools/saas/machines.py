@@ -83,8 +83,8 @@ class Machines:
 
     @staticmethod
     def record(db,machine,reply,drift,now):
-        db.execute('INSERT INTO machine_observations(machine_id,request_id,at,inventory,response,drift) VALUES (?,?,?,?,?,?)',
-                   (machine,reply['request_id'],now,remote.encode(reply['result']['inventory']),remote.encode(reply),remote.encode(drift)))
+        return db.execute('INSERT INTO machine_observations(machine_id,request_id,at,inventory,response,drift) VALUES (?,?,?,?,?,?)',
+                   (machine,reply['request_id'],now,remote.encode(reply['result']['inventory']),remote.encode(reply),remote.encode(drift))).lastrowid
 
     def collect(self,token,organization,machine):
         with self.service._operation(token,'machine_collect') as (db,actor):
@@ -99,9 +99,9 @@ class Machines:
         with self.service._operation(token,'machine_collect_commit') as (db,actor):
             row=self.row(db,actor,organization,machine,True);now=self.service.auth.clock()
             drift=self.drift(json.loads(row['baseline']),reply['result']['inventory'])
-            self.record(db,machine,reply,drift,now)
+            observation_id = self.record(db,machine,reply,drift,now)
             db.execute('UPDATE machines SET last_verified=?,last_attempt=?,last_error=NULL WHERE id=?',(now,now,machine))
-            return dict(id=machine,status='attention' if drift else 'current',changes=list(drift))
+            return dict(id=machine,status='attention' if drift else 'current',changes=list(drift),observation_id=observation_id)
 
     def accept_baseline(self,token,organization,machine,observation):
         if type(observation) is not int or observation<1:raise SaaSError('invalid_input','Use o ID inteiro positivo da observação revisada.')

@@ -1,4 +1,4 @@
-"""Contracts and behavioral compatibility of the four-company monorepo."""
+"""Contracts and behavioral compatibility of the holding."""
 import hashlib
 import importlib
 import inspect
@@ -14,7 +14,7 @@ from holding.boundaries import check
 from holding.package import package
 
 
-def test_exactly_four_companies_and_complete_ownership():
+def test_registered_companies_and_complete_ownership():
     report=inventory()
     assert [company['id'] for company in report['companies']]==list(COMPANIES)
     assert report['status']=='passed' and not report['unassigned_files']

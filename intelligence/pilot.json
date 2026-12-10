@@ -265,6 +265,26 @@
       ],
       "validation": "HTTP e navegador headless em dados sintéticos. Origem pública de proxy é testada como contrato local; TLS externo e serviço SaaS público não implantados."
     },
+    "incident-response": {
+      "contract": "companies/response/company.json",
+      "purpose": "Atendimento interno por caso, com triagem assinada e acompanhamento de alertas via Platform.",
+      "sources": [
+        "companies/response/api.py",
+        "companies/response/sectors/incidents/cli.py",
+        "companies/response/sectors/incidents/service.py",
+        "companies/response/sectors/incidents/store.py",
+        "companies/platform/api.py"
+      ],
+      "tests": [
+        "tests/response/test_incidents.py",
+        "tests/test_holding_architecture.py"
+      ],
+      "guides": [
+        "companies/response/README.md"
+      ],
+      "depends_on": [],
+      "validation": "Testar sessão, isolamento de organização, equipe, expiração e referência de evidência antes do piloto."
+    },
     "commerce-billing": {
       "contract": "intelligence/commerce-contract.json",
       "purpose": "Cobrança e fiscal apenas em simulação autenticada; ativação real bloqueada",

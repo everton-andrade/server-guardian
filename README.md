@@ -28,6 +28,10 @@ python3 guardian-training-demo.py --output "$HOME/guardian-treinamento-demo-001"
 
 Abra `http://127.0.0.1:8777` no mesmo PC. As credenciais aleatórias ficam no arquivo privado indicado pelo comando. O laboratório não aplica hardening nem envia mensagens externas.
 
+## Resposta a incidentes
+
+A [Guardian Response](companies/response/README.md) oferece uma CLI interna para abrir casos, coletar diagnóstico em Agents cadastrados e registrar contenção e recuperação.
+
 ## Diagnóstico rápido, sem cadastro
 
 Na pasta do projeto, execute:

@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
-COMPANIES=('platform','labs','audit','commerce')
+COMPANIES=('platform','labs','audit','commerce','response')
 
 
 @lru_cache(maxsize=8)

@@ -555,7 +555,7 @@ Contrato atual:
 | companies/platform/sectors/saas/tools/saas/cli_operations.py | 34925a2ba7e1973bb4b5178d2919c83d0bf8be121b9937d8046296caf4b47d91 |
 | tests/saas/test_cli.py | f017cca90562bc2cde481a8e3dc38881eed77648c6eefec7c36d5c99f820119f |
 | lab/saas_cli_acceptance.py | 036cd9453e15eb16fcee46f9ff0bea99db85f437f427f8a1a57cede82586f5ec |
-| companies/platform/sectors/saas/tools/saas/machines.py | 08fdc7cc869287c178c0394a64a78f0759810b51c9de9adbc0a0c477b923256c |
+| companies/platform/sectors/saas/tools/saas/machines.py | cb2fe8a7a4d75f8121b4faa8d57ae2720f9c8d2ab59247ec8fdd737a95ff6073 |
 | companies/platform/sectors/saas/tools/saas/remote_adapter.py | e819cff4e4ef99509d495f34510953705815e0063763f000ea487d31cf281d6e |
 | companies/platform/sectors/saas/tools/saas/rollouts.py | 60ff4a049c3c3c3edb8e7c9dc6531462827427e2e4ea7aa9c0a79af6b3162220 |
 | companies/platform/sectors/saas/tools/saas/reports.py | ad590adadd236ba9eeb4d78b3b01626d1d80e0fe73dd963b3d0bf664787256bb |
@@ -636,9 +636,9 @@ Contrato atual:
 | guardian-dev.py | 265bfd7d3e1f5f1e4d72cfe577abfd86935cf77d17a37d642cb961edef5dcceb |
 | guardian-test.py | d15d86a70266bfeaf1798e75870734cf62db03352ab046c3a52ce2aa8081ea9b |
 | companies/platform/sectors/control_plane/tools/project_intelligence.py | fe30c1ca681abce6385485cfb732721ac0ceca99647d47e6916f49dac44c1cf0 |
-| tools/test_runner.py | 3a9523b93271304f0070ab077d81dfcf4455c69332e4b880094a2ec5152280d7 |
+| tools/test_runner.py | f3b7fafdf4a262375bc22ee6062d4d423d3d24eb2662c804ab9bbb17382eaa76 |
 | companies/platform/sectors/control_plane/tools/saas_checks.py | ce6acc3b7c37f45392f203660cda9cd8ef31caf11c790ec8ae2e16df2c819b14 |
-| companies/platform/sectors/control_plane/tools/dev_state.py | b5d1d3ff62157881732ae2a0e19742f53d78a97d3d80e288c2cfecbb0b174baa |
+| companies/platform/sectors/control_plane/tools/dev_state.py | 1189522a75845e35a5db13eba972ee1d974e78de2d275d936a6c0c062278431e |
 | companies/platform/sectors/control_plane/tools/context_metrics.py | e9a8eed6f6936c55b21b268dddc655768cdb3c1da6cc62baf9c3ff539c317f97 |
 | tests/test_dev_optimization.py | 32a4bb03f97b9c63ae7c3db3490711bac523e3ddb4870a5ade64861a8d85d6ca |
 | tests/test_test_runner.py | ddc10ff2860db6111b86e85fa44432810d8c181a7eb7ffa3202726a175be329c |
@@ -696,7 +696,7 @@ Contrato atual:
 | tests/saas/test_authentication.py | ca2f7b832ae5b42bc2511407e528c0fe50257bccef653986cdbac2324b80416c |
 | tests/test_controller_auth.py | 2c5d86c9677dad55783d8e66a6a77260109d9d83f67e9b1db82dbf93466a97d3 |
 | docs/saas/CLI.md | ab51a489d671acf28c80bcc1581ee4d4d2167a4c6e1e224f9d13f1d86af44d11 |
-| companies/platform/sectors/saas/tools/saas/machines.py | 08fdc7cc869287c178c0394a64a78f0759810b51c9de9adbc0a0c477b923256c |
+| companies/platform/sectors/saas/tools/saas/machines.py | cb2fe8a7a4d75f8121b4faa8d57ae2720f9c8d2ab59247ec8fdd737a95ff6073 |
 | companies/platform/sectors/saas/tools/saas/remote_adapter.py | e819cff4e4ef99509d495f34510953705815e0063763f000ea487d31cf281d6e |
 | companies/platform/sectors/saas/tools/saas/rollouts.py | 60ff4a049c3c3c3edb8e7c9dc6531462827427e2e4ea7aa9c0a79af6b3162220 |
 | companies/platform/sectors/saas/tools/saas/reports.py | ad590adadd236ba9eeb4d78b3b01626d1d80e0fe73dd963b3d0bf664787256bb |
@@ -888,6 +888,49 @@ Contrato atual:
 | tests/saas/training/test_web.py | 27d6f019baf7d2c86f53bb6b9cebbfef4b616046256a1c2a57bf8f5f6198dddb |
 | tests/saas/training/test_demo.py | 727620e44eb9fb1ee9de1ecc72bcb385ff5ecafeb9c0c6869fe2de0bbc50b0aa |
 | lab/training_browser_acceptance.py | a8b9c3dfb48e5d59146f6ede92c7ef774e85cea1582603aebab1d70655b47603 |
+
+## incident-response
+
+Atendimento interno por caso, com triagem assinada e acompanhamento de alertas via Platform.
+
+Testar sessão, isolamento de organização, equipe, expiração e referência de evidência antes do piloto.
+
+Contrato atual:
+
+```json
+{
+  "schema": "sg.company.v1",
+  "id": "response",
+  "name": "Guardian Response",
+  "version": "0.1.0",
+  "api": "sg.company.response.v1",
+  "sectors": {
+    "incidents": "implemented",
+    "alerts": "implemented"
+  },
+  "state_ownership": [
+    "Private incident cases and operation history"
+  ],
+  "shared_contracts": [
+    "Platform accounts and signed fleet diagnostics"
+  ],
+  "deployment": "Internal operator CLI on the Controller",
+  "documentation": "companies/response/README.md",
+  "test_battery": "response"
+}
+```
+
+| Arquivo | SHA-256 |
+|---|---|
+| companies/response/company.json | b48922c611b5fc4901740b5307177ee65e44bee6310bb223b4339ceed57a9cd0 |
+| companies/response/api.py | 67e09ddb2bc4063f903029201c5a49acf27ebe3ba02943a923457f1d18407565 |
+| companies/response/sectors/incidents/cli.py | 492943d002d66c1ece7f02ecc2614ff16e43b0fd444b12d2cfed15ca3d256592 |
+| companies/response/sectors/incidents/service.py | 8f535079287159f26d1be8006e9c6c821b9532d8712ad7d6207a87e5376ddaf0 |
+| companies/response/sectors/incidents/store.py | 8a95bbbb7bfc715d8fe64290bde584b118ac426cc83dcffb4d6dde049abe2b37 |
+| companies/platform/api.py | 9b0badf217c6ef5e1346407078aab4b43357801b1203ac61ce536e2898696595 |
+| tests/response/test_incidents.py | c0ab95bde1bcb6749f3915e7e5539fbf6ae06b9396a8aa6ce43877daa0c48ac0 |
+| tests/test_holding_architecture.py | 8a8e8ecbe0c23cab0ba6cabe10fe12e7641268fa01dd385f3aeef4fa59274ac5 |
+| companies/response/README.md | a4c57c923ed6c2b351f8d282f8b06c343222b46728ab4784467fe1464bef702a |
 
 ## commerce-billing
 

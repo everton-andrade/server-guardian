@@ -1,6 +1,6 @@
 # Server Guardian — quatro empresas no mesmo monorepo
 
-A holding reúne quatro empresas. **Systems e SaaS pertencem à mesma empresa, Guardian Platform.** Os setores têm contratos e responsabilidades próprios, sem exigir quatro servidores ou quatro VMs. O foco de sistema continua Debian 13 CLI e GUI; Ubuntu permanece pausado.
+A dev.8 organizou a holding em quatro empresas. A [Guardian Response](../companies/response/README.md) acrescenta uma quinta empresa para atendimento interno de incidentes, com estado próprio e coleta de triagem pela Platform. **Systems e SaaS pertencem à mesma empresa, Guardian Platform.** Os setores têm contratos e responsabilidades próprios, sem exigir quatro servidores ou quatro VMs. O foco de sistema continua Debian 13 CLI e GUI; Ubuntu permanece pausado.
 
 | Empresa | Setores e responsabilidade |
 |---|---|

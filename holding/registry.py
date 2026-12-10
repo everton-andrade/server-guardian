@@ -1,4 +1,4 @@
-"""Four business units, complete source ownership and explicit legacy capsules."""
+"""Business units, complete source ownership and explicit legacy capsules."""
 import hashlib
 import json
 from pathlib import Path
@@ -35,6 +35,7 @@ def owner(path,root=ROOT):
     if name.startswith('modules/module_08/'):return 'commerce'
     if name.startswith(('modules/module_02/','modules/module_07/','docs/qualifications/','hardening/evidencias/','hardening/testes-frota/')):return 'audit'
     if name.startswith(('lab/','docs/lab/')) or name in ('Vagrantfile','lab.sh'):return 'labs'
+    if name.startswith('tests/response/'):return 'response'
     if name.startswith('tests/saas/'):return 'platform'
     if name.startswith(('tests/','.github/')):return 'audit'
     if parts[0] in ('holding','tools','modules','controls','blocks','hardening','platforms','provisioning','sg-module00-controller-agent-v0.1','intelligence','release','docs'):return 'platform'

@@ -32,6 +32,7 @@ ROUTES = {
 
 
 BATTERIES = {
+    'response': ['tests/response','tests/test_holding_architecture.py'],
     'platform': ['tests/saas','tests/test_control_plans.py','tests/test_persistent_sysctl.py','tests/test_holding_architecture.py'],
     'labs': ['tests/test_replicas.py','tests/test_fresh_acceptance_guards.py','tests/test_isolated_lab_guards.py','tests/test_desktop_lab.py','tests/test_holding_architecture.py'],
     'audit': ['modules/module_02/tests','modules/module_07/tests','tests/test_holding_architecture.py'],

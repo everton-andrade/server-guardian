@@ -8,6 +8,7 @@ from .layout import ROOT,COMPANIES
 from .registry import company,inspect
 
 ROUTES={
+    'response':{'web':['-m','companies.response.sectors.incidents.web'],'incidents':['-m','companies.response.sectors.incidents.cli']},
     'platform':{'saas':['guardian-saas.py'],'hardening':['guardian-ops.py'],'diagnose':['guardian-diagnostics.py'],'version':['guardian-version.py']},
     'labs':{'manage':['lab/manage.py'],'replica':['-m','companies.labs.sectors.replicas.cli']},
     'audit':{'diagnose':['guardian-diagnostics.py'],'qualification':['lab/verify_parity.py']},
@@ -16,7 +17,7 @@ ROUTES={
 
 
 def main(argv=None):
-    parser=argparse.ArgumentParser(description='Server Guardian: quatro empresas, contratos e comandos compatíveis.')
+    parser=argparse.ArgumentParser(description='Server Guardian: empresas, contratos e comandos compatíveis.')
     commands=parser.add_subparsers(dest='command',required=True)
     commands.add_parser('inventory');commands.add_parser('check')
     show=commands.add_parser('company');show.add_argument('id',choices=COMPANIES)
