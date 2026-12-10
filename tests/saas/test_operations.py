@@ -259,7 +259,7 @@ def test_real_workflow_bridge_uses_signed_receipts_and_preserves_peer_during_rec
     controller_doc=json.loads((Path(f.specs[0]['controller_state'])/'identity.json').read_text())
     for i,spec in enumerate(f.specs[:2]):
         (Path(spec['agent_public']).parent/'controller.json').write_text(json.dumps(controller_doc))
-        root=f.tmp/('broker-'+str(i));root.mkdir(mode=0o700);(root/'etc/sysctl.d').mkdir(parents=True)
+        root=f.tmp/('broker-'+str(i));root.mkdir(mode=0o700);(root/'etc/sysctl.d').mkdir(parents=True, mode=0o755)
         initialize_key(root,require_root=False);pin=dict(public_identity(root,require_root=False),server_id=str(uuid4()))
         Path(spec['broker_pin']).write_text(json.dumps(pin));roots[pin['server_id']]=root;values[pin['server_id']]=0;boots[pin['server_id']]='boot-1'
     monkeypatch.setattr(security,'collect',lambda:dict(hostname='synthetic',distribution='debian',version='13'))

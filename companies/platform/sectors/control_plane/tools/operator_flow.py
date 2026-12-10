@@ -124,11 +124,17 @@ class Workflow:
         return dict(status="audited", report=str(self.root / "audit.json"))
 
     def plan(self, control):
+        from companies.platform.sectors.standards.execution import before_plan, bind
+        before_plan(self.root, control)
         # Audit immediately before planning; never accept an old cached success.
         self.audit()
-        return create_plan(self.group, self.journal, control, self.root / "plan.json")
+        plan = create_plan(self.group, self.journal, control, self.root / "plan.json")
+        bind(self.root, control)
+        return plan
 
-    def apply(self, approval):
+    def apply(self, approval, *, policy_approval=None):
+        from companies.platform.sectors.standards.execution import guard_apply
+        guard_apply(self.root, approval, policy_approval)
         plan = json.loads((self.root / "plan.json").read_text())
         if approval != plan["plan_hash"]:
             raise ValueError("Approval must match the current plan hash")
@@ -221,6 +227,7 @@ def main():
     plan.add_argument("control")
     apply = sub.add_parser("aplicar")
     apply.add_argument("--approve", required=True)
+    apply.add_argument("--policy-approve")
     sub.add_parser("verificar")
     recovery = sub.add_parser("recuperar")
     recovery.add_argument("--confirm", action="store_true")
@@ -240,7 +247,7 @@ def main():
         elif args.action == "planejar":
             result = flow.plan(args.control)
         elif args.action == "aplicar":
-            result = flow.apply(args.approve)
+            result = flow.apply(args.approve, policy_approval=args.policy_approve)
         elif args.action == "verificar":
             result = flow.verify()
         elif args.action == "recuperar":

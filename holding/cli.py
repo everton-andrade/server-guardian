@@ -9,9 +9,9 @@ from .registry import company,inspect
 
 ROUTES={
     'response':{'web':['-m','companies.response.sectors.incidents.web'],'incidents':['-m','companies.response.sectors.incidents.cli']},
-    'platform':{'saas':['guardian-saas.py'],'hardening':['guardian-ops.py'],'diagnose':['guardian-diagnostics.py'],'version':['guardian-version.py']},
-    'labs':{'manage':['lab/manage.py'],'replica':['-m','companies.labs.sectors.replicas.cli']},
-    'audit':{'diagnose':['guardian-diagnostics.py'],'qualification':['lab/verify_parity.py']},
+    'platform':{'standards':['guardian-standards.py'],'saas':['guardian-saas.py'],'hardening':['guardian-ops.py'],'diagnose':['guardian-diagnostics.py'],'version':['guardian-version.py']},
+    'labs':{'scenario':['-m','companies.labs.sectors.scenario.cli'],'data':['-m','companies.labs.sectors.synthetic.cli'],'manage':['lab/manage.py'],'replica':['-m','companies.labs.sectors.replicas.cli']},
+    'audit':{'profiles':['guardian-profiles.py'],'security':['-m','companies.audit.sectors.debian_security.cli'],'diagnose':['guardian-diagnostics.py'],'qualification':['lab/verify_parity.py']},
     'commerce':{'distribution':['-m','modules.module_08.distribution.cli'],'billing':['-m','companies.commerce.sectors.billing.cli']},
 }
 

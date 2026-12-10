@@ -7,7 +7,8 @@
   "sectors": {
     "diagnostics": "implemented",
     "evidence": "implemented",
-    "assurance": "implemented"
+    "assurance": "implemented",
+    "compliance_profiles": "ordered_partial_reviews_with_alerts_no_certification"
   },
   "state_ownership": [
     "Private reports and evidence exports"

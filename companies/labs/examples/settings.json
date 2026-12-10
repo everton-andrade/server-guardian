@@ -1,0 +1,17 @@
+{
+  "schema": "sg.lab.settings.v1",
+  "os": {
+    "id": "debian",
+    "major": 13
+  },
+  "applications": [
+    {
+      "kind": "database",
+      "major": 17
+    },
+    {
+      "kind": "web",
+      "major": 2
+    }
+  ]
+}

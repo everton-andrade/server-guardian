@@ -19,6 +19,7 @@ def test_impact_propagates_and_unknown_is_explicit():
     assert pilot.impact("tools/application_probe.py")["affected"] == [
         "SG-03-KPTR",
         "api-check",
+        "standards-policy",
     ]
     assert pilot.impact("nonexistent.py")["coverage"] == "unmapped"
 

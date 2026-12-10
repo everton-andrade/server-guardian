@@ -1,0 +1,121 @@
+{
+  "schema": "sg.lab.scenario.qualification.v1",
+  "status": "local_block_passed",
+  "product": {
+    "schema": "sg.product.v1",
+    "version": "0.4.0-dev.11",
+    "channel": "development",
+    "state_contract": "sg00-state-v1",
+    "authorization_contract": "sg.controls.runtime.v1",
+    "receipt_contract": "sg.controls.receipt.v1",
+    "catalog_version": "1.2.0",
+    "runtime_sha256": "0a49735da363a7ccb42525cffd3b24f1a23ac9bcefa334020e9d72e5779a22d1",
+    "runtime_files": 924
+  },
+  "regression": {
+    "passed": 2038,
+    "failed": 0,
+    "skipped": 3
+  },
+  "labs_increment": {
+    "passed": 160,
+    "failed": 0
+  },
+  "functional": {
+    "schema": "sg.lab.scenario.acceptance.v1",
+    "status": "passed",
+    "product": {
+      "schema": "sg.product.v1",
+      "version": "0.4.0-dev.11",
+      "channel": "development",
+      "state_contract": "sg00-state-v1",
+      "authorization_contract": "sg.controls.runtime.v1",
+      "receipt_contract": "sg.controls.receipt.v1",
+      "catalog_version": "1.2.0",
+      "runtime_sha256": "0a49735da363a7ccb42525cffd3b24f1a23ac9bcefa334020e9d72e5779a22d1",
+      "runtime_files": 924
+    },
+    "python": "3.13",
+    "sectors": 14,
+    "commands": 78,
+    "checks": [
+      "banking_requires_local_approval_and_generates",
+      "banking_sqlite_reopen_and_rollback",
+      "commerce_requires_local_approval_and_generates",
+      "commerce_sqlite_reopen_and_rollback",
+      "industry_requires_local_approval_and_generates",
+      "industry_sqlite_reopen_and_rollback",
+      "public_requires_local_approval_and_generates",
+      "public_sqlite_reopen_and_rollback",
+      "logistics_requires_local_approval_and_generates",
+      "logistics_sqlite_reopen_and_rollback",
+      "ecommerce_requires_local_approval_and_generates",
+      "ecommerce_sqlite_reopen_and_rollback",
+      "services_requires_local_approval_and_generates",
+      "services_sqlite_reopen_and_rollback",
+      "agro_requires_local_approval_and_generates",
+      "agro_sqlite_reopen_and_rollback",
+      "healthcare_requires_local_approval_and_generates",
+      "healthcare_sqlite_reopen_and_rollback",
+      "education_requires_local_approval_and_generates",
+      "education_sqlite_reopen_and_rollback",
+      "insurance_requires_local_approval_and_generates",
+      "insurance_sqlite_reopen_and_rollback",
+      "construction_requires_local_approval_and_generates",
+      "construction_sqlite_reopen_and_rollback",
+      "utilities_requires_local_approval_and_generates",
+      "utilities_sqlite_reopen_and_rollback",
+      "nonprofit_requires_local_approval_and_generates",
+      "nonprofit_sqlite_reopen_and_rollback",
+      "real_wizard_sqlite_metadata_only",
+      "source_unchanged",
+      "source_rows_and_defaults_absent_from_profile_and_logs",
+      "export_requires_separate_consent",
+      "export_drops_identifiers_paths_and_values",
+      "openapi_examples_servers_and_credentials_discarded",
+      "allowlisted_operator_settings"
+    ],
+    "source_records_read": false,
+    "external_transmission": false,
+    "scope": "Real CLI subprocesses, interactive wizard with explicit confirmations, selected SQLite metadata, primitive OpenAPI, settings, synthetic SQLite/CSV/JSON, local anonymous file export, real isolated SQLite backup/reopen/rollback. No client database connection, production source, remote database writes, network upload, OS hardening or reboot."
+  },
+  "sources": [
+    "manual sector template",
+    "explicit selected SQLite metadata",
+    "selected primitive OpenAPI 3 JSON models",
+    "allowlisted local settings JSON"
+  ],
+  "sectors": [
+    "banking",
+    "commerce",
+    "industry",
+    "public",
+    "logistics",
+    "ecommerce",
+    "services",
+    "agro",
+    "healthcare",
+    "education",
+    "insurance",
+    "construction",
+    "utilities",
+    "nonprofit"
+  ],
+  "consent": {
+    "collection": "COLETAR or explicit --read-schema",
+    "generation": "GERAR, exact draft hash, local files only",
+    "export": "EXPORTAR, exact anonymous payload hash, chosen local file only",
+    "transport": "not implemented; disabled"
+  },
+  "limitations": [
+    "No remote database collector/writer/uploader exists in this assistant.",
+    "No source customer rows/counts, defaults, triggers, CHECK expressions or OpenAPI samples/servers retained.",
+    "Local schema identifiers remain in private draft/review/structural fixture; the optional reduced export removes original names/paths/rows. Relationships may still reveal application characteristics.",
+    "Structural fixture and sector dataset are distinct. No automatic semantic mapping or promise of customer application compatibility.",
+    "Structural synthetic SQLite checks values/keys but does not install original FK/CHECK/default/trigger/unique DDL.",
+    "No actual customer database, production data, bank, fiscal platform, OS hardening, VM boot or reboot tested.",
+    "Prism/AMLSim existing adapters retained; Java simulation is not newly qualified by this block.",
+    "Local consent records trust the OS account; they are not signed broker authorization or SaaS authentication.",
+    "No commit/push in this implementation."
+  ]
+}

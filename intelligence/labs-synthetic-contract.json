@@ -1,0 +1,43 @@
+{
+  "schema": "sg.lab.synthetic.contract.v1",
+  "profiles": [
+    "banking",
+    "commerce",
+    "industry",
+    "public",
+    "logistics",
+    "ecommerce",
+    "services",
+    "agro",
+    "healthcare",
+    "education",
+    "insurance",
+    "construction",
+    "utilities",
+    "nonprofit"
+  ],
+  "input": "company,sector,records,seed; no customer database import or executable expressions",
+  "exports": [
+    "JSON",
+    "CSV",
+    "SQLite",
+    "OpenAPI static examples"
+  ],
+  "invariants": [
+    "Company-scoped identifiers and reserved .test email addresses",
+    "Integer cents and quantities",
+    "References resolve inside the same dataset",
+    "Transfers balance and conserve money",
+    "Sales totals match lines and stock",
+    "Production consumes declared material quantities",
+    "Public paid <= liquidated <= committed <= budget",
+    "Private output outside source; preserve existing datasets"
+  ],
+  "external_tools": "Faker 40.69.0; Prism 5.14.2 loopback; IBM/AMLSim pinned Python graph in isolated dependencies",
+  "limits": [
+    "Prism examples are static and capped at 25 records per table; no authentication or stateful business API",
+    "SQLite rollback is local isolated rehearsal, not OS reboot or customer recovery qualification",
+    "AMLSim graph edges are topology; Java event simulation and AML detection not qualified",
+    "Synthetic data and local hashes do not constitute signed security evidence or fiscal/banking validity"
+  ]
+}

@@ -131,3 +131,15 @@ def incident_session(path):
         return read_session(path.absolute())
     except SaaSError as exc:
         raise PermissionError('Arquivo de sessão da Platform inválido.') from exc
+
+
+def host_diagnostics(policy=None,ssh_context=None):
+    """Read-only diagnostics port; existing policy/SSH validators stay authoritative."""
+    from tools.saas.local_diagnostics import document
+    if policy is not None:
+        from tools.saas.diagnostic_policy import validate
+        policy=validate(policy)
+    if ssh_context is not None:
+        from sg00.access_diagnostics import validate_context
+        ssh_context=validate_context(ssh_context)
+    return document(policy,ssh_context)

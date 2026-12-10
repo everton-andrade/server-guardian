@@ -19,3 +19,18 @@ def replica_plan(profile,**approvals):
 def prepare_replica(profile,base,base_sha256,output,**options):
     from .sectors.replicas.builder import prepare
     return prepare(profile,base,base_sha256,output,**options)
+
+
+def synthetic_data(profile):
+    from .sectors.synthetic.generate import generate
+    return generate(profile)
+
+
+def validate_synthetic_data(data):
+    from .sectors.synthetic.validate import validate
+    return validate(data)
+
+
+def prepare_scenario(profile,source,directory):
+    from .sectors.scenario.service import prepare
+    return prepare(profile,source,directory)

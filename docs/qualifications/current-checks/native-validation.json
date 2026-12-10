@@ -1,0 +1,413 @@
+{
+  "schema": "sg.native.validation.v1",
+  "version": "0.4.0-dev.15",
+  "runtime": {
+    "schema": "sg.product.v1",
+    "version": "0.4.0-dev.15",
+    "channel": "development",
+    "state_contract": "sg00-state-v1",
+    "authorization_contract": "sg.controls.runtime.v1",
+    "receipt_contract": "sg.controls.receipt.v1",
+    "catalog_version": "1.2.0",
+    "runtime_sha256": "181fe354cff684a1586c49123d6b2a8829785ead438b22cec75821ee858c3027",
+    "runtime_files": 954
+  },
+  "scope": "Software suites executed from source in test virtualenvs on owned Debian guests; actual VM reboot and Xfce/X11/report display observed separately. Not complete installed broker or normative profile qualification.",
+  "system_changes": "Lab OS packages, GUI/kernel boot selection and test fixtures only; no Guardian hardening control applied",
+  "native_hardening_rollback_tested": false,
+  "certified": false,
+  "git_mutations": false,
+  "host": {
+    "counts": {
+      "passed": 2084,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 3
+    },
+    "summary_scope": "Local pytest only; never replaces release, VM or reboot acceptance"
+  },
+  "guests": {
+    "cli": {
+      "os": {
+        "id": "debian",
+        "version": "13"
+      },
+      "kernel": "6.12.118+deb13-cloud-amd64",
+      "machine_id_sha256": "61b64ef2677b01a88b8c70b862b76a60bbcf3cb79a401ca923e09ec084b7aa62",
+      "ssh_key_material_sha256": "e2f9f55f4cdc70924a8e7c7be8100a23b88869dd09d530a053a080f02e7018e7",
+      "fresh_from_verified_cloud_image": true,
+      "reboot": {
+        "before": "751cd3d3-7db8-4788-bb74-bf854d8ebae9",
+        "after": "bc84159f-7ba5-4bf4-87a9-8a4503c5f89f",
+        "kernel": "6.12.118+deb13-cloud-amd64"
+      },
+      "phases": {
+        "before": {
+          "quick": {
+            "status": "passed",
+            "batteries": [
+              {
+                "battery": "quick",
+                "counts": {
+                  "passed": 68,
+                  "failed": 0,
+                  "errors": 0,
+                  "skipped": 0
+                },
+                "seconds": 11.664,
+                "code_matches_final": false
+              }
+            ]
+          },
+          "blocks": {
+            "status": "passed",
+            "batteries": [
+              {
+                "battery": "standards",
+                "counts": {
+                  "passed": 55,
+                  "failed": 0,
+                  "errors": 0,
+                  "skipped": 0
+                },
+                "seconds": 11.281,
+                "code_matches_final": false
+              },
+              {
+                "battery": "compliance",
+                "counts": {
+                  "passed": 45,
+                  "failed": 0,
+                  "errors": 0,
+                  "skipped": 0
+                },
+                "seconds": 8.502,
+                "code_matches_final": false
+              },
+              {
+                "battery": "audit",
+                "counts": {
+                  "passed": 379,
+                  "failed": 0,
+                  "errors": 0,
+                  "skipped": 0
+                },
+                "seconds": 61.278,
+                "code_matches_final": false
+              },
+              {
+                "battery": "persistence",
+                "counts": {
+                  "passed": 37,
+                  "failed": 0,
+                  "errors": 0,
+                  "skipped": 0
+                },
+                "seconds": 14.318,
+                "code_matches_final": false
+              }
+            ]
+          },
+          "intense": {
+            "status": "initial_failure_corrected_by_targeted_regression",
+            "initial": {
+              "passed": 2075,
+              "failed": 1,
+              "errors": 9,
+              "skipped": 2
+            },
+            "cause": "Fixtures created group-writable sysctl.d under umask0002; production guard correctly denied",
+            "targeted_corrected_with_guards": {
+              "passed": 44,
+              "failed": 0,
+              "errors": 0
+            }
+          }
+        },
+        "after": {
+          "quick": {
+            "status": "passed",
+            "batteries": [
+              {
+                "battery": "quick",
+                "counts": {
+                  "passed": 68,
+                  "failed": 0,
+                  "errors": 0,
+                  "skipped": 0
+                },
+                "seconds": 11.925,
+                "code_matches_final": true
+              }
+            ]
+          },
+          "blocks": {
+            "status": "passed",
+            "batteries": [
+              {
+                "battery": "standards",
+                "counts": {
+                  "passed": 55,
+                  "failed": 0,
+                  "errors": 0,
+                  "skipped": 0
+                },
+                "seconds": 8.085,
+                "code_matches_final": true
+              },
+              {
+                "battery": "compliance",
+                "counts": {
+                  "passed": 45,
+                  "failed": 0,
+                  "errors": 0,
+                  "skipped": 0
+                },
+                "seconds": 5.439,
+                "code_matches_final": true
+              },
+              {
+                "battery": "audit",
+                "counts": {
+                  "passed": 379,
+                  "failed": 0,
+                  "errors": 0,
+                  "skipped": 0
+                },
+                "seconds": 62.068,
+                "code_matches_final": true
+              },
+              {
+                "battery": "persistence",
+                "counts": {
+                  "passed": 37,
+                  "failed": 0,
+                  "errors": 0,
+                  "skipped": 0
+                },
+                "seconds": 10.877,
+                "code_matches_final": true
+              }
+            ]
+          },
+          "intense": {
+            "status": "passed",
+            "batteries": [
+              {
+                "battery": "full",
+                "counts": {
+                  "passed": 2085,
+                  "failed": 0,
+                  "errors": 0,
+                  "skipped": 2
+                },
+                "seconds": 437.074,
+                "code_matches_final": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    "gui": {
+      "os": {
+        "id": "debian",
+        "version": "13"
+      },
+      "kernel": "6.12.121+deb13-amd64",
+      "machine_id_sha256": "03080560252d6533a838def4c45b8cbe7f0aae141ea1b5ca5cf3c6903a545124",
+      "ssh_key_material_sha256": "4e798edbe03acbf3326fc70bb9a7a9850c90bef3955a886a67e624624033519d",
+      "fresh_from_verified_cloud_image": true,
+      "reboot": {
+        "before": "c71a7675-3101-4254-85ad-22b728241b93",
+        "after": "5d23ee86-7e70-4524-92d7-2acd8adfb743",
+        "kernel": "6.12.121+deb13-amd64"
+      },
+      "phases": {
+        "before": {
+          "quick": {
+            "status": "passed",
+            "batteries": [
+              {
+                "battery": "quick",
+                "counts": {
+                  "passed": 68,
+                  "failed": 0,
+                  "errors": 0,
+                  "skipped": 0
+                },
+                "seconds": 16.016,
+                "code_matches_final": true
+              }
+            ]
+          },
+          "blocks": {
+            "status": "passed",
+            "batteries": [
+              {
+                "battery": "standards",
+                "counts": {
+                  "passed": 55,
+                  "failed": 0,
+                  "errors": 0,
+                  "skipped": 0
+                },
+                "seconds": 11.283,
+                "code_matches_final": true
+              },
+              {
+                "battery": "compliance",
+                "counts": {
+                  "passed": 45,
+                  "failed": 0,
+                  "errors": 0,
+                  "skipped": 0
+                },
+                "seconds": 8.405,
+                "code_matches_final": true
+              },
+              {
+                "battery": "audit",
+                "counts": {
+                  "passed": 379,
+                  "failed": 0,
+                  "errors": 0,
+                  "skipped": 0
+                },
+                "seconds": 65.847,
+                "code_matches_final": true
+              },
+              {
+                "battery": "persistence",
+                "counts": {
+                  "passed": 37,
+                  "failed": 0,
+                  "errors": 0,
+                  "skipped": 0
+                },
+                "seconds": 14.949,
+                "code_matches_final": true
+              }
+            ]
+          },
+          "intense": {
+            "status": "passed",
+            "batteries": [
+              {
+                "battery": "full",
+                "counts": {
+                  "passed": 2085,
+                  "failed": 0,
+                  "errors": 0,
+                  "skipped": 2
+                },
+                "seconds": 450.705,
+                "code_matches_final": true
+              }
+            ]
+          }
+        },
+        "after": {
+          "quick": {
+            "status": "passed",
+            "batteries": [
+              {
+                "battery": "quick",
+                "counts": {
+                  "passed": 68,
+                  "failed": 0,
+                  "errors": 0,
+                  "skipped": 0
+                },
+                "seconds": 14.584,
+                "code_matches_final": true
+              }
+            ]
+          },
+          "blocks": {
+            "status": "passed",
+            "batteries": [
+              {
+                "battery": "standards",
+                "counts": {
+                  "passed": 55,
+                  "failed": 0,
+                  "errors": 0,
+                  "skipped": 0
+                },
+                "seconds": 10.872,
+                "code_matches_final": true
+              },
+              {
+                "battery": "compliance",
+                "counts": {
+                  "passed": 45,
+                  "failed": 0,
+                  "errors": 0,
+                  "skipped": 0
+                },
+                "seconds": 8.861,
+                "code_matches_final": true
+              },
+              {
+                "battery": "audit",
+                "counts": {
+                  "passed": 379,
+                  "failed": 0,
+                  "errors": 0,
+                  "skipped": 0
+                },
+                "seconds": 65.598,
+                "code_matches_final": true
+              },
+              {
+                "battery": "persistence",
+                "counts": {
+                  "passed": 37,
+                  "failed": 0,
+                  "errors": 0,
+                  "skipped": 0
+                },
+                "seconds": 14.397,
+                "code_matches_final": true
+              }
+            ]
+          },
+          "intense": {
+            "status": "passed",
+            "batteries": [
+              {
+                "battery": "full",
+                "counts": {
+                  "passed": 2085,
+                  "failed": 0,
+                  "errors": 0,
+                  "skipped": 2
+                },
+                "seconds": 453.214,
+                "code_matches_final": true
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "independent_guest_identities": true,
+  "base_image": {
+    "url": "https://cloud.debian.org/images/cloud/trixie/latest/debian-13-genericcloud-amd64.qcow2",
+    "algorithm": "sha512",
+    "digest": "f5bb8e84eb2b99de53f38b2cfaad68364bdcebace3007235c367678f03b628d18b09fc20ee214c25c85a6f3e6eb4cdb68fce9978337e8939ca1f35d76ecf8407",
+    "trust": "HTTPS and published checksum; checksum signature not independently verified",
+    "unchanged_after_tests": true
+  },
+  "gui": {
+    "desktop": "Xfce 4 / X11 / LightDM",
+    "browser": "NetSurf GTK, local file",
+    "visual_report_checked": true,
+    "screenshot_sha256": "0a11f6e19336998e6d7f176ca726f6757e38f83875cb96a2142e1876c4a51368",
+    "lab_autologin_fixture": true,
+    "gnome_qualification": false,
+    "audio_print_physical_devices_tested": false
+  }
+}

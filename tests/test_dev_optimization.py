@@ -80,3 +80,14 @@ def test_refresh_records_missing_evidence_as_unavailable(monkeypatch,tmp_path):
     result=dev_state.refresh([tmp_path/'missing.json'],tmp_path/'state.json')
     assert result['tests'][0]['status']=='unavailable_or_changed'
     assert result['tests'][0]['code_matches'] is False
+
+
+def test_export_checkout_uses_current_bytes_without_git_and_rejects_unsafe_paths(tmp_path,monkeypatch):
+    (tmp_path/'example.py').write_text('value=1')
+    manifest=tmp_path/'release-manifest.json';manifest.write_text(json.dumps({'files':{'example.py':'original'}}))
+    monkeypatch.setattr(dev_state.subprocess,'check_output',lambda *a,**k:pytest.fail('Git must not be required for export'))
+    first=dev_state.checkout(tmp_path);assert first['head'].startswith('export:')
+    (tmp_path/'example.py').write_text('value=2')
+    assert dev_state.checkout(tmp_path)['code_fingerprint']!=first['code_fingerprint']
+    manifest.write_text(json.dumps({'files':{'../outside.py':'bad'}}))
+    with pytest.raises(ValueError):dev_state.checkout(tmp_path)

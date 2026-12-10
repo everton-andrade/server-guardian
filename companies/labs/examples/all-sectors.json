@@ -1,0 +1,86 @@
+[
+  {
+    "company": "banking-demo",
+    "sector": "banking",
+    "records": 5,
+    "seed": 42
+  },
+  {
+    "company": "commerce-demo",
+    "sector": "commerce",
+    "records": 5,
+    "seed": 42
+  },
+  {
+    "company": "industry-demo",
+    "sector": "industry",
+    "records": 5,
+    "seed": 42
+  },
+  {
+    "company": "public-demo",
+    "sector": "public",
+    "records": 5,
+    "seed": 42
+  },
+  {
+    "company": "logistics-demo",
+    "sector": "logistics",
+    "records": 5,
+    "seed": 42
+  },
+  {
+    "company": "ecommerce-demo",
+    "sector": "ecommerce",
+    "records": 5,
+    "seed": 42
+  },
+  {
+    "company": "services-demo",
+    "sector": "services",
+    "records": 5,
+    "seed": 42
+  },
+  {
+    "company": "agro-demo",
+    "sector": "agro",
+    "records": 5,
+    "seed": 42
+  },
+  {
+    "company": "healthcare-demo",
+    "sector": "healthcare",
+    "records": 5,
+    "seed": 42
+  },
+  {
+    "company": "education-demo",
+    "sector": "education",
+    "records": 5,
+    "seed": 42
+  },
+  {
+    "company": "insurance-demo",
+    "sector": "insurance",
+    "records": 5,
+    "seed": 42
+  },
+  {
+    "company": "construction-demo",
+    "sector": "construction",
+    "records": 5,
+    "seed": 42
+  },
+  {
+    "company": "utilities-demo",
+    "sector": "utilities",
+    "records": 5,
+    "seed": 42
+  },
+  {
+    "company": "nonprofit-demo",
+    "sector": "nonprofit",
+    "records": 5,
+    "seed": 42
+  }
+]

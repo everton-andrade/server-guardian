@@ -33,9 +33,12 @@ ROUTES = {
 
 BATTERIES = {
     'response': ['tests/response','tests/test_holding_architecture.py'],
-    'platform': ['tests/saas','tests/test_control_plans.py','tests/test_persistent_sysctl.py','tests/test_holding_architecture.py'],
-    'labs': ['tests/test_replicas.py','tests/test_fresh_acceptance_guards.py','tests/test_isolated_lab_guards.py','tests/test_desktop_lab.py','tests/test_holding_architecture.py'],
-    'audit': ['modules/module_02/tests','modules/module_07/tests','tests/test_holding_architecture.py'],
+    'quick': ['tests/policies','tests/audit/test_compliance_profiles.py','tests/labs/test_validation_tiers.py'],
+    'standards': ['tests/policies'],
+    'compliance': ['tests/audit/test_compliance_profiles.py'],
+    'platform': ['tests/policies','tests/saas','tests/test_control_plans.py','tests/test_persistent_sysctl.py','tests/test_holding_architecture.py'],
+    'labs': ['tests/labs','tests/test_replicas.py','tests/test_fresh_acceptance_guards.py','tests/test_isolated_lab_guards.py','tests/test_desktop_lab.py','tests/test_holding_architecture.py'],
+    'audit': ['tests/audit','modules/module_02/tests','modules/module_07/tests','tests/test_holding_architecture.py'],
     'commerce': ['tests/commerce','modules/module_08/tests','tests/test_holding_architecture.py'],
     'training': ['tests/saas/training', 'tests/saas/test_cli.py'],
     'auth': ['tests/saas/test_authentication.py', 'tests/test_controller_auth.py'],
@@ -204,7 +207,7 @@ def main():
     parser.add_argument("--battery", choices=BATTERIES)
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
-    changed = args.file if args.file is not None else changed_files(args.base)
+    changed = args.file if args.file is not None else (changed_files(args.base) if args.changed or (args.battery is None and not args.full) else [])
     summary, compact = run(changed, args.output.resolve(), args.full, args.battery)
     print(json.dumps(compact, ensure_ascii=False, separators=(",", ":")))
     return 0 if summary["status"] == "passed" else 2

@@ -10,7 +10,8 @@
     "saas_accounts": "implemented",
     "people_training": "local_mvp",
     "interface": "implemented",
-    "delivery": "implemented"
+    "delivery": "implemented",
+    "standards": "local_policy_preview_and_opt_in_workflow_guard"
   },
   "state_ownership": [
     "SaaS private SQLite and workspaces",

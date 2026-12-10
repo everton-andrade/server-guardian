@@ -1,88 +1,38 @@
 {
   "schema_version": 1,
   "checkout": {
-    "head": "839ae8cb053e7552dd26cdcac585c3a467cc2f88",
-    "code_fingerprint": "c9a4ccf22745c9023bba57147e5ec6e2156832687bbb5d105b6ff3fa31b8ae95",
-    "files": 1078,
+    "head": "dda42609305e93b179fedaa9be8d73842b0cd302",
+    "code_fingerprint": "c1d424f348b6307ce271294d83a7ff67ca098786bc454fdb221dff8b9ffc75b6",
+    "files": 1135,
     "scope": "Tracked/untracked non-ignored code, tests and configuration; excludes docs, evidence and generated state"
   },
   "environment": {
     "python": "3.12.14",
     "interpreter": "/workspace/work/review-venv/bin/python"
   },
-  "battery": null,
+  "battery": "full",
   "status": "passed",
   "scope": "Local pytest only; never replaces release, VM or reboot acceptance",
-  "changed": [
-    ".github/workflows/check.yml",
-    ".github/workflows/reference-api.yml",
-    ".github/workflows/test-and-release.yml",
-    ".gitignore",
-    "docs/CI-ENXUTO.md",
-    "docs/VERSOES-DISPONIVEIS.md",
-    "docs/generated/PILOTO.md",
-    "lab/verify-archived-evidence.sh",
-    "release/artifacts/README.md",
-    "release/artifacts/SHA256SUMS",
-    "release/artifacts/server-guardian-sg-base-20261201-01.zip",
-    "release/artifacts/server-guardian-sg-base-20261202-r1.zip",
-    "release/artifacts/server-guardian-sg-base-20261203-docs1.zip",
-    "release/artifacts/server-guardian-sg-base-20261203-parity1.zip",
-    "release/downloads/README.md",
-    "release/downloads/SHA256SUMS",
-    "release/downloads/server-guardian-catalogo-historico-20261127.zip",
-    "release/downloads/server-guardian-debian13-cli-20261202.zip",
-    "release/downloads/server-guardian-debian13-desktop-etapa2.zip",
-    "release/downloads/server-guardian-ubuntu-desktop-20261203-r1.zip",
-    "release/downloads/server-guardian-ubuntu-desktop-homologacao-20261203.zip",
-    "release/downloads/server-guardian-ubuntu-server-20261202-r1.zip",
-    "release/downloads/server-guardian-ubuntu-server-homologacao-20261203.zip",
-    "tests/saas/test_access_integrity.py"
-  ],
+  "changed": [],
   "selection": [
     "FULL"
   ],
-  "reason": "full: explicit, empty selection or unmapped change",
+  "reason": "full: explicit battery",
   "counts": {
-    "passed": 1960,
+    "passed": 2084,
     "failed": 0,
     "errors": 0,
     "skipped": 3
   },
   "exit_code": 0,
-  "duration_seconds": 49.537,
+  "duration_seconds": 55.204,
   "failure_ids": [],
   "log": "pytest.log",
   "junit": "junit.xml",
-  "log_utf8_bytes": 2273,
+  "log_utf8_bytes": 2353,
   "evidence_sha256": {
-    "pytest.log": "330f9e20084e9a6124bc8c8686a08ac57f5c44e475a66652042f801ed950bc6d",
-    "junit.xml": "72acc72563f3cdc97478be7cd238c167113a0ed3d99b6b47e905284d648cc6b5"
+    "pytest.log": "9d5514196a213ad61ea0ad0c1cdb3aca10510f11c071be46ed8a29ba9b23ec78",
+    "junit.xml": "b2a55e25895841f0ee51b4542bff84c45ee6ddaeb2e93b1b6818e4654db27d0d"
   },
-  "source_hashes": {
-    ".github/workflows/check.yml": "953e4906c063e01462edfa9abb812bf3f5fc35dad6e060d084eac9948b2a0a9b",
-    ".github/workflows/reference-api.yml": "c65356be9208491265731a0110dcb314ea48bda7e08cdff259b3f85feccd6537",
-    ".github/workflows/test-and-release.yml": "12a8e5d72fc0a4d6a50d482c8b06b27d341086c0a2c6e5ff8db4dd06aa8f5f4d",
-    ".gitignore": "43266be1160787c91dac3dfee941b085ec07eda8719d809daaa7345916c9a0e3",
-    "docs/CI-ENXUTO.md": "f15211189307e6c92474c8ac222f491464bf5aa42db4bcffdb97716c1df055e4",
-    "docs/VERSOES-DISPONIVEIS.md": "2fbba4003a50e5a146857ab8d2bafa4059d9e89ffcbefc011b2024069455b43b",
-    "docs/generated/PILOTO.md": "db0e5f453fcc0d53b04012fe076792b8e0662d96e882d257ec03d3897ebb060b",
-    "lab/verify-archived-evidence.sh": "0ef06a6001bed85f07e5ba034c492e3a7104de117948ddd143dfbd748dff6ca1",
-    "release/artifacts/README.md": "f6b632bdf466ea3d8e38bd6930cc586ad88173f81554fd00c97b6be580aff4a7",
-    "release/artifacts/SHA256SUMS": null,
-    "release/artifacts/server-guardian-sg-base-20261201-01.zip": null,
-    "release/artifacts/server-guardian-sg-base-20261202-r1.zip": null,
-    "release/artifacts/server-guardian-sg-base-20261203-docs1.zip": null,
-    "release/artifacts/server-guardian-sg-base-20261203-parity1.zip": null,
-    "release/downloads/README.md": "5bc814f0e274b427cf8f34e0b1f5e3695ffdd3164afa05b130ca06d12e477034",
-    "release/downloads/SHA256SUMS": null,
-    "release/downloads/server-guardian-catalogo-historico-20261127.zip": null,
-    "release/downloads/server-guardian-debian13-cli-20261202.zip": null,
-    "release/downloads/server-guardian-debian13-desktop-etapa2.zip": null,
-    "release/downloads/server-guardian-ubuntu-desktop-20261203-r1.zip": null,
-    "release/downloads/server-guardian-ubuntu-desktop-homologacao-20261203.zip": null,
-    "release/downloads/server-guardian-ubuntu-server-20261202-r1.zip": null,
-    "release/downloads/server-guardian-ubuntu-server-homologacao-20261203.zip": null,
-    "tests/saas/test_access_integrity.py": "5b7d5f169b76183373871c7a11f719bbb2a31a1f343d25bb261838e9e9344ebe"
-  }
+  "source_hashes": {}
 }

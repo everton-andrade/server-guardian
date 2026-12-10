@@ -1,10 +1,10 @@
 {
   "schema": "sg.dev-state.v1",
-  "version": "0.4.0-dev.9",
+  "version": "0.4.0-dev.15",
   "checkout": {
-    "head": "dda42609305e93b179fedaa9be8d73842b0cd302",
-    "code_fingerprint": "9b4970f18e69a57382fe3aaf76f7dc00e982c758bcd282479cbafa6a92cf250c",
-    "files": 1087,
+    "head": "1374d8d5a4bd89414709ef1950a0ac47d6566d37",
+    "code_fingerprint": "2d5c8a9849ed8d4abf4cd7dd40132b1118ebc257d67456896e8dcc44d749f38b",
+    "files": 1152,
     "scope": "Tracked/untracked non-ignored code, tests and configuration; excludes docs, evidence and generated state"
   },
   "focus": [
@@ -16,15 +16,15 @@
   "saas": "Systems and SaaS share Platform. Response handles internal incident triage through Platform. Accounts/fleet CLI and local training web UI implemented; approved exercises, private capture and SMTP adapter. Public network deployment, external mail pilot and billing not qualified",
   "tests": [
     {
-      "summary": "/workspace/scratch/sg-web.MY5j5F/regressao/summary.json",
+      "summary": "docs/qualifications/current-checks/summary.json",
       "status": "passed",
       "counts": {
-        "passed": 1971,
+        "passed": 2084,
         "failed": 0,
         "errors": 0,
         "skipped": 3
       },
-      "code_matches": true,
+      "code_matches": false,
       "selection": [
         "FULL"
       ],

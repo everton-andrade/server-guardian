@@ -9,7 +9,9 @@ STATE=ROOT/'intelligence/STATE.json'
 
 
 def checkout(root=ROOT):
-    names=subprocess.check_output(['git','ls-files','--cached','--others','--exclude-standard','-z'],cwd=root).decode().split('\0')
+    root=Path(root)
+    from holding.registry import source_files
+    names=source_files(root)
     selected={}
     for name in sorted(set(names)-{''}):
         path=Path(name)
@@ -25,8 +27,15 @@ def checkout(root=ROOT):
         path=root/name
         if path.exists():selected[name]=hashlib.sha256(path.read_bytes()).hexdigest()
     fingerprint=hashlib.sha256(json.dumps(selected,sort_keys=True,separators=(',',':')).encode()).hexdigest()
-    head=subprocess.check_output(['git','rev-parse','HEAD'],cwd=root,text=True).strip()
-    return dict(head=head,code_fingerprint=fingerprint,files=len(selected),scope='Tracked/untracked non-ignored code, tests and configuration; excludes docs, evidence and generated state')
+    if (root/'.git').exists():
+        head=subprocess.check_output(['git','rev-parse','HEAD'],cwd=root,text=True).strip()
+        scope='Tracked/untracked non-ignored code, tests and configuration; excludes docs, evidence and generated state'
+    else:
+        manifest=root/'release-manifest.json'
+        if not manifest.is_file():manifest=root.parent/'release.json'
+        head='export:'+hashlib.sha256(manifest.read_bytes()).hexdigest()
+        scope='Declared export source with current file bytes; excludes docs/evidence/state; not Git history or authenticity proof'
+    return dict(head=head,code_fingerprint=fingerprint,files=len(selected),scope=scope)
 
 
 def test_record(path,current):

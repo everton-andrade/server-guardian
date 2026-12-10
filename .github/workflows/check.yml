@@ -33,7 +33,7 @@ jobs:
         with:
           python-version: '3.13'
       - name: Install test dependencies
-        run: python -m pip install './sg-module00-controller-agent-v0.1[test]' rich
+        run: python -m pip install './sg-module00-controller-agent-v0.1[test]' rich -r companies/labs/requirements.txt
       - name: Test changed areas, or fall back to full validation
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}

@@ -1,0 +1,34 @@
+{
+  "schema": "sg.compliance.sequence.contract.v1",
+  "order": [
+    "cis-l2",
+    "stig",
+    "nist-high",
+    "pci",
+    "iso27001",
+    "iso27002"
+  ],
+  "mode": "read_only",
+  "scope": "Partial reviews/inventories only; no full profile implementation, normative certification or new hardening controls",
+  "inventory": {
+    "cis-l2": "343 community controls, benchmark v1.0.0; official listing v1.1.0; version gap",
+    "nist-high": "370 official OSCAL selected controls",
+    "stig": "Applicable Debian benchmark unverified",
+    "pci": "12 Guardian task groups; incomplete subrequirements",
+    "iso27001": "7 management review groups, not full ISMS",
+    "iso27002": "4 domain review groups, not 93 implemented controls"
+  },
+  "invariants": [
+    "One bounded local collection per sequence",
+    "Errors/blocked profiles raise local alerts and do not stop subsequent profiles",
+    "Unknown never becomes compliant",
+    "No remediations, network uploads, paid scans, installation, reboot or VM creation",
+    "Existing authorization/broker/rollback untouched",
+    "Partial inventories never unblock policy application"
+  ],
+  "exit_codes": {
+    "0": "no alerts (reserved)",
+    "2": "sequence completed with alerts, including profile errors",
+    "1": "fatal CLI/input/output failure"
+  }
+}

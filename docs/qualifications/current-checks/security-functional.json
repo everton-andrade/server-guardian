@@ -1,0 +1,62 @@
+{
+  "schema": "sg.debian.security.qualification.v1",
+  "status": "local_read_only_block_passed",
+  "product": {
+    "schema": "sg.product.v1",
+    "version": "0.4.0-dev.12",
+    "channel": "development",
+    "state_contract": "sg00-state-v1",
+    "authorization_contract": "sg.controls.runtime.v1",
+    "receipt_contract": "sg.controls.receipt.v1",
+    "catalog_version": "1.2.0",
+    "runtime_sha256": "8147ddeb8881319cbc575aa33d042d40746923fab52dcc5b0d2bc08d38af490d",
+    "runtime_files": 931
+  },
+  "reference": {
+    "name": "CompTIA SecurityX",
+    "exam": "CAS-005",
+    "version": "V5",
+    "url": "https://www.comptia.org/en-us/certifications/securityx/",
+    "verified_on": "2026-12-10",
+    "secondary": "Security+ fundamentals, without claiming full exam objective coverage",
+    "mapping": "Guardian-authored thematic roadmap; not an official benchmark or certification"
+  },
+  "regression": {
+    "passed": 2046,
+    "failed": 0,
+    "skipped": 3
+  },
+  "audit_increment": {
+    "passed": 368,
+    "failed": 0
+  },
+  "functional": {
+    "python": "3.13",
+    "shell_launcher": "passed",
+    "real_local_diagnostics": "passed",
+    "operator_delegate_help": "passed",
+    "technical_checks": 20,
+    "manual_items": 24,
+    "host_observation_summary": {
+      "ok_observed": 3,
+      "unknown": 13,
+      "attention": 4,
+      "manual_required": 24
+    },
+    "container_observed": true
+  },
+  "costs": {
+    "daybreak_scans_started": 0,
+    "paid_api_calls": 0,
+    "paid_services_activated": false
+  },
+  "limits": [
+    "Guardian thematic SecurityX CAS-005 roadmap, not complete official exam coverage, a Debian standard or certification.",
+    "Real diagnostics ran in this Debian userland/container; no native VM reboot, new hardening or rollback execution occurred in this block.",
+    "Existing operator workflow and its authorization/recovery preserved; wrapper help and delegation tested, not a newly qualified privileged installation.",
+    "Unknown or manual items remain pending; observations never produce compliance percentage.",
+    "SSH, firewall, PAM/passwords, disks, packages, DNSSEC, crypto and broker configuration were not modified.",
+    "Local host reports are private; only coarse counts are recorded here, not raw accounts, policies or addresses.",
+    "No commit/push in this task."
+  ]
+}

@@ -1,0 +1,9 @@
+[Unit]
+Description=API fictícia local para ensaio do Guardian
+After=network.target
+[Service]
+User=tester
+ExecStart=/usr/bin/python3 /opt/guardian-bench/fixture.py serve
+NoNewPrivileges=true
+[Install]
+WantedBy=multi-user.target

@@ -19,7 +19,7 @@ class Kernel:
 def case(tmp_path):
     c = Catalog().lookup('SG-03-KPTR')
     old = load(dict(c.declaration, version='1.1.0'))
-    (tmp_path / 'etc/sysctl.d').mkdir(parents=True)
+    (tmp_path / 'etc/sysctl.d').mkdir(parents=True, mode=0o755)
     f = Configuration(old, tmp_path, False)
     db = sqlite3.connect(':memory:')
     t = Transactions(db); p = PersistentTransactions(t)

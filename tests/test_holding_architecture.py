@@ -111,16 +111,21 @@ def test_profile_is_only_representative_not_a_verified_clone():
 
 
 def test_worktree_package_contains_authoritative_sources_without_git_mutation(tmp_path):
-    before=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT)
-    staged=subprocess.check_output(['git','diff','--cached','--name-only'],cwd=ROOT)
+    git_checkout=(ROOT/'.git').exists()
+    before=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT) if git_checkout else (ROOT/'release-manifest.json').read_bytes()
+    staged=subprocess.check_output(['git','diff','--cached','--name-only'],cwd=ROOT) if git_checkout else None
     target=tmp_path/'source.zip';result=package(ROOT,target)
     with zipfile.ZipFile(target) as archive:
         data=json.loads(archive.read('server-guardian/release-manifest.json'))
         assert data['worktree'] is True
         for name in ['tools/saas/service.py',layout()['redirects']['tools/saas/service.py'],'holding/legacy-map.json']:
             assert hashlib.sha256(archive.read('server-guardian/'+name)).hexdigest()==data['files'][name]
-    assert subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT)==before
-    assert subprocess.check_output(['git','diff','--cached','--name-only'],cwd=ROOT)==staged
+    if git_checkout:
+        assert subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT)==before
+        assert subprocess.check_output(['git','diff','--cached','--name-only'],cwd=ROOT)==staged
+    else:
+        assert (ROOT/'release-manifest.json').read_bytes()==before
+        assert not (ROOT/'.git').exists()
     assert result['git_mutations'] is False
 
 

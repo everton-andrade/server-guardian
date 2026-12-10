@@ -1,5 +1,13 @@
 # Server Guardian
 
+**Perfis na dev.14:** [executar avaliações parciais em ordem, com alertas e continuidade](docs/security/EXECUTAR-PERFIS.md). CIS L2, STIG, NIST High, PCI e ISO; sem remediação automática nem afirmação de conformidade integral.
+**Escolha de segurança na dev.13:** [assistente local de perfis, impactos e conflitos](docs/security/PERFIS-E-CONFLITOS.md). Prévia HTML/JSON e integração optativa ao fluxo existente; referências externas ainda não certificadas nem implementadas integralmente.
+**Segurança na dev.12:** [roteiro Debian 13 com referência temática SecurityX](docs/security/DEBIAN-SECURITYX.md): diagnóstico local, evidências pendentes e delegação explícita ao workflow existente. Não representa certificação CompTIA ou conformidade total.
+
+**Labs na dev.11:** [assistente local de cenários](docs/lab/ASSISTENTE-LOCAL.md), com revisão, consentimento para geração e exportação separada, sem transmissão externa. Inclui 14 perfis setoriais e coleta de metadados selecionados.
+
+**Labs na dev.10:** [empresas fictícias por setor com Faker, Prism e integração de grafos AMLSim](docs/lab/DADOS-SINTETICOS.md). JSON/CSV/SQLite, exemplos HTTP locais e ensaio de rollback de dados. Não é homologação de aplicações de clientes ou simulação Java completa.
+
 [CI enxuto e política de arquivos](docs/CI-ENXUTO.md): uma versão atual do código, sem ZIPs antigos ou discos de VM; validação automática em um único job.
 
 **Confira a segurança de uma máquina, revise uma melhoria e aplique somente o que você aprovar.** O projeto está em fase piloto. Comece por um teste pequeno antes de usar em uma máquina importante.
@@ -110,3 +118,5 @@ O laboratório Vagrant incluído usa Ubuntu 22.04 e libvirt, com bootstrap antig
 - [Referência técnica de Controller, Agent e grupos](docs/PRIMEIRO-CICLO-FROTA.md).
 
 Não use os scripts experimentais ou de injeção de falhas como comandos de instalação no seu computador. As referências técnicas e os resultados históricos ficam disponíveis para quem precisar investigar além do primeiro ciclo.
+
+[Testes rápidos, por blocos, intensos e reboot de VMs](docs/lab/BATERIAS-E-REBOOT.md): `python3 guardian-verify.py --tier quick --output PASTA_NOVA_FORA_DO_CODIGO`. O comando de bateria não cria VM nem reinicia seu PC.

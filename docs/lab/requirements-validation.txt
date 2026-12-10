@@ -1,0 +1,7 @@
+pytest==9.2.0
+cryptography==46.0.7
+pydantic==2.14.4
+Faker==40.69.0
+PyYAML==6.0.4
+requests==2.34.2
+rich==15.0.0

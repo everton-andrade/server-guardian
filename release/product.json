@@ -1,6 +1,6 @@
 {
   "schema": "sg.product.v1",
-  "version": "0.4.0-dev.9",
+  "version": "0.4.0-dev.15",
   "channel": "development",
   "state_contract": "sg00-state-v1",
   "authorization_contract": "sg.controls.runtime.v1",

@@ -450,6 +450,18 @@
       "provider": "platform",
       "module": "companies.platform",
       "symbol": "accounts"
+    },
+    {
+      "consumer": "audit",
+      "provider": "platform",
+      "module": "companies.platform",
+      "symbol": "host_diagnostics"
+    },
+    {
+      "consumer": "audit",
+      "provider": "platform",
+      "module": "companies.platform",
+      "symbol": "controls"
     }
   ],
   "rule": "Review new cross-company imports; preserve existing SDK/compatibility contracts. Does not grant execution privileges."

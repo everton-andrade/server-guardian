@@ -1,0 +1,20 @@
+{
+  "schema": "sg.customer.security-policy.contract.v1",
+  "os": "debian:13",
+  "runtime": "opt-in local workflow policy guard, not privileged authorization",
+  "references": "Guardian five mapped controls; external references unverified or manual, no compliance assertion",
+  "modes": [
+    "recommended",
+    "reinforced",
+    "custom"
+  ],
+  "invariants": [
+    "No arbitrary rule files or commands accepted",
+    "Mandatory conflicts block",
+    "Exceptions remain unmet; expiry blocks",
+    "Apply requires approved impacts, maintenance window, exact policy/catalog/plan binding and existing backend authorization",
+    "Verify and recover never policy gated",
+    "Legacy workspaces preserve their existing contract; local owner can bypass optional policy by administrative action"
+  ],
+  "guide": "docs/security/PERFIS-E-CONFLITOS.md"
+}

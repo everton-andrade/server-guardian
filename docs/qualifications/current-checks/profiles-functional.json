@@ -1,0 +1,110 @@
+{
+  "schema": "sg.compliance.functional.v1",
+  "runtime": {
+    "schema": "sg.product.v1",
+    "version": "0.4.0-dev.14",
+    "channel": "development",
+    "state_contract": "sg00-state-v1",
+    "authorization_contract": "sg.controls.runtime.v1",
+    "receipt_contract": "sg.controls.receipt.v1",
+    "catalog_version": "1.2.0",
+    "runtime_sha256": "893feb33c6ea83d0d7f10f8ef30da11458e5d4f56a116f6462f7fd4915668217",
+    "runtime_files": 951
+  },
+  "profiles": [
+    {
+      "profile": "cis-l2",
+      "status": "partial",
+      "items": 343,
+      "summary": {
+        "not_evaluated": 339,
+        "attention_observed": 2,
+        "partial_observation": 2
+      },
+      "alerts": [
+        "COVERAGE_INCOMPLETE",
+        "CIS_VERSION_GAP",
+        "CIS_SCANNER_NOT_EXECUTED"
+      ]
+    },
+    {
+      "profile": "stig",
+      "status": "blocked",
+      "items": 1,
+      "summary": {
+        "not_evaluated": 1
+      },
+      "alerts": [
+        "COVERAGE_INCOMPLETE",
+        "STIG_BENCHMARK_UNVERIFIED"
+      ]
+    },
+    {
+      "profile": "nist-high",
+      "status": "partial",
+      "items": 370,
+      "summary": {
+        "not_evaluated": 369,
+        "attention_observed": 1
+      },
+      "alerts": [
+        "COVERAGE_INCOMPLETE",
+        "NIST_IMPLEMENTATION_REQUIRED"
+      ]
+    },
+    {
+      "profile": "pci",
+      "status": "partial",
+      "items": 12,
+      "summary": {
+        "not_evaluated": 11,
+        "attention_observed": 1
+      },
+      "alerts": [
+        "COVERAGE_INCOMPLETE",
+        "PCI_SCOPE_REQUIRED"
+      ]
+    },
+    {
+      "profile": "iso27001",
+      "status": "partial",
+      "items": 7,
+      "summary": {
+        "not_evaluated": 7
+      },
+      "alerts": [
+        "COVERAGE_INCOMPLETE",
+        "ISO_LICENSE_AND_EVIDENCE_REQUIRED"
+      ]
+    },
+    {
+      "profile": "iso27002",
+      "status": "partial",
+      "items": 4,
+      "summary": {
+        "not_evaluated": 3,
+        "attention_observed": 1
+      },
+      "alerts": [
+        "COVERAGE_INCOMPLETE",
+        "ISO_LICENSE_AND_EVIDENCE_REQUIRED"
+      ]
+    }
+  ],
+  "alerts": 13,
+  "cli_exit": 2,
+  "container": true,
+  "os": {
+    "id": "debian",
+    "version": "13"
+  },
+  "read_only": true,
+  "system_mutations": 0,
+  "external_transmission": false,
+  "native_reboot_qualification": false,
+  "scope": "Local container observations, partial inventories and review tasks; not full benchmark execution or compliance attestation",
+  "python_cli_scope": [
+    "3.12",
+    "3.13"
+  ]
+}

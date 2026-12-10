@@ -1,0 +1,15 @@
+{
+  "schema": "sg.validation.tiers.contract.v1",
+  "tiers": {
+    "quick": "Policies, compliance, runner and mandatory security guards",
+    "blocks": [
+      "standards",
+      "compliance",
+      "audit",
+      "persistence"
+    ],
+    "intense": "Entire pytest suite, sequential without fail-fast"
+  },
+  "scope": "Software tests; native guest reboot evidence is separate",
+  "vm_creation": "Explicit fresh lab using existing verified cloud image and independent identity recipes; no automatic VM or reboot side effect from test runner"
+}

@@ -35,3 +35,6 @@ release/downloads/*.zip
 *.vhd
 *.vhdx
 *.ova
+
+# Local wheel build staging, never source
+sg-module00-controller-agent-v0.1/build/

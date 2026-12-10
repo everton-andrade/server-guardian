@@ -1,0 +1,29 @@
+{
+  "schema": "sg.lab.tools.v1",
+  "faker": {
+    "package": "Faker",
+    "version": "40.69.0",
+    "license": "MIT",
+    "required_for": "synthetic_data"
+  },
+  "prism": {
+    "package": "@stoplight/prism-cli",
+    "version": "5.14.2",
+    "node": ">=18.20.1",
+    "license": "Apache-2.0",
+    "usage": "Optional local loopback mock process"
+  },
+  "amlsim": {
+    "repository": "https://github.com/IBM/AMLSim",
+    "revision": "7338a4bcb1af9bcfea2201ad7daccfe2a4d569ca",
+    "license": "Apache-2.0",
+    "python": "3.12 tested",
+    "dependencies": {
+      "numpy": "1.26.4",
+      "networkx": "1.11",
+      "decorator": "5.2.1"
+    },
+    "compatibility": "fractions.gcd bridge only inside external child process",
+    "stage": "Python graph adapter; Java qualification separate"
+  }
+}

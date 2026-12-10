@@ -1,0 +1,6 @@
+[
+  {"company":"banco-demo","sector":"banking","records":20,"seed":42},
+  {"company":"comercio-demo","sector":"commerce","records":20,"seed":42},
+  {"company":"industria-demo","sector":"industry","records":20,"seed":42},
+  {"company":"orgao-demo","sector":"public","records":20,"seed":42}
+]

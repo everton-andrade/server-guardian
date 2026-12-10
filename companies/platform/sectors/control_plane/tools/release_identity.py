@@ -9,7 +9,7 @@ RUNTIME_DIRECTORIES = ("companies", "holding", "tools", "sg-module00-controller-
 
 
 def runtime_files(root=ROOT):
-    paths = list(root.glob("guardian*.py")) + [root / "release/product.json"]
+    paths = list(root.glob("guardian*.py")) + list(root.glob("guardian*.sh")) + [root / "release/product.json"]
     if (root / "_guardian_compat.py").exists():paths.append(root / "_guardian_compat.py")
     if (root / "release/acceptance-policy.json").exists():
         paths.append(root / "release/acceptance-policy.json")

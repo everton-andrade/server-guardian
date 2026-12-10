@@ -322,6 +322,138 @@
       ],
       "depends_on": [],
       "validation": "Local validation only; independent bank/fiscal and guest qualification remain required."
+    },
+    "labs-synthetic": {
+      "contract": "intelligence/labs-synthetic-contract.json",
+      "purpose": "Empresas fictícias por setor, Faker, Prism e estágio de grafos AMLSim isolado",
+      "sources": [
+        "companies/labs/api.py",
+        "companies/labs/sectors/synthetic/model.py",
+        "companies/labs/sectors/synthetic/schema.py",
+        "companies/labs/sectors/synthetic/generate.py",
+        "companies/labs/sectors/synthetic/validate.py",
+        "companies/labs/sectors/synthetic/storage.py",
+        "companies/labs/sectors/synthetic/recovery.py",
+        "companies/labs/sectors/synthetic/prism.py",
+        "companies/labs/sectors/synthetic/amlsim.py",
+        "companies/labs/sectors/synthetic/cli.py",
+        "companies/labs/sectors/synthetic/extended.py",
+        "companies/labs/sectors/synthetic/extended_validation.py"
+      ],
+      "tests": [
+        "tests/labs/test_synthetic.py"
+      ],
+      "guides": [
+        "docs/lab/DADOS-SINTETICOS.md"
+      ],
+      "depends_on": [],
+      "validation": "Dados fictícios e HTTP local não homologam aplicações reais, banco real, emissão fiscal ou reboot."
+    },
+    "labs-scenario": {
+      "contract": "intelligence/labs-scenario-contract.json",
+      "purpose": "Assistente CLI local de metadados, revisão, aprovação e exportação opcional sem rede",
+      "sources": [
+        "companies/labs/sectors/scenario/collect.py",
+        "companies/labs/sectors/scenario/shape.py",
+        "companies/labs/sectors/scenario/service.py",
+        "companies/labs/sectors/scenario/cli.py"
+      ],
+      "tests": [
+        "tests/labs/test_scenario.py"
+      ],
+      "guides": [
+        "docs/lab/ASSISTENTE-LOCAL.md"
+      ],
+      "depends_on": [
+        "labs-synthetic"
+      ],
+      "validation": "Somente estrutura selecionada e geração local; não importa registros, transmite pela rede ou grava no banco de origem."
+    },
+    "debian-securityx": {
+      "contract": "intelligence/debian-securityx-contract.json",
+      "purpose": "Roteiro de segurança Debian 13, observação local e checklist humano com referência temática SecurityX",
+      "sources": [
+        "guardian-security.py",
+        "guardian-security.sh",
+        "companies/audit/sectors/debian_security/cli.py",
+        "companies/audit/sectors/debian_security/engine.py",
+        "companies/audit/sectors/debian_security/probes.py",
+        "companies/audit/sectors/debian_security/report.py"
+      ],
+      "tests": [
+        "tests/audit/test_debian_security.py"
+      ],
+      "guides": [
+        "docs/security/DEBIAN-SECURITYX.md"
+      ],
+      "depends_on": [],
+      "validation": "Não é norma CompTIA, certificação, porcentagem de conformidade ou homologação nativa. Aplicação somente pelo protocolo existente."
+    },
+    "standards-policy": {
+      "contract": "intelligence/standards-policy-contract.json",
+      "purpose": "Escolha local de referências, blocos, impactos, conflitos e exceções; vínculo optativo ao plano existente.",
+      "sources": [
+        "companies/platform/sectors/standards/references.py",
+        "companies/platform/sectors/standards/policy.py",
+        "companies/platform/sectors/standards/resolver.py",
+        "companies/platform/sectors/standards/exceptions.py",
+        "companies/platform/sectors/standards/storage.py",
+        "companies/platform/sectors/standards/report.py",
+        "companies/platform/sectors/standards/cli.py",
+        "companies/platform/sectors/standards/execution.py",
+        "companies/platform/sectors/control_plane/tools/operator_flow.py",
+        "guardian-standards.py"
+      ],
+      "tests": [
+        "tests/policies/test_standards.py",
+        "tests/policies/test_standards_execution.py",
+        "tests/test_operator_flow.py"
+      ],
+      "guides": [
+        "docs/security/PERFIS-E-CONFLITOS.md"
+      ],
+      "depends_on": [
+        "SG-03-KPTR"
+      ],
+      "validation": "Bateria standards e guards, regressão total; referências externas sem homologação nem certificação; não modifica broker ou formato de plano."
+    },
+    "compliance-profiles": {
+      "contract": "intelligence/compliance-profiles-contract.json",
+      "purpose": "Percorrer CIS/STIG/NIST/PCI/ISO com inventários e avaliações parciais, alertas locais e continuidade em erro.",
+      "sources": [
+        "guardian-profiles.py",
+        "companies/audit/sectors/compliance/catalog.py",
+        "companies/audit/sectors/compliance/engine.py",
+        "companies/audit/sectors/compliance/report.py",
+        "companies/audit/sectors/compliance/cli.py"
+      ],
+      "tests": [
+        "tests/audit/test_compliance_profiles.py"
+      ],
+      "guides": [
+        "docs/security/EXECUTAR-PERFIS.md"
+      ],
+      "depends_on": [
+        "debian-securityx"
+      ],
+      "validation": "Bateria compliance com guards, regressão total, CLI real em container e verificação do pacote. Sem remediação nem alegação de auditoria normativa integral."
+    },
+    "validation-tiers": {
+      "contract": "intelligence/validation-tiers-contract.json",
+      "purpose": "Baterias rápidas, blocos e suíte intensa sequencial; evidência de reboot nativo separada.",
+      "sources": [
+        "guardian-verify.py",
+        "companies/labs/sectors/validation/tiers.py",
+        "tools/test_runner.py"
+      ],
+      "tests": [
+        "tests/labs/test_validation_tiers.py"
+      ],
+      "guides": [
+        "docs/lab/BATERIAS-E-REBOOT.md"
+      ],
+      "depends_on": [],
+      "validation": "Guards existentes em cada bateria; suíte completa no fechamento; reboot real exige UUID diferente da VM."
     }
   }
 }

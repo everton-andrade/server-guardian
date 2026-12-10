@@ -1,0 +1,91 @@
+{
+  "retrieved_on": "2026-12-10",
+  "references": [
+    {
+      "id": "cis",
+      "url": "https://www.cisecurity.org/benchmark/debian_linux",
+      "retrieved_on": "2026-12-10",
+      "status": "retrieved",
+      "http": 200,
+      "final_url": "https://www.cisecurity.org/benchmark/debian_linux",
+      "bytes": 292056,
+      "sha256": "426d5f1b1ae8cd1a3f99b4ebf4904d3fba4040d5c0266ce926fe3035f0e7bfca"
+    },
+    {
+      "id": "stig",
+      "url": "https://www.cyber.mil/stigs/downloads/",
+      "retrieved_on": "2026-12-10",
+      "status": "retrieved",
+      "http": 200,
+      "final_url": "https://www.cyber.mil/stigs/downloads/",
+      "bytes": 152932,
+      "sha256": "f12a746e70a1f6830c5a1c2fc21a4696c013dfbd2d78626b50956eec8690c167"
+    },
+    {
+      "id": "nist-high",
+      "url": "https://raw.githubusercontent.com/usnistgov/oscal-content/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_HIGH-baseline_profile.json",
+      "retrieved_on": "2026-12-10",
+      "status": "retrieved",
+      "http": 200,
+      "final_url": "https://raw.githubusercontent.com/usnistgov/oscal-content/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_HIGH-baseline_profile.json",
+      "bytes": 12492,
+      "sha256": "d2ef340986b9f1ee820ad866a0f964d9a9d1088b24080c74b795ddb0148b9f83"
+    },
+    {
+      "id": "pci",
+      "url": "https://www.pcisecuritystandards.org/standards/pci-dss/",
+      "retrieved_on": "2026-12-10",
+      "status": "retrieved",
+      "http": 200,
+      "final_url": "https://www.pcisecuritystandards.org/standards/pci-dss/",
+      "bytes": 731559,
+      "sha256": "baac9780581f34dff87e67b269cff486bfa00e389d4f4c70b1a3dd94888b24c3"
+    },
+    {
+      "id": "iso",
+      "url": "https://www.iso.org/standard/27001",
+      "retrieved_on": "2026-12-10",
+      "status": "retrieved",
+      "http": 200,
+      "final_url": "https://www.iso.org/standard/27001",
+      "bytes": 144169,
+      "sha256": "3bf3038a163aba843b539d7b0e6d0443ec18ac32f18c7be6226fa858a6ac0957"
+    },
+    {
+      "id": "cac-release",
+      "url": "https://api.github.com/repos/ComplianceAsCode/content/releases/latest",
+      "retrieved_on": "2026-12-10",
+      "status": "retrieved",
+      "http": 200,
+      "final_url": "https://api.github.com/repos/ComplianceAsCode/content/releases/latest",
+      "bytes": 15846,
+      "sha256": "cb17889356576478d35803bef594d20fea4c3ecd48856937dec892e14083e593"
+    },
+    {
+      "id": "nist-resolved",
+      "url": "https://raw.githubusercontent.com/usnistgov/oscal-content/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_HIGH-baseline-resolved-profile_catalog.json",
+      "retrieved_on": "2026-12-10",
+      "status": "retrieved",
+      "http": 200,
+      "final_url": "https://raw.githubusercontent.com/usnistgov/oscal-content/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_HIGH-baseline-resolved-profile_catalog.json",
+      "bytes": 4637935,
+      "sha256": "a408708dcc11c864ebf98e8df9f64c07e0daf778e33f8bd71b40120da3db6a96"
+    }
+  ],
+  "complianceascode": {
+    "tag": "v0.1.83",
+    "url": "https://github.com/ComplianceAsCode/content/releases/download/v0.1.83/scap-security-guide-0.1.83.tar.bz2",
+    "sha512": "dcbff34c709283103b46382d0bf7b8acd5bd70013cc6ccad3556918e708b93dfc7f9287732d4bc8de70a8431f42448ea696a6e8dfa189dd8741ac1cb81be46a0",
+    "sha256": "dadb70d09512710c577fc66a4b5cf4c3634e11832670f2145014030787824df7",
+    "profile_paths": [
+      "scap-security-guide-0.1.83/products/debian13/profiles/cis_level1_workstation.profile",
+      "scap-security-guide-0.1.83/products/debian13/profiles/cis_level2_server.profile",
+      "scap-security-guide-0.1.83/products/debian13/profiles/cis_level1_server.profile",
+      "scap-security-guide-0.1.83/products/debian13/profiles/cis_level2_workstation.profile",
+      "scap-security-guide-0.1.83/products/debian12/profiles/cis_level1_workstation.profile",
+      "scap-security-guide-0.1.83/products/debian12/profiles/cis_level2_server.profile",
+      "scap-security-guide-0.1.83/products/debian12/profiles/cis_level1_server.profile",
+      "scap-security-guide-0.1.83/products/debian12/profiles/cis_level2_workstation.profile"
+    ]
+  }
+}

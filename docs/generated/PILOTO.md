@@ -573,7 +573,7 @@ Contrato atual:
 | companies/platform/sectors/saas/tools/saas/access_review.py | 00a0635e2426379153a0b7e72b1c0e0084cfabbeda745256839df49b3427fe75 |
 | companies/platform/sectors/saas/tools/saas/access_checks.py | b95f7763836735b3e9357072b6e9e798c6d2d2f75b9219f2c5938f4ec57dcc77 |
 | companies/platform/sectors/saas/tools/saas/recovery_check.py | 0570379dea1aa72cf39014af75dd4ab6991716fb6fd86b60485ff1b821c11fa0 |
-| tests/saas/test_operations.py | d30a98c833595a0d5a5a04e2ccde8c5e3669abaca7b7330d0c396fb191af2f9a |
+| tests/saas/test_operations.py | d82584e60588c3562ba36eaefdd26938922a414c57fb031224a9565beface120 |
 | lab/saas_operations_acceptance.py | 95921d8834834c3795f857c26e209f27c8eeb8f5552034f06cbb259705b36557 |
 | tests/test_group_rollback.py | d9c2a4f010d748003680fc86fc46a4bfa71218dd702836cebba3c78128aca7a5 |
 | tests/test_control_plans.py | abc404f67a3301478be0a7a40a15b54eb240f799e46316a889b7fedba811d40c |
@@ -636,13 +636,13 @@ Contrato atual:
 | guardian-dev.py | 265bfd7d3e1f5f1e4d72cfe577abfd86935cf77d17a37d642cb961edef5dcceb |
 | guardian-test.py | d15d86a70266bfeaf1798e75870734cf62db03352ab046c3a52ce2aa8081ea9b |
 | companies/platform/sectors/control_plane/tools/project_intelligence.py | fe30c1ca681abce6385485cfb732721ac0ceca99647d47e6916f49dac44c1cf0 |
-| tools/test_runner.py | f3b7fafdf4a262375bc22ee6062d4d423d3d24eb2662c804ab9bbb17382eaa76 |
+| tools/test_runner.py | 98c464a5e217752e2df87c05dca0309f9afda77aa9fac294fe37a52892c48061 |
 | companies/platform/sectors/control_plane/tools/saas_checks.py | ce6acc3b7c37f45392f203660cda9cd8ef31caf11c790ec8ae2e16df2c819b14 |
-| companies/platform/sectors/control_plane/tools/dev_state.py | 1189522a75845e35a5db13eba972ee1d974e78de2d275d936a6c0c062278431e |
+| companies/platform/sectors/control_plane/tools/dev_state.py | aaa0490a7d065ab41228b67baf498bc918345870254d4843d9f3f98e2dbb07cc |
 | companies/platform/sectors/control_plane/tools/context_metrics.py | e9a8eed6f6936c55b21b268dddc655768cdb3c1da6cc62baf9c3ff539c317f97 |
-| tests/test_dev_optimization.py | 32a4bb03f97b9c63ae7c3db3490711bac523e3ddb4870a5ade64861a8d85d6ca |
+| tests/test_dev_optimization.py | 5e316661efa02956f3eb75dd242e3439790c313acdea8e9ed5fd9a49c0175ac7 |
 | tests/test_test_runner.py | ddc10ff2860db6111b86e85fa44432810d8c181a7eb7ffa3202726a175be329c |
-| tests/test_project_intelligence.py | 19ca2460a77c2d0e4e843f9bf8b2f5ef712df1b1de1a7b1e94a2848312bd74fc |
+| tests/test_project_intelligence.py | 969a12c2e17d64c7dd53c89bcc094a6242a3e000b334dc8ce790f41989abb5f5 |
 | docs/OTIMIZACAO-CONTEXTO.md | c29bdb23855ccf74e22c5711a17f1ef2e7f5808b0356f4f2145508f6356ac43f |
 
 ## saas-operations
@@ -714,7 +714,7 @@ Contrato atual:
 | companies/platform/sectors/saas/tools/saas/access_review.py | 00a0635e2426379153a0b7e72b1c0e0084cfabbeda745256839df49b3427fe75 |
 | companies/platform/sectors/saas/tools/saas/access_checks.py | b95f7763836735b3e9357072b6e9e798c6d2d2f75b9219f2c5938f4ec57dcc77 |
 | companies/platform/sectors/saas/tools/saas/recovery_check.py | 0570379dea1aa72cf39014af75dd4ab6991716fb6fd86b60485ff1b821c11fa0 |
-| tests/saas/test_operations.py | d30a98c833595a0d5a5a04e2ccde8c5e3669abaca7b7330d0c396fb191af2f9a |
+| tests/saas/test_operations.py | d82584e60588c3562ba36eaefdd26938922a414c57fb031224a9565beface120 |
 | lab/saas_operations_acceptance.py | 95921d8834834c3795f857c26e209f27c8eeb8f5552034f06cbb259705b36557 |
 | tests/test_group_rollback.py | d9c2a4f010d748003680fc86fc46a4bfa71218dd702836cebba3c78128aca7a5 |
 | tests/test_control_plans.py | abc404f67a3301478be0a7a40a15b54eb240f799e46316a889b7fedba811d40c |
@@ -927,9 +927,9 @@ Contrato atual:
 | companies/response/sectors/incidents/cli.py | 492943d002d66c1ece7f02ecc2614ff16e43b0fd444b12d2cfed15ca3d256592 |
 | companies/response/sectors/incidents/service.py | 8f535079287159f26d1be8006e9c6c821b9532d8712ad7d6207a87e5376ddaf0 |
 | companies/response/sectors/incidents/store.py | 8a95bbbb7bfc715d8fe64290bde584b118ac426cc83dcffb4d6dde049abe2b37 |
-| companies/platform/api.py | 9b0badf217c6ef5e1346407078aab4b43357801b1203ac61ce536e2898696595 |
+| companies/platform/api.py | d8c9b8e09bc2ebd60630dc635ffe3a46577e450239f707f71a51d51d3d6ed81f |
 | tests/response/test_incidents.py | c0ab95bde1bcb6749f3915e7e5539fbf6ae06b9396a8aa6ce43877daa0c48ac0 |
-| tests/test_holding_architecture.py | 8a8e8ecbe0c23cab0ba6cabe10fe12e7641268fa01dd385f3aeef4fa59274ac5 |
+| tests/test_holding_architecture.py | 0465e093aaac67df20420236ba5f5d480299484e0681ae89bd966da1bd3b4774 |
 | companies/response/README.md | a4c57c923ed6c2b351f8d282f8b06c343222b46728ab4784467fe1464bef702a |
 
 ## commerce-billing
@@ -1002,12 +1002,360 @@ Contrato atual:
 | Arquivo | SHA-256 |
 |---|---|
 | intelligence/replica-contract.json | d143e671cbd0ee37ea301b17fb32ee6deddb4a606ae2800600cab1782bd65c4d |
-| companies/labs/api.py | 3603e43d9492b4de8b859ea504a5a217c09eb8f6932c68ef1f9559199beaf991 |
+| companies/labs/api.py | c4577f728bb920682a12e06318ca04970fd0311a5a2efd232428fc52d0f0a064 |
 | companies/labs/profiles.py | 0c35e7effd1a17f00e41cde90a5fc6a2f9fab9357f1f75ee0e705c6e6c5f99bf |
 | companies/labs/sectors/replicas/builder.py | a11ccaf1d0134161ee427fdfc2b76d7c4f14c96724e43576fa0410637e6cf7f8 |
 | companies/labs/sectors/replicas/cli.py | 953b44158b6d6be7295d01ee351f9d96e8fd98121dc93dfab6cc025433d6a923 |
 | tests/test_replicas.py | 142c9f3cb542cf69a06923e2f53bd10bbdc3ca2612b468bc135bad5f86d56986 |
 | docs/saas/COBRANCA-E-REPLICAS.md | 91a1b33711f1502b143a8b10001f38f42af890282b8b653d6009c077500d47a7 |
+
+## labs-synthetic
+
+Empresas fictícias por setor, Faker, Prism e estágio de grafos AMLSim isolado
+
+Dados fictícios e HTTP local não homologam aplicações reais, banco real, emissão fiscal ou reboot.
+
+Contrato atual:
+
+```json
+{
+  "schema": "sg.lab.synthetic.contract.v1",
+  "profiles": [
+    "banking",
+    "commerce",
+    "industry",
+    "public",
+    "logistics",
+    "ecommerce",
+    "services",
+    "agro",
+    "healthcare",
+    "education",
+    "insurance",
+    "construction",
+    "utilities",
+    "nonprofit"
+  ],
+  "input": "company,sector,records,seed; no customer database import or executable expressions",
+  "exports": [
+    "JSON",
+    "CSV",
+    "SQLite",
+    "OpenAPI static examples"
+  ],
+  "invariants": [
+    "Company-scoped identifiers and reserved .test email addresses",
+    "Integer cents and quantities",
+    "References resolve inside the same dataset",
+    "Transfers balance and conserve money",
+    "Sales totals match lines and stock",
+    "Production consumes declared material quantities",
+    "Public paid <= liquidated <= committed <= budget",
+    "Private output outside source; preserve existing datasets"
+  ],
+  "external_tools": "Faker 40.69.0; Prism 5.14.2 loopback; IBM/AMLSim pinned Python graph in isolated dependencies",
+  "limits": [
+    "Prism examples are static and capped at 25 records per table; no authentication or stateful business API",
+    "SQLite rollback is local isolated rehearsal, not OS reboot or customer recovery qualification",
+    "AMLSim graph edges are topology; Java event simulation and AML detection not qualified",
+    "Synthetic data and local hashes do not constitute signed security evidence or fiscal/banking validity"
+  ]
+}
+```
+
+| Arquivo | SHA-256 |
+|---|---|
+| intelligence/labs-synthetic-contract.json | b2574667ccb58cf63dd6649e2758f91a6a5f6cafa06f82d4242e672c7aef618d |
+| companies/labs/api.py | c4577f728bb920682a12e06318ca04970fd0311a5a2efd232428fc52d0f0a064 |
+| companies/labs/sectors/synthetic/model.py | 84d0dfe7f21f03e9a649d60e3b290f1a6c355349dd359f2e1e24e4a2504594a2 |
+| companies/labs/sectors/synthetic/schema.py | 34c672c53e3cd2c9b61114ccf0127185b97be96b3aa0381b87f4ee6bc451bfa6 |
+| companies/labs/sectors/synthetic/generate.py | 99bd92247dae743710e8425545f86e8a7817e82f3db0040407e9e78a2f75efa2 |
+| companies/labs/sectors/synthetic/validate.py | 634ef8ba7352a1987458486fded3d291a82d1d616381d483d39aa9632ae3685d |
+| companies/labs/sectors/synthetic/storage.py | c29338851876627b840afbbdb022962954a66f1285a28db6cb55bedd57e09612 |
+| companies/labs/sectors/synthetic/recovery.py | 09b28cf40813670a55ea2afbbae854516a1267bc22800c8ab53d4822d1448a7f |
+| companies/labs/sectors/synthetic/prism.py | 189316a185cd0cec0daf50a422603775b9715de68d67eebe3ff5f7b5b4e117f8 |
+| companies/labs/sectors/synthetic/amlsim.py | ac05ab46a6da68b5b372f4c40f60dc540d253c9e49499ca17e963b0374cb4ea4 |
+| companies/labs/sectors/synthetic/cli.py | 55ca1601284a699ece96d3d005d2e0f14d000fd7cc0059cd8b1b45a31a6d0905 |
+| companies/labs/sectors/synthetic/extended.py | 6ac5fc8fa1ae523f4e3d58b34650670b319dda99ab80d0b4995e9678887cd36e |
+| companies/labs/sectors/synthetic/extended_validation.py | dc08c5d9c259ed4a5ab61f1bdcf5683431a2deb36cd855c0602b9fdcfc7bcab2 |
+| tests/labs/test_synthetic.py | f59ca25099a577849b086ca4d4ca491a21240b63fd8b6e8402339f37cee3b89b |
+| docs/lab/DADOS-SINTETICOS.md | 0a33549358e431bef369a023a1c1ea7045871065e301d75589796f0fbf120f50 |
+
+## labs-scenario
+
+Assistente CLI local de metadados, revisão, aprovação e exportação opcional sem rede
+
+Somente estrutura selecionada e geração local; não importa registros, transmite pela rede ou grava no banco de origem.
+
+Contrato atual:
+
+```json
+{
+  "schema": "sg.lab.scenario.contract.v1",
+  "transport": "none; network disabled in this assistant",
+  "state_machine": "selected source -> explicit local read -> draft -> human review -> hash-bound GERAR consent -> local generation; separate EXPORTAR consent for anonymous local file",
+  "sources": [
+    "manual",
+    "selected ordinary SQLite tables via mode=ro/query_only",
+    "selected primitive OpenAPI 3 JSON models",
+    "closed settings JSON"
+  ],
+  "excludes": [
+    "customer rows and counts",
+    "credentials",
+    "SQL defaults/checks/triggers/views",
+    "OpenAPI examples/defaults/server URLs/security schemes",
+    "source paths in stored draft/export"
+  ],
+  "consent": "Owner-trusted local records; binds reviewed payload, action and local target; not signed authorization and not permission for external transmission, privileged hardening or production writes",
+  "export": "Original names replaced by ordinal aliases; no rows/paths/original company identifier; metadata relationships may still reveal application characteristics and must be reviewed",
+  "limits": [
+    "No PostgreSQL/MySQL/SQL Server network collector",
+    "No uploader or remote database writer",
+    "Selected SQLite structure is a synthetic approximation, not original DDL or business semantics",
+    "Sector dataset and structural fixture are separate; no automatic application mapping"
+  ]
+}
+```
+
+| Arquivo | SHA-256 |
+|---|---|
+| intelligence/labs-scenario-contract.json | 4d888518295694b1adef9a17c589c990308afdbf1b43a718395a60fbaf9648a9 |
+| companies/labs/sectors/scenario/collect.py | 0f3c76b6d642b6d22989fa487606b88f28cc7e53808eee55c04c82cd8e0bef10 |
+| companies/labs/sectors/scenario/shape.py | 36d73ab02a9e3b7d1b179a7de4d9d0070f83bfe4e993d484ef133d7296945103 |
+| companies/labs/sectors/scenario/service.py | a48e0010d560cfce5be75b36bfb652ea60d978e8830cd968845f3d6405901b73 |
+| companies/labs/sectors/scenario/cli.py | cd50fae312d4a32bf9d0bef24f3bff5fda4992321c6a977b9c2f0905e4095d32 |
+| tests/labs/test_scenario.py | 8f8f0bda28d403bab3f153d959f54b9f3aff29f7ffe84d0fb6c9f3ce4e14445e |
+| docs/lab/ASSISTENTE-LOCAL.md | ad69ad0aa46c5587631dc1fb8b3cb26d629a599dcabdc8c082c705d537bdae65 |
+| intelligence/labs-synthetic-contract.json | b2574667ccb58cf63dd6649e2758f91a6a5f6cafa06f82d4242e672c7aef618d |
+| companies/labs/api.py | c4577f728bb920682a12e06318ca04970fd0311a5a2efd232428fc52d0f0a064 |
+| companies/labs/sectors/synthetic/model.py | 84d0dfe7f21f03e9a649d60e3b290f1a6c355349dd359f2e1e24e4a2504594a2 |
+| companies/labs/sectors/synthetic/schema.py | 34c672c53e3cd2c9b61114ccf0127185b97be96b3aa0381b87f4ee6bc451bfa6 |
+| companies/labs/sectors/synthetic/generate.py | 99bd92247dae743710e8425545f86e8a7817e82f3db0040407e9e78a2f75efa2 |
+| companies/labs/sectors/synthetic/validate.py | 634ef8ba7352a1987458486fded3d291a82d1d616381d483d39aa9632ae3685d |
+| companies/labs/sectors/synthetic/storage.py | c29338851876627b840afbbdb022962954a66f1285a28db6cb55bedd57e09612 |
+| companies/labs/sectors/synthetic/recovery.py | 09b28cf40813670a55ea2afbbae854516a1267bc22800c8ab53d4822d1448a7f |
+| companies/labs/sectors/synthetic/prism.py | 189316a185cd0cec0daf50a422603775b9715de68d67eebe3ff5f7b5b4e117f8 |
+| companies/labs/sectors/synthetic/amlsim.py | ac05ab46a6da68b5b372f4c40f60dc540d253c9e49499ca17e963b0374cb4ea4 |
+| companies/labs/sectors/synthetic/cli.py | 55ca1601284a699ece96d3d005d2e0f14d000fd7cc0059cd8b1b45a31a6d0905 |
+| companies/labs/sectors/synthetic/extended.py | 6ac5fc8fa1ae523f4e3d58b34650670b319dda99ab80d0b4995e9678887cd36e |
+| companies/labs/sectors/synthetic/extended_validation.py | dc08c5d9c259ed4a5ab61f1bdcf5683431a2deb36cd855c0602b9fdcfc7bcab2 |
+| tests/labs/test_synthetic.py | f59ca25099a577849b086ca4d4ca491a21240b63fd8b6e8402339f37cee3b89b |
+| docs/lab/DADOS-SINTETICOS.md | 0a33549358e431bef369a023a1c1ea7045871065e301d75589796f0fbf120f50 |
+
+## debian-securityx
+
+Roteiro de segurança Debian 13, observação local e checklist humano com referência temática SecurityX
+
+Não é norma CompTIA, certificação, porcentagem de conformidade ou homologação nativa. Aplicação somente pelo protocolo existente.
+
+Contrato atual:
+
+```json
+{
+  "schema": "sg.debian.security.roadmap.contract.v1",
+  "reference": "CompTIA SecurityX V5 CAS-005; Guardian thematic mapping, not an official standard/benchmark or complete exam implementation",
+  "os": "Debian 13",
+  "default": "read-only local audit, private HTML/Markdown/JSON",
+  "certification": false,
+  "compliance_score": null,
+  "manual_evidence_items": 24,
+  "mutation": "Only explicit root launcher operacao delegates unchanged guardian-ops workflow with existing identities/plans/approval/broker/rollback",
+  "invariants": [
+    "Unknown is never compliant",
+    "No automatic SSH/PAM/firewall/package/disk/DNSSEC modification",
+    "No reboot or VM creation",
+    "No Daybreak/AI service calls or uploads",
+    "Existing collectors/catalog/authorization/evidence remain authoritative"
+  ],
+  "limits": [
+    "APT cache is not CVE assurance",
+    "Presence of rules/profiles/crypt is not effectiveness or recovery assurance",
+    "No native qualification inherited from historical runtime"
+  ]
+}
+```
+
+| Arquivo | SHA-256 |
+|---|---|
+| intelligence/debian-securityx-contract.json | 08739cf592c1ab0522315daff374a1a734c5aa22b35424b08db53bb4e06cae8f |
+| guardian-security.py | 28f8666435cb29a54ffb823526830182aa741840cfbe86cf76d06739dfa90f43 |
+| guardian-security.sh | f75c5a4ea70c6c67fc2dba23da46d538b56a0f305dddd2446c5d9f0e619c3c3e |
+| companies/audit/sectors/debian_security/cli.py | 1b95d70d1a40a45b73ec4042aa86945068afa184a9c329a4addc4ddf94a93a32 |
+| companies/audit/sectors/debian_security/engine.py | 042c5c809ee0cc002b18d77921f43ef156c11ce6c11643db9cf2dab69fd949ec |
+| companies/audit/sectors/debian_security/probes.py | c25ec319a3ba962613b1e67a7464b269e59dac2381ba43f3245e9e7d5ef63065 |
+| companies/audit/sectors/debian_security/report.py | 384ef2d62f5744909424fa94c97560d0192f4de5e1b9462a8409d241ce79159d |
+| tests/audit/test_debian_security.py | 76174b2acdb2f262e5e85f899c1097a02d2d77bda35fc6c379fe1487a167ccc3 |
+| docs/security/DEBIAN-SECURITYX.md | 3fd17dc15196a4693d0b5153cc36c57700c6766419dee26afd75d2c7238fbfe5 |
+
+## standards-policy
+
+Escolha local de referências, blocos, impactos, conflitos e exceções; vínculo optativo ao plano existente.
+
+Bateria standards e guards, regressão total; referências externas sem homologação nem certificação; não modifica broker ou formato de plano.
+
+Contrato atual:
+
+```json
+{
+  "schema": "sg.customer.security-policy.contract.v1",
+  "os": "debian:13",
+  "runtime": "opt-in local workflow policy guard, not privileged authorization",
+  "references": "Guardian five mapped controls; external references unverified or manual, no compliance assertion",
+  "modes": [
+    "recommended",
+    "reinforced",
+    "custom"
+  ],
+  "invariants": [
+    "No arbitrary rule files or commands accepted",
+    "Mandatory conflicts block",
+    "Exceptions remain unmet; expiry blocks",
+    "Apply requires approved impacts, maintenance window, exact policy/catalog/plan binding and existing backend authorization",
+    "Verify and recover never policy gated",
+    "Legacy workspaces preserve their existing contract; local owner can bypass optional policy by administrative action"
+  ],
+  "guide": "docs/security/PERFIS-E-CONFLITOS.md"
+}
+```
+
+| Arquivo | SHA-256 |
+|---|---|
+| controls/SG-03-KPTR.json | 5e79bb9d22472a24beb926d299805fdb439ab3101cf873443c882c1700d315a7 |
+| tools/persistent_sysctl.py | d1a83033f0d373c16bb80f637d97df38b1365c04162a140bd8395322b324bab6 |
+| tools/sysctl_selinux.py | 6f41f1fbee0d4936de10a11142dae9689d76c91c197cfaae18c55a5b8ad9cec7 |
+| tools/sysctl_engine.py | 6c052c60cd11243f013bef3042820887e637217fadb5959eb8527b1b5a633aa9 |
+| tools/control_broker.py | 38dcc7609417f7d7f2eac9176298ba56aa07d985880a7b8df11977cd8799806b |
+| tools/control_plans.py | d83ab11df8621c20147344ba737ba7059e9a2d4ab8410200c717dfa4c331bd25 |
+| tests/test_persistent_sysctl.py | 2bfbd198bb7725c66d28a1e9c920cdaa6f3085cb31e63c3f271b720697f92130 |
+| tests/test_sysctl_selinux.py | 9bd68eb2ebecf07fa43b5b374424f5585f86698518ab651700f761447d9d1e98 |
+| lab/persistence_acceptance.py | b58b1d26cfb2add0a6b42b9d20e94589dca03d980b96b6c391bdc1a591afe200 |
+| lab/api_vm_acceptance.py | 46ac5367048bb419e03974e051c24ec7943b4b76fb613c5bd676eedf2b9245f7 |
+| hardening/PERSISTENCIA.md | 734b408d9bccd6e2b2e58e71d2143b19618f697482172caa879b108cfe8f6806 |
+| controls/CONTRIBUTING.md | d4b6be91a879384631d971dadd5a9be321fddf76d7e505726d078c8972bb42de |
+| lab/reference_api/report.schema.json | 26e4dfae436244f6a57322fafe253457563b0c6df76fd85d950cd53a205131de |
+| tools/application_probe.py | 312ec6d9506588ed143918eeba900ebcad7829b32ef84f1a75193b1f4e5ea9ae |
+| tools/fleet_service.py | 3c303024b3f0d0b412b4f134ccd997339d2881655347155171705fd5785b021b |
+| lab/reference_api/acceptance.py | 3e3ec59c4341e0b873b6fc2b0325b4b695a8f40502ad736c3894a5cff1485879 |
+| tests/test_application_probe.py | 871698116a8ab0e06047567fae882d12032b4bee053d7dbe9806ab207a516a1a |
+| lab/reference_api/tests/test_api.py | 146014b140edb5485d83105d4f9ddc6a4403005b8d82d4da48d41ef1471acb71 |
+| lab/reference_api/README.md | 016ff2dede46cb4eaa625e20fce9df81f8718e0c001d2eca1db50b3e7085281b |
+| lab/RESULTADOS-API.md | 0fdd411657b077adae8c08714986bd9ce299e8a4dc6ca6ab10898113b6f45c2c |
+| intelligence/standards-policy-contract.json | b045a708ed5ca1758d64af75fd1091299178bb9e6cbf574c7bac51bf30f60151 |
+| companies/platform/sectors/standards/references.py | 67d09080596d6038fa0404f2ff9fe2fdfcb81af034a581ab9ba9893db1aada3a |
+| companies/platform/sectors/standards/policy.py | 4291d0c54e27b012cc1a1362b1ac4806d5e4ee380623492063bc98750ff19115 |
+| companies/platform/sectors/standards/resolver.py | b5868bcee101406e38dcb179596040cd9273412019f2dc4fb3ca32bc5c406a01 |
+| companies/platform/sectors/standards/exceptions.py | 3411b492e8f278568ffc253dc82e95260506088eb21488a9d278a8207e93c338 |
+| companies/platform/sectors/standards/storage.py | b40607b02b92ddfe633ee3f70d56f359f19398cbfef36e2c381a9083935379c4 |
+| companies/platform/sectors/standards/report.py | 2ca8ec498cc040d97f7e62214d50a0f71640232fd2163189df6fdf0e9bce9a22 |
+| companies/platform/sectors/standards/cli.py | 7f2b7ef590f79622718b2807616875bf82a93c75d2e856ef1e5c9d8f50d99d06 |
+| companies/platform/sectors/standards/execution.py | f8d0fafccc9358ab3c5f7b6ddbafa738ed0481c456dd5681f5f917a0c076e15d |
+| companies/platform/sectors/control_plane/tools/operator_flow.py | ae785694fe158a259f8ff9d27616b9532f1a66f9b46253b62e5fc2580111eb83 |
+| guardian-standards.py | 44ef61d29b8c7417620522a130afbdc9e7e8534b48563a70b827b84f720a4f13 |
+| tests/policies/test_standards.py | 7bd11f0825474b057a0d72fcb715f4aef679ee97dfb41dfa2fa9605c4ca18164 |
+| tests/policies/test_standards_execution.py | f7cf2b1c358a805b97b803ec399246dd13026d464d14574f725ea26c56f320ff |
+| tests/test_operator_flow.py | 757c659681aa4a18b69e88180ec71928887f5b243995a34e57854700185502d1 |
+| docs/security/PERFIS-E-CONFLITOS.md | 8ff6092a5b90a8cf693577f34e7bbfacf331cccb92d6556cd238e4e7a21d2d37 |
+
+## compliance-profiles
+
+Percorrer CIS/STIG/NIST/PCI/ISO com inventários e avaliações parciais, alertas locais e continuidade em erro.
+
+Bateria compliance com guards, regressão total, CLI real em container e verificação do pacote. Sem remediação nem alegação de auditoria normativa integral.
+
+Contrato atual:
+
+```json
+{
+  "schema": "sg.compliance.sequence.contract.v1",
+  "order": [
+    "cis-l2",
+    "stig",
+    "nist-high",
+    "pci",
+    "iso27001",
+    "iso27002"
+  ],
+  "mode": "read_only",
+  "scope": "Partial reviews/inventories only; no full profile implementation, normative certification or new hardening controls",
+  "inventory": {
+    "cis-l2": "343 community controls, benchmark v1.0.0; official listing v1.1.0; version gap",
+    "nist-high": "370 official OSCAL selected controls",
+    "stig": "Applicable Debian benchmark unverified",
+    "pci": "12 Guardian task groups; incomplete subrequirements",
+    "iso27001": "7 management review groups, not full ISMS",
+    "iso27002": "4 domain review groups, not 93 implemented controls"
+  },
+  "invariants": [
+    "One bounded local collection per sequence",
+    "Errors/blocked profiles raise local alerts and do not stop subsequent profiles",
+    "Unknown never becomes compliant",
+    "No remediations, network uploads, paid scans, installation, reboot or VM creation",
+    "Existing authorization/broker/rollback untouched",
+    "Partial inventories never unblock policy application"
+  ],
+  "exit_codes": {
+    "0": "no alerts (reserved)",
+    "2": "sequence completed with alerts, including profile errors",
+    "1": "fatal CLI/input/output failure"
+  }
+}
+```
+
+| Arquivo | SHA-256 |
+|---|---|
+| intelligence/compliance-profiles-contract.json | d1ade8ababd65ceaaab121b91ea771f0731b8aaf80916dd013ec82178de1ade5 |
+| guardian-profiles.py | 59aa246de8b7a45c3c2cb16bfe7b342e195cf42e5c5144014a3447a37c90606e |
+| companies/audit/sectors/compliance/catalog.py | 9af61bee5e54a705e58707f0134017446665533c1a8df50fb5fd9e7b1c6f2de8 |
+| companies/audit/sectors/compliance/engine.py | bf3b533b996a880823f5289a4904ddabd3ef5a164109f08e605d2622763607a0 |
+| companies/audit/sectors/compliance/report.py | 7dca1c5e8839f1e3425dd58fdaf045c351c5f311239fcafc76f3748f9e269ae2 |
+| companies/audit/sectors/compliance/cli.py | 28869d6d7a47072efdfed6b880cff5e191cf60674741701d58c3a1cc64c3ca05 |
+| tests/audit/test_compliance_profiles.py | 11dff00d57f048e2b263b799daa69f8438b87bdd86e057a935bb59edaddfae61 |
+| docs/security/EXECUTAR-PERFIS.md | 5ca94e62597266bd47a910daf7dacabc08e1f481f9f788a4eac14d87877953bd |
+| intelligence/debian-securityx-contract.json | 08739cf592c1ab0522315daff374a1a734c5aa22b35424b08db53bb4e06cae8f |
+| guardian-security.py | 28f8666435cb29a54ffb823526830182aa741840cfbe86cf76d06739dfa90f43 |
+| guardian-security.sh | f75c5a4ea70c6c67fc2dba23da46d538b56a0f305dddd2446c5d9f0e619c3c3e |
+| companies/audit/sectors/debian_security/cli.py | 1b95d70d1a40a45b73ec4042aa86945068afa184a9c329a4addc4ddf94a93a32 |
+| companies/audit/sectors/debian_security/engine.py | 042c5c809ee0cc002b18d77921f43ef156c11ce6c11643db9cf2dab69fd949ec |
+| companies/audit/sectors/debian_security/probes.py | c25ec319a3ba962613b1e67a7464b269e59dac2381ba43f3245e9e7d5ef63065 |
+| companies/audit/sectors/debian_security/report.py | 384ef2d62f5744909424fa94c97560d0192f4de5e1b9462a8409d241ce79159d |
+| tests/audit/test_debian_security.py | 76174b2acdb2f262e5e85f899c1097a02d2d77bda35fc6c379fe1487a167ccc3 |
+| docs/security/DEBIAN-SECURITYX.md | 3fd17dc15196a4693d0b5153cc36c57700c6766419dee26afd75d2c7238fbfe5 |
+
+## validation-tiers
+
+Baterias rápidas, blocos e suíte intensa sequencial; evidência de reboot nativo separada.
+
+Guards existentes em cada bateria; suíte completa no fechamento; reboot real exige UUID diferente da VM.
+
+Contrato atual:
+
+```json
+{
+  "schema": "sg.validation.tiers.contract.v1",
+  "tiers": {
+    "quick": "Policies, compliance, runner and mandatory security guards",
+    "blocks": [
+      "standards",
+      "compliance",
+      "audit",
+      "persistence"
+    ],
+    "intense": "Entire pytest suite, sequential without fail-fast"
+  },
+  "scope": "Software tests; native guest reboot evidence is separate",
+  "vm_creation": "Explicit fresh lab using existing verified cloud image and independent identity recipes; no automatic VM or reboot side effect from test runner"
+}
+```
+
+| Arquivo | SHA-256 |
+|---|---|
+| intelligence/validation-tiers-contract.json | d66443c97e360e02aed126184b7efffade5d853370c6b75dae891250a566f47e |
+| guardian-verify.py | 7fab0470ac70289a37dc15f6d5d57cb59e8f5110a4ffce131f6e5c5a721940c6 |
+| companies/labs/sectors/validation/tiers.py | 18368b72978479995aaa5662d75ee6285ba045d564b90dc45e91e276e52cf7dc |
+| tools/test_runner.py | 98c464a5e217752e2df87c05dca0309f9afda77aa9fac294fe37a52892c48061 |
+| tests/labs/test_validation_tiers.py | 49a8431139bbde5efaef54aae148fb5e8d6432b73a9c99e80d04e14ed800eb05 |
+| docs/lab/BATERIAS-E-REBOOT.md | 4574d3488792f0da943f19fabaccd622f1098a03de451375bf50b6894637a334 |
 
 ## Manutenção
 
