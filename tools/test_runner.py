@@ -32,6 +32,7 @@ ROUTES = {
 
 
 BATTERIES = {
+    'pentest': ['tests/pentest','tests/test_holding_architecture.py'],
     'response': ['tests/response','tests/test_holding_architecture.py'],
     'quick': ['tests/policies','tests/audit/test_compliance_profiles.py','tests/labs/test_validation_tiers.py'],
     'standards': ['tests/policies'],

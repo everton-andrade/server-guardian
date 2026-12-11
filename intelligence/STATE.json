@@ -2,9 +2,9 @@
   "schema": "sg.dev-state.v1",
   "version": "0.4.0-dev.15",
   "checkout": {
-    "head": "cd177f5870b8a15e0ccbd868a2deb7dc731cfaf8",
-    "code_fingerprint": "2d5c8a9849ed8d4abf4cd7dd40132b1118ebc257d67456896e8dcc44d749f38b",
-    "files": 1152,
+    "head": "a8bb4321cd9bad7f1ef8ad97f903b09a36bdc409",
+    "code_fingerprint": "6e8816592b02e4fca2991c60fa7477cf3099a73ec4cdea77e6ae200496bf6c89",
+    "files": 1170,
     "scope": "Tracked/untracked non-ignored code, tests and configuration; excludes docs, evidence and generated state"
   },
   "focus": [
@@ -16,9 +16,19 @@
   "saas": "Systems and SaaS share Platform. Response handles internal incident triage through Platform. Accounts/fleet CLI and local training web UI implemented; approved exercises, private capture and SMTP adapter. Public network deployment, external mail pilot and billing not qualified",
   "tests": [
     {
-      "summary": "docs/qualifications/debian13-blocos/regressao-integrada/summary.json",
-      "status": "unavailable_or_changed",
-      "code_matches": false
+      "summary": "/workspace/work/guardian-interface-recovery-final/1-full/summary.json",
+      "status": "passed",
+      "counts": {
+        "passed": 2110,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 3
+      },
+      "code_matches": false,
+      "selection": [
+        "FULL"
+      ],
+      "scope": "Observed local test artifacts, not native/physical acceptance or independent attestation"
     }
   ],
   "next_steps": [

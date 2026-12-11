@@ -27,7 +27,7 @@ STYLE = """*{box-sizing:border-box}body{margin:0;background:#eef3f4;color:#19333
 def panel(docs, token, messages, role="operator", profiles=None):
     out = [
         '<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Frota · Server Guardian</title>',
-        f'<style>{STYLE}</style><header>Server Guardian · Controller</header><main><h1>Frota</h1><p>Versão piloto: comece verificando um grupo e lendo seu relatório.</p><a href="/">Atualizar estado</a> · <a href="/feedback">Conte sua experiência</a> · <a href="/security">Eventos e alertas</a>',
+        f'<style>{STYLE}</style><header>Server Guardian · Controller</header><main><h1>Frota</h1><p>Confira a última coleta das máquinas e revise as pendências do grupo.</p><a href="/">Atualizar estado</a> · <a href="/feedback">Conte sua experiência</a> · <a href="/security">Eventos e alertas</a>',
     ]
     out.append(
         f'<form method="post" action="/logout"><input type="hidden" name="token" value="{token}"><button>Sair</button></form>'
@@ -40,14 +40,29 @@ def panel(docs, token, messages, role="operator", profiles=None):
     }
     total = sum(len(d["machines"]) for d in docs)
     pending = sum(m["status"] == "pending" for d in docs for m in d["machines"])
+    guidance = ("Cadastre a primeira máquina para iniciar a auditoria." if not total else
+                "Abra o grupo com pendências e verifique as máquinas indicadas." if pending else
+                "Consulte o relatório mais recente e confira a data da coleta.")
     out.append(
-        f'<section id="visao-geral"><h2>Visão geral</h2><p>{total} máquinas em {len(docs)} grupos · {pending} precisam de atenção</p><p>1. Confira as máquinas → 2. Audite → 3. Revise uma melhoria → 4. Acompanhe o resultado</p><nav><a href="#grupos">Máquinas e grupos</a> · <a href="#melhorias-0">Melhorias</a> · <a href="#historico">Histórico e relatórios</a></nav></section><section id="grupos">'
+        f'<section id="visao-geral"><h2>Visão geral</h2><p>{total} máquinas em {len(docs)} grupos · {pending} precisam de atenção</p><p>{guidance}</p><nav><a href="#grupos">Máquinas e grupos</a> · <a href="#melhorias-0">Melhorias</a> · <a href="#historico">Histórico e relatórios</a></nav></section><section id="grupos">'
     )
     for i, doc in enumerate(docs):
         machines = doc["machines"]
         out.append(
             f'<article><h2>{escape(doc["group"])}</h2><p>{len(machines)} máquinas · {sum(m["status"]=="pending" for m in machines)} pendentes</p>'
         )
+        last = doc["rounds"][-1] if doc["rounds"] else {}
+        checks = last.get("checks", [])
+        if checks:
+            approved = sum(check.get("passed") is True for check in checks)
+            out.append(f'<p>Aplicações na última rodada · {approved} de {len(checks)} verificações aprovadas'
+                       f' · {escape(timestamp(last.get("time")))}</p>')
+            for check in checks:
+                if check.get("passed") is not True:
+                    state = "falhou" if check.get("passed") is False else "sem resultado"
+                    out.append(f'<p>{escape(check["name"])} · {state}</p>')
+        else:
+            out.append('<p>Disponibilidade das aplicações sem medição nesta rodada.</p>')
         if messages.get(i):
             out.append(f'<p role="status">{escape(messages[i])}</p>')
         for action, title in [

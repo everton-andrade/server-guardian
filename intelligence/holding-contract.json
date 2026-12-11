@@ -5,7 +5,8 @@
     "labs",
     "audit",
     "commerce",
-    "response"
+    "response",
+    "pentest"
   ],
   "identity": "Systems and SaaS merged in Platform",
   "api": "sg.company.v1",

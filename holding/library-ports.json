@@ -462,6 +462,18 @@
       "provider": "platform",
       "module": "companies.platform",
       "symbol": "controls"
+    },
+    {
+      "consumer": "pentest",
+      "provider": "platform",
+      "module": "holding.cli",
+      "symbol": "company_main"
+    },
+    {
+      "consumer": "labs",
+      "provider": "pentest",
+      "module": "companies.pentest.api",
+      "symbol": "catalog"
     }
   ],
   "rule": "Review new cross-company imports; preserve existing SDK/compatibility contracts. Does not grant execution privileges."

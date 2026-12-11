@@ -120,6 +120,9 @@ def test_cli_reads_private_session_and_renders_case(setup, capsys):
     output = capsys.readouterr().out
     assert token not in output
     assert json.loads(output)['id'] == case['id']
+    assert main(args[:-2] + ['alerts', case['id'], '--texto']) == 0
+    human = capsys.readouterr().out
+    assert 'Coleta verificada' in human and 'alertas ativos' in human and token not in human
 
 
 def test_alerts_follow_new_observations_without_dispatch_and_keep_failure_history(setup, monkeypatch):
@@ -267,6 +270,9 @@ def test_private_dashboard_http(setup):
                             ticket='WEB', summary='Teste do navegador', expires='2099-01-01T12:00')
         assert opened.status == 303
         assert 'Acesso e privilégios' in request('GET', url, token)[1]
+        assert 'para revisar' in request('GET', '/', token)[1]
+        response.note(token, case['id'], 'recovery', 'Solicitada revisão')
+        assert 'Falta confirmar o resultado na aplicação' in request('GET', url, token)[1]
         assert request('POST', url+'/collect', token)[0].status == 403
         assert not calls
         assert request('POST', url+'/collect', token, submit='1')[0].status == 303
@@ -277,3 +283,84 @@ def test_private_dashboard_http(setup):
         server.shutdown()
         thread.join()
         server.server_close()
+
+
+def test_reopened_response_retains_case_and_single_alert(setup):
+    response, token, case, calls, *_ = setup
+    initial = response.alerts(token, case['id'])
+    response.note(token, case['id'], 'triage', 'Revisão humana em andamento')
+    directory = response.store.directory
+    reopened = incidents(directory, directory.parent / 'platform')
+    assert reopened.alerts(token, case['id']) == initial
+    assert reopened.show(token, case['id']) == response.show(token, case['id'])
+    assert calls == []
+
+
+def test_normal_inventory_after_authorized_batch_has_no_new_alert(setup, tmp_path):
+    response, token, case, *_ = setup
+    before = response.alerts(token, case['id'])
+    for i in range(20):
+        (tmp_path / f'pacote-{i}.txt').write_text('atualização de laboratório')
+    result = response.collect(token, case['id'])
+    after = response.alerts(token, case['id'])
+    assert result['status'] == 'current'
+    assert after['active'] == before['active']
+    assert after['alert_event_id'] == before['alert_event_id']
+
+
+def test_scoped_dashboard_even_when_two_machines_have_same_name(setup, tmp_path):
+    response, token, case, calls, _, foreign, _, _, machines = setup
+    platform = machines.service
+    owner = platform.auth.login('owner', PASSWORD)
+    org = platform.whoami(foreign)['organization_id']
+    public = tmp_path / 'foreign-agent'
+    identity_create(public, 'agent')
+    connection = dict(ssh_config=tmp_path / 'ssh', known_hosts=tmp_path / 'hosts',
+                      controller_state=tmp_path / 'controller', agent_public=public / 'identity.json')
+    invite = machines.invite(owner, org, 'workstation', connection)
+    other = machines.enroll(owner, invite['invite'])['id']
+    expiry = (datetime.now(timezone.utc) + timedelta(hours=1)).isoformat()
+    second = response.open(foreign, org, other, 'B-01', 'Revisão', expiry)
+    calls.clear()
+    with pytest.raises(PermissionError):
+        response.collect(token, second['id'])
+    response.collect(token, case['id'])
+    assert calls == [case['agent']]
+    assert [row['machine_id'] for row in response.dashboard(token)] == [case['machine']]
+    assert [row['machine_id'] for row in response.dashboard(foreign)] == [other]
+
+
+def test_integrity_alert_requires_independent_recovery_evidence(setup, tmp_path, monkeypatch):
+    from sg00.integrity_diagnostics import record
+
+    response, token, case, *_ = setup
+    config = tmp_path / 'passwd'
+    config.write_text('conteúdo sintético alterado')
+    config.chmod(0o666)
+    observed = record(tmp_path, 'passwd')
+
+    def exchange(_ssh, _hosts, _state, identity, *, fleet_inventory):
+        assert fleet_inventory
+        section = dict(status='observed', attention_count=1, files=[observed])
+        return dict(status='success', server_id=identity['id'], request_id=str(uuid4()),
+                    result={'inventory': {'integrity_diagnostics': section}})
+
+    monkeypatch.setattr(controller, 'exchange', exchange)
+    assert response.collect(token, case['id'])['status'] == 'attention'
+    alert = response.alerts(token, case['id'])
+    assert 'critical_file_metadata_outside_baseline' in alert['active']
+    response.note(token, case['id'], 'recovery', 'Teste de registro de recuperação')
+    assert config.read_text() == 'conteúdo sintético alterado'
+    assert config.stat().st_mode & 0o777 == 0o666
+    assert response.alerts(token, case['id'])['active'] == alert['active']
+
+
+def test_expired_case_cannot_change_history(setup, monkeypatch):
+    from companies.response.sectors.incidents import service
+    response, token, case, *_ = setup
+    previous = response.show(token, case['id'])
+    monkeypatch.setattr(service, 'time', SimpleNamespace(time=lambda: case['expires']))
+    for phase in ('triage', 'containment', 'recovery', 'close'):
+        with pytest.raises(PermissionError):
+            response.note(token, case['id'], phase, 'Autorização encerrada')
+    assert response.show(token, case['id']) == previous

@@ -51,15 +51,25 @@ def login_page(message=''):
 
 def home(rows):
     items = []
-    for row in rows:
+    for row in sorted(rows, key=lambda r: (r["health"] == "verified", not r["active"], r["machine_name"])):
         link = '/machines/' + str(UUID(row['case_id']))
+        if row["health"] != "verified":
+            action = "Restabeleça a coleta antes de avaliar a máquina."
+        elif row["active"]:
+            action = "Revise os alertas e confira o impacto na aplicação."
+        else:
+            action = "Continue acompanhando as próximas coletas."
+        alert_count = len(row['active'])
+        alert_summary = '1 alerta ativo' if alert_count == 1 else f'{alert_count} alertas ativos'
         issues = ', '.join(escape(item) for item in row['active'])
         items.append(f'<article><div><small>{escape(row["organization_name"])}</small>'
                      f'<h2>{escape(row["machine_name"])}</h2>{HEALTH[row["health"]]} · {stamp(row["last_verified"])}'
-                     f'<p class="alert">{issues or "Sem alertas ativos"}</p></div>'
+                     f'<p>{action}</p><details><summary>{alert_summary}</summary>'
+                     f'<p class="alert">{issues or "Sem alertas ativos"}</p></details></div>'
                      f'<a href="{link}">Abrir diagnóstico</a></article>')
     return page('Monitoramento de clientes', '<a href="/directory">Máquinas cadastradas e abertura de casos</a>'
-                '<p>Casos ativos · Atualização a cada 5 segundos</p>' +
+                f'<p>{len(rows)} casos autorizados · {sum(bool(r["active"]) or r["health"] != "verified" for r in rows)} para revisar</p>'
+                '<p>Disponibilidade das aplicações ainda sem verificação neste painel.</p>' +
                 (''.join(items) or '<article>Nenhum caso ativo autorizado para esta conta.</article>'), True, True)
 
 
@@ -78,15 +88,18 @@ def directory(machines):
                 (''.join(items) or '<p>Nenhuma máquina cadastrada neste escopo.</p>'), True)
 
 
-def detail(data, url):
+def detail(data, url, case):
     sections = []
     for key, title in SECTIONS.items():
         value = data['diagnostics'].get(key)
         if value is not None:
             sections.append(f'<details><summary>{title}</summary><pre>{escape(json.dumps(value, ensure_ascii=False, indent=2))}</pre></details>')
+    notes = [e for e in case['events'] if e['action'] == 'recovery']
+    recovery = ('Equipe registrou uma recuperação. Falta confirmar o resultado na aplicação.'
+                if notes else 'Recuperação da aplicação ainda sem evidência.')
     return page(data['name'], '<a href="/">Voltar ao monitoramento</a>'
                 f'<p>Última observação verificada · {stamp(data["last_verified"])}</p>'
-                f'<form method="post" action="{url}/collect"><button>Solicitar nova coleta</button></form>'
+                f'<p>{recovery}</p><form method="post" action="{url}/collect"><button>Solicitar nova coleta</button></form>'
                 + ''.join(sections), True)
 
 
@@ -156,7 +169,7 @@ def handler(service, origin):
                 case = str(UUID(parts[1]))
                 url = '/machines/' + case
                 if not post and path == url:
-                    return self.reply(200, detail(service.diagnosis(token, case), url))
+                    return self.reply(200, detail(service.diagnosis(token, case), url, service.show(token, case)))
                 if post and path == url + '/collect':
                     result = service.collect(token, case)
                     if result['status'] == 'unavailable':

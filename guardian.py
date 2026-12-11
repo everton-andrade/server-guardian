@@ -27,11 +27,21 @@ def main():
     host = report["inventory"]
     print(f'{host["distribution"]} {host["version"]} | kernel {host["kernel"]}')
     print("Diagnóstico local de kernel · somente leitura")
+    counts = report["summary"]
+    ready = counts.get("pass", 0)
+    review = counts.get("deviation", 0)
+    other = len(report["controls"]) - ready - review
+    print(f"{ready} conforme(s) · {review} para revisar · {other} sem conclusão aplicável")
+    verdicts = {"pass": "conforme", "deviation": "revisar", "review_required": "revisão de aplicabilidade",
+                "unsupported": "sistema sem suporte"}
+    risks = {"low": "baixo", "medium": "médio", "high": "alto"}
     for item in report["controls"]:
         observed = item["observed"]
         value = observed["value"] if observed["value"] is not None else "indisponível"
         print(f'{item["key"]}: {value} | referência {item["desired"]}'
-              f' | {item["verdict"]} | risco do ajuste: {item["risk"]}')
+              f' | {verdicts.get(item["verdict"], "sem conclusão")} | risco do ajuste: {risks.get(item["risk"], item["risk"])}')
+
+    print("Próximo passo: consulte docs/TESTE-UMA-MAQUINA.md para revisar um ajuste.")
 
 
 if __name__ == "__main__":

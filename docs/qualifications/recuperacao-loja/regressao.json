@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "checkout": {
+    "head": "a8bb4321cd9bad7f1ef8ad97f903b09a36bdc409",
+    "code_fingerprint": "97cb9b784273e5442fa5c1fb275ea4d1e20fa139e052c37905145e8061abb1fa",
+    "files": 1170,
+    "scope": "Tracked/untracked non-ignored code, tests and configuration; excludes docs, evidence and generated state"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "interpreter": "/workspace/work/review-venv/bin/python"
+  },
+  "battery": "full",
+  "status": "passed",
+  "scope": "Local pytest only; never replaces release, VM or reboot acceptance",
+  "changed": [],
+  "selection": [
+    "FULL"
+  ],
+  "reason": "full: explicit battery",
+  "counts": {
+    "passed": 2110,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 3
+  },
+  "exit_code": 0,
+  "duration_seconds": 61.038,
+  "failure_ids": [],
+  "log": "pytest.log",
+  "junit": "junit.xml",
+  "log_utf8_bytes": 2443,
+  "evidence_sha256": {
+    "pytest.log": "1b02d11ef325a41d002b72559bc700fa45ece558ca08c98b8fbc29340472ce02",
+    "junit.xml": "23631c806c60d782d97adb51b9d1342db124491baef3fd43564c30e98ee1c293"
+  },
+  "source_hashes": {}
+}

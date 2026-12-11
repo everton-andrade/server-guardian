@@ -24,7 +24,7 @@ class Memory:
 @pytest.fixture
 def setup(tmp_path):
     control = Catalog().lookup("SG-03-KPTR")
-    (tmp_path / "etc/sysctl.d").mkdir(parents=True)
+    (tmp_path / "etc/sysctl.d").mkdir(mode=0o755, parents=True)
     config = Configuration(control, tmp_path, False)
     db = sqlite3.connect(tmp_path / "journal")
     engine = PersistentTransactions(Transactions(db))
@@ -166,7 +166,7 @@ def test_corrupt_backup_never_reaches_kernel(setup):
 @pytest.mark.parametrize("control_id", [c.id for c in Catalog().controls])
 def test_shared_persistence_lifecycle_for_each_control(tmp_path, control_id):
     c = Catalog().lookup(control_id)
-    (tmp_path / "etc/sysctl.d").mkdir(parents=True)
+    (tmp_path / "etc/sysctl.d").mkdir(mode=0o755, parents=True)
     f = Configuration(c, tmp_path, False)
     with sqlite3.connect(":memory:") as db:
         e = PersistentTransactions(Transactions(db))

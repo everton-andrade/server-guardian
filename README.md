@@ -1,5 +1,28 @@
 # Server Guardian
 
+## Confira seu Debian em uma máquina
+
+Na pasta do projeto, abra o terminal e execute o diagnóstico de leitura:
+
+```sh
+python3 guardian.py
+```
+
+Veja quais configurações já atendem à referência e quais precisam de revisão. Para salvar o diagnóstico em formato de máquina, use `python3 guardian.py --json`.
+
+## Escolha como você quer testar
+
+Siga **um** dos caminhos abaixo. Você não precisa concluir os anteriores.
+
+| Caminho | Para quem serve | Começar |
+|---|---|---|
+| **1. Laboratório com Vagrant** | Quero criar uma VM de laboratório | [Teste com Vagrant](docs/TESTE-VAGRANT.md) |
+| **2. Uma única máquina** | Quero testar no meu próprio Debian ou Ubuntu, sem Vagrant | [Primeiro teste local](docs/TESTE-UMA-MAQUINA.md) |
+| **3. Várias máquinas** | Quero usar um Controller para acompanhar outras máquinas | [Teste de frota](docs/TESTE-VARIAS-MAQUINAS.md) |
+
+**Está no Debian 13 com interface gráfica? Comece pelo caminho 2.** Ele também serve para Debian sem interface gráfica e Ubuntu 24.04. O primeiro diagnóstico apenas lê informações. A alteração de hardening fica em uma etapa separada, com explicação do impacto e confirmação.
+
+
 **Perfis na dev.14:** [executar avaliações parciais em ordem, com alertas e continuidade](docs/security/EXECUTAR-PERFIS.md). CIS L2, STIG, NIST High, PCI e ISO; sem remediação automática nem afirmação de conformidade integral.
 **Escolha de segurança na dev.13:** [assistente local de perfis, impactos e conflitos](docs/security/PERFIS-E-CONFLITOS.md). Prévia HTML/JSON e integração optativa ao fluxo existente; referências externas ainda não certificadas nem implementadas integralmente.
 **Segurança na dev.12:** [roteiro Debian 13 com referência temática SecurityX](docs/security/DEBIAN-SECURITYX.md): diagnóstico local, evidências pendentes e delegação explícita ao workflow existente. Não representa certificação CompTIA ou conformidade total.
@@ -38,6 +61,8 @@ Abra `http://127.0.0.1:8777` no mesmo PC. As credenciais aleatórias ficam no ar
 
 ## Resposta a incidentes
 
+A [Guardian Pentest](companies/pentest/README.md) define os cenários de avaliação em laboratório.
+
 A [Guardian Response](companies/response/README.md) oferece uma CLI interna para abrir casos, coletar diagnóstico em Agents cadastrados e registrar contenção e recuperação.
 
 ## Diagnóstico rápido, sem cadastro
@@ -57,18 +82,6 @@ O desenvolvimento está concentrado em **Debian 13 GUI e CLI**. O trabalho Ubunt
 A versão **0.4.0-dev.6** passou por [nova validação em Debian 13 com GNOME](docs/qualifications/debian-gui-dev6-20261209/RESULTADOS.md): atualização dos dois papéis, cinco controles, três reboots, persistência, rollback, painel e relatórios no navegador. O relatório informa o escopo e as pendências; não é certificação de todos os programas ou do hardware do seu PC.
 
 A dev.7 acrescentou o módulo de treinamento e a dev.8 reorganizou o projeto em quatro empresas, ambas com validação local própria. A homologação nativa da dev.6 permanece histórica e não aprova automaticamente o novo runtime.
-
-## Escolha como você quer testar
-
-Siga **um** dos caminhos abaixo. Você não precisa concluir os anteriores.
-
-| Caminho | Para quem serve | Começar |
-|---|---|---|
-| **1. Laboratório com Vagrant** | Quero criar uma VM de laboratório | [Teste com Vagrant](docs/TESTE-VAGRANT.md) |
-| **2. Uma única máquina** | Quero testar no meu próprio Debian ou Ubuntu, sem Vagrant | [Primeiro teste local](docs/TESTE-UMA-MAQUINA.md) |
-| **3. Várias máquinas** | Quero usar um Controller para acompanhar outras máquinas | [Teste de frota](docs/TESTE-VARIAS-MAQUINAS.md) |
-
-**Está no Debian 13 com interface gráfica? Comece pelo caminho 2.** Ele também serve para Debian sem interface gráfica e Ubuntu 24.04. O primeiro diagnóstico apenas lê informações. A alteração de hardening fica em uma etapa separada, com explicação do impacto e confirmação.
 
 ## O que você vai conseguir conferir
 

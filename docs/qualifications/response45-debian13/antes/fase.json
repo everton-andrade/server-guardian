@@ -1,0 +1,25 @@
+{
+  "boot": "0e9e47d2-11df-4bf8-b228-7241197f229d",
+  "etapas": {
+    "api.json": {
+      "exit": 0,
+      "segundos": 0.826
+    },
+    "sondas.json": {
+      "exit": 0,
+      "segundos": 1.697
+    },
+    "exercicio.json": {
+      "exit": 0,
+      "segundos": 0.797
+    },
+    "componentes.log": {
+      "exit": 0,
+      "segundos": 57.788
+    },
+    "api-final.json": {
+      "exit": 0,
+      "segundos": 0.727
+    }
+  }
+}

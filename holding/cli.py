@@ -8,6 +8,7 @@ from .layout import ROOT,COMPANIES
 from .registry import company,inspect
 
 ROUTES={
+    'pentest':{'catalogo':['-m','companies.pentest.sectors.scenarios.cli']},
     'response':{'web':['-m','companies.response.sectors.incidents.web'],'incidents':['-m','companies.response.sectors.incidents.cli']},
     'platform':{'standards':['guardian-standards.py'],'saas':['guardian-saas.py'],'hardening':['guardian-ops.py'],'diagnose':['guardian-diagnostics.py'],'version':['guardian-version.py']},
     'labs':{'scenario':['-m','companies.labs.sectors.scenario.cli'],'data':['-m','companies.labs.sectors.synthetic.cli'],'manage':['lab/manage.py'],'replica':['-m','companies.labs.sectors.replicas.cli']},

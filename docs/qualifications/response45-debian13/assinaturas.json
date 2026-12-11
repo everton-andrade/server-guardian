@@ -1,0 +1,35 @@
+{
+  "assinaturas_validas": true,
+  "recibos": 19,
+  "controles": {
+    "SG-03-DMESG": {
+      "status": 1,
+      "rebooted": 1,
+      "restored": 1
+    },
+    "SG-03-FIFOS": {
+      "status": 1,
+      "rebooted": 2,
+      "restored": 1,
+      "apply": 2,
+      "rollback": 2
+    },
+    "SG-03-HARDLINKS": {
+      "status": 1,
+      "rebooted": 1,
+      "restored": 1
+    },
+    "SG-03-KPTR": {
+      "status": 0,
+      "rebooted": 2,
+      "restored": 0,
+      "apply": 2,
+      "rollback": 2
+    },
+    "SG-03-SUID-DUMPS": {
+      "status": 0,
+      "rebooted": 0,
+      "restored": 0
+    }
+  }
+}

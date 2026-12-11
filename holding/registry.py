@@ -35,6 +35,7 @@ def owner(path,root=ROOT):
     if name.startswith('modules/module_08/'):return 'commerce'
     if name.startswith(('modules/module_02/','modules/module_07/','docs/qualifications/','hardening/evidencias/','hardening/testes-frota/')):return 'audit'
     if name.startswith(('lab/','docs/lab/')) or name in ('Vagrantfile','lab.sh'):return 'labs'
+    if name.startswith('tests/pentest/'):return 'pentest'
     if name.startswith('tests/response/'):return 'response'
     if name.startswith('tests/saas/'):return 'platform'
     if name.startswith(('tests/','.github/')):return 'audit'

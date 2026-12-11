@@ -1,0 +1,152 @@
+[
+  {
+    "cenario": "Sem recuperação autorizada",
+    "afetados": 25,
+    "api_inicial": {
+      "http": 200,
+      "pedidos": 100,
+      "integra": true
+    },
+    "api_apos_falha": {
+      "http": 503,
+      "pedidos": null,
+      "integra": false
+    },
+    "api_final": {
+      "http": 503,
+      "pedidos": null,
+      "integra": false
+    },
+    "arquivos_integros": 75,
+    "decisao": "aguardando intervenção",
+    "escritas": 0,
+    "escritas_na_retentativa": null,
+    "ms_ate_conferencia": 4,
+    "esperado_confirmado": true
+  },
+  {
+    "cenario": "Recuperação individual",
+    "afetados": 1,
+    "api_inicial": {
+      "http": 200,
+      "pedidos": 100,
+      "integra": true
+    },
+    "api_apos_falha": {
+      "http": 503,
+      "pedidos": null,
+      "integra": false
+    },
+    "api_final": {
+      "http": 200,
+      "pedidos": 100,
+      "integra": true
+    },
+    "arquivos_integros": 100,
+    "decisao": "aguardando verificação",
+    "escritas": 1,
+    "escritas_na_retentativa": null,
+    "ms_ate_conferencia": 8,
+    "esperado_confirmado": true
+  },
+  {
+    "cenario": "Recuperação de lote",
+    "afetados": 25,
+    "api_inicial": {
+      "http": 200,
+      "pedidos": 100,
+      "integra": true
+    },
+    "api_apos_falha": {
+      "http": 503,
+      "pedidos": null,
+      "integra": false
+    },
+    "api_final": {
+      "http": 200,
+      "pedidos": 100,
+      "integra": true
+    },
+    "arquivos_integros": 100,
+    "decisao": "aguardando verificação",
+    "escritas": 25,
+    "escritas_na_retentativa": null,
+    "ms_ate_conferencia": 15,
+    "esperado_confirmado": true
+  },
+  {
+    "cenario": "Backup inconsistente",
+    "afetados": 25,
+    "api_inicial": {
+      "http": 200,
+      "pedidos": 100,
+      "integra": true
+    },
+    "api_apos_falha": {
+      "http": 503,
+      "pedidos": null,
+      "integra": false
+    },
+    "api_final": {
+      "http": 503,
+      "pedidos": null,
+      "integra": false
+    },
+    "arquivos_integros": 75,
+    "decisao": "backup inválido",
+    "escritas": 0,
+    "escritas_na_retentativa": null,
+    "ms_ate_conferencia": 7,
+    "esperado_confirmado": true
+  },
+  {
+    "cenario": "Agent indisponível (simulado)",
+    "afetados": 25,
+    "api_inicial": {
+      "http": 200,
+      "pedidos": 100,
+      "integra": true
+    },
+    "api_apos_falha": {
+      "http": 503,
+      "pedidos": null,
+      "integra": false
+    },
+    "api_final": {
+      "http": 503,
+      "pedidos": null,
+      "integra": false
+    },
+    "arquivos_integros": 75,
+    "decisao": "aguardando intervenção",
+    "escritas": 0,
+    "escritas_na_retentativa": null,
+    "ms_ate_conferencia": 5,
+    "esperado_confirmado": true
+  },
+  {
+    "cenario": "Confirmação perdida após a escrita (simulada)",
+    "afetados": 25,
+    "api_inicial": {
+      "http": 200,
+      "pedidos": 100,
+      "integra": true
+    },
+    "api_apos_falha": {
+      "http": 503,
+      "pedidos": null,
+      "integra": false
+    },
+    "api_final": {
+      "http": 200,
+      "pedidos": 100,
+      "integra": true
+    },
+    "arquivos_integros": 100,
+    "decisao": "já restaurado",
+    "escritas": 25,
+    "escritas_na_retentativa": 0,
+    "ms_ate_conferencia": 14,
+    "esperado_confirmado": true
+  }
+]

@@ -40,6 +40,8 @@ def main(argv=None):
         opening.add_argument('--' + field, required=True)
     for command in ('show', 'collect', 'note', 'alerts'):
         commands.add_parser(command).add_argument('case')
+    commands.choices['alerts'].add_argument('--texto', action='store_true',
+        help='Mostrar a máquina, horário da coleta e alertas em linguagem de operador.')
     note = commands.choices['note']
     note.add_argument('--phase', choices=('triage', 'containment', 'recovery', 'close'), required=True)
     note.add_argument('--note', required=True)
@@ -68,6 +70,17 @@ def main(argv=None):
                 result = service.note(token, args.case, args.phase, args.note)
     except (ValueError, OSError, sqlite3.Error) as exc:
         parser.exit(1, f'Operação recusada ou indisponível ({type(exc).__name__}).\n')
+    if args.command == 'alerts' and args.texto:
+        from datetime import datetime, timezone
+        health = {'verified': 'Coleta verificada', 'stale': 'Coleta atrasada',
+                  'unavailable': 'Coleta indisponível'}
+        at = result['last_verified']
+        stamp = datetime.fromtimestamp(at, timezone.utc).isoformat() if at is not None else 'sem registro'
+        print(f"{result['machine_name']} · {health[result['health']]} · {stamp}")
+        print(f"{len(result['active'])} alertas ativos")
+        for issue in result['active']:
+            print(f"  {issue}")
+        return 0
     print(json.dumps(result, ensure_ascii=False, indent=2))
     return int(result.get('status') == 'unavailable')
 

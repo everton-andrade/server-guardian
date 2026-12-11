@@ -116,6 +116,7 @@ class Incidents:
             actor = self._operator(token, case['organization'], case['machine'], case['agent'])
             if case['closed']:
                 raise ValueError('Caso encerrado.')
+            self._require_active(case)
             if phase == 'close':
                 db.execute('UPDATE cases SET closed=1 WHERE id=?', (identifier,))
             self._event(db, identifier, actor['operator'], phase, {'note': note})

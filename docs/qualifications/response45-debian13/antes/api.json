@@ -1,0 +1,1 @@
+{"checks": {"health": true, "anonymous_denied": true, "invalid_token_denied": true, "authenticated_data": true, "restored_data": true}, "rows": 100, "sha256": "ab95996fc971644c3191743a3d10c0ac7e41189d6f62b3e67685cbc45e2b71b4", "anonymous_status": 401, "invalid_status": 401}

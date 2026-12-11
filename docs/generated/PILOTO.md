@@ -79,7 +79,7 @@ Contrato atual:
 | tools/sysctl_engine.py | 6c052c60cd11243f013bef3042820887e637217fadb5959eb8527b1b5a633aa9 |
 | tools/control_broker.py | 38dcc7609417f7d7f2eac9176298ba56aa07d985880a7b8df11977cd8799806b |
 | tools/control_plans.py | d83ab11df8621c20147344ba737ba7059e9a2d4ab8410200c717dfa4c331bd25 |
-| tests/test_persistent_sysctl.py | 2bfbd198bb7725c66d28a1e9c920cdaa6f3085cb31e63c3f271b720697f92130 |
+| tests/test_persistent_sysctl.py | 5535a45edd00b6326c4d82387c442f5352c4e446fbb7ad9be6626b96f853702a |
 | tests/test_sysctl_selinux.py | 9bd68eb2ebecf07fa43b5b374424f5585f86698518ab651700f761447d9d1e98 |
 | lab/persistence_acceptance.py | b58b1d26cfb2add0a6b42b9d20e94589dca03d980b96b6c391bdc1a591afe200 |
 | lab/api_vm_acceptance.py | 46ac5367048bb419e03974e051c24ec7943b4b76fb613c5bd676eedf2b9245f7 |
@@ -577,7 +577,7 @@ Contrato atual:
 | lab/saas_operations_acceptance.py | 95921d8834834c3795f857c26e209f27c8eeb8f5552034f06cbb259705b36557 |
 | tests/test_group_rollback.py | d9c2a4f010d748003680fc86fc46a4bfa71218dd702836cebba3c78128aca7a5 |
 | tests/test_control_plans.py | abc404f67a3301478be0a7a40a15b54eb240f799e46316a889b7fedba811d40c |
-| tests/test_persistent_sysctl.py | 2bfbd198bb7725c66d28a1e9c920cdaa6f3085cb31e63c3f271b720697f92130 |
+| tests/test_persistent_sysctl.py | 5535a45edd00b6326c4d82387c442f5352c4e446fbb7ad9be6626b96f853702a |
 | tests/saas/test_diagnostics.py | 043bc78b99a36d3233f84d6626901c7c791c8910ccee8b0fcb72fa360b6b6b94 |
 | tests/saas/test_access_integrity.py | 5b7d5f169b76183373871c7a11f719bbb2a31a1f343d25bb261838e9e9344ebe |
 | docs/saas/OPERACOES.md | 6fb39074e576e01c579e43134689034769f0f5d534fa9415cdc08f3d9aeb6cb5 |
@@ -636,7 +636,7 @@ Contrato atual:
 | guardian-dev.py | 265bfd7d3e1f5f1e4d72cfe577abfd86935cf77d17a37d642cb961edef5dcceb |
 | guardian-test.py | d15d86a70266bfeaf1798e75870734cf62db03352ab046c3a52ce2aa8081ea9b |
 | companies/platform/sectors/control_plane/tools/project_intelligence.py | fe30c1ca681abce6385485cfb732721ac0ceca99647d47e6916f49dac44c1cf0 |
-| tools/test_runner.py | 98c464a5e217752e2df87c05dca0309f9afda77aa9fac294fe37a52892c48061 |
+| tools/test_runner.py | 9703dfbe8e22d3a1449718e27dd8041b6db43313e3621d64830fd3da5e204b55 |
 | companies/platform/sectors/control_plane/tools/saas_checks.py | ce6acc3b7c37f45392f203660cda9cd8ef31caf11c790ec8ae2e16df2c819b14 |
 | companies/platform/sectors/control_plane/tools/dev_state.py | aaa0490a7d065ab41228b67baf498bc918345870254d4843d9f3f98e2dbb07cc |
 | companies/platform/sectors/control_plane/tools/context_metrics.py | e9a8eed6f6936c55b21b268dddc655768cdb3c1da6cc62baf9c3ff539c317f97 |
@@ -718,7 +718,7 @@ Contrato atual:
 | lab/saas_operations_acceptance.py | 95921d8834834c3795f857c26e209f27c8eeb8f5552034f06cbb259705b36557 |
 | tests/test_group_rollback.py | d9c2a4f010d748003680fc86fc46a4bfa71218dd702836cebba3c78128aca7a5 |
 | tests/test_control_plans.py | abc404f67a3301478be0a7a40a15b54eb240f799e46316a889b7fedba811d40c |
-| tests/test_persistent_sysctl.py | 2bfbd198bb7725c66d28a1e9c920cdaa6f3085cb31e63c3f271b720697f92130 |
+| tests/test_persistent_sysctl.py | 5535a45edd00b6326c4d82387c442f5352c4e446fbb7ad9be6626b96f853702a |
 | tests/saas/test_diagnostics.py | 043bc78b99a36d3233f84d6626901c7c791c8910ccee8b0fcb72fa360b6b6b94 |
 | tests/saas/test_access_integrity.py | 5b7d5f169b76183373871c7a11f719bbb2a31a1f343d25bb261838e9e9344ebe |
 | docs/saas/OPERACOES.md | 6fb39074e576e01c579e43134689034769f0f5d534fa9415cdc08f3d9aeb6cb5 |
@@ -924,13 +924,13 @@ Contrato atual:
 |---|---|
 | companies/response/company.json | b48922c611b5fc4901740b5307177ee65e44bee6310bb223b4339ceed57a9cd0 |
 | companies/response/api.py | 67e09ddb2bc4063f903029201c5a49acf27ebe3ba02943a923457f1d18407565 |
-| companies/response/sectors/incidents/cli.py | 492943d002d66c1ece7f02ecc2614ff16e43b0fd444b12d2cfed15ca3d256592 |
-| companies/response/sectors/incidents/service.py | 8f535079287159f26d1be8006e9c6c821b9532d8712ad7d6207a87e5376ddaf0 |
+| companies/response/sectors/incidents/cli.py | c6a063200804648b791391dd6e92625d67ab22e15eec3c77dcb0cef358b18c8c |
+| companies/response/sectors/incidents/service.py | 9cc5aaadb093b640a4d84e18d09aa5a60de1db9bd5b64c47046c0c78c3be1318 |
 | companies/response/sectors/incidents/store.py | 8a95bbbb7bfc715d8fe64290bde584b118ac426cc83dcffb4d6dde049abe2b37 |
 | companies/platform/api.py | d8c9b8e09bc2ebd60630dc635ffe3a46577e450239f707f71a51d51d3d6ed81f |
-| tests/response/test_incidents.py | c0ab95bde1bcb6749f3915e7e5539fbf6ae06b9396a8aa6ce43877daa0c48ac0 |
+| tests/response/test_incidents.py | 78ecb43968ccce409714ca5d4d472c2397fdf16dba7ef2ddf4817667df5454f1 |
 | tests/test_holding_architecture.py | 0465e093aaac67df20420236ba5f5d480299484e0681ae89bd966da1bd3b4774 |
-| companies/response/README.md | a4c57c923ed6c2b351f8d282f8b06c343222b46728ab4784467fe1464bef702a |
+| companies/response/README.md | e4a7aad396971959489f6f5b7e9e4e16b7bc7a79038a3fda4abbfd501ee662bb |
 
 ## commerce-billing
 
@@ -1227,7 +1227,7 @@ Contrato atual:
 | tools/sysctl_engine.py | 6c052c60cd11243f013bef3042820887e637217fadb5959eb8527b1b5a633aa9 |
 | tools/control_broker.py | 38dcc7609417f7d7f2eac9176298ba56aa07d985880a7b8df11977cd8799806b |
 | tools/control_plans.py | d83ab11df8621c20147344ba737ba7059e9a2d4ab8410200c717dfa4c331bd25 |
-| tests/test_persistent_sysctl.py | 2bfbd198bb7725c66d28a1e9c920cdaa6f3085cb31e63c3f271b720697f92130 |
+| tests/test_persistent_sysctl.py | 5535a45edd00b6326c4d82387c442f5352c4e446fbb7ad9be6626b96f853702a |
 | tests/test_sysctl_selinux.py | 9bd68eb2ebecf07fa43b5b374424f5585f86698518ab651700f761447d9d1e98 |
 | lab/persistence_acceptance.py | b58b1d26cfb2add0a6b42b9d20e94589dca03d980b96b6c391bdc1a591afe200 |
 | lab/api_vm_acceptance.py | 46ac5367048bb419e03974e051c24ec7943b4b76fb613c5bd676eedf2b9245f7 |
@@ -1353,7 +1353,7 @@ Contrato atual:
 | intelligence/validation-tiers-contract.json | d66443c97e360e02aed126184b7efffade5d853370c6b75dae891250a566f47e |
 | guardian-verify.py | 7fab0470ac70289a37dc15f6d5d57cb59e8f5110a4ffce131f6e5c5a721940c6 |
 | companies/labs/sectors/validation/tiers.py | 18368b72978479995aaa5662d75ee6285ba045d564b90dc45e91e276e52cf7dc |
-| tools/test_runner.py | 98c464a5e217752e2df87c05dca0309f9afda77aa9fac294fe37a52892c48061 |
+| tools/test_runner.py | 9703dfbe8e22d3a1449718e27dd8041b6db43313e3621d64830fd3da5e204b55 |
 | tests/labs/test_validation_tiers.py | 49a8431139bbde5efaef54aae148fb5e8d6432b73a9c99e80d04e14ed800eb05 |
 | docs/lab/BATERIAS-E-REBOOT.md | 4574d3488792f0da943f19fabaccd622f1098a03de451375bf50b6894637a334 |
 
