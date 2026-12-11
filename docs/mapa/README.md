@@ -22,15 +22,15 @@ Para seguir uma mudança em uma frota, comece em [Cadastrar máquinas](fluxo-fro
 <a id="pastas"></a>
 ## Encontrar uma pasta
 
-**395 pastas versionadas em 16 ramos.** A revisão de partida foi `e268d0f`. A contagem inclui a pasta deste mapa. Cada ramo lista todos os seus descendentes por caminho completo.
+**398 pastas versionadas em 16 ramos.** A revisão de partida foi `e268d0f`. A contagem inclui a pasta deste mapa. Cada ramo lista todos os seus descendentes por caminho completo.
 
 | Ramo | Pastas | Finalidade |
 |---|---:|---|
 | [.github](pastas-github.md) | 2 | Verificar mudanças e distribuir versões pelo GitHub Actions |
 | [blocks](pastas-blocks.md) | 1 | Compor blocos de controles e suas dependências |
-| [companies](pastas-companies.md) | 78 | Localizar a empresa responsável por cada setor |
+| [companies](pastas-companies.md) | 79 | Localizar a empresa responsável por cada setor |
 | [controls](pastas-controls.md) | 4 | Definir, contribuir e homologar controles versionados |
-| [docs](pastas-docs.md) | 211 | Consultar guias, contratos operacionais e resultados dos ensaios |
+| [docs](pastas-docs.md) | 213 | Consultar guias, contratos operacionais e resultados dos ensaios |
 | [hardening](pastas-hardening.md) | 5 | Instalar componentes privilegiados e conferir os ciclos publicados |
 | [holding](pastas-holding.md) | 1 | Resolver propriedade, caminhos de compatibilidade e contratos entre empresas |
 | [intelligence](pastas-intelligence.md) | 1 | Consultar contexto de manutenção e estado da validação |

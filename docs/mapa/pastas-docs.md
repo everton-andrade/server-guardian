@@ -314,7 +314,7 @@ flowchart TD
 
 </details>
 
-<details><summary>docs/qualifications/diagnostics-20261209/regression até docs/qualifications/rocky-10.3/cases/SG-03-DMESG/reports/rocky-a</summary>
+<details><summary>docs/qualifications/diagnostics-20261209/regression até docs/qualifications/rocky-10.3/cases/SG-03-DMESG</summary>
 
 ```mermaid
 flowchart TD
@@ -341,277 +341,283 @@ flowchart TD
     D112 --> D115
     D116["recuperacao-loja"]
     D5 --> D116
-    D117["response45-debian13"]
+    D117["rede-debian13"]
     D5 --> D117
-    D118["antes"]
+    D118["regressao"]
     D117 --> D118
-    D119["ativo"]
-    D117 --> D119
-    D120["revertido"]
-    D117 --> D120
-    D121["rocky-10.3"]
-    D5 --> D121
-    D122["cases"]
-    D121 --> D122
-    D123["SG-03-DMESG"]
-    D122 --> D123
-    D124["reports"]
+    D119["response45-debian13"]
+    D5 --> D119
+    D120["antes"]
+    D119 --> D120
+    D121["ativo"]
+    D119 --> D121
+    D122["revertido"]
+    D119 --> D122
+    D123["rocky-10.3"]
+    D5 --> D123
+    D124["cases"]
     D123 --> D124
-    D125["rocky-a"]
+    D125["SG-03-DMESG"]
     D124 --> D125
 ```
 
 </details>
 
-<details><summary>docs/qualifications/rocky-10.3/cases/SG-03-DMESG/reports/rocky-a/api até docs/qualifications/rocky-10.3/cases/SG-03-SUID-DUMPS</summary>
+<details><summary>docs/qualifications/rocky-10.3/cases/SG-03-DMESG/reports até docs/qualifications/rocky-10.3/cases/SG-03-KPTR/reports/rocky-a/api</summary>
 
 ```mermaid
 flowchart TD
     D0["docs"]
     D5["qualifications"]
     D0 --> D5
-    D121["rocky-10.3"]
-    D5 --> D121
-    D122["cases"]
-    D121 --> D122
-    D123["SG-03-DMESG"]
-    D122 --> D123
-    D124["reports"]
+    D123["rocky-10.3"]
+    D5 --> D123
+    D124["cases"]
     D123 --> D124
-    D125["rocky-a"]
+    D125["SG-03-DMESG"]
     D124 --> D125
-    D126["api"]
+    D126["reports"]
     D125 --> D126
-    D127["persistence"]
-    D125 --> D127
-    D128["SG-03-FIFOS"]
-    D122 --> D128
-    D129["reports"]
-    D128 --> D129
-    D130["rocky-a"]
-    D129 --> D130
-    D131["api"]
+    D127["rocky-a"]
+    D126 --> D127
+    D128["api"]
+    D127 --> D128
+    D129["persistence"]
+    D127 --> D129
+    D130["SG-03-FIFOS"]
+    D124 --> D130
+    D131["reports"]
     D130 --> D131
-    D132["persistence"]
-    D130 --> D132
-    D133["SG-03-HARDLINKS"]
-    D122 --> D133
-    D134["reports"]
-    D133 --> D134
-    D135["rocky-a"]
-    D134 --> D135
-    D136["api"]
+    D132["rocky-a"]
+    D131 --> D132
+    D133["api"]
+    D132 --> D133
+    D134["persistence"]
+    D132 --> D134
+    D135["SG-03-HARDLINKS"]
+    D124 --> D135
+    D136["reports"]
     D135 --> D136
-    D137["persistence"]
-    D135 --> D137
-    D138["SG-03-KPTR"]
-    D122 --> D138
-    D139["reports"]
-    D138 --> D139
-    D140["rocky-a"]
-    D139 --> D140
-    D141["api"]
+    D137["rocky-a"]
+    D136 --> D137
+    D138["api"]
+    D137 --> D138
+    D139["persistence"]
+    D137 --> D139
+    D140["SG-03-KPTR"]
+    D124 --> D140
+    D141["reports"]
     D140 --> D141
-    D142["persistence"]
-    D140 --> D142
-    D143["SG-03-SUID-DUMPS"]
-    D122 --> D143
+    D142["rocky-a"]
+    D141 --> D142
+    D143["api"]
+    D142 --> D143
 ```
 
 </details>
 
-<details><summary>docs/qualifications/rocky-10.3/cases/SG-03-SUID-DUMPS/reports até docs/qualifications/rocky-10.3/cases/groups-peer/reports/rocky-b/api</summary>
+<details><summary>docs/qualifications/rocky-10.3/cases/SG-03-KPTR/reports/rocky-a/persistence até docs/qualifications/rocky-10.3/cases/groups-peer/reports</summary>
 
 ```mermaid
 flowchart TD
     D0["docs"]
     D5["qualifications"]
     D0 --> D5
-    D121["rocky-10.3"]
-    D5 --> D121
-    D122["cases"]
-    D121 --> D122
-    D143["SG-03-SUID-DUMPS"]
-    D122 --> D143
-    D144["reports"]
-    D143 --> D144
-    D145["rocky-a"]
-    D144 --> D145
-    D146["api"]
+    D123["rocky-10.3"]
+    D5 --> D123
+    D124["cases"]
+    D123 --> D124
+    D140["SG-03-KPTR"]
+    D124 --> D140
+    D141["reports"]
+    D140 --> D141
+    D142["rocky-a"]
+    D141 --> D142
+    D144["persistence"]
+    D142 --> D144
+    D145["SG-03-SUID-DUMPS"]
+    D124 --> D145
+    D146["reports"]
     D145 --> D146
-    D147["persistence"]
-    D145 --> D147
-    D148["combined"]
-    D122 --> D148
-    D149["reports"]
-    D148 --> D149
-    D150["rocky-a"]
-    D149 --> D150
-    D151["api"]
+    D147["rocky-a"]
+    D146 --> D147
+    D148["api"]
+    D147 --> D148
+    D149["persistence"]
+    D147 --> D149
+    D150["combined"]
+    D124 --> D150
+    D151["reports"]
     D150 --> D151
-    D152["faults"]
-    D122 --> D152
-    D153["reports"]
+    D152["rocky-a"]
+    D151 --> D152
+    D153["api"]
     D152 --> D153
-    D154["rocky-a"]
-    D153 --> D154
-    D155["api"]
+    D154["faults"]
+    D124 --> D154
+    D155["reports"]
     D154 --> D155
-    D156["faults"]
-    D154 --> D156
-    D157["faults-808371f6-9758-4e57-8456-16258b7575d9"]
+    D156["rocky-a"]
+    D155 --> D156
+    D157["api"]
     D156 --> D157
-    D158["groups-peer"]
-    D122 --> D158
-    D159["reports"]
+    D158["faults"]
+    D156 --> D158
+    D159["faults-808371f6-9758-4e57-8456-16258b7575d9"]
     D158 --> D159
-    D160["rocky-b"]
-    D159 --> D160
-    D161["api"]
+    D160["groups-peer"]
+    D124 --> D160
+    D161["reports"]
     D160 --> D161
 ```
 
 </details>
 
-<details><summary>docs/qualifications/rocky-10.3/cases/groups-pilot até docs/qualifications/rocky-10.3/reports/combined-SG-03-DMESG</summary>
+<details><summary>docs/qualifications/rocky-10.3/cases/groups-peer/reports/rocky-b até docs/qualifications/rocky-10.3/cases/password/reports/rocky-a/api</summary>
 
 ```mermaid
 flowchart TD
     D0["docs"]
     D5["qualifications"]
     D0 --> D5
-    D121["rocky-10.3"]
-    D5 --> D121
-    D122["cases"]
-    D121 --> D122
-    D162["groups-pilot"]
-    D122 --> D162
-    D163["reports"]
+    D123["rocky-10.3"]
+    D5 --> D123
+    D124["cases"]
+    D123 --> D124
+    D160["groups-peer"]
+    D124 --> D160
+    D161["reports"]
+    D160 --> D161
+    D162["rocky-b"]
+    D161 --> D162
+    D163["api"]
     D162 --> D163
-    D164["rocky-a"]
-    D163 --> D164
-    D165["api"]
+    D164["groups-pilot"]
+    D124 --> D164
+    D165["reports"]
     D164 --> D165
-    D166["pair-controller"]
-    D122 --> D166
-    D167["reports"]
+    D166["rocky-a"]
+    D165 --> D166
+    D167["api"]
     D166 --> D167
-    D168["rocky-a"]
-    D167 --> D168
-    D169["api"]
+    D168["pair-controller"]
+    D124 --> D168
+    D169["reports"]
     D168 --> D169
-    D170["pair-peer"]
-    D122 --> D170
-    D171["reports"]
+    D170["rocky-a"]
+    D169 --> D170
+    D171["api"]
     D170 --> D171
-    D172["rocky-b"]
-    D171 --> D172
-    D173["api"]
+    D172["pair-peer"]
+    D124 --> D172
+    D173["reports"]
     D172 --> D173
-    D174["password"]
-    D122 --> D174
-    D175["reports"]
+    D174["rocky-b"]
+    D173 --> D174
+    D175["api"]
     D174 --> D175
-    D176["rocky-a"]
-    D175 --> D176
-    D177["api"]
+    D176["password"]
+    D124 --> D176
+    D177["reports"]
     D176 --> D177
-    D178["reports"]
-    D121 --> D178
-    D179["combined-SG-03-DMESG"]
+    D178["rocky-a"]
+    D177 --> D178
+    D179["api"]
     D178 --> D179
 ```
 
 </details>
 
-<details><summary>docs/qualifications/rocky-10.3/reports/combined-SG-03-FIFOS até docs/qualifications/training-20261210/evidencias/sample-report</summary>
+<details><summary>docs/qualifications/rocky-10.3/reports até docs/qualifications/training-20261210/evidencias</summary>
 
 ```mermaid
 flowchart TD
     D0["docs"]
     D5["qualifications"]
     D0 --> D5
-    D121["rocky-10.3"]
-    D5 --> D121
-    D178["reports"]
-    D121 --> D178
-    D180["combined-SG-03-FIFOS"]
-    D178 --> D180
-    D181["combined-SG-03-HARDLINKS"]
-    D178 --> D181
-    D182["combined-SG-03-KPTR"]
-    D178 --> D182
-    D183["combined-SG-03-SUID-DUMPS"]
-    D178 --> D183
-    D184["external-drift"]
-    D178 --> D184
-    D185["group-pilot-failure"]
-    D178 --> D185
-    D186["group-success"]
-    D178 --> D186
-    D187["missing-declaration"]
-    D178 --> D187
-    D188["native-controller-agent"]
-    D178 --> D188
-    D189["package-provenance"]
-    D178 --> D189
-    D190["regression"]
-    D178 --> D190
-    D191["saas-cli-20261204"]
-    D5 --> D191
-    D192["saas-seven-20261209"]
-    D5 --> D192
-    D193["regression"]
-    D192 --> D193
-    D194["training-20261210"]
+    D123["rocky-10.3"]
+    D5 --> D123
+    D180["reports"]
+    D123 --> D180
+    D181["combined-SG-03-DMESG"]
+    D180 --> D181
+    D182["combined-SG-03-FIFOS"]
+    D180 --> D182
+    D183["combined-SG-03-HARDLINKS"]
+    D180 --> D183
+    D184["combined-SG-03-KPTR"]
+    D180 --> D184
+    D185["combined-SG-03-SUID-DUMPS"]
+    D180 --> D185
+    D186["external-drift"]
+    D180 --> D186
+    D187["group-pilot-failure"]
+    D180 --> D187
+    D188["group-success"]
+    D180 --> D188
+    D189["missing-declaration"]
+    D180 --> D189
+    D190["native-controller-agent"]
+    D180 --> D190
+    D191["package-provenance"]
+    D180 --> D191
+    D192["regression"]
+    D180 --> D192
+    D193["saas-cli-20261204"]
+    D5 --> D193
+    D194["saas-seven-20261209"]
     D5 --> D194
-    D195["evidencias"]
+    D195["regression"]
     D194 --> D195
-    D196["regression"]
-    D195 --> D196
-    D197["sample-report"]
-    D195 --> D197
+    D196["training-20261210"]
+    D5 --> D196
+    D197["evidencias"]
+    D196 --> D197
 ```
 
 </details>
 
-<details><summary>docs/qualifications/training-20261210/evidencias/screenshots até docs/security</summary>
+<details><summary>docs/qualifications/training-20261210/evidencias/regression até docs/security</summary>
 
 ```mermaid
 flowchart TD
     D0["docs"]
     D5["qualifications"]
     D0 --> D5
-    D194["training-20261210"]
-    D5 --> D194
-    D195["evidencias"]
-    D194 --> D195
-    D198["screenshots"]
-    D195 --> D198
-    D199["ubuntu2404-desktop-20261203"]
-    D5 --> D199
-    D200["capturas"]
-    D199 --> D200
-    D201["evidencias"]
-    D199 --> D201
-    D202["api"]
+    D196["training-20261210"]
+    D5 --> D196
+    D197["evidencias"]
+    D196 --> D197
+    D198["regression"]
+    D197 --> D198
+    D199["sample-report"]
+    D197 --> D199
+    D200["screenshots"]
+    D197 --> D200
+    D201["ubuntu2404-desktop-20261203"]
+    D5 --> D201
+    D202["capturas"]
     D201 --> D202
-    D203["diagnostics"]
+    D203["evidencias"]
     D201 --> D203
-    D204["screenshots"]
-    D201 --> D204
-    D205["ubuntu2404-server-20261203"]
-    D5 --> D205
-    D206["evidencias"]
-    D205 --> D206
-    D207["api"]
-    D206 --> D207
-    D208["saas"]
-    D0 --> D208
-    D209["exemplos"]
+    D204["api"]
+    D203 --> D204
+    D205["diagnostics"]
+    D203 --> D205
+    D206["screenshots"]
+    D203 --> D206
+    D207["ubuntu2404-server-20261203"]
+    D5 --> D207
+    D208["evidencias"]
+    D207 --> D208
+    D209["api"]
     D208 --> D209
-    D210["security"]
+    D210["saas"]
     D0 --> D210
+    D211["exemplos"]
+    D210 --> D211
+    D212["security"]
+    D0 --> D212
 ```
 
 </details>
@@ -745,6 +751,8 @@ flowchart TD
 - [docs/qualifications/holding-20261210/evidencias/browser/report](../qualifications/holding-20261210/evidencias/browser/report) — Resultados de holding-20261210 · report. **audit**.
 - [docs/qualifications/holding-20261210/evidencias/regression](../qualifications/holding-20261210/evidencias/regression) — Resultados de holding-20261210 · regressão de software. **audit**.
 - [docs/qualifications/recuperacao-loja](../qualifications/recuperacao-loja) — Resultados de recuperacao-loja · recuperacao loja. **audit**.
+- [docs/qualifications/rede-debian13](../qualifications/rede-debian13) — Resultados de rede-debian13 · rede debian13. **audit**.
+- [docs/qualifications/rede-debian13/regressao](../qualifications/rede-debian13/regressao) — Resultados de rede-debian13 · regressão de software. **audit**.
 - [docs/qualifications/response45-debian13](../qualifications/response45-debian13) — Resultados de response45-debian13 · response45 debian13. **audit**.
 - [docs/qualifications/response45-debian13/antes](../qualifications/response45-debian13/antes) — Resultados de response45-debian13 · referência inicial. **audit**.
 - [docs/qualifications/response45-debian13/ativo](../qualifications/response45-debian13/ativo) — Resultados de response45-debian13 · perfil ativo. **audit**.

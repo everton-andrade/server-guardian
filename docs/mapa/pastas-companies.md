@@ -49,7 +49,7 @@ flowchart TD
 
 </details>
 
-<details><summary>companies/commerce/sectors/billing até companies/labs/sectors/validation/hardware</summary>
+<details><summary>companies/commerce/sectors/billing até companies/labs/sectors/validation/debian13/rede</summary>
 
 ```mermaid
 flowchart TD
@@ -92,13 +92,13 @@ flowchart TD
     D27 --> D33
     D34["debian13"]
     D33 --> D34
-    D35["hardware"]
-    D33 --> D35
+    D35["rede"]
+    D34 --> D35
 ```
 
 </details>
 
-<details><summary>companies/labs/sectors/validation/referencias até companies/platform/sectors/hardening/modules/module_03/detectors</summary>
+<details><summary>companies/labs/sectors/validation/hardware até companies/platform/sectors/hardening/modules/module_03/block02</summary>
 
 ```mermaid
 flowchart TD
@@ -109,124 +109,124 @@ flowchart TD
     D25 --> D27
     D33["validation"]
     D27 --> D33
-    D36["referencias"]
+    D36["hardware"]
     D33 --> D36
-    D37["response45"]
+    D37["referencias"]
     D33 --> D37
-    D38["vigilia"]
+    D38["response45"]
     D33 --> D38
-    D39["pentest"]
-    D0 --> D39
-    D40["sectors"]
-    D39 --> D40
-    D41["scenarios"]
+    D39["vigilia"]
+    D33 --> D39
+    D40["pentest"]
+    D0 --> D40
+    D41["sectors"]
     D40 --> D41
-    D42["platform"]
-    D0 --> D42
-    D43["sectors"]
-    D42 --> D43
-    D44["control_plane"]
+    D42["scenarios"]
+    D41 --> D42
+    D43["platform"]
+    D0 --> D43
+    D44["sectors"]
     D43 --> D44
-    D45["contracts"]
+    D45["control_plane"]
     D44 --> D45
-    D46["tools"]
-    D44 --> D46
-    D47["usg_integration"]
-    D46 --> D47
-    D48["hardening"]
-    D43 --> D48
-    D49["modules"]
-    D48 --> D49
-    D50["module_03"]
+    D46["contracts"]
+    D45 --> D46
+    D47["tools"]
+    D45 --> D47
+    D48["usg_integration"]
+    D47 --> D48
+    D49["hardening"]
+    D44 --> D49
+    D50["modules"]
     D49 --> D50
-    D51["adapters"]
+    D51["module_03"]
     D50 --> D51
-    D52["block02"]
-    D50 --> D52
-    D53["detectors"]
-    D50 --> D53
+    D52["adapters"]
+    D51 --> D52
+    D53["block02"]
+    D51 --> D53
 ```
 
 </details>
 
-<details><summary>companies/platform/sectors/hardening/modules/module_03/evidence até companies/platform/sectors/saas</summary>
+<details><summary>companies/platform/sectors/hardening/modules/module_03/detectors até companies/platform/sectors/people/tools/saas/training</summary>
 
 ```mermaid
 flowchart TD
     D0["companies"]
-    D42["platform"]
-    D0 --> D42
-    D43["sectors"]
-    D42 --> D43
-    D48["hardening"]
-    D43 --> D48
-    D49["modules"]
-    D48 --> D49
-    D50["module_03"]
+    D43["platform"]
+    D0 --> D43
+    D44["sectors"]
+    D43 --> D44
+    D49["hardening"]
+    D44 --> D49
+    D50["modules"]
     D49 --> D50
-    D54["evidence"]
-    D50 --> D54
-    D55["kernel_baseline"]
-    D50 --> D55
-    D56["planners"]
-    D50 --> D56
-    D57["policies"]
-    D50 --> D57
-    D58["privileged_read"]
-    D50 --> D58
-    D59["interface"]
-    D43 --> D59
-    D60["modules"]
-    D59 --> D60
-    D61["module_01"]
+    D51["module_03"]
+    D50 --> D51
+    D54["detectors"]
+    D51 --> D54
+    D55["evidence"]
+    D51 --> D55
+    D56["kernel_baseline"]
+    D51 --> D56
+    D57["planners"]
+    D51 --> D57
+    D58["policies"]
+    D51 --> D58
+    D59["privileged_read"]
+    D51 --> D59
+    D60["interface"]
+    D44 --> D60
+    D61["modules"]
     D60 --> D61
-    D62["adapters"]
+    D62["module_01"]
     D61 --> D62
-    D63["cli"]
-    D61 --> D63
-    D64["models"]
-    D61 --> D64
-    D65["reports"]
-    D61 --> D65
-    D66["views"]
-    D61 --> D66
-    D67["people"]
-    D43 --> D67
-    D68["tools"]
-    D67 --> D68
-    D69["saas"]
+    D63["adapters"]
+    D62 --> D63
+    D64["cli"]
+    D62 --> D64
+    D65["models"]
+    D62 --> D65
+    D66["reports"]
+    D62 --> D66
+    D67["views"]
+    D62 --> D67
+    D68["people"]
+    D44 --> D68
+    D69["tools"]
     D68 --> D69
-    D70["training"]
+    D70["saas"]
     D69 --> D70
-    D71["saas"]
-    D43 --> D71
+    D71["training"]
+    D70 --> D71
 ```
 
 </details>
 
-<details><summary>companies/platform/sectors/saas/tools até companies/response/sectors/incidents</summary>
+<details><summary>companies/platform/sectors/saas até companies/response/sectors/incidents</summary>
 
 ```mermaid
 flowchart TD
     D0["companies"]
-    D42["platform"]
-    D0 --> D42
-    D43["sectors"]
-    D42 --> D43
-    D71["saas"]
-    D43 --> D71
-    D72["tools"]
-    D71 --> D72
-    D73["saas"]
+    D43["platform"]
+    D0 --> D43
+    D44["sectors"]
+    D43 --> D44
+    D72["saas"]
+    D44 --> D72
+    D73["tools"]
     D72 --> D73
-    D74["standards"]
-    D43 --> D74
-    D75["response"]
-    D0 --> D75
-    D76["sectors"]
-    D75 --> D76
-    D77["incidents"]
+    D74["saas"]
+    D73 --> D74
+    D75["standards"]
+    D44 --> D75
+    D76["response"]
+    D0 --> D76
+    D77["sectors"]
     D76 --> D77
+    D78["incidents"]
+    D77 --> D78
 ```
 
 </details>
@@ -275,6 +275,7 @@ flowchart TD
 - [companies/labs/sectors/synthetic](../../companies/labs/sectors/synthetic) — Gerar dados fictícios por setor. **labs**.
 - [companies/labs/sectors/validation](../../companies/labs/sectors/validation) — Validar operações ou documentos. **labs**.
 - [companies/labs/sectors/validation/debian13](../../companies/labs/sectors/validation/debian13) — Homologar hardening Debian. **labs**.
+- [companies/labs/sectors/validation/debian13/rede](../../companies/labs/sectors/validation/debian13/rede) — Consultar README.md, comparar.py. **labs**.
 - [companies/labs/sectors/validation/hardware](../../companies/labs/sectors/validation/hardware) — Ensaiar falhas de periféricos virtuais. **labs**.
 - [companies/labs/sectors/validation/referencias](../../companies/labs/sectors/validation/referencias) — Executar verificações locais comparáveis. **labs**.
 - [companies/labs/sectors/validation/response45](../../companies/labs/sectors/validation/response45) — Validar resposta e recuperação. **labs**.
