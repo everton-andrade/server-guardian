@@ -1,0 +1,119 @@
+# Operação 	 título 	 responsável 	 escopo 	 referências na raiz (separadas por espaço)
+# Etapa 	 ação 	 entrada 	 evidência ou saída 	 destinos (ID ou ID=condição, separados por ;)
+LOCAL	Testar um ajuste em uma máquina	Platform	Debian 13, assistente local	guardian-iniciar.sh docs/TESTE-UMA-MAQUINA.md
+010	Conferir o computador	Conta comum e sistema local	Diagnóstico para revisão	020=experimentar ajuste
+020	Vincular a identidade	Consentimento para instalar e cadastrar	Identidade do Controller e vínculo do broker	030
+030	Revisar o valor atual	Recibo assinado de consulta	Valor original e plano de alteração	040=autorizado;070=já protegido
+040	Aplicar a alteração	Plano aprovado	Recibo da aplicação	050
+050	Verificar persistência	Nova abertura após reboot	Consulta à mesma transação	060=operador solicita restaurar;070=manter
+060	Restaurar o valor original	Backup e identidade original	Recibo de rollback e verificação após reboot	070
+070	Consultar os recibos	Pasta privada da transação	Resultado para o operador	-
+FROTA	Cadastrar Controller, Agent e grupo	Platform	Frota administrada	docs/TESTE-VARIAS-MAQUINAS.md docs/PRIMEIRO-CICLO-FROTA.md
+010	Preparar identidades	Controller e máquinas acessíveis por SSH	Identidades e chaves de host verificadas	020
+020	Cadastrar a máquina	Identidade do Agent e acesso aprovado	Registro do alvo	030
+030	Montar o grupo	Alvos cadastrados e verificações da aplicação	Grupo disponível para planejar a campanha HARD	-
+HARD	Executar uma campanha de hardening	Platform	Controles assinados do catálogo	docs/MODOS-DE-EXECUCAO.md companies/platform/sectors/control_plane/tools/execution_campaign.py
+010	Selecionar grupo e modo	Registro de máquinas e controles	Campanha em a_preparar	020
+020	Preparar a unidade	Grupo, blocos e dependências	Planos e hash de aprovação; recusas identificadas	030
+030	Aprovar o plano	Estado aguardando_aprovacao	Hash conferido antes de liberar a unidade	040=aprovado;030=aguarda revisão
+040	Executar a unidade	Plano e configuração conferidos	Intenção registrada e resultados por controle	050=aplicado;070=ignorado;080=falha após mudança;090=inconclusivo
+050	Conferir a aplicação	Verificações de saúde do grupo	Resultado de saúde e de aplicação	060=pendente_reboot;070=verificado;080=falha
+060	Verificar persistência	Reboot autorizado e recibos	Resultado de verificar	070=verificado;090=estado desconhecido
+070	Reconciliar resultados	Resultados das máquinas e unidades	Estado concluido, parcial ou próxima unidade	020=outra unidade;030=nova aprovação;100=unidades encerradas
+080	Verificar recuperação	Rollback e saúde da aplicação	Resultado revertido ou recuperação pendente	060=requer reboot;070=confirmado;090=inconclusivo
+090	Interromper a campanha	Estado interrompido	Journal para revisão administrativa	-
+100	Registrar o encerramento	Unidades reconciliadas	Relatório e estado concluido, concluido_parcialmente ou recuperado	-
+SAAS	Administrar um cliente e sua frota	Platform	Controller do cliente	docs/saas/CLI.md docs/saas/OPERACOES.md
+010	Autenticar o operador	Conta e organização	Sessão com papel definido	020
+020	Selecionar a máquina	Convite e matrícula ou máquina existente	Alvo associado ao cliente	030
+030	Consultar as observações	Escopo autorizado da sessão	Histórico e situação da máquina	040=campanha solicitada
+040	Revisar a execução	Plano, limite do cliente e aprovações	Resultado do rollout e histórico	-
+TREINO	Realizar um treinamento	Platform	Piloto com caixas locais	docs/saas/TREINAMENTO.md guardian-training-demo.py
+010	Preparar o exercício	Grupo e mensagem educativa	Prévia do público e do conteúdo	020
+020	Aprovar o agendamento	Revisão pelo gestor	Campanha autorizada	030
+030	Entregar o exercício	Caixas de teste dos participantes	Atividade disponível	040
+040	Registrar relato e reforço	Participação na atividade	Relato para atendimento e relatório do gestor	-
+REPLICA	Preparar réplica de cliente	Labs	Debian 13 amd64, preparação local	docs/saas/COBRANCA-E-REPLICAS.md companies/labs/sectors/replicas
+010	Revisar o perfil	Metadados de sistema, pacotes e serviços	Lista explicitamente aprovada	020
+020	Conferir a imagem base	Imagem limpa e SHA256 esperado	Base aceita ou preparação recusada	030=aceita
+030	Preparar a réplica	Base aprovada e diretório novo	Overlay, seed e manifesto da réplica	040
+040	Validar o convidado	Inicialização separada no Labs	Resultado de boot e serviços a verificar na VM	-
+DADOS	Criar um cenário fictício	Labs	Processamento local	docs/lab/ASSISTENTE-LOCAL.md docs/lab/DADOS-SINTETICOS.md
+010	Selecionar setor e fontes	Escolhas do cliente e metadados permitidos	Perfil estrutural local	020
+020	Revisar a amostra	Prévia para o operador	Aprovação vinculada ao perfil	030=aprovada
+030	Gerar os dados	Perfil revisado e gerador escolhido	Conjunto fictício local para o ensaio	040=exportação solicitada
+040	Revisar a exportação	Seleção reduzida e confirmação própria	Arquivo preparado para entrega	-
+LAB	Homologar Debian CLI ou XFCE	Labs	VM descartável e fixture com 100 pedidos	companies/labs/sectors/validation/debian13/README.md docs/qualifications/REFERENCIAS-DEBIAN.md
+010	Preparar a bancada	Papel da VM, console, API e acesso SSH	Imagem identificada e checkpoint de recuperação	020
+020	Medir a referência	VM com aplicação de teste	Lynis, acesso autorizado e hash dos dados	030
+030	Aplicar o perfil escolhido	CLI preparado ou XFCE preparado com pacotes	Journal e configurações do perfil	040=aplicado;060=falha
+040	Reiniciar a máquina	Acesso de recuperação disponível	Novo identificador de boot	050
+050	Repetir as medições	Mesmo auditor e mesma fixture	Lynis, API, acesso e sessão gráfica no XFCE	060
+060	Restaurar a bancada	CLI admite reversão por etapa; checkpoint para recuperação integral	Estado restaurado para revalidar	070
+070	Conferir a recuperação	Acesso, dados e relatórios das fases	Comparação e limites da homologação	-
+AUDIT	Avaliar postura e evidências	Audit com Platform	Diagnóstico e seleção de perfis	docs/security/EXECUTAR-PERFIS.md docs/security/PERFIS-E-CONFLITOS.md docs/saas/DIAGNOSTICO.md
+010	Escolher os critérios	Sistema, perfil e prioridade do cliente	Escopo e conflitos identificados	020
+020	Coletar observações	Estado acessível do sistema	Achados, restrições de leitura e cobertura	030
+030	Avaliar as evidências	Observações, critérios e recibos quando disponíveis	Controles avaliados e lacunas de evidência	040
+040	Emitir o relatório	Resultados da avaliação	Relatório para revisão e seleção de controles	-
+PENT	Comparar cenários defensivos	Pentest com Labs	Ensaios locais em bancada	companies/pentest/README.md companies/labs/sectors/validation/referencias/README.md
+010	Selecionar cenário	Catálogo e papel do convidado	Objetivo e critério observável	020
+020	Medir antes da mudança	VM e aplicação de referência	Achado, aprovação ou medição inconclusiva	030
+030	Repetir com o perfil ativo	Mesmo cenário após hardening	Resultado por ID e integridade da API	040
+040	Repetir após restauração	Estado recuperado pelo Labs	Comparação das três fases	-
+RESP	Atender um incidente	Response com Platform	Triagem autorizada no Controller	companies/response/README.md tests/response/retomada.py
+010	Conferir autorização	Operador, organização, máquina, chamado e prazo	Escopo confirmado pela equipe	020
+020	Abrir o caso	Sessão válida e autorização do cliente	Identificador do caso	030
+030	Coletar a observação	Caso aberto e autorização vigente	Tentativa registrada e referência à observação	040=coleta concluída;050=sessão encerrada;060=recusada ou inconclusiva
+040	Revisar alertas	Histórico da máquina e observação	Nota de triagem ou de atendimento	030=nova coleta;070=encerrar
+050	Renovar a sessão	Credencial do operador ainda autorizado	Nova consulta ao caso	040
+060	Revisar a pendência	Prazo, vínculo ou tentativa sem desfecho	Decisão registrada pela equipe	-
+070	Encerrar o caso	Resultado verificado com o cliente	Registro de encerramento e bloqueio de novas coletas	-
+LIC	Verificar uma licença	Commerce	Verificação SG08	companies/commerce/README.md modules/module_08
+010	Receber o documento	Licença e material de verificação previsto no contrato	Entrada para validação	020
+020	Verificar validade	Documento recebido e regras SG08	Resultado de licença válido ou inválido	030
+030	Apresentar a situação	Resultado do verificador	Situação apresentada ao consumidor da API	-
+COBR	Simular cobrança e emissão fiscal	Commerce com Platform	Simulação local; emissão real bloqueada	docs/saas/COBRANCA-E-REPLICAS.md
+010	Registrar o contrato	Organização, limite e valor em centavos	Mensalidade fictícia	020
+020	Reconciliar o pagamento	Evento do provedor simulado	Pagamento reconhecido pelo worker	030
+030	Registrar o documento	Pagamento confirmado em simulação	Registro fiscal simulado	040
+040	Verificar o encerramento	Cancelamento de renovação e vencimento	Retorno ao plano gratuito na demonstração	-
+CTRL	Contribuir com um controle	Platform com Labs e Audit	Catálogo versionado	controls/CONTRIBUTING.md hardening/CONTRIBUICOES.md
+010	Declarar o controle	Objetivo, impacto e valor esperado	Definição para revisão	020
+020	Validar o contrato	Definição e catálogo atual	Compatibilidade e conflitos avaliados	030=aceito
+030	Ensaiar o controle	VM e acesso alternativo	Aplicação, persistência e recuperação verificadas	040
+040	Registrar a homologação	Evidências do ensaio	Resultado vinculado à versão do controle	-
+VERSAO	Verificar e distribuir uma versão	Manutenção	CI, pacote e atualização	docs/CI-ENXUTO.md hardening/UPDATE-USUARIO.md
+010	Selecionar testes	Diferenças da revisão e contratos afetados	Bateria escolhida ou regressão completa	020
+020	Conferir resultados	Testes e verificações estruturais	Resultado e diagnóstico de falhas	030=aprovado;010=corrigir e retestar
+030	Preparar a distribuição	Revisão validada e processo de pacote	Artefato e metadados de versão	040
+040	Verificar a atualização	Versão instalada, pacote e instruções de atualização	Versão e funcionamento conferidos após instalar	-
+EVENTO	Revisar um alerta do sensor	Platform	Sensor e central de eventos	docs/CENTRAL-DE-EVENTOS-CLI.md guardian-eventos.py
+010	Selecionar a fonte	Eventos locais ou coleta autenticada	Origem identificada	020
+020	Consultar os eventos	Janela de consulta e política do sensor	Registros e alertas disponíveis	030
+030	Revisar a observação	Histórico da máquina	Exportação para análise ou triagem RESP	-
+HW	Ensaiar falhas de periféricos	Labs	Dispositivos virtuais no Debian CLI	companies/labs/sectors/validation/hardware/README.md
+010	Preparar dispositivos de teste	VM com interface de gestão separada	Inventário inicial dos dispositivos	020
+020	Executar o cenário	Periférico virtual selecionado	Falha observada e efeito no convidado	030
+030	Conferir a recuperação	Retorno do dispositivo e sondas de acesso	Relatórios HTML e JSON	-
+MIG	Migrar a versão de um controle	Platform	Migração revisada	docs/MIGRACAO-CONTROLES.md guardian-migrate.py
+010	Identificar a versão instalada	Catálogo e estado da operação	Versões e requisitos da migração	020
+020	Revisar a transição	Estado verificado e plano	Decisão de prosseguir ou interromper	030=aceita
+030	Conferir o resultado	Execução da migração suportada	Registros e conferência do estado final	-
+BROKER	Executar uma operação privilegiada autorizada	Platform	Controller, Agent e broker	hardening/OPERACAO.md docs/PRIMEIRO-CICLO-FROTA.md
+010	Preparar a solicitação	Identidades vinculadas e operação prevista	Pedido assinado pelo Controller	020
+020	Encaminhar ao broker	Agent conhecido pelo canal SSH	Pedido entregue para validação	030
+030	Verificar autorização	Assinatura, identidade, operação e proteção contra replay	Pedido autorizado ou recusado	040=autorizado;050=recusado
+040	Executar o controle	Estado esperado e operação autorizada	Resultado da consulta, aplicação ou rollback	050
+050	Conferir a evidência	Resposta ou falha de autorização	Recibo verificável quando emitido ou motivo de recusa	-
+BATERIA	Escolher a profundidade de validação	Labs e Audit	Regressão de software	docs/lab/BATERIAS-E-REBOOT.md guardian-verify.py
+010	Escolher a bateria	Alteração e abrangência desejada	Seleção quick, blocks ou intense	020
+020	Executar os testes	Ambiente de desenvolvimento preparado	Logs e resultados por conjunto	030
+030	Revisar o resumo	Contagens, falhas e testes ignorados	tiers.json e decisão sobre ensaio nativo LAB	-
+VIGILIA	Conferir detecção no convidado	Labs e Response	Ensaio em Debian	companies/labs/sectors/validation/vigilia/README.md
+010	Registrar a referência	Convidado, fixture e acesso legítimo	Estado inicial da bancada	020
+020	Exercitar a detecção	Evento controlado no convidado	Observações do coletor e evidência do cenário	030
+030	Conferir o serviço	API, acesso autorizado e dados da referência	Resultado e decisão de continuidade	-
+USB	Localizar dispositivo e alerta USB	Platform	Consulta local pelo menu Debian	companies/platform/sectors/interface/usb_status.py guardian-iniciar.sh
+010	Consultar a topologia	Portas expostas pelo sistema	Dispositivos identificáveis na máquina	020
+020	Revisar o alerta	Topologia e registros disponíveis	Indicação ao operador conforme a evidência disponível	-

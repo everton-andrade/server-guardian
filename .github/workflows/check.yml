@@ -63,6 +63,7 @@ jobs:
         env:
           PYTHONPATH: '.:tools:sg-module00-controller-agent-v0.1'
         run: |
+          python tools/mapa_projeto.py --check
           python guardian-holding.py check
           python tools/controls_cli.py validate
           python guardian-dev.py docs --check

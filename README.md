@@ -2,6 +2,8 @@
 
 Confira a segurança do seu Debian 13 e escolha se deseja testar um ajuste. O primeiro diagnóstico lê as configurações atuais sem alterá-las.
 
+[Mapa do projeto](docs/mapa/README.md) · [Encontrar uma pasta](docs/mapa/README.md#pastas) · [Entender uma operação](docs/mapa/README.md#operacoes)
+
 ## Comece aqui
 
 1. Baixe o projeto em **Code → Download ZIP** e extraia a pasta inteira. Se já clonou o repositório, abra a pasta do clone.
