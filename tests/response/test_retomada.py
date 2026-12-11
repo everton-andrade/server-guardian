@@ -1,5 +1,7 @@
 """An ordinary responder can reauthenticate during a long qualification run."""
 import json
+import os
+import stat
 
 import pytest
 
@@ -14,7 +16,13 @@ spec.loader.exec_module(retomada)
 def test_resume_with_new_login_after_session_ends(tmp_path, monkeypatch):
     state = tmp_path / "case"
     monkeypatch.setattr(retomada, "boot", lambda: "first")
-    retomada.prepare(state)
+    previous = os.umask(0o022)
+    try:
+        retomada.prepare(state)
+    finally:
+        os.umask(previous)
+    for name in ("response/team.json", "private.json"):
+        assert stat.S_IMODE((state / name).stat().st_mode) == 0o600
     private = json.loads((state / "private.json").read_text())
     accounts = retomada.accounts(state / "platform")
     accounts.auth.logout(private["token"])

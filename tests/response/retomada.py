@@ -19,6 +19,12 @@ def boot():
     return Path("/proc/sys/kernel/random/boot_id").read_text().strip()
 
 
+def write_private_json(path, value):
+    fd = os.open(path, os.O_CREAT | os.O_EXCL | os.O_WRONLY, 0o600)
+    with os.fdopen(fd, "w", encoding="utf-8") as stream:
+        json.dump(value, stream)
+
+
 def prepare(root):
     root.mkdir(mode=0o700)
     platform = accounts(root / "platform")
@@ -54,23 +60,22 @@ def prepare(root):
     with patch("sg00.controller.exchange", synthetic):
         machine = machines.enroll(session, invite["invite"])["id"]
     response = incidents(root / "response", root / "platform")
-    (root / "response/team.json").write_text(json.dumps([operator["id"]]))
+    write_private_json(root / "response/team.json", [operator["id"]])
     token = platform.auth.login("responder", responder_password, org)
     expiry = (datetime.now(timezone.utc) + timedelta(hours=4)).isoformat()
     case = response.open(token, org, machine, "LAB-R9", "Retomada após reboot", expiry)
     response.note(token, case["id"], "triage", "Aguardando retorno da máquina.")
-    (root / "private.json").write_text(
-        json.dumps(
-            dict(
-                token=token,
-                organization=org,
-                responder_password=responder_password,
-                case=case["id"],
-                boot=boot(),
-                events=response.show(token, case["id"])["events"],
-                alert=response.alerts(token, case["id"]),
-            )
-        )
+    write_private_json(
+        root / "private.json",
+        dict(
+            token=token,
+            organization=org,
+            responder_password=responder_password,
+            case=case["id"],
+            boot=boot(),
+            events=response.show(token, case["id"])["events"],
+            alert=response.alerts(token, case["id"]),
+        ),
     )
     return dict(status="preparado", boot=boot())
 
