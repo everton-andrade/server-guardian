@@ -6,6 +6,7 @@ Cada resultado pertence ao sistema, ao perfil aplicado e ao auditor daquele ensa
 |---|---:|---:|---|---|
 | CLI · campanha ampliada | 66 | **84** | 70 após reverter operações, 66 após restaurar o checkpoint | [Relatório](debian13-blocos/RESULTADOS.md) · [resultados estruturados](debian13-blocos/comparacao.json) · [roteiro, pacotes e configurações](../../companies/labs/sectors/validation/debian13/README.md) · [executor das etapas](../../companies/labs/sectors/validation/debian13/campanha.py) |
 | GUI XFCE · Guardian Três Fases | 63 | **78** | 63 após reboot | [Medições da VM](debian13-xfce-tres-fases.json) · [roteiro de laboratório](../../lab/GUARDIAN-TRES-FASES.md) |
+| GUI XFCE · perfil principal, continuação da VM de 78 | 78 | **79** | Checkpoint de 78 restaurado, bateria reexecutada e hash do relatório anterior conferido | [Relatório](debian13-paridade/RELATORIO.md) · [evidências](debian13-paridade/comparacao.json) · [repetição com o lançador principal](debian13-paridade/lancador.json) |
 
 O perfil CLI de 84 reuniu cinco controles consultados pelo broker e 24 etapas experimentais. Foram conferidos 19 critérios com o perfil ativo, 56 verificações de persistência e 100 pedidos em SQLite. A reversão de operações manteve os pacotes instalados. A volta integral a 66 exigiu o checkpoint. A campanha é a referência para estender o produto e repetir a comparação.
 

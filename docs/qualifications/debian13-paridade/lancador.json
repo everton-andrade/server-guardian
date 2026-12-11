@@ -1,0 +1,113 @@
+{
+  "perfil": "Debian 13 XFCE, VM QEMU",
+  "lynis": "3.1.6",
+  "entrada": [
+    "bash guardian-iniciar.sh --laboratorio xfce pacotes",
+    "bash guardian-iniciar.sh --laboratorio xfce aplicar"
+  ],
+  "arquivos_sha256": {
+    "guardian-iniciar.sh": "4ae9a560dcc8baa9b9901e096f8bc38ca39fc2ce255fc4db2190dba50a4722a3",
+    "companies/labs/sectors/validation/debian13/ssh_root.py": "2ecd49b18da33fbddad5b540b5f5da6d3e304c560ea5e4478784399089091e83",
+    "lab/ubuntu_profile_trial.py": "6d1c9480ed6b5b3393a9aaa0f3c600d0cb57969c1dd65f5dc3ed7bc7695df461",
+    "lab/ubuntu_report_trial.py": "77a84218f04e509f02b626a246eee08c2d54b1c269f1016e6d914f73a5f0b005"
+  },
+  "fases": {
+    "antes": {
+      "indice": 78,
+      "relatorio_sha256": "3cad034b8c2ef3e7fd4dfd7c6ebd07a8d20a88f9ac67425c18276d9045a98058",
+      "boot": "de9ee95f-c8e4-4aeb-8884-7aabdb63d43b",
+      "acesso": "tester",
+      "xfce": true,
+      "janela": true,
+      "verificacoes": {
+        "PT-01": "aprovado",
+        "EJ-01": "aprovado",
+        "EJ-02": "aprovado",
+        "CEH-01": "achado",
+        "CEH-02": "aprovado",
+        "OS-01": "aprovado",
+        "OS-02": "aprovado",
+        "PT-02": "aprovado"
+      },
+      "api": {
+        "checks": {
+          "health": true,
+          "anonymous_denied": true,
+          "invalid_token_denied": true,
+          "authenticated_data": true,
+          "restored_data": true
+        },
+        "rows": 100,
+        "sha256": "ab95996fc971644c3191743a3d10c0ac7e41189d6f62b3e67685cbc45e2b71b4",
+        "anonymous_status": 401,
+        "invalid_status": 401
+      }
+    },
+    "depois": {
+      "indice": 79,
+      "relatorio_sha256": "fc95831dc916d18badce3c91c2e1c24ecbdfa2bf85ec32911f60e2e811fcfab0",
+      "boot": "d07ad678-bd1b-4e46-9074-138fb1c6a6a9",
+      "acesso": "tester",
+      "xfce": true,
+      "janela": true,
+      "verificacoes": {
+        "PT-01": "aprovado",
+        "EJ-01": "aprovado",
+        "EJ-02": "aprovado",
+        "CEH-01": "aprovado",
+        "CEH-02": "aprovado",
+        "OS-01": "aprovado",
+        "OS-02": "aprovado",
+        "PT-02": "aprovado"
+      },
+      "api": {
+        "checks": {
+          "health": true,
+          "anonymous_denied": true,
+          "invalid_token_denied": true,
+          "authenticated_data": true,
+          "restored_data": true
+        },
+        "rows": 100,
+        "sha256": "ab95996fc971644c3191743a3d10c0ac7e41189d6f62b3e67685cbc45e2b71b4",
+        "anonymous_status": 401,
+        "invalid_status": 401
+      }
+    },
+    "restaurado": {
+      "indice": 78,
+      "relatorio_sha256": "3cad034b8c2ef3e7fd4dfd7c6ebd07a8d20a88f9ac67425c18276d9045a98058",
+      "boot": "de9ee95f-c8e4-4aeb-8884-7aabdb63d43b",
+      "acesso": "tester",
+      "xfce": true,
+      "janela": true,
+      "verificacoes": {
+        "PT-01": "aprovado",
+        "EJ-01": "aprovado",
+        "EJ-02": "aprovado",
+        "CEH-01": "achado",
+        "CEH-02": "aprovado",
+        "OS-01": "aprovado",
+        "OS-02": "aprovado",
+        "PT-02": "aprovado"
+      },
+      "api": {
+        "checks": {
+          "health": true,
+          "anonymous_denied": true,
+          "invalid_token_denied": true,
+          "authenticated_data": true,
+          "restored_data": true
+        },
+        "rows": 100,
+        "sha256": "ab95996fc971644c3191743a3d10c0ac7e41189d6f62b3e67685cbc45e2b71b4",
+        "anonymous_status": 401,
+        "invalid_status": 401
+      }
+    }
+  },
+  "imagem_base_sha256": "d1d8ba3e739bb3da74c4c41e2e8fa3f678d6c03727581d8c612cb6ab1c2074dd",
+  "rollback": "Checkpoint integral. Reexecutada a bateria funcional e conferido o hash do relatório Lynis armazenado.",
+  "regressao": "regressao/summary.json",
+  "cli": "Referência anterior de 84; o executor CLI permaneceu intacto."
+}

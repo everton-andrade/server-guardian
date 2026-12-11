@@ -1,0 +1,14 @@
+{
+  "kernel": "6.12.121+deb13-amd64",
+  "parametros_audit": [
+    "audit=1",
+    "audit_backlog_limit=8192"
+  ],
+  "dpkg_integro": true,
+  "pacotes": "apt-show-versions\t0.22.15+nmu1\nlibc6:amd64\t2.41-12+deb13u6\nlibpam-pwquality:amd64\t1.4.5-5\nopenssl\t3.5.10-1~deb13u1\nrkhunter\t1.4.6-13",
+  "usb": "QEMU USB Tablet\nQEMU USB Keyboard\nxHCI Host Controller\nxHCI Host Controller",
+  "som": "0 [Intel          ]: HDA-Intel - HDA Intel\n                      HDA Intel at 0xfebf4000 irq 36",
+  "servicos": "active\nactive\nactive\nactive",
+  "politica_pam": "password\trequisite\t\t\tpam_pwquality.so retry=3",
+  "raiz_ssh": "permitrootlogin no"
+}

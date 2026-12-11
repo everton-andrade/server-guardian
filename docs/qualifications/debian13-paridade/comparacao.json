@@ -1,0 +1,395 @@
+{
+  "cli_historico": {
+    "lynis": "3.1.6",
+    "indice": 84,
+    "testes": 253,
+    "avisos": [
+      "PKGS-7388",
+      "FIRE-4512",
+      "FINT-4315"
+    ],
+    "sha256": "81d93c07ccfccc0a1aede5a6bbac4133427a699bf0cfb82118d3857925a2044e"
+  },
+  "gui_antes": {
+    "lynis": "3.1.6",
+    "indice": 78,
+    "testes": 248,
+    "avisos": [
+      "KRNL-5830",
+      "PKGS-7388",
+      "PKGS-7392",
+      "FIRE-4512"
+    ],
+    "sha256": "b214b6be28ca25e31a99c12d8cad506a31662c8a030e00244c4317e9bf43f55b"
+  },
+  "gui_depois": {
+    "lynis": "3.1.6",
+    "indice": 79,
+    "testes": 252,
+    "avisos": [
+      "KRNL-5830",
+      "PKGS-7388",
+      "FIRE-4512"
+    ],
+    "sha256": "b2f8061efa7e5e327c0c9e257bc943ce5a0d41dbc1144caecbb0f6d68db96ead"
+  },
+  "pontos_brutos": {
+    "antes": [
+      250,
+      318
+    ],
+    "depois": [
+      260,
+      326
+    ]
+  },
+  "diferencas_por_teste": {
+    "AUTH-9262": {
+      "antes": [
+        0,
+        3
+      ],
+      "depois": [
+        3,
+        3
+      ]
+    },
+    "HRDN-7220": {
+      "antes": [
+        3,
+        3
+      ],
+      "depois": [
+        1,
+        3
+      ]
+    },
+    "HRDN-7222": {
+      "antes": null,
+      "depois": [
+        2,
+        3
+      ]
+    },
+    "HRDN-7230": {
+      "antes": [
+        1,
+        3
+      ],
+      "depois": [
+        3,
+        3
+      ]
+    },
+    "MALW-3276": {
+      "antes": null,
+      "depois": [
+        2,
+        2
+      ]
+    },
+    "PKGS-7394": {
+      "antes": null,
+      "depois": [
+        3,
+        3
+      ]
+    }
+  },
+  "bateria": {
+    "antes": {
+      "perfil": "gui",
+      "kernel": "6.12.121+deb13-amd64",
+      "boot": "ebd7a0cc-ab96-4710-b3c6-69750b539049",
+      "xfce": true,
+      "display_manager": true,
+      "acesso_ssh": "tester",
+      "resultados": {
+        "PT-01": {
+          "estado": "aprovado",
+          "evidencia": {
+            "checks": {
+              "health": true,
+              "anonymous_denied": true,
+              "invalid_token_denied": true,
+              "authenticated_data": true,
+              "restored_data": true
+            },
+            "rows": 100,
+            "sha256": "ab95996fc971644c3191743a3d10c0ac7e41189d6f62b3e67685cbc45e2b71b4",
+            "anonymous_status": 401,
+            "invalid_status": 401
+          }
+        },
+        "EJ-01": {
+          "estado": "aprovado",
+          "evidencia": {
+            "listeners": [
+              "127.0.0.1:18766"
+            ]
+          }
+        },
+        "EJ-02": {
+          "estado": "aprovado",
+          "evidencia": {
+            "post": 501,
+            "health_get": true
+          }
+        },
+        "CEH-01": {
+          "estado": "achado",
+          "evidencia": {
+            "passwordauthentication": "no",
+            "permitrootlogin": "without-password"
+          }
+        },
+        "CEH-02": {
+          "estado": "aprovado",
+          "evidencia": {
+            "pasta": "0o700",
+            "arquivo": "0o600",
+            "donos_corretos": true
+          }
+        },
+        "OS-01": {
+          "estado": "aprovado",
+          "evidencia": {
+            "controle_publico_legivel": true,
+            "arquivos": {
+              "pedidos.db": "recusado",
+              "client-token": "recusado"
+            }
+          }
+        },
+        "OS-02": {
+          "estado": "aprovado",
+          "evidencia": {
+            "uid_da_fixture": true,
+            "capacidades_efetivas": 0,
+            "no_new_privs": 1
+          }
+        },
+        "PT-02": {
+          "estado": "aprovado",
+          "evidencia": {
+            "checks": {
+              "health": true,
+              "anonymous_denied": true,
+              "invalid_token_denied": true,
+              "authenticated_data": true,
+              "restored_data": true
+            },
+            "rows": 100,
+            "sha256": "ab95996fc971644c3191743a3d10c0ac7e41189d6f62b3e67685cbc45e2b71b4",
+            "anonymous_status": 401,
+            "invalid_status": 401
+          }
+        }
+      }
+    },
+    "depois": {
+      "perfil": "gui",
+      "kernel": "6.12.121+deb13-amd64",
+      "boot": "918355ab-fe8d-454f-93db-bb811707ffad",
+      "xfce": true,
+      "display_manager": true,
+      "acesso_ssh": "tester",
+      "resultados": {
+        "PT-01": {
+          "estado": "aprovado",
+          "evidencia": {
+            "checks": {
+              "health": true,
+              "anonymous_denied": true,
+              "invalid_token_denied": true,
+              "authenticated_data": true,
+              "restored_data": true
+            },
+            "rows": 100,
+            "sha256": "ab95996fc971644c3191743a3d10c0ac7e41189d6f62b3e67685cbc45e2b71b4",
+            "anonymous_status": 401,
+            "invalid_status": 401
+          }
+        },
+        "EJ-01": {
+          "estado": "aprovado",
+          "evidencia": {
+            "listeners": [
+              "127.0.0.1:18766"
+            ]
+          }
+        },
+        "EJ-02": {
+          "estado": "aprovado",
+          "evidencia": {
+            "post": 501,
+            "health_get": true
+          }
+        },
+        "CEH-01": {
+          "estado": "aprovado",
+          "evidencia": {
+            "passwordauthentication": "no",
+            "permitrootlogin": "no"
+          }
+        },
+        "CEH-02": {
+          "estado": "aprovado",
+          "evidencia": {
+            "pasta": "0o700",
+            "arquivo": "0o600",
+            "donos_corretos": true
+          }
+        },
+        "OS-01": {
+          "estado": "aprovado",
+          "evidencia": {
+            "controle_publico_legivel": true,
+            "arquivos": {
+              "pedidos.db": "recusado",
+              "client-token": "recusado"
+            }
+          }
+        },
+        "OS-02": {
+          "estado": "aprovado",
+          "evidencia": {
+            "uid_da_fixture": true,
+            "capacidades_efetivas": 0,
+            "no_new_privs": 1
+          }
+        },
+        "PT-02": {
+          "estado": "aprovado",
+          "evidencia": {
+            "checks": {
+              "health": true,
+              "anonymous_denied": true,
+              "invalid_token_denied": true,
+              "authenticated_data": true,
+              "restored_data": true
+            },
+            "rows": 100,
+            "sha256": "ab95996fc971644c3191743a3d10c0ac7e41189d6f62b3e67685cbc45e2b71b4",
+            "anonymous_status": 401,
+            "invalid_status": 401
+          }
+        }
+      }
+    },
+    "restaurado": {
+      "perfil": "gui",
+      "kernel": "6.12.121+deb13-amd64",
+      "boot": "ebd7a0cc-ab96-4710-b3c6-69750b539049",
+      "xfce": true,
+      "display_manager": true,
+      "acesso_ssh": "tester",
+      "resultados": {
+        "PT-01": {
+          "estado": "aprovado",
+          "evidencia": {
+            "checks": {
+              "health": true,
+              "anonymous_denied": true,
+              "invalid_token_denied": true,
+              "authenticated_data": true,
+              "restored_data": true
+            },
+            "rows": 100,
+            "sha256": "ab95996fc971644c3191743a3d10c0ac7e41189d6f62b3e67685cbc45e2b71b4",
+            "anonymous_status": 401,
+            "invalid_status": 401
+          }
+        },
+        "EJ-01": {
+          "estado": "aprovado",
+          "evidencia": {
+            "listeners": [
+              "127.0.0.1:18766"
+            ]
+          }
+        },
+        "EJ-02": {
+          "estado": "aprovado",
+          "evidencia": {
+            "post": 501,
+            "health_get": true
+          }
+        },
+        "CEH-01": {
+          "estado": "achado",
+          "evidencia": {
+            "passwordauthentication": "no",
+            "permitrootlogin": "without-password"
+          }
+        },
+        "CEH-02": {
+          "estado": "aprovado",
+          "evidencia": {
+            "pasta": "0o700",
+            "arquivo": "0o600",
+            "donos_corretos": true
+          }
+        },
+        "OS-01": {
+          "estado": "aprovado",
+          "evidencia": {
+            "controle_publico_legivel": true,
+            "arquivos": {
+              "pedidos.db": "recusado",
+              "client-token": "recusado"
+            }
+          }
+        },
+        "OS-02": {
+          "estado": "aprovado",
+          "evidencia": {
+            "uid_da_fixture": true,
+            "capacidades_efetivas": 0,
+            "no_new_privs": 1
+          }
+        },
+        "PT-02": {
+          "estado": "aprovado",
+          "evidencia": {
+            "checks": {
+              "health": true,
+              "anonymous_denied": true,
+              "invalid_token_denied": true,
+              "authenticated_data": true,
+              "restored_data": true
+            },
+            "rows": 100,
+            "sha256": "ab95996fc971644c3191743a3d10c0ac7e41189d6f62b3e67685cbc45e2b71b4",
+            "anonymous_status": 401,
+            "invalid_status": 401
+          }
+        }
+      }
+    }
+  },
+  "reboot": {
+    "before": "ebd7a0cc-ab96-4710-b3c6-69750b539049",
+    "after": "918355ab-fe8d-454f-93db-bb811707ffad",
+    "kernel": "6.12.121+deb13-amd64"
+  },
+  "imagem": {
+    "before": "d1d8ba3e739bb3da74c4c41e2e8fa3f678d6c03727581d8c612cb6ab1c2074dd",
+    "after": "d1d8ba3e739bb3da74c4c41e2e8fa3f678d6c03727581d8c612cb6ab1c2074dd"
+  },
+  "janela_xfce": {
+    "antes": {
+      "browser": "NetSurf GTK",
+      "janela_do_relatorio_observada": true
+    },
+    "depois": {
+      "browser": "NetSurf GTK",
+      "janela_do_relatorio_observada": true
+    },
+    "restaurado": {
+      "browser": "NetSurf GTK",
+      "janela_do_relatorio_observada": true
+    }
+  },
+  "rollback": "Checkpoint restaurado. A bateria funcional foi reexecutada. O hash do relatório Lynis armazenado retornou ao valor anterior."
+}

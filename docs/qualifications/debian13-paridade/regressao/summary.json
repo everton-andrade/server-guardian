@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "checkout": {
+    "head": "3f9219f9aa38d99a2187b068c84f80f7a7d45524",
+    "code_fingerprint": "6d9eff32dc5a1995d8db69884f7d8bf7a82c7ec3a7dd47ea605db791691060b0",
+    "files": 1213,
+    "scope": "Tracked/untracked non-ignored code, tests and configuration; excludes docs, evidence and generated state"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "interpreter": "/workspace/work/server-guardian-current/../review-venv/bin/python"
+  },
+  "battery": null,
+  "status": "passed",
+  "scope": "Local pytest only; never replaces release, VM or reboot acceptance",
+  "changed": [],
+  "selection": [
+    "FULL"
+  ],
+  "reason": "full: explicit, empty selection or unmapped change",
+  "counts": {
+    "passed": 2138,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 3
+  },
+  "exit_code": 0,
+  "duration_seconds": 61.079,
+  "failure_ids": [],
+  "log": "pytest.log",
+  "junit": "junit.xml",
+  "log_utf8_bytes": 2443,
+  "evidence_sha256": {
+    "pytest.log": "1cdf86c40704a24df177f27440327b7f5229adc8665618413a33fb1fd8453cba",
+    "junit.xml": "07e86a542d4a44aae9aace859f7151b388a9788c4669aee3707fa447fd547ede"
+  },
+  "source_hashes": {}
+}

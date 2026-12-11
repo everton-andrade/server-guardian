@@ -21,7 +21,9 @@ Para experimentar uma mudança real, escolha **2 — Iniciar ou retomar um ajust
 
 ## Resultados no Debian 13
 
-A melhor medição CLI localizada foi **84/100 no Lynis** após reiniciar a VM, partindo de 66. A API conservou os 100 pedidos. Esse resultado pertence ao perfil ampliado do laboratório. O assistente inicial oferece um único ajuste para você experimentar com segurança. [Medições e alterações que produziram cada resultado](docs/qualifications/REFERENCIAS-DEBIAN.md)
+A referência principal de hardening é Debian 13. O CLI subiu de 66 para **84/100** no Lynis e o XFCE de 63 para 78, depois para **79/100**. Os dois passaram nas oito verificações de acesso e da API. Essas medições pertencem às VMs de referência após reiniciar. [Evidências e limites](docs/qualifications/REFERENCIAS-DEBIAN.md)
+
+Abra **Iniciar Guardian** para testar em seu computador. Para uma frota já cadastrada, o mesmo lançador aceita `--campanha` e encaminha as opções ao executor dos controles assinados. Para reproduzir o hardening ampliado em uma VM preparada, use o modo `--laboratorio` e escolha CLI ou XFCE. [Preparação, aplicação e recuperação](companies/labs/sectors/validation/debian13/README.md)
 
 ## Para operadores e colaboradores
 

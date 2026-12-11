@@ -2,9 +2,9 @@
   "schema": "sg.dev-state.v1",
   "version": "0.4.0-dev.15",
   "checkout": {
-    "head": "8b05c873bb357cf154dc478a98257e92bcee17d6",
-    "code_fingerprint": "b1bffac1d62dcd7153e9f74a68008154a86da6ddf0bad1dd80286bf5cc7af8a6",
-    "files": 1207,
+    "head": "3f9219f9aa38d99a2187b068c84f80f7a7d45524",
+    "code_fingerprint": "6d9eff32dc5a1995d8db69884f7d8bf7a82c7ec3a7dd47ea605db791691060b0",
+    "files": 1213,
     "scope": "Tracked/untracked non-ignored code, tests and configuration; excludes docs, evidence and generated state"
   },
   "focus": [
@@ -16,10 +16,10 @@
   "saas": "Systems and SaaS share Platform. Response handles internal incident triage through Platform. Accounts/fleet CLI and local training web UI implemented; approved exercises, private capture and SMTP adapter. Public network deployment, external mail pilot and billing not qualified",
   "tests": [
     {
-      "summary": "/workspace/output/multiplacas-regressao-final/summary.json",
+      "summary": "docs/qualifications/debian13-paridade/regressao/summary.json",
       "status": "passed",
       "counts": {
-        "passed": 2132,
+        "passed": 2138,
         "failed": 0,
         "errors": 0,
         "skipped": 3
