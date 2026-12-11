@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Iniciar Guardian
+Comment=Conferir a segurança deste Debian
+Exec=/usr/bin/python3 -c "import pathlib,subprocess,sys;sys.exit(subprocess.call(['/bin/bash',str(pathlib.Path(sys.argv[1]).with_name('guardian-iniciar.sh'))]))" %k
+Terminal=true
+Icon=utilities-terminal
+Categories=System;

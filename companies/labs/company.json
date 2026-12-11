@@ -11,7 +11,8 @@
     "synthetic_data": "14_didactic_sector_profiles",
     "banking_simulation": "amlsim_graph_adapter_java_pending",
     "scenario_assistant": "local_metadata_review_consent_and_anonymous_file_export",
-    "test_tiers": "sequential_quick_blocks_and_full_with_separate_native_evidence"
+    "test_tiers": "sequential_quick_blocks_and_full_with_separate_native_evidence",
+    "hardware_stability": "qemu_secondary_devices_debian_cli"
   },
   "state_ownership": [
     "Private images, overlays, seeds and transport keys outside source"

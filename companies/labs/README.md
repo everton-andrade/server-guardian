@@ -38,3 +38,9 @@ python3 -m companies.labs scenario wizard --output "$HOME/guardian-labs/cenario-
 ```
 
 Veja [o guia do assistente](../../docs/lab/ASSISTENTE-LOCAL.md) para fontes, consentimento e limitações da amostra estrutural.
+
+## Estabilidade de hardware
+
+O [laboratório de hardware](sectors/validation/hardware/README.md) mede falhas
+e recuperação de periféricos virtuais em Debian CLI. Cada ensaio preserva uma
+placa de rede separada para gestão e gera um relatório HTML e um JSON técnico.
