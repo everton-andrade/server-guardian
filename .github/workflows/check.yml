@@ -52,6 +52,13 @@ jobs:
           else
             python guardian-test.py --full --output "$RUNNER_TEMP/checks"
           fi
+      - name: Show failed tests
+        if: failure()
+        shell: bash
+        run: |
+          if [[ -f "$RUNNER_TEMP/checks/pytest.log" ]]; then
+            tail -n 80 "$RUNNER_TEMP/checks/pytest.log"
+          fi
       - name: Verify current structure and contracts
         env:
           PYTHONPATH: '.:tools:sg-module00-controller-agent-v0.1'
