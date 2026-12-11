@@ -86,12 +86,12 @@ Contrato atual:
 | hardening/PERSISTENCIA.md | 734b408d9bccd6e2b2e58e71d2143b19618f697482172caa879b108cfe8f6806 |
 | controls/CONTRIBUTING.md | d4b6be91a879384631d971dadd5a9be321fddf76d7e505726d078c8972bb42de |
 | lab/reference_api/report.schema.json | 26e4dfae436244f6a57322fafe253457563b0c6df76fd85d950cd53a205131de |
-| tools/application_probe.py | 312ec6d9506588ed143918eeba900ebcad7829b32ef84f1a75193b1f4e5ea9ae |
-| tools/fleet_service.py | 3c303024b3f0d0b412b4f134ccd997339d2881655347155171705fd5785b021b |
+| tools/application_probe.py | 713a34b0ea172badb39fd8d937d4b221c58a4376b943fa6135bff61840360131 |
+| tools/fleet_service.py | 4e3cf0cc2cb070a2d0185153b819f6251ab41147276ce081d3205278ba21576d |
 | lab/reference_api/acceptance.py | 3e3ec59c4341e0b873b6fc2b0325b4b695a8f40502ad736c3894a5cff1485879 |
-| tests/test_application_probe.py | 871698116a8ab0e06047567fae882d12032b4bee053d7dbe9806ab207a516a1a |
+| tests/test_application_probe.py | e04b6d19591e04505bc76e3f48056cfc94484c9eff470e38b65a5da9cfd6e98b |
 | lab/reference_api/tests/test_api.py | 146014b140edb5485d83105d4f9ddc6a4403005b8d82d4da48d41ef1471acb71 |
-| lab/reference_api/README.md | 016ff2dede46cb4eaa625e20fce9df81f8718e0c001d2eca1db50b3e7085281b |
+| lab/reference_api/README.md | 49b91fa44f10f11df97c73c935203cafeef450d56d0a105cc585375d57322dfc |
 | lab/RESULTADOS-API.md | 0fdd411657b077adae8c08714986bd9ce299e8a4dc6ca6ab10898113b6f45c2c |
 
 ## api-check
@@ -239,13 +239,13 @@ Contrato atual:
 | Arquivo | SHA-256 |
 |---|---|
 | lab/reference_api/report.schema.json | 26e4dfae436244f6a57322fafe253457563b0c6df76fd85d950cd53a205131de |
-| tools/application_probe.py | 312ec6d9506588ed143918eeba900ebcad7829b32ef84f1a75193b1f4e5ea9ae |
-| tools/fleet_service.py | 3c303024b3f0d0b412b4f134ccd997339d2881655347155171705fd5785b021b |
+| tools/application_probe.py | 713a34b0ea172badb39fd8d937d4b221c58a4376b943fa6135bff61840360131 |
+| tools/fleet_service.py | 4e3cf0cc2cb070a2d0185153b819f6251ab41147276ce081d3205278ba21576d |
 | lab/reference_api/acceptance.py | 3e3ec59c4341e0b873b6fc2b0325b4b695a8f40502ad736c3894a5cff1485879 |
-| tests/test_application_probe.py | 871698116a8ab0e06047567fae882d12032b4bee053d7dbe9806ab207a516a1a |
+| tests/test_application_probe.py | e04b6d19591e04505bc76e3f48056cfc94484c9eff470e38b65a5da9cfd6e98b |
 | lab/reference_api/tests/test_api.py | 146014b140edb5485d83105d4f9ddc6a4403005b8d82d4da48d41ef1471acb71 |
 | lab/api_vm_acceptance.py | 46ac5367048bb419e03974e051c24ec7943b4b76fb613c5bd676eedf2b9245f7 |
-| lab/reference_api/README.md | 016ff2dede46cb4eaa625e20fce9df81f8718e0c001d2eca1db50b3e7085281b |
+| lab/reference_api/README.md | 49b91fa44f10f11df97c73c935203cafeef450d56d0a105cc585375d57322dfc |
 | lab/RESULTADOS-API.md | 0fdd411657b077adae8c08714986bd9ce299e8a4dc6ca6ab10898113b6f45c2c |
 
 ## rocky-password
@@ -602,7 +602,7 @@ Contrato atual:
 | companies/platform/sectors/people/tools/saas/training/privacy.py | a6846e6c706c9aab292aa719851c8e21244ef1c6fc252a5d3f32b16d17e08c17 |
 | companies/platform/sectors/people/tools/saas/training/cli.py | 36cd66a4753ad41ae23494ac6d389adcbb7ad4a781cf8ead7dc25fcf65a7e4e0 |
 | tests/saas/training/test_training.py | 0c7d241c583804b8ad3d42849fff264323dd19a1f930da6b97607e5931d68c43 |
-| tests/saas/training/test_smtp.py | fb25cd2567ebb75cfbd1e1501da98288197cf93426de6fc473a57fe2fc07338b |
+| tests/saas/training/test_smtp.py | 6dc0a9ba093ede19b24f8c69e6cc947d75e8845fd5b254e29c0295e971d368b5 |
 | lab/training_cli_acceptance.py | bd158aeaf15fe36ddfaff17a187d26b87f11913fa6e98702dfadc5587659d860 |
 | lab/training_update_acceptance.py | affa1a3f2f4c14e7fbbb02adf56e62eea927ec0ce48cd95b52fd9bb961b7787b |
 | docs/saas/TREINAMENTO.md | 0333df55ad0abeabed709cb69e47556808b19cb058fa1af868a9fd9c3d08be5f |
@@ -802,7 +802,7 @@ Contrato atual:
 | companies/platform/sectors/people/tools/saas/training/privacy.py | a6846e6c706c9aab292aa719851c8e21244ef1c6fc252a5d3f32b16d17e08c17 |
 | companies/platform/sectors/people/tools/saas/training/cli.py | 36cd66a4753ad41ae23494ac6d389adcbb7ad4a781cf8ead7dc25fcf65a7e4e0 |
 | tests/saas/training/test_training.py | 0c7d241c583804b8ad3d42849fff264323dd19a1f930da6b97607e5931d68c43 |
-| tests/saas/training/test_smtp.py | fb25cd2567ebb75cfbd1e1501da98288197cf93426de6fc473a57fe2fc07338b |
+| tests/saas/training/test_smtp.py | 6dc0a9ba093ede19b24f8c69e6cc947d75e8845fd5b254e29c0295e971d368b5 |
 | lab/training_cli_acceptance.py | bd158aeaf15fe36ddfaff17a187d26b87f11913fa6e98702dfadc5587659d860 |
 | lab/training_update_acceptance.py | affa1a3f2f4c14e7fbbb02adf56e62eea927ec0ce48cd95b52fd9bb961b7787b |
 | docs/saas/TREINAMENTO.md | 0333df55ad0abeabed709cb69e47556808b19cb058fa1af868a9fd9c3d08be5f |
@@ -878,7 +878,7 @@ Contrato atual:
 | companies/platform/sectors/people/tools/saas/training/privacy.py | a6846e6c706c9aab292aa719851c8e21244ef1c6fc252a5d3f32b16d17e08c17 |
 | companies/platform/sectors/people/tools/saas/training/cli.py | 36cd66a4753ad41ae23494ac6d389adcbb7ad4a781cf8ead7dc25fcf65a7e4e0 |
 | tests/saas/training/test_training.py | 0c7d241c583804b8ad3d42849fff264323dd19a1f930da6b97607e5931d68c43 |
-| tests/saas/training/test_smtp.py | fb25cd2567ebb75cfbd1e1501da98288197cf93426de6fc473a57fe2fc07338b |
+| tests/saas/training/test_smtp.py | 6dc0a9ba093ede19b24f8c69e6cc947d75e8845fd5b254e29c0295e971d368b5 |
 | lab/training_cli_acceptance.py | bd158aeaf15fe36ddfaff17a187d26b87f11913fa6e98702dfadc5587659d860 |
 | lab/training_update_acceptance.py | affa1a3f2f4c14e7fbbb02adf56e62eea927ec0ce48cd95b52fd9bb961b7787b |
 | docs/saas/TREINAMENTO.md | 0333df55ad0abeabed709cb69e47556808b19cb058fa1af868a9fd9c3d08be5f |
@@ -1234,12 +1234,12 @@ Contrato atual:
 | hardening/PERSISTENCIA.md | 734b408d9bccd6e2b2e58e71d2143b19618f697482172caa879b108cfe8f6806 |
 | controls/CONTRIBUTING.md | d4b6be91a879384631d971dadd5a9be321fddf76d7e505726d078c8972bb42de |
 | lab/reference_api/report.schema.json | 26e4dfae436244f6a57322fafe253457563b0c6df76fd85d950cd53a205131de |
-| tools/application_probe.py | 312ec6d9506588ed143918eeba900ebcad7829b32ef84f1a75193b1f4e5ea9ae |
-| tools/fleet_service.py | 3c303024b3f0d0b412b4f134ccd997339d2881655347155171705fd5785b021b |
+| tools/application_probe.py | 713a34b0ea172badb39fd8d937d4b221c58a4376b943fa6135bff61840360131 |
+| tools/fleet_service.py | 4e3cf0cc2cb070a2d0185153b819f6251ab41147276ce081d3205278ba21576d |
 | lab/reference_api/acceptance.py | 3e3ec59c4341e0b873b6fc2b0325b4b695a8f40502ad736c3894a5cff1485879 |
-| tests/test_application_probe.py | 871698116a8ab0e06047567fae882d12032b4bee053d7dbe9806ab207a516a1a |
+| tests/test_application_probe.py | e04b6d19591e04505bc76e3f48056cfc94484c9eff470e38b65a5da9cfd6e98b |
 | lab/reference_api/tests/test_api.py | 146014b140edb5485d83105d4f9ddc6a4403005b8d82d4da48d41ef1471acb71 |
-| lab/reference_api/README.md | 016ff2dede46cb4eaa625e20fce9df81f8718e0c001d2eca1db50b3e7085281b |
+| lab/reference_api/README.md | 49b91fa44f10f11df97c73c935203cafeef450d56d0a105cc585375d57322dfc |
 | lab/RESULTADOS-API.md | 0fdd411657b077adae8c08714986bd9ce299e8a4dc6ca6ab10898113b6f45c2c |
 | intelligence/standards-policy-contract.json | b045a708ed5ca1758d64af75fd1091299178bb9e6cbf574c7bac51bf30f60151 |
 | companies/platform/sectors/standards/references.py | 67d09080596d6038fa0404f2ff9fe2fdfcb81af034a581ab9ba9893db1aada3a |

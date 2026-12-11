@@ -8,10 +8,18 @@ import sqlite3
 import ssl
 from pathlib import Path
 from urllib.parse import urlparse
-from urllib.request import urlopen
+from urllib.error import URLError
+from urllib.request import HTTPRedirectHandler, build_opener
 
 from fleet_report import document
 from orchestrator import Journal, run_targets, utc_now, validate_registry
+
+
+class PreserveHTTPS(HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        if req.type == "https" and urlparse(newurl).scheme != "https":
+            raise URLError("HTTPS check refused a redirect to an insecure transport")
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
 def probe(spec):
@@ -20,7 +28,7 @@ def probe(spec):
         from application_probe import json_probe
         return json_probe(spec)
     if kind == "http" and urlparse(target).scheme in ("http", "https"):
-        with urlopen(target, timeout=5) as response:
+        with build_opener(PreserveHTTPS()).open(target, timeout=5) as response:
             return 200 <= response.status < 300
     if kind == "dns":
         return bool(socket.getaddrinfo(target, None))

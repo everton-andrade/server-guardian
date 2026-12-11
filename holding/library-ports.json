@@ -486,6 +486,12 @@
       "provider": "platform",
       "module": "sg00.event_sensor",
       "symbol": "Sensor"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "application_probe",
+      "symbol": "json_probe"
     }
   ],
   "rule": "Review new cross-company imports; preserve existing SDK/compatibility contracts. Does not grant execution privileges."

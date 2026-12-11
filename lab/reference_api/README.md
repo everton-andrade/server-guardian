@@ -89,3 +89,7 @@ Os testes recusam truncar um banco sem sufixo `_test`. Sem DSN, são marcados co
 Para atualizar somente o código em um laboratório já provisionado, use `install.sh --lab --skip-packages`. Essa opção mantém pacotes existentes; não instala dependências de sistema ausentes. Para instalação Python sem internet, forneça `PIP_NO_INDEX=1 PIP_FIND_LINKS=/caminho/wheelhouse` com os wheels correspondentes à versão Python. O ambiente desta conversa usa esse modo e um transporte temporário para obter pacotes APT oficiais, mantendo a verificação de assinaturas do APT.
 
 A página `/docs` usa os assets padrão do Swagger UI via CDN e pode precisar de internet no navegador. A API, o provedor, PostgreSQL e os testes automáticos funcionam sem serviços externos após instalar as dependências. Os requisitos Python e as ferramentas de testes estão fixados nos lockfiles; os pacotes de sistema seguem os repositórios da distribuição.
+
+Ao usar `headers_file`, use HTTPS no destino remoto. O túnel de laboratório aceita
+HTTP com endereço numérico de loopback (por exemplo, `127.0.0.1` ou `[::1]`).
+Nesse caso, a sonda conecta diretamente ao túnel local e ignora proxies HTTP.

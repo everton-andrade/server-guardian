@@ -1,0 +1,137 @@
+{
+  "ambiente": "Debian 13 CLI, clone QEMU e segundo ponto em namespace privado",
+  "resultado": "aprovado",
+  "fases": {
+    "resultado": "aprovado",
+    "verificacoes": {
+      "crua": {
+        "destinos_permitidos": true,
+        "destinos_fora_da_politica": true,
+        "entrada_das_duas_familias": true,
+        "certificados_invalidos": true,
+        "http_privado": true,
+        "dns_valido": true,
+        "dns_assinatura": true
+      },
+      "antes": {
+        "destinos_permitidos": true,
+        "destinos_fora_da_politica": true,
+        "entrada_das_duas_familias": true,
+        "certificados_invalidos": true,
+        "http_privado": true,
+        "dns_valido": true,
+        "dns_assinatura": true,
+        "contrato_api": true
+      },
+      "ativo": {
+        "destinos_permitidos": true,
+        "destinos_fora_da_politica": true,
+        "entrada_das_duas_familias": true,
+        "certificados_invalidos": true,
+        "http_privado": true,
+        "dns_valido": true,
+        "dns_assinatura": true,
+        "contador_de_rejeicoes": true,
+        "contrato_api": true
+      },
+      "reboot": {
+        "destinos_permitidos": true,
+        "destinos_fora_da_politica": true,
+        "entrada_das_duas_familias": true,
+        "certificados_invalidos": true,
+        "http_privado": true,
+        "dns_valido": true,
+        "dns_assinatura": true,
+        "contador_de_rejeicoes": true,
+        "contrato_api": true
+      },
+      "rollback": {
+        "destinos_permitidos": true,
+        "destinos_fora_da_politica": true,
+        "entrada_das_duas_familias": true,
+        "certificados_invalidos": true,
+        "http_privado": true,
+        "dns_valido": true,
+        "dns_assinatura": true,
+        "contrato_api": true
+      },
+      "rollback-reboot": {
+        "destinos_permitidos": true,
+        "destinos_fora_da_politica": true,
+        "entrada_das_duas_familias": true,
+        "certificados_invalidos": true,
+        "http_privado": true,
+        "dns_valido": true,
+        "dns_assinatura": true,
+        "contrato_api": true
+      }
+    },
+    "reinicializacoes_distintas": true
+  },
+  "achados": [
+    {
+      "area": "Credencial em HTTP",
+      "antes": "O cliente enviou um cabeçalho privado ao serviço HTTP da bancada fora do loopback.",
+      "depois": "O cliente exige HTTPS para esse destino. O servidor recebeu zero requisições. Túneis locais com IP numérico continuam aceitos."
+    },
+    {
+      "area": "Redirecionamento HTTPS",
+      "antes": "A sonda de disponibilidade aceitou uma página final em HTTP depois de iniciar em HTTPS.",
+      "depois": "A sonda recusa a troca para transporte inseguro. Redirecionamento entre páginas HTTPS válidas passou no teste."
+    },
+    {
+      "area": "HTTPS de saída",
+      "antes": "Os dois destinos de teste aceitaram conexões IPv4 e IPv6 com o perfil de referência.",
+      "depois": "A política opcional permitiu o destino aprovado e recusou o outro nas duas famílias. Os contadores do firewall registraram as recusas."
+    },
+    {
+      "area": "Serviço de entrada",
+      "antes": "Na VM crua, o par alcançou a porta de teste em IPv4 e IPv6.",
+      "depois": "O hardening existente já bloqueava as duas conexões. O serviço continuou em escuta e acessível localmente."
+    },
+    {
+      "area": "DNSSEC",
+      "antes": "O resolvedor do enlace da bancada devolveu o endereço de um registro com assinatura inválida.",
+      "depois": "Com validação exigida no enlace, a aplicação resolveu o nome válido e a assinatura inválida causou erro. O rollback devolveu o comportamento inicial."
+    },
+    {
+      "area": "Validação TLS",
+      "antes": "O cliente JSON já recusava autoridade desconhecida e nome divergente.",
+      "depois": "Os servidores inválidos receberam zero credenciais de teste. Os testes locais de SMTP também recusaram autenticação em ambos os casos."
+    },
+    {
+      "area": "Atualizações assinadas",
+      "antes": "O perfil SSH endurecido recusou o túnel reverso de atualização.",
+      "depois": "O gateway já autorizado permitiu verificar o índice trixie-security preservando a política SSH. As listas temporárias de espelhos ficaram legíveis para _apt."
+    }
+  ],
+  "criterios": {
+    "api_disponivel": true,
+    "api_leitura_anonima_negada": true,
+    "api_recurso_ausente": true,
+    "api_metodo_sem_suporte_recusado": true,
+    "api_somente_loopback": true,
+    "evento_http_401_no_journal": true,
+    "dados_sinteticos_restritos": true,
+    "servico_api_sem_root": true,
+    "ssh_senha_vazia_bloqueada": true,
+    "shadow_restrito": true,
+    "ssh_sem_senha": true,
+    "ssh_root_desativado": true,
+    "ssh_x11_desativado": true,
+    "ssh_agent_forwarding_desativado": true,
+    "ssh_maxauthtries_ate_3": true,
+    "shm_noexec": true,
+    "simbolos_kernel_ocultos": true,
+    "fixtura_sem_elevacao": true,
+    "fixtura_protege_kernel": true
+  },
+  "regressao": {
+    "passed": 2145,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 3
+  },
+  "acervo": "Revisão local da bancada. A configuração DNSSEC cobre apenas o enlace e a zona de teste. A política HTTPS cobre o destino IP na porta 443. O tráfego UDP/443 não foi medido.",
+  "recuperacao": "Configurações da rodada revertidas e conferidas após reboot. O código corrigido continuou recusar HTTP com credencial. O resgate automático sem confirmação também passou."
+}

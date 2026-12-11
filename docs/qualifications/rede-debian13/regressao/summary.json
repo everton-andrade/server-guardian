@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "checkout": {
+    "head": "d940ed9e2a7a40fcf2707bbfff46597c6cf430ef",
+    "code_fingerprint": "2e7976a4f6613de4d1a2b3c298d6d3defe25f25aa61682f055a362cb9961b354",
+    "files": 1222,
+    "scope": "Tracked/untracked non-ignored code, tests and configuration; excludes docs, evidence and generated state"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "interpreter": "/workspace/work/review-venv/bin/python"
+  },
+  "battery": null,
+  "status": "passed",
+  "scope": "Local pytest only; never replaces release, VM or reboot acceptance",
+  "changed": [],
+  "selection": [
+    "FULL"
+  ],
+  "reason": "full: explicit, empty selection or unmapped change",
+  "counts": {
+    "passed": 2145,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 3
+  },
+  "exit_code": 0,
+  "duration_seconds": 69.768,
+  "failure_ids": [],
+  "log": "pytest.log",
+  "junit": "junit.xml",
+  "log_utf8_bytes": 2443,
+  "evidence_sha256": {
+    "pytest.log": "f6f671dcb2ea50c939abeded73e07a9a3041fa810b745ea4fc6160737ade83f4",
+    "junit.xml": "c14780c13ef1478e55bb85384e491c416d96bbae683fb0323be808f68c8e86cc"
+  },
+  "source_hashes": {}
+}

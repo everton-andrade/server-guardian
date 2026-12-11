@@ -68,3 +68,7 @@ Na imagem XFCE do Labs, confira o proxy efetivo com `apt-config dump` antes da e
 | DBS-1828, HOME-9304 e scap_service_shell_trial | Qualificação separada com PostgreSQL. A fixture SQLite usada nas referências CLI e XFCE não cobre essas mudanças. |
 | rocky_password_trial | Implementação para o mecanismo de autenticação do Rocky. A estação Debian usa PAM do Debian. |
 | remote_trial | Transporte dos ensaios, com chave SSH fixada. A implementação das operações continua em seus módulos. |
+
+### Validação de rede com dois destinos
+
+O clone CLI pode comparar alcance de entrada e saída em IPv4 e IPv6, identidade TLS e DNSSEC por enlace. O ensaio registra a aplicação da política, o reboot e a restauração. [Roteiro de rede](rede/README.md).

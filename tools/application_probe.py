@@ -1,10 +1,11 @@
 """Bounded, authenticated JSON probes. Credential values never enter reports."""
 
+import ipaddress
 import json
 import os
 import stat
 from urllib.parse import urlparse
-from urllib.request import HTTPRedirectHandler, Request, build_opener
+from urllib.request import HTTPRedirectHandler, ProxyHandler, Request, build_opener
 
 
 class NoRedirect(HTTPRedirectHandler):
@@ -48,9 +49,19 @@ def json_probe(spec):
     expected = spec.get("expect")
     if not isinstance(expected, dict) or not expected:
         raise ValueError("JSON probe requires a nonempty expected object")
+    handlers = [NoRedirect()]
+    if parsed.scheme == "http" and spec.get("headers_file"):
+        try:
+            local = ipaddress.ip_address(parsed.hostname or "").is_loopback
+        except ValueError:
+            local = False
+        if not local:
+            raise ValueError("Private headers require HTTPS or a numeric loopback tunnel")
+        # A local tunnel must never inherit an outbound HTTP proxy.
+        handlers.append(ProxyHandler({}))
     headers = private_headers(spec["headers_file"]) if spec.get("headers_file") else {}
     request = Request(spec["target"], headers=headers)
-    with build_opener(NoRedirect()).open(request, timeout=5) as response:
+    with build_opener(*handlers).open(request, timeout=5) as response:
         if response.status != 200:
             return False
         raw = response.read(65537)

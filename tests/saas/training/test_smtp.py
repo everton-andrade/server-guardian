@@ -42,7 +42,8 @@ class SMTPHandler(socketserver.StreamRequestHandler):
             else:self.reply(b'500 Unknown command')
 
 
-def test_real_starttls_authenticated_smtp_acceptance(app,tmp_path,monkeypatch):
+@pytest.mark.parametrize("identity", ["trusted", "unknown_ca", "wrong_name"])
+def test_real_starttls_authenticated_smtp_acceptance(app,tmp_path,monkeypatch,identity):
     if not shutil.which('openssl'):pytest.skip('Local TLS certificate generator unavailable')
     cert=tmp_path/'cert.pem';key=tmp_path/'key.pem'
     subprocess.run(['openssl','req','-x509','-newkey','rsa:2048','-nodes','-days','1','-subj','/CN=localhost','-addext','subjectAltName=DNS:localhost','-keyout',str(key),'-out',str(cert)],check=True,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
@@ -51,12 +52,20 @@ def test_real_starttls_authenticated_smtp_acceptance(app,tmp_path,monkeypatch):
         server.tls=context;server.messages=[];server.authenticated=False
         thread=Thread(target=server.serve_forever,daemon=True);thread.start()
         try:
-            monkeypatch.setenv('SSL_CERT_FILE',str(cert))
-            path=tmp_path/'smtp.json';path.write_text(json.dumps(dict(host='localhost',port=server.server_address[1],sender='training@company.test',username='lab',password='fixture-only-password',approved_recipients=['person@company.test'],authorization_reference='Synthetic lab only',domain_checks_reference='Local certificate; no external provider',enabled=True)));path.chmod(0o600)
+            if identity == 'unknown_ca':
+                monkeypatch.delenv('SSL_CERT_FILE', raising=False)
+            else:
+                monkeypatch.setenv('SSL_CERT_FILE',str(cert))
+            path=tmp_path/'smtp.json';path.write_text(json.dumps(dict(host='127.0.0.1' if identity == 'wrong_name' else 'localhost',port=server.server_address[1],sender='training@company.test',username='lab',password='fixture-only-password',approved_recipients=['person@company.test'],authorization_reference='Synthetic lab only',domain_checks_reference='Local certificate; no external provider',enabled=True)));path.chmod(0o600)
             service,owner,_=app;org=service.create_organization(owner,'SMTP lab')['id'];training=Training(service)
             training.participant(owner,org,'Person','person@company.test','lab',True)
             plan=training.create(owner,org,'SMTP test','lab','https://training.company.test',delivery_mode='smtp');training.approve(owner,org,plan['campaign']['id'],plan['approval'])
-            assert run(training,SMTPMail(path))['items'][0]['status']=='accepted'
+            status = run(training,SMTPMail(path))['items'][0]['status']
+            if identity != 'trusted':
+                assert status == 'uncertain'
+                assert not server.authenticated and not server.messages
+                return
+            assert status == 'accepted'
             assert len(server.messages)==1 and server.authenticated
             assert b'/exercise/' in server.messages[0]
             assert run(training,SMTPMail(path))['processed']==0

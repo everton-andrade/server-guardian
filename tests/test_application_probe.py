@@ -93,3 +93,22 @@ def test_json_probe_rejects_empty_expectation_and_url_credentials():
         json_probe(dict(target="http://127.0.0.1/", expect={}))
     with pytest.raises(ValueError):
         json_probe(dict(target="http://user:secret@127.0.0.1/", expect={"ok": True}))
+
+
+@pytest.mark.parametrize("host", ["192.0.2.2", "[2001:db8::2]", "api.example.test"])
+def test_remote_plaintext_rejected_before_reading_private_headers(host):
+    with pytest.raises(ValueError, match="require HTTPS"):
+        json_probe(dict(target=f"http://{host}/", expect={"ok": True},
+                        headers_file="/absent/private-headers.json"))
+
+
+def test_private_loopback_probe_ignores_outbound_proxy(endpoint, tmp_path, monkeypatch):
+    url, observed = endpoint
+    monkeypatch.setenv("http_proxy", "http://127.0.0.1:1")
+    monkeypatch.setenv("no_proxy", "")
+    monkeypatch.delenv("NO_PROXY", raising=False)
+    headers = tmp_path / "headers.json"
+    headers.write_text(json.dumps({"Authorization": "Bearer synthetic"}))
+    headers.chmod(0o600)
+    assert json_probe(dict(target=url, headers_file=headers, expect={"status": "paid"}))
+    assert observed == ["Bearer synthetic"]
