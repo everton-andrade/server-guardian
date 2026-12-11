@@ -21,7 +21,10 @@ def package(root, destination, revision='HEAD'):
                     if not member.isfile() or member.name.startswith(EXCLUDED) or member.name=='release-manifest.json': continue
                     body = source.extractfile(member).read()
                     files[member.name] = hashlib.sha256(body).hexdigest()
-                    archive.writestr('server-guardian/'+member.name,body)
+                    entry = zipfile.ZipInfo('server-guardian/'+member.name)
+                    entry.create_system = 3
+                    entry.external_attr = (0o100000 | (member.mode & 0o777)) << 16
+                    archive.writestr(entry,body,compress_type=zipfile.ZIP_DEFLATED)
             if command.wait(): raise ValueError('Git archive failed')
             data = dict(schema_version=1,state_contract='sg00-state-v1',revision=revision,files=files)
             archive.writestr('server-guardian/release-manifest.json',json.dumps(data,sort_keys=True))

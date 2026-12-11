@@ -12,12 +12,16 @@ import stat
 import time
 from uuid import UUID
 
+# Compatible with collectors that already accept signed file_changed events.
+FILE_UNAVAILABLE_INFO = 'Arquivo antes legível ficou indisponível para o sensor.'
+
 KINDS = {'auth_failure', 'privileged_session', 'firewall_drop', 'file_changed',
          'admin_changed', 'listener_opened', 'sensor_started'}
 LABELS = {'ssh_burst': ('high', 'Falhas SSH repetidas', 'Revise a origem e o acesso SSH antes de alterar o firewall.'),
           'admin_changed': ('high', 'Administradores alterados', 'Confirme a mudança com o responsável pela máquina.'),
           'file_changed': ('medium', 'Arquivo monitorado alterado', 'Compare com uma mudança autorizada; não restaure automaticamente.'),
           'listener_opened': ('medium', 'Nova porta TCP', 'Confirme endereço, aplicação e necessidade da exposição.'),
+          'file_unavailable': ('medium', 'Arquivo monitorado ficou indisponível', 'Confira se o arquivo existe e se a conta do Agent conserva acesso.'),
           'gap': ('medium', 'Lacuna na coleta', 'Confira o Agent e a retenção; parte do intervalo não está disponível.')}
 
 
@@ -104,6 +108,19 @@ class EventStore:
         db.execute('INSERT OR IGNORE INTO alerts(id,server,rule,subject,at,severity,title,advice) VALUES (?,?,?,?,?,?,?,?)',
                    (key, server, rule, subject, at, severity, title, advice))
 
+    def file_coverage(self, db, server, previous, batch, recorded_losses):
+        earlier = json.loads(previous['coverage'] or '{}').get('files')
+        current = batch['coverage'].get('files')
+        if not isinstance(earlier, dict) or not isinstance(current, dict):
+            return
+        for path, state in current.items():
+            if path in recorded_losses or state != 'unavailable' or earlier.get(path) != 'available':
+                continue
+            if not isinstance(path, str) or not path.startswith('/') or len(path) > 96 or not path.isprintable():
+                continue
+            fingerprint = [batch['epoch'], batch['collected_at'], batch['next_seq'], path]
+            self.alert(db, server, 'file_unavailable', path, batch['collected_at'], fingerprint)
+
     def ingest(self, server, name, batch):
         now = int(self.clock())
         try:
@@ -122,6 +139,12 @@ class EventStore:
             # Older responses cannot roll the coverage or sequence backwards.
             if previous and previous['epoch'] == epoch and batch['next_seq'] - 1 < last:
                 return
+            if previous and previous['epoch'] == epoch:
+                if batch['next_seq'] - 1 == last and batch['collected_at'] < previous['collected']:
+                    return
+                recorded_losses = {e['subject'] for e in events if e['seq'] > last
+                                   and e['kind'] == 'file_changed' and e['info'] == FILE_UNAVAILABLE_INFO}
+                self.file_coverage(db, server, previous, batch, recorded_losses)
             if previous and previous['epoch'] and previous['epoch'] != epoch:
                 self.alert(db, server, 'gap', 'Sensor reiniciado com novo estado', now, epoch)
             if events and events[0]['seq'] > last + 1:
@@ -134,7 +157,9 @@ class EventStore:
                 if not inserted:
                     continue
                 rule = event['kind']
-                if rule in ('admin_changed', 'file_changed', 'listener_opened'):
+                if rule == 'file_changed' and event['info'] == FILE_UNAVAILABLE_INFO:
+                    rule = 'file_unavailable'
+                if rule in ('admin_changed', 'file_changed', 'file_unavailable', 'listener_opened'):
                     self.alert(db, server, rule, event['subject'], event['at'], [epoch, event['seq']])
                 if rule == 'auth_failure':
                     # Count a sliding five-minute window, including late arriving records.

@@ -1,0 +1,146 @@
+[
+  {
+    "step": "KRNL-5820",
+    "status": "applied",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "AUTH-9262",
+    "status": "applied",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "AUTH-9286",
+    "status": "applied",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "AUTH-9328",
+    "status": "applied",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "USB-1000",
+    "status": "applied",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "NETW-3200",
+    "status": "applied",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "SSH-7408",
+    "status": "applied",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "BANN-7126",
+    "status": "applied",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "BANN-7130",
+    "status": "applied",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "FILE-7524",
+    "status": "applied",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "FILE-7524-CRONTAB",
+    "status": "applied",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "HRDN-7222",
+    "status": "applied",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "PKGS-7370",
+    "status": "applied",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "ACCT-9626",
+    "status": "applied",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "ACCT-9628",
+    "status": "applied",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "ACCT-BOOT",
+    "status": "applied",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "ACCT-BACKLOG",
+    "status": "applied",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "FINT-4350",
+    "status": "applied",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "HRDN-7230",
+    "status": "applied",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "KRNL-6000",
+    "status": "applied",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "BOOT-5264",
+    "status": "applied",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "sistema-rede",
+    "status": "applied",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "logs",
+    "status": "applied",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "acesso-firewall",
+    "status": "applied",
+    "missing": [],
+    "reason": null
+  }
+]

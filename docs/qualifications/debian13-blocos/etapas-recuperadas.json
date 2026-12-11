@@ -1,0 +1,146 @@
+[
+  {
+    "step": "KRNL-5820",
+    "status": "restored",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "AUTH-9262",
+    "status": "restored",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "AUTH-9286",
+    "status": "restored",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "AUTH-9328",
+    "status": "restored",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "USB-1000",
+    "status": "restored",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "NETW-3200",
+    "status": "restored",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "SSH-7408",
+    "status": "restored",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "BANN-7126",
+    "status": "restored",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "BANN-7130",
+    "status": "restored",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "FILE-7524",
+    "status": "restored",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "FILE-7524-CRONTAB",
+    "status": "restored",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "HRDN-7222",
+    "status": "restored",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "PKGS-7370",
+    "status": "restored",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "ACCT-9626",
+    "status": "restored",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "ACCT-9628",
+    "status": "restored",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "ACCT-BOOT",
+    "status": "restored",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "ACCT-BACKLOG",
+    "status": "restored",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "FINT-4350",
+    "status": "restored",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "HRDN-7230",
+    "status": "restored",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "KRNL-6000",
+    "status": "restored",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "BOOT-5264",
+    "status": "restored",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "sistema-rede",
+    "status": "restored",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "logs",
+    "status": "restored",
+    "missing": [],
+    "reason": null
+  },
+  {
+    "step": "acesso-firewall",
+    "status": "restored",
+    "missing": [],
+    "reason": null
+  }
+]

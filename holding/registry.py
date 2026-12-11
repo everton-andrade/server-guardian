@@ -5,7 +5,7 @@ from pathlib import Path
 import subprocess
 from .layout import ROOT,COMPANIES,layout
 
-ROOT_FILES={'README.md','AGENTS.md','INICIO-RAPIDO.md','TESTAR.md','PILOTO.md','SG03_SYSCTL_READ_V1_CONTRACT.md','pyproject.toml','.gitignore','_guardian_compat.py','guardian-security.sh','Iniciar Guardian.desktop','guardian-iniciar.sh'}
+ROOT_FILES={'README.md','AGENTS.md','INICIO-RAPIDO.md','TESTAR.md','PILOTO.md','Iniciar Guardian.desktop','guardian-iniciar.sh','pyproject.toml','.gitignore','_guardian_compat.py','guardian-security.sh'}
 
 
 def source_files(root=ROOT):

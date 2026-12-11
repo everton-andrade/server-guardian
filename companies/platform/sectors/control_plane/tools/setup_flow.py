@@ -56,6 +56,6 @@ def main():
             command=['bash',str(ROOT/'hardening/install.sh')]
             if os.geteuid()!=0: command.insert(0,'sudo')
             subprocess.run(command,check=True)
-            print('Instalação concluída. Próximo passo: docs/TESTE-UMA-MAQUINA.md (preparar identidade e revisar um controle).')
+            print('Componente instalado. Continue na opção 2 do assistente Iniciar Guardian para revisar um ajuste.')
     except (OSError,ValueError,subprocess.CalledProcessError) as exc:
         p.exit(2,'Instalação interrompida; não force nem apague o estado. Diagnóstico: '+str(exc)+'\n')

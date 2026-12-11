@@ -2,9 +2,9 @@
   "schema": "sg.dev-state.v1",
   "version": "0.4.0-dev.15",
   "checkout": {
-    "head": "a8bb4321cd9bad7f1ef8ad97f903b09a36bdc409",
-    "code_fingerprint": "6e8816592b02e4fca2991c60fa7477cf3099a73ec4cdea77e6ae200496bf6c89",
-    "files": 1170,
+    "head": "8b05c873bb357cf154dc478a98257e92bcee17d6",
+    "code_fingerprint": "b1bffac1d62dcd7153e9f74a68008154a86da6ddf0bad1dd80286bf5cc7af8a6",
+    "files": 1207,
     "scope": "Tracked/untracked non-ignored code, tests and configuration; excludes docs, evidence and generated state"
   },
   "focus": [
@@ -16,15 +16,15 @@
   "saas": "Systems and SaaS share Platform. Response handles internal incident triage through Platform. Accounts/fleet CLI and local training web UI implemented; approved exercises, private capture and SMTP adapter. Public network deployment, external mail pilot and billing not qualified",
   "tests": [
     {
-      "summary": "/workspace/work/guardian-interface-recovery-final/1-full/summary.json",
+      "summary": "/workspace/output/multiplacas-regressao-final/summary.json",
       "status": "passed",
       "counts": {
-        "passed": 2110,
+        "passed": 2132,
         "failed": 0,
         "errors": 0,
         "skipped": 3
       },
-      "code_matches": false,
+      "code_matches": true,
       "selection": [
         "FULL"
       ],

@@ -17,7 +17,7 @@ def checkout(root=ROOT):
         path=Path(name)
         if name=='intelligence/STATE.json' or path.parts[0] in ('docs','release','dist'):
             continue
-        if path.suffix not in ('.py','.json','.sh','.toml','.ini','.cfg','.yml','.yaml','.service','.timer') and name!='AGENTS.md':
+        if path.suffix not in ('.py','.json','.sh','.toml','.ini','.cfg','.yml','.yaml','.service','.timer','.desktop') and name!='AGENTS.md':
             continue
         file=root/path
         if file.is_symlink():value='symlink:'+str(file.readlink())

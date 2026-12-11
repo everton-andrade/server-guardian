@@ -27,7 +27,8 @@ def prepare(root):
     session = platform.auth.login("owner", password)
     org = platform.create_organization(session, "Laboratório")["id"]
     platform.create_user(session, org, "cliente", "admin", password)
-    operator = platform.create_user(session, org, "responder", "operator", password)
+    responder_password = secrets.token_urlsafe(32)
+    operator = platform.create_user(session, org, "responder", "operator", responder_password)
     agent = root / "agent"
     identity_create(agent, "agent")
     identity_create(root / "controller", "controller")
@@ -54,7 +55,7 @@ def prepare(root):
         machine = machines.enroll(session, invite["invite"])["id"]
     response = incidents(root / "response", root / "platform")
     (root / "response/team.json").write_text(json.dumps([operator["id"]]))
-    token = platform.auth.login("responder", password, org)
+    token = platform.auth.login("responder", responder_password, org)
     expiry = (datetime.now(timezone.utc) + timedelta(hours=4)).isoformat()
     case = response.open(token, org, machine, "LAB-R9", "Retomada após reboot", expiry)
     response.note(token, case["id"], "triage", "Aguardando retorno da máquina.")
@@ -62,6 +63,8 @@ def prepare(root):
         json.dumps(
             dict(
                 token=token,
+                organization=org,
+                responder_password=responder_password,
                 case=case["id"],
                 boot=boot(),
                 events=response.show(token, case["id"])["events"],
@@ -75,8 +78,22 @@ def prepare(root):
 def verify(root):
     state = json.loads((root / "private.json").read_text())
     response = incidents(root / "response", root / "platform")
-    case = response.show(state["token"], state["case"])
-    alert = response.alerts(state["token"], state["case"])
+    token = state["token"]
+    renewed = False
+    try:
+        case = response.show(token, state["case"])
+    except PermissionError:
+        if "responder_password" not in state:
+            raise
+        platform = accounts(root / "platform")
+        token = platform.auth.login("responder", state["responder_password"], state["organization"])
+        if not token:
+            raise PermissionError("O operador de laboratório não conseguiu renovar sua sessão.")
+        case = response.show(token, state["case"])
+        renewed = True
+    alert = response.alerts(token, state["case"])
+    if renewed:
+        platform.auth.logout(token)
     # Um alerta inicial pode registrar seu próprio evento após a nota de triagem.
     before = state["events"]
     after = case["events"]
@@ -89,7 +106,7 @@ def verify(root):
     )
     if not all(checks.values()):
         raise ValueError(checks)
-    return dict(status="verificado", boot=boot(), checks=checks)
+    return dict(status="verificado", boot=boot(), checks=checks, novo_login=renewed)
 
 
 def isolated_controllers(root):

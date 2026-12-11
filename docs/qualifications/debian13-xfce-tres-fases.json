@@ -1,0 +1,31 @@
+{
+  "antes": {
+    "index": 63,
+    "boot": "1b157dc9-c9c3-47e8-b0ba-8b6ca3179cbb",
+    "warnings": 4,
+    "suggestions": 43
+  },
+  "ativo": {
+    "index": 77,
+    "boot": "a2942414-0db7-41ab-91e7-ef9c613314b9",
+    "warnings": 5,
+    "suggestions": 24
+  },
+  "ativo-refinado": {
+    "index": 78,
+    "boot": "a2942414-0db7-41ab-91e7-ef9c613314b9",
+    "warnings": 4,
+    "suggestions": 22
+  },
+  "restaurado": {
+    "index": 63,
+    "boot": "7d1280e7-aa2a-486e-a382-e1b1e0730f74",
+    "warnings": 4,
+    "suggestions": 43
+  },
+  "origem": {
+    "commit": "8b05c873bb357cf154dc478a98257e92bcee17d6",
+    "lynis_sha256": "0513f62ba5ab615c4333827b804237d58cf7bd623d09e1b4918d3fc85f08fc70",
+    "platform": "Debian GNU/Linux 13 (trixie)\n6.12.121+deb13-amd64\n"
+  }
+}

@@ -41,3 +41,7 @@ A seleção acima pressupõe pelo menos um controle alterado e revertido. Em má
 ## Recuperação da loja
 
 Na raiz do checkout execute `python3 -m companies.labs.sectors.validation.response45.recuperacao_loja`. O JSON compara seis situações sobre 100 pedidos descartáveis. Uma API HTTP local verifica o conteúdo antes da falha, após a falha e ao final. O Labs compara os hashes com o manifesto inicial e conta as escritas na retentativa. O executor, a autorização e a perda de confirmação pertencem ao laboratório. O tempo registrado cobre a conferência local e não representa um prazo de atendimento ao cliente.
+
+Para uma campanha exclusivamente Debian CLI, omita a etapa gráfica e acrescente
+`--somente-cli` ao comando do relatório. As três fases, os recibos, a API e o
+caso de retomada continuam sendo exigidos. O relatório identifica o ambiente.

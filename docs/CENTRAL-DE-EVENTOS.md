@@ -95,3 +95,13 @@ No Agent:
 Isso interrompe o monitoramento e mantém os dados. O próximo audit não inclui a seção opcional de eventos. Não remove identidades, rollback dos controles ou regras de segurança. Caso tenha habilitado linger exclusivamente para esta função, avalie antes de desativar: outros serviços de usuário podem depender dele.
 
 O coletor não altera configurações do sistema monitorado. A reversão do código continua usando `guardian-install.py --prefix ... rollback`, respeitando o contrato de estado existente. Não restaure um banco antigo para fazer rollback do programa: isso perderia eventos e confirmações recentes.
+
+### Perda de cobertura de arquivo
+
+O Controller gera o alerta **Arquivo monitorado ficou indisponível** quando uma fonte anteriormente legível passa a indisponível no mesmo Agent. O alerta orienta conferir a existência do arquivo e as permissões da conta do Agent. A falta de cobertura na primeira coleta aparece no inventário. Uma indisponibilidade contínua gera um alerta por transição. A nova regra usa as permissões existentes e mantém a decisão sobre restauração com o operador.
+
+O tempo de aviso depende da próxima coleta do sensor e da chegada do lote ao Controller. Com os dois temporizadores padrão de um minuto, as esperas podem se somar. Alterações transitórias inteiramente entre duas amostras podem escapar.
+
+Após ativar o sensor e o temporizador, a ação opcional `watch-enable` de `guardian-eventos.py` instala uma unidade systemd de usuário que chama o sensor quando um dos quatro arquivos monitorados muda. A ação `watch-disable` remove esse acionamento e mantém a coleta periódica. O acesso do Agent ao arquivo e o intervalo de coleta do Controller continuam determinando a cobertura e o prazo até o painel.
+
+O Agent registra a perda de leitura observada no histórico local limitado a 64 eventos. Se o arquivo voltar antes da coleta do Controller, o lote assinado ainda permite emitir o alerta enquanto o registro estiver retido. A cobertura atual pode estar disponível ao mesmo tempo que há um alerta sobre a indisponibilidade anterior.

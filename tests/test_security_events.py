@@ -300,3 +300,73 @@ def test_first_activation_after_disabled_audit_is_not_a_reset(sensor, tmp_path):
     store.failure('vm', 'VM', 'unavailable')
     store.ingest('vm', 'VM', sensor.tick([]))
     assert not store.document()['alerts']
+
+
+def test_file_coverage_transition_with_unchanged_sequence(sensor, tmp_path):
+    from copy import deepcopy
+    store = EventStore(tmp_path / 'controller/events.sqlite')
+    doc = sensor.tick([])
+    subject = '/etc/ssh/sshd_config'
+    doc['coverage']['files'] = {subject: 'available', '/etc/sudoers': 'unavailable'}
+    doc['collected_at'] -= 10
+    original = deepcopy(doc)
+    store.ingest('srv', 'cli', doc)
+    assert not store.document()['alerts']
+    doc['collected_at'] += 1
+    doc['coverage']['files'][subject] = 'unavailable'
+    store.ingest('srv', 'cli', doc)
+    store.ingest('srv', 'cli', original)
+    assert store.document()['machines'][0]['coverage']['files'][subject] == 'unavailable'
+    store.ingest('srv', 'cli', doc)
+    alerts = store.document()['alerts']
+    assert [(r['rule'], r['subject']) for r in alerts] == [('file_unavailable',subject)]
+    doc['collected_at'] += 1
+    doc['coverage']['files'][subject] = 'available'
+    store.ingest('srv', 'cli', doc)
+    doc['collected_at'] += 1
+    doc['coverage']['files'][subject] = 'unavailable'
+    store.ingest('srv', 'cli', doc)
+    assert len(store.document()['alerts']) == 2
+
+
+def test_opt_in_file_watch_targets_existing_service_and_preserves_timer(tmp_path, monkeypatch):
+    import event_monitor
+    calls = []
+    monkeypatch.setattr(event_monitor.subprocess, 'run', lambda argv, **kwargs: calls.append(argv))
+    event_monitor.file_watch(tmp_path, True)
+    unit = tmp_path / 'server-guardian-events-sensor.path'
+    assert 'PathChanged=/etc/passwd' in unit.read_text()
+    assert 'Unit=server-guardian-events-sensor.service' in unit.read_text()
+    assert calls[0][-3:] == ['is-active', '--quiet', 'server-guardian-events-sensor.timer']
+    with pytest.raises(FileExistsError):
+        event_monitor.file_watch(tmp_path, True)
+    event_monitor.file_watch(tmp_path, False)
+    assert not unit.exists()
+    assert not any('disable' in c and any(a.endswith('.timer') for a in c) for c in calls)
+
+
+@pytest.mark.parametrize('collect_during_loss', [True, False])
+def test_sampled_loss_survives_recovery_before_delivery(tmp_path, monkeypatch, collect_during_loss):
+    from event_monitor import OperationalSensor
+    from sg00 import event_sensor
+    protected = tmp_path / 'protected'
+    protected.write_text('original')
+    monkeypatch.setattr(event_sensor, 'FILES', (str(protected),))
+    obj = OperationalSensor(tmp_path/'agent')
+    store = EventStore(tmp_path/'controller/events.sqlite')
+    try:
+        store.ingest('srv','cli',obj.tick([]))
+        protected.unlink()
+        vanished = obj.tick([])
+        if collect_during_loss:
+            store.ingest('srv','cli',vanished)
+        obj.tick([])
+        protected.write_text('original')
+        restored = obj.tick([])
+        store.ingest('srv','cli',restored)
+        store.ingest('srv','cli',restored)
+        doc = store.document()
+        assert [r['rule'] for r in doc['alerts']] == ['file_unavailable']
+        assert doc['machines'][0]['coverage']['files'][str(protected)] == 'available'
+    finally:
+        obj.close()

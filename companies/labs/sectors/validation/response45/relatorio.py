@@ -51,7 +51,9 @@ def observation(row, data):
         )
     if key == "17":
         evidence["HTTP 401 e controle positivo"] = all(
-            value["anonymous_status"] == 401 and all(value["checks"].values())
+            value.get("anonymous_status") == 401
+            and value.get("checks", {}).get("authenticated_data") is True
+            and value.get("checks", {}).get("anonymous_denied") is True
             for value in (data["api"], data["final"])
         )
     passed = bool(evidence) and all(evidence.values())
@@ -100,7 +102,7 @@ def control_values(path, phase):
     return values
 
 
-def report(root):
+def report(root, *, cli_only=False):
     catalog = scenario_catalog()
     data = {phase: results(root / phase) for phase in PHASES}
     rows = [
@@ -161,14 +163,12 @@ def report(root):
             for d in data.values()
             for v in (d["api"], d["final"])
         ),
-        "etapas_sem_erro": all(
-            all(s["exit"] == 0 for s in d["phase"]["etapas"].values())
-            for d in data.values()
-        ),
-        "sessao_grafica": load(root / "gui.json")["item_sintetico_identificado"]
-        is True,
+        "etapas_sem_erro": all(complete_phase(d) for d in data.values()),
     }
+    if not cli_only:
+        checks["sessao_grafica"] = load(root / "gui.json")["item_sintetico_identificado"] is True
     return dict(
+        ambiente="Debian CLI" if cli_only else "Debian CLI e GUI",
         escopo="Laboratório. Medido indica execução do ensaio dentro do alcance descrito.",
         verificacoes=checks,
         remediacao_autonoma_do_produto_homologada=False,
@@ -180,8 +180,8 @@ def report(root):
     )
 
 
-def write(root):
-    data = report(root)
+def write(root, *, cli_only=False):
+    data = report(root, cli_only=cli_only)
     (root / "resultado.json").write_text(json.dumps(data, ensure_ascii=False, indent=2))
     parts = [
         "<!doctype html><html lang='pt-BR'><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>",
@@ -189,6 +189,7 @@ def write(root):
         "<h1>Servidor Debian e Guardian Response</h1><p>36 cenários defensivos e 9 exercícios de resposta. Cada linha informa a evidência disponível. “Medido” registra a execução do ensaio e inclui observações de limitações do produto.</p>",
         "<h2>Resultado do laboratório</h2><ul>",
     ]
+    parts.append(f"<li>Ambiente — {html.escape(data['ambiente'])}</li>")
     for name, value in data["verificacoes"].items():
         parts.append(
             f"<li>{html.escape(name.replace('_',' '))} — {'confirmado' if value else 'revisar'}</li>"
@@ -214,4 +215,6 @@ def write(root):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("diretorio", type=Path)
-    raise SystemExit(not write(parser.parse_args().diretorio))
+    parser.add_argument("--somente-cli", action="store_true", help="Avaliar somente o Debian CLI")
+    args = parser.parse_args()
+    raise SystemExit(not write(args.diretorio, cli_only=args.somente_cli))

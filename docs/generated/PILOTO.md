@@ -638,7 +638,7 @@ Contrato atual:
 | companies/platform/sectors/control_plane/tools/project_intelligence.py | fe30c1ca681abce6385485cfb732721ac0ceca99647d47e6916f49dac44c1cf0 |
 | tools/test_runner.py | 9703dfbe8e22d3a1449718e27dd8041b6db43313e3621d64830fd3da5e204b55 |
 | companies/platform/sectors/control_plane/tools/saas_checks.py | ce6acc3b7c37f45392f203660cda9cd8ef31caf11c790ec8ae2e16df2c819b14 |
-| companies/platform/sectors/control_plane/tools/dev_state.py | aaa0490a7d065ab41228b67baf498bc918345870254d4843d9f3f98e2dbb07cc |
+| companies/platform/sectors/control_plane/tools/dev_state.py | 21b7fad16dde6e52634b11b180fc3ef93a83ff54b7b3f2c517575e73a413998e |
 | companies/platform/sectors/control_plane/tools/context_metrics.py | e9a8eed6f6936c55b21b268dddc655768cdb3c1da6cc62baf9c3ff539c317f97 |
 | tests/test_dev_optimization.py | 5e316661efa02956f3eb75dd242e3439790c313acdea8e9ed5fd9a49c0175ac7 |
 | tests/test_test_runner.py | ddc10ff2860db6111b86e85fa44432810d8c181a7eb7ffa3202726a175be329c |

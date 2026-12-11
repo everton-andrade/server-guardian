@@ -7,7 +7,19 @@ from pathlib import Path
 import subprocess
 import sys
 
-from sg00.event_sensor import Sensor, private_directory
+from sg00.event_sensor import FILES, Sensor, private_directory
+from security_events import FILE_UNAVAILABLE_INFO
+
+
+class OperationalSensor(Sensor):
+    """Keep a sampled loss in the existing signed event ring until collection."""
+    def files(self):
+        previous = self.get('coverage', {}).get('files', {})
+        coverage = super().files()
+        for path, status in coverage.items():
+            if status == 'unavailable' and previous.get(path) == 'available':
+                self.emit('file_changed', path, FILE_UNAVAILABLE_INFO)
+        return coverage
 
 
 def unit_argument(value):
@@ -31,9 +43,44 @@ def units(role, state, groups, journal):
     return service, timer
 
 
+def file_watch_unit(files=FILES):
+    lines = ['[Unit]', 'Description=Server Guardian file change notification', '[Path]',
+             'Unit=server-guardian-events-sensor.service']
+    lines.extend('PathChanged=' + name for name in files)
+    return '\n'.join(lines + ['[Install]', 'WantedBy=default.target', ''])
+
+
+def file_watch(directory, enable):
+    name = 'server-guardian-events-sensor'
+    path = directory / (name + '.path')
+    def systemctl(*args, check=True):
+        return subprocess.run(['systemctl', '--user', *args], check=check)
+
+    content = file_watch_unit()
+    if enable:
+        # Require a live periodic fallback. The existing service runs as the Agent.
+        systemctl('is-active', '--quiet', name + '.timer')
+        with path.open('x') as stream:
+            stream.write(content)
+        try:
+            systemctl('daemon-reload')
+            systemctl('enable', '--now', path.name)
+        except (OSError, subprocess.SubprocessError):
+            systemctl('disable', '--now', path.name, check=False)
+            path.unlink()
+            systemctl('daemon-reload', check=False)
+            raise
+    else:
+        if path.is_symlink() or path.read_text() != content:
+            raise ValueError('Unidade de monitoramento divergente. Revise antes de remover.')
+        systemctl('disable', '--now', path.name)
+        path.unlink()
+        systemctl('daemon-reload')
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('action', choices=['sensor-enable', 'sensor-once', 'sensor-disable', 'controller-once', 'timer-install', 'timer-remove', 'export', 'status', 'alerts', 'events', 'ack'])
+    parser.add_argument('action', choices=['sensor-enable', 'sensor-once', 'sensor-disable', 'watch-enable', 'watch-disable', 'controller-once', 'timer-install', 'timer-remove', 'export', 'status', 'alerts', 'events', 'ack'])
     parser.add_argument('groups', nargs='*', type=Path)
     parser.add_argument('--state', type=Path, default=Path.home() / '.local/state/server-guardian-agent')
     parser.add_argument('--journal', type=Path)
@@ -61,7 +108,7 @@ def main(argv=None):
         marker = args.state / 'security-events.enabled'
         if args.action == 'sensor-enable':
             private_directory(args.state)
-            sensor = Sensor(args.state / 'security-events')
+            sensor = OperationalSensor(args.state / 'security-events')
             try:
                 result = sensor.tick()
             finally:
@@ -70,7 +117,7 @@ def main(argv=None):
         elif args.action == 'sensor-once':
             if not marker.is_file():
                 raise ValueError('Sensor disabled: run sensor-enable first')
-            sensor = Sensor(args.state / 'security-events')
+            sensor = OperationalSensor(args.state / 'security-events')
             try:
                 result = sensor.tick()
             finally:
@@ -78,6 +125,11 @@ def main(argv=None):
         elif args.action == 'sensor-disable':
             marker.unlink(missing_ok=True)
             result = dict(status='disabled', data_preserved=True, note='Remove the sensor timer separately if installed')
+        elif args.action in ('watch-enable', 'watch-disable'):
+            if args.role != 'sensor':
+                raise ValueError('A observação imediata é configurada na conta do Agent.')
+            file_watch(Path.home() / '.config/systemd/user', args.action == 'watch-enable')
+            result = dict(status=args.action, role='sensor', periodic_fallback=True)
         elif args.action == 'controller-once':
             if not args.groups or args.journal is None:
                 raise ValueError('Supply groups and --journal')
@@ -122,6 +174,9 @@ def main(argv=None):
                     subprocess.run(['systemctl', '--user', 'daemon-reload'], check=False, capture_output=True)
                     raise
             else:
+                watcher = directory / (name + '.path')
+                if args.role == 'sensor' and (watcher.exists() or watcher.is_symlink()):
+                    file_watch(directory, False)
                 subprocess.run(['systemctl', '--user', 'disable', '--now', name + '.timer'], check=True)
                 subprocess.run(['systemctl', '--user', 'stop', name + '.service'], check=True)
                 for path in paths:

@@ -474,6 +474,18 @@
       "provider": "pentest",
       "module": "companies.pentest.api",
       "symbol": "catalog"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "security_events",
+      "symbol": "EventStore"
+    },
+    {
+      "consumer": "labs",
+      "provider": "platform",
+      "module": "sg00.event_sensor",
+      "symbol": "Sensor"
     }
   ],
   "rule": "Review new cross-company imports; preserve existing SDK/compatibility contracts. Does not grant execution privileges."
